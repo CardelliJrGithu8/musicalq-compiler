@@ -1,0 +1,10 @@
+error: failed to get `musicalqlang` as a dependency of package `musicalqcompiler v0.1.0 (C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler)`
+
+Caused by:
+  failed to load source for dependency `musicalqlang`
+
+Caused by:
+  Unable to update file:///C:/Users/profe/OneDrive/Desktop/Claude%20Projects/MusicalQLang/Repository?rev=63963bbcaf10b6cf01e1df1909239981d4a192a1#63963bbc
+
+Caused by:
+  can't checkout from 'file:///C:/Users/profe/OneDrive/Desktop/Claude%20Projects/MusicalQLang/Repository': you are in the offline mode (--offline)

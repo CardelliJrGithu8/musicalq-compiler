@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "decision": "C016",
+  "scope": "Post-execution independent reader source retention only. No compiler/assembler/evaluator/test/generated module execution.",
+  "reader_source_hashes": {
+    "docs/development/C016/evidence/independent_machine_reader.py": "829781b9fa84345e83cdf20f1e93c76bdfa39a688bf939d312b018fbe28ac7a9",
+    "docs/development/C016/evidence/independent_data_reader.py": "682edb9e7ab58935e6456c35b88e61ad67d7d66851bbd4de33b0f86fe7334d70"
+  },
+  "unchanged_independent_machine_sha256": "3e99547b4139433303e31210e62e7c71d4517ef87886005c7592b84c530d4e9d",
+  "original_inline_data_report_sha256": "bd7e2ecbeef84e35b6850ef18c9f1c5fdaac9ddf19f0a7f740c676e55f601f47",
+  "final_retained_data_sha256": "34966842cc337ac8e06d2287eb74a4b7d8f06839422611f56073da65514336a4"
+}

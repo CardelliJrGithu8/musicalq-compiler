@@ -1,0 +1,15 @@
+processor IntegerPulse {
+    param gain: f32 = 0.25;
+    state phase: i32 = 0;
+    state positive: bool = true;
+    output y: sample;
+
+    process {
+        let next_phase = phase + 1;
+        let boundary = next_phase >= 32;
+        let signed_unit = select(positive, 1, -1);
+        y = to_f32(signed_unit) * gain;
+        phase <- select(boundary, 0, next_phase);
+        positive <- select(boundary, !positive, positive);
+    }
+}

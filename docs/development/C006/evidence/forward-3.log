@@ -1,0 +1,16 @@
+gain-block-127: 16256 outputs per path, 12 backend/mode/context paths verified; CPU 2
+gain-block-4096: 65536 outputs per path, 12 backend/mode/context paths verified; CPU 2
+gain-tick-4096: 65536 outputs per path, 12 backend/mode/context paths verified; CPU 2
+decay-block-127: 16256 outputs per path, 12 backend/mode/context paths verified; CPU 2
+decay-block-4096: 65536 outputs per path, 12 backend/mode/context paths verified; CPU 2
+decay-tick-4096: 65536 outputs per path, 12 backend/mode/context paths verified; CPU 2
+recurrence-block-127: 16256 outputs per path, 12 backend/mode/context paths verified; CPU 2
+recurrence-block-4096: 65536 outputs per path, 12 backend/mode/context paths verified; CPU 2
+recurrence-tick-4096: 65536 outputs per path, 12 backend/mode/context paths verified; CPU 2
+pressure-block-127: 16256 outputs per path, 12 backend/mode/context paths verified; CPU 2
+pressure-block-4096: 65536 outputs per path, 12 backend/mode/context paths verified; CPU 2
+pressure-tick-4096: 65536 outputs per path, 12 backend/mode/context paths verified; CPU 2
+held-out-block-127: 16256 outputs per path, 12 backend/mode/context paths verified; CPU 2
+held-out-block-4096: 65536 outputs per path, 12 backend/mode/context paths verified; CPU 2
+held-out-tick-4096: 65536 outputs per path, 12 backend/mode/context paths verified; CPU 2
+Saved C006 raw pairs: C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\artifacts\development-C006\forward-3\results.json; wall 50.236 s; thread affinity restored and checked

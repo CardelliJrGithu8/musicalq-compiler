@@ -1,0 +1,33 @@
+processor Short {
+    input x: f32;
+    delay memory: f32[1];
+    output y: f32;
+    process { y = tap(memory, 1); memory <- x; }
+}
+processor Long {
+    input x: f32;
+    delay memory: f32[3];
+    output y: f32;
+    process { y = tap(memory, 3); memory <- x; }
+}
+processor Chain {
+    input x: f32;
+    node inner: Long;
+    output y: f32;
+    process { y = inner(x); }
+}
+processor Parent {
+    input x: f32;
+    state held: f32 = 0.25;
+    param gain: f32 = 0.5;
+    delay root: f32[1];
+    node a: Short;
+    node b: Chain;
+    output y: f32;
+    process {
+        let drive = x * gain;
+        y = held + tap(root, 1) + select(x > 0.0, b(drive), a(x));
+        held <- x;
+        root <- drive;
+    }
+}

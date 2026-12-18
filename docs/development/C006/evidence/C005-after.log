@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "accepted_source_files": 34,
+  "generated_and_preserved_files": 1753,
+  "recorded_release_tests": 31,
+  "allocation_reports_independently_counted": 20,
+  "held_out_frames": 193,
+  "performance_measured": false,
+  "current_sources_and_evidence_match_git_head": true,
+  "scope": "Current byte/log integrity and repeated static assembly counting only; no new compiler execution, test or timing run."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "tests": 99,
+  "legacy_equal": 846,
+  "source_files": 139,
+  "artifact_files": 12765,
+  "historical_evidence_files": 280,
+  "ordered_ir_pairs": 6,
+  "block_body_proofs": 8,
+  "root_machine_audit_present": true,
+  "historical": true,
+  "current_sources_and_evidence_match_git_head": null,
+  "performance_measured": false,
+  "scope": "Read-only retained source/log/complete binary/descriptor/IR/CLI and final machine bindings"
+}

@@ -1,0 +1,18 @@
+// Matched public call and channel copy control for the four-output Tone B fixture.
+processor EarthquakeToneBQuadWitness {
+    input phase_0: sample;
+    input phase_1: sample;
+    input phase_2: sample;
+    input phase_3: sample;
+    output sine_0: sample;
+    output sine_1: sample;
+    output sine_2: sample;
+    output sine_3: sample;
+
+    process {
+        sine_0 = phase_0;
+        sine_1 = phase_1;
+        sine_2 = phase_2;
+        sine_3 = phase_3;
+    }
+}

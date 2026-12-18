@@ -1,0 +1,71 @@
+fn wrap(x: f32) -> f32 {
+    return select(x >= 1.0, x - 1.0, x);
+}
+
+// A pad voice written as the language's control blocks lower (D024). The parent's clock is true every 16 frames
+// and reaches the voices as an input; inside the voice, `when due { ... }` becomes `state <- select(due, new, state)`.
+// The block advances an LFO and computes the filter coefficients (sin2pi, exp2, tan, a division); a saw runs through
+// a state-variable filter every frame. The voice rests when its envelope is idle and no note event is pending.
+processor Voice {
+    input tick: f32;
+    note on: f32 = 0.0;
+    note off: f32 = 0.0;
+    note pitch: f32 = 220.0;
+    param cutoff: f32 = 700.0;
+    param resonance: f32 = 0.6;
+    param sweep: f32 = 1.4;
+    param rate: f32 = 0.35;
+    state stage: i32 = 0;
+    state level: f32 = 0.0;
+    state seen_on: f32 = 0.0;
+    state seen_off: f32 = 0.0;
+    state phase: f32 = 0.0;
+    state lfo: f32 = 0.0;
+    state g: f32 = 0.1;
+    state a1: f32 = 0.5;
+    state ic1: f32 = 0.0;
+    state ic2: f32 = 0.0;
+    output y: f32;
+    rest when stage == 0 && on == seen_on && off == seen_off;
+    process {
+        let due = tick > 0.5;
+        let started = on != seen_on;
+        let released = off != seen_off && off == on;
+        let s0 = select(released, 2, select(started, 1, stage));
+        let target = select(s0 == 1, 1.0, 0.0);
+        let next_level = level + (target - level) * 0.002;
+        let s1 = select(s0 == 2 && next_level < 0.0001, 0, s0);
+        let m = sin2pi(lfo);
+        let w = tan(3.1415927 * cutoff * (0.5 + next_level) * exp2(sweep * m) / sample_rate);
+        let k = 2.0 - 2.0 * resonance;
+        lfo <- select(due, wrap(lfo + rate * 16.0 / sample_rate), lfo);
+        g <- select(due, w, g);
+        a1 <- select(due, 1.0 / (1.0 + w * (w + k)), a1);
+        let dt = pitch / sample_rate;
+        let saw = phase * 2.0 - 1.0;
+        let a2 = g * a1;
+        let a3 = g * a2;
+        let v3 = saw - ic2;
+        let v1 = a1 * ic1 + a2 * v3;
+        let v2 = ic2 + a2 * ic1 + a3 * v3;
+        y = v2 * next_level * 0.3;
+        stage <- s1;
+        level <- select(s1 == 0, 0.0, next_level);
+        seen_on <- on;
+        seen_off <- off;
+        phase <- wrap(phase + dt);
+        ic1 <- v1 + v1 - ic1;
+        ic2 <- v2 + v2 - ic2;
+    }
+}
+
+processor Pad {
+    state clock: i32 = 0;
+    voices v: Voice[8];
+    output y: f32;
+    process {
+        let due = clock == 0;
+        clock <- select(due, 15, clock - 1);
+        y = v(select(due, 1.0, 0.0));
+    }
+}

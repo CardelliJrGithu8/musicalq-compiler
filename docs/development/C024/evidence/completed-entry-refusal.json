@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "status": "C024_COMPLETED_RECORDER_EARLY_REFUSAL_PASS",
+  "argv": [
+    "C:/Python313/python.exe",
+    "scripts/record_c024.py"
+  ],
+  "exit_code": 1,
+  "log_sha256": "eaffdacc0d3e00336ee269a5ec9976e51addef2af7c16702a9d1d61ed154fa56",
+  "evidence_and_attempt_population_unchanged": true,
+  "performance_or_native_work": false
+}

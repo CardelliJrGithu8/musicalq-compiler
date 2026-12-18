@@ -1,0 +1,13 @@
+# C099 event-scoped allocation selector source review
+
+Status: C099_SELECTOR_SOURCE_ACCEPTED
+
+The corrected `src/processing_tests.rs` is 10,580 bytes, SHA-256 `fe10f1515db05f415754afea92111a15e2cfcca066b40ea6fa320df0fa7947ea`. Its original source is preserved at `artifacts/development-C099/source-before/src/processing_tests.rs`, 9,875 bytes, SHA `e3e20b4e1963f30db918b2e858f9ad90da824c416e9fd2a0c2efd2441376e088`, through `BEFORE_SOURCE_01.json` SHA `395d4dc26afa455f98ee97f4d77341b93c575f559cd39e7947768883c3ad53c5`.
+
+No actionable source finding remains in this narrow correction. A primitive source comparison verified that deleting the new `replace_event_once` helper and restoring only its two allocation-method callsites reproduces the original source exactly. All seven test methods, their existing assertions and all 25 control labels remain. The other six test methods are byte-identical. No production Rust, emitted IR generator or fixture semantics changed.
+
+The helper requires one exact `define i32 @aud_process_events(` header, bounds that function through its emitted LLVM closing delimiter, then requires one exact selected operand inside that function. It requires a changed replacement and explicitly verifies byte preservation of the outside prefix and suffix. This addresses the observed C098 failure: a whole-module context-allocation selector matched both ordinary and event functions before the `CONTEXT_COUNT` mutation was constructed. The correction selects the event function consumed by the processing analysis while leaving the ordinary allocation intact.
+
+The two uses remain causal: `CONTEXT_COUNT` changes only the selected event context element count by one; `BLOCK_ALIGNMENT` changes only that event block's alignment from eight to four. They still expect Unknown/MQC-P0002. Dynamic and extra fixed allocation controls remain unchanged and will be repeated only because the one corrected method groups all four controls. The two repeated observations must not be counted as new distinct cases.
+
+This is a source review only. No Rust/compiler/test, project function, guard, model or generated DSP ran during review. The reviewer authored the processing core and delegated helper-CFG test, but did not author this selector correction. This review does not independently certify that core, grant execution admission, turn C098's failed phase into a pass, or claim either previously unrun control has executed. C098's original sources, streams, failure and complete closed roots remain read-only; the C099 successor must use its explicit old-source alias and a separately authenticated current-source epoch.

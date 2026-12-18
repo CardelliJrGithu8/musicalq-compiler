@@ -1,0 +1,12 @@
+processor MigrationDestination {
+    param anchor: f32 = 1.0 id 7;
+    state samples_seen: i32 = -8;
+    state offset: f32 = -3.0;
+    output wet: sample;
+
+    process {
+        wet = (offset + to_f32(samples_seen) * 0.125) * anchor;
+        offset <- offset - 0.125;
+        samples_seen <- samples_seen + 2;
+    }
+}

@@ -1,0 +1,10 @@
+export processor TypedChoice {
+    input x: f32;
+    output y: f32;
+
+    process {
+        let wrapped = 2147483647 + 1;
+        let choose_input = (wrapped < 0) && !false;
+        y = select(choose_input, x, 1.0);
+    }
+}

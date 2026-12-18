@@ -1,0 +1,12 @@
+processor ComputedBody {
+  state quiet:bool=false;
+  param on_id:f32=1.0;
+  param off_id:f32=2.0;
+  output y:sample;
+  process {
+    let next=true;
+    y=0.0;
+    quiet <- next;
+    completion next,on_id,off_id using on_id,off_id;
+  }
+}

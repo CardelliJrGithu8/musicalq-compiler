@@ -1,0 +1,31 @@
+table steps: f32[5] = [-2.0, 0.0, 2.0, 4.0, 6.0];
+table orbit: f32[4] = [0.0, 2.0, 4.0, 6.0];
+
+processor PlanarRing {
+    input i0: sample;
+    input i1: sample;
+    input i2: sample;
+    output o0: sample;
+    output o1: sample;
+    param distance: f32 = 2.5;
+    state tick: i32 = 0;
+    delay left: sample[5];
+    delay right: sample[9];
+    process {
+        let index = (tick & 7) - 4;
+        let clipped = table_read(steps, select((tick & 1) == 0, index, index + 7));
+        let a = tap(left, select((tick & 3) == 0, -2, 4));
+        let wrapped = table_read_wrap(steps, index);
+        let b = tap(right, distance);
+        let fraction = select((tick & 1) == 0, 0.5, 0.0);
+        let blend = table_lerp_wrap(orbit, index, fraction);
+        let periodic = table_cycle(orbit, to_f32(tick & 7) * 0.125);
+        let main = (i0 + i1 + i2) + to_f32(tick & 7) + sample_rate / 48000.0 + clipped + blend;
+        let side = i2 - 2.0 + wrapped + periodic;
+        o0 = a + main;
+        o1 = b + side;
+        left <- b + main;
+        right <- a + side;
+        tick <- tick + 1;
+    }
+}

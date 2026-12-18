@@ -1,0 +1,17 @@
+processor ScalarNumeric {
+    input x: sample;
+    param bound: f32 = 0.5;
+    state magnitude: f32 = 0.0;
+    state lower: f32 = 0.0;
+    state upper: f32 = 0.0;
+    state integer: i32 = 0;
+    output y: sample;
+
+    process {
+        y = sqrt(x);
+        magnitude <- abs(x);
+        lower <- min(x, bound);
+        upper <- max(x, bound);
+        integer <- to_i32(x);
+    }
+}

@@ -1,0 +1,45 @@
+audio-ir v1 D6LaneWrap input=false state=32B scratch=0B max_frames=4096
+state 0: Slot { name: "D6LaneWrap.cursors[0].n", owner: "D6LaneWrap.cursors[0]", initial: I32(-1), span: Span { start: 115, end: 116 } }
+state 1: Slot { name: "D6LaneWrap.cursors[1].n", owner: "D6LaneWrap.cursors[1]", initial: I32(-1), span: Span { start: 115, end: 116 } }
+state 2: Slot { name: "D6LaneWrap.cursors[2].n", owner: "D6LaneWrap.cursors[2]", initial: I32(-1), span: Span { start: 115, end: 116 } }
+state 3: Slot { name: "D6LaneWrap.cursors[3].n", owner: "D6LaneWrap.cursors[3]", initial: I32(-1), span: Span { start: 115, end: 116 } }
+%0: I32 @Constant = Constant(I32(1)) deps=[] owner=None source=361..362
+%1: I32 @Constant = Constant(I32(2)) deps=[] owner=None source=364..365
+%2: I32 @Constant = Constant(I32(3)) deps=[] owner=None source=367..368
+%3: I32 @Constant = Constant(I32(4)) deps=[] owner=None source=370..371
+%4: F32 @Constant = Constant(F32(1.0)) deps=[] owner=None source=383..386
+%5: F32 @Constant = Constant(F32(8.0)) deps=[] owner=None source=388..391
+%6: F32 @Constant = Constant(F32(64.0)) deps=[] owner=None source=393..397
+%7: F32 @Constant = Constant(F32(512.0)) deps=[] owner=None source=399..404
+%8: F32 @Constant = Constant(F32(0.0)) deps=[] owner=None source=346..353
+%9: I32 @Sample = State(0) deps=[] owner=Some("D6LaneWrap.cursors[0]") source=115..116
+%10: F32 @Sample = TableReadWrap { resource: 0, index: 9 } deps=[9] owner=None source=176..191
+%11: F32 @Sample = Binary("*", 10, 4) deps=[10, 4] owner=None source=202..203
+%12: I32 @Sample = Binary("+", 9, 0) deps=[9, 0] owner=None source=227..228
+%13: F32 @Sample = Binary("+", 8, 11) deps=[8, 11] owner=None source=346..353
+%14: I32 @Sample = State(1) deps=[] owner=Some("D6LaneWrap.cursors[1]") source=115..116
+%15: F32 @Sample = TableReadWrap { resource: 0, index: 14 } deps=[14] owner=None source=176..191
+%16: F32 @Sample = Binary("*", 15, 5) deps=[15, 5] owner=None source=202..203
+%17: I32 @Sample = Binary("+", 14, 1) deps=[14, 1] owner=None source=227..228
+%18: F32 @Sample = Binary("+", 13, 16) deps=[13, 16] owner=None source=346..353
+%19: I32 @Sample = State(2) deps=[] owner=Some("D6LaneWrap.cursors[2]") source=115..116
+%20: F32 @Sample = TableReadWrap { resource: 0, index: 19 } deps=[19] owner=None source=176..191
+%21: F32 @Sample = Binary("*", 20, 6) deps=[20, 6] owner=None source=202..203
+%22: I32 @Sample = Binary("+", 19, 2) deps=[19, 2] owner=None source=227..228
+%23: F32 @Sample = Binary("+", 18, 21) deps=[18, 21] owner=None source=346..353
+%24: I32 @Sample = State(3) deps=[] owner=Some("D6LaneWrap.cursors[3]") source=115..116
+%25: F32 @Sample = TableReadWrap { resource: 0, index: 24 } deps=[24] owner=None source=176..191
+%26: F32 @Sample = Binary("*", 25, 7) deps=[25, 7] owner=None source=202..203
+%27: I32 @Sample = Binary("+", 24, 3) deps=[24, 3] owner=None source=227..228
+%28: F32 @Sample = Binary("+", 23, 26) deps=[23, 26] owner=None source=346..353
+commit state[0] <- %12 owner=D6LaneWrap.cursors[0] source=220
+commit state[1] <- %17 owner=D6LaneWrap.cursors[1] source=220
+commit state[2] <- %22 owner=D6LaneWrap.cursors[2] source=220
+commit state[3] <- %27 owner=D6LaneWrap.cursors[3] source=220
+voices D6LaneWrap.cursors: Cursor x4 sum=%28 shared=[] notes=[[], [], [], []]
+voice D6LaneWrap.cursors[0] output=%11 rest=none states=[0] delays=[]
+voice D6LaneWrap.cursors[1] output=%16 rest=none states=[1] delays=[]
+voice D6LaneWrap.cursors[2] output=%21 rest=none states=[2] delays=[]
+voice D6LaneWrap.cursors[3] output=%26 rest=none states=[3] delays=[]
+table 0 steps count=3 sha256=3f215dd16639efa5d39d2463af60fe1f7e995427d10e3baf3f141beb26fef5bf
+output %28

@@ -1,0 +1,46 @@
+fn ramp_target(x: f32) -> f32 {
+    let v = select((x - x) == 0.0, x + 0.0, 0.0);
+    return select(v < -1000000.0, -1000000.0, select(v > 1000000.0, 1000000.0, v));
+}
+
+fn ramp_duration(x: f32) -> f32 {
+    let v = select((x - x) == 0.0, x + 0.0, 0.0);
+    return select(v < 0.0, 0.0, select(v > 16777216.0, 16777216.0, v));
+}
+
+processor ControlRamp {
+    input target: f32;
+    input duration_frames: f32;
+    state level: f32 = 0.0;
+    state start: f32 = 0.0;
+    state goal: f32 = 0.0;
+    state duration: f32 = 0.0;
+    state elapsed: i32 = 0;
+    state seen_target: f32 = 0.0;
+    state seen_duration: f32 = 0.0;
+    output value: f32;
+    output settled: bool;
+    process {
+        let effective_target = ramp_target(target);
+        let effective_duration = ramp_duration(duration_frames);
+        let changed = effective_target != seen_target || effective_duration != seen_duration;
+        let from = select(changed, level, start);
+        let to = select(changed, effective_target, goal);
+        let frames = select(changed, effective_duration, duration);
+        let previous = select(changed, 0, elapsed);
+        let next = select(to_f32(previous) < frames, previous + 1, previous);
+        let divisor = select(frames > 0.0, frames, 1.0);
+        let complete = to_f32(next) >= frames;
+        let interpolated = from + (to - from) * (to_f32(next) / divisor);
+        let current = select(complete, to, interpolated);
+        value = current;
+        settled = complete;
+        level <- current;
+        start <- from;
+        goal <- to;
+        duration <- frames;
+        elapsed <- next;
+        seen_target <- effective_target;
+        seen_duration <- effective_duration;
+    }
+}

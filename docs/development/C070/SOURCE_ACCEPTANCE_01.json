@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "status": "C070_OFFLINE_SOURCE_ACCEPTED",
+  "freeze_sha256": "1caaa61427136a12c93695eb5c35a57ab16be4ec84cc083763eb3237e1c59c82",
+  "source_count": 1105,
+  "parent_source_count": 1065,
+  "all_physical_frozen_pins_checked": true,
+  "all_parent_pairs_exact": true,
+  "parent_freeze_sha256": "395d668ce045b051fad61151798e30fde767480500137da8181ce4be701d30d8",
+  "review_sha256": {
+    "LINKED_SOURCE_REVIEW_01.md": "78789192bf6ceca2cf515fe95d28afb791d4debb862fce2964fc82c843366607",
+    "ROOT_SOURCE_REVIEW_01.md": "6bccfd0361b305ef0296aa7dd424ba3b2669621dc266be2e06cad9c32f00c13e",
+    "ROOT_SOURCE_REVIEW_02.md": "81c4f16903d2a305fe6e32eeff5096624a1a5670d5b6a1b639626bf2c984df6c",
+    "FIXTURE_SOURCE_REVIEW_01.md": "94ea8b74cff51c844e35d53adc7bd074c78b3ab05af0a4dc5bab25325439e9e0",
+    "FIXTURE_SOURCE_REVIEW_02.md": "56baf0c51ecf57a8f264eac4e0a8551c5f2a4dd1ea494171c8ea42b6e6922e96",
+    "VERIFIER_SOURCE_REVIEW_01.md": "6f44ca26fc3b09a7e23f5c921c6c7945de4791f55571e06d1a9187c1c1a75341",
+    "VERIFIER_SOURCE_REVIEW_02.md": "f9ffdccb183033f96b647dfa240a664989dac2a9b7db81c197cd9fee1b8110c8"
+  },
+  "reviewer_authorship_disclosure": "Reviewer authored the linked auditor; independent linked source authority is LINKED_SOURCE_REVIEW_01 plus ROOT_SOURCE_REVIEW_01/02. Reviewer independently reviewed the fixture and wording addendum.",
+  "helper_snapshot_pairs": [
+    {
+      "sha256": "69d2ff4583a2d9a9c8e9736c2b43d31d3e3489db66cd239c4cc514842b527bf9",
+      "helper": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C070\\c070_context_02.py",
+      "mirror": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C070\\source-snapshot-02\\c070_context_02.py"
+    },
+    {
+      "sha256": "d5679a9f0f153c156bf43da77eea3ef13bd21f623980f2cc4f15b4a0438767fc",
+      "helper": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C070\\c070_qualify_02.py",
+      "mirror": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C070\\source-snapshot-02\\c070_qualify_02.py"
+    },
+    {
+      "sha256": "c1178d5b452c559adca24a82b462d247571a381ced18b30a175b373a812cfef9",
+      "helper": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C070\\c070_finish_02.py",
+      "mirror": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C070\\source-snapshot-02\\c070_finish_02.py"
+    }
+  ],
+  "roles": {
+    "linked_source_sha256": "90edd7408908f351499a88685fae1e3a916b7b7e02eaa99c0726e5ab9dd2ae87",
+    "fixture_source_sha256": "575867b288d69631a75cc5849d283ba1cf1641f2b92633a3614faa8aa0fa0f05",
+    "current_fixture_contract_sha256": "09e05edb1e71b56781fb6ba80c5adb485a1ec82e3e8bb0e61affd2a067e5ded5",
+    "canonical_source_sha256": "ef61ecb3e742c0295dd36765c75ff0bc675f232cc6fbecbd941ca432ff3efde9",
+    "object_sha256": "ecbf141df5c4cac93d0f790b2f4b681de0c6c0c444fe41b0056d5c6c068627c5",
+    "listing_sha256": "2f6b84d86bf84e9b787e248aff3f615f442ff0959c18b947ef8e746d8dfe8725",
+    "retained_machine_report_sha256": "4c25b020a8849376727a3bf02956ae041be733a31cc2bcd82bced563c418d25d"
+  },
+  "preservation": {
+    "all_old_helper01_and_snapshot_pairs_frozen": true,
+    "failed_intake_sha256": "14f8af29208c16d14a4f7ec2ff8d90d3dfdb77c2fc06edbcd8542044b714e08d",
+    "intake_failure_created_baseline_or_output": false,
+    "preserved_draft_contract_sha256": "87cdc9c5b45711b80b55f91c5a36acf2af7e00afcff55eb96be1ab24c3c09261",
+    "listing_pin_matches_parent_relative_receipt_entry": true,
+    "parent_history_guard_and_baseline_frozen": true
+  },
+  "image_controls": {
+    "count": 34,
+    "stage": "image_object",
+    "source_and_frozen_stage_reason_maps_exact": true,
+    "late_prerequisite_or_coverage_credit_allowed": false
+  },
+  "fixture_contract": {
+    "calls": 64,
+    "requested_frames": 62,
+    "modeled_successful_frames": 35,
+    "declared_events": 50,
+    "all_expected_streams_modeled": true
+  },
+  "review_method": "Plain file/JSON/SHA256 inspection of every physical frozen pin, parent subset, literal control maps and reviewed roles; no project imports, helpers, proof/model/QA or tools executed",
+  "python_argv": [
+    "C:\\Python313\\python.exe",
+    "-E",
+    "-B"
+  ],
+  "runtime_definition_imports_only_recorded": true,
+  "fresh_usage_and_resources_required_before_campaign": true,
+  "remaining_percentage_floor": null,
+  "pre_QA_output_source_build_temp_native_roots_absent": [
+    "checkpoint-C070-01",
+    "temp-C070-01",
+    "build-C070-01",
+    "source-C070-01",
+    "checkpoint-C070-native-01"
+  ],
+  "machine_prerequisite_recheck_not_new_coverage": true,
+  "linked_image_admitted": false,
+  "host_execution_authorized": false,
+  "generated_dsp_execution_authorized": false,
+  "native_execution_authorized": false,
+  "runtime_evidence": false,
+  "full_legacy18_cell_authority": false,
+  "blockers": []
+}

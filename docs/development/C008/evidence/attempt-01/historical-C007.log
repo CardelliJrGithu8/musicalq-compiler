@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "tests": 42,
+  "source_files": 56,
+  "generated_and_preserved_files": 3916,
+  "prior_evidence_files": 72,
+  "performance_measured": false,
+  "current_sources_and_evidence_match_git_head": null,
+  "historical": true,
+  "current_source_drift": [
+    {
+      "path": "scripts/evidence_integrity.py",
+      "recorded_sha256": "87db3a9522673d8fdfbcb9b9c4e3ef7f92bf7d55c27cb166338c0b79e567eadb",
+      "current_sha256": "dde08d915c98c4e9f12b81911d57667c48f8643017d516c78981747bc7dca810"
+    },
+    {
+      "path": "scripts/validate_typed_validation.py",
+      "recorded_sha256": "efe6393bf9a395efbf429c723336286ec0ba35e2f304629877ab5d858e88cd38",
+      "current_sha256": "8ff75ed1679fd2675f604d1efc6497bef8ba2bb3fe1556eaefbbe5bfd8e63186"
+    },
+    {
+      "path": "src/llvm.rs",
+      "recorded_sha256": "8db7cf065f54872c06a727102d4c60a96e405fca677dba3a4e2277ee740a827e",
+      "current_sha256": "f038f35583e5711bd3b78f086125ae3f9a0ef0583ae19364f8d9484fe5e67b52"
+    },
+    {
+      "path": "src/module.rs",
+      "recorded_sha256": "02a9a767a7a010dbd088cb42d380b5d0431ea9ae4454d5f1add1474945473718",
+      "current_sha256": "79c95657b235e36c7fa56932794efcb57e1ca5ecbff9d55ab88a1b429651b5a9"
+    },
+    {
+      "path": "src/native.rs",
+      "recorded_sha256": "e73dc722e34acdf698c4f35e3c20cc7d6b5f352f496d1bd5e93f348af70140e7",
+      "current_sha256": "f889f90e454c20c670438b618227d940bb0e5189f20be226d57e3b3a7146d880"
+    },
+    {
+      "path": "src/native_alloc.rs",
+      "recorded_sha256": "11731404c95ee92b0cc9fe3d8a5c02a10f404dd1a5afd17a51ede2eee43cdbf6",
+      "current_sha256": "8c670ba6904f0b87c01312c41cead6839feef2f7641237a9ed6eb720012fbefc"
+    },
+    {
+      "path": "src/plan.rs",
+      "recorded_sha256": "a4957d854700ef71e231dd6dd9bbf545bca77375cd4e0e000b10aec26865ad5a",
+      "current_sha256": "79f2999407cd433dc42142ebaa401b6dd77d6a9a4481abb002fa78cda53d2043"
+    },
+    {
+      "path": "src/reference.rs",
+      "recorded_sha256": "018e1312b9795fcd7b16a913da6bef713cbd879f82df7cf09afa299407ebd746",
+      "current_sha256": "e91c42aabdb3524d2d215c9335afededfbf3fc66e4de410ee3ec821dfb8d1da0"
+    },
+    {
+      "path": "tests/allocation.rs",
+      "recorded_sha256": "51c6beace3d71535c93590ffb491b689349a3d31f6f74824a3291a018fd14feb",
+      "current_sha256": "4e8a036f738d28803a3c8f3409dc081cffae749ad90623e9e2a27276ecd14636"
+    },
+    {
+      "path": "tests/conformance.rs",
+      "recorded_sha256": "8d3dd7bb00843af5b86dd28d69b37c63bf1612d165c44a194dbd3bacbe2463bb",
+      "current_sha256": "4f6770ababad284dd3a27a49369a42c3f4e178414c23ee401c7d745042373d81"
+    },
+    {
+      "path": "tests/typed_scalar.rs",
+      "recorded_sha256": "13fdeebc247305f5d6b4e0b59a0b4b350e54c6a8658adf02326b43b06d7b1506",
+      "current_sha256": "c630670a6ddd68b89b0998e58da7cdb1a84299651ddcc2500173aac51e2245a9"
+    }
+  ],
+  "current_executable_drift": [
+    {
+      "path": "target/release/audioc.exe",
+      "recorded_sha256": "d14ee3e6504cf87261bf8899fdba134ddd0da3d127bb07862be9f3e5821a32d5",
+      "current_sha256": "d7618fb0cc500c775b7ad2fa091cdc0e052b1b302774245bff916c77b4e25dec"
+    }
+  ],
+  "verified_archived_executables": [
+    "artifacts/development-C008/historical-executables/audioc.exe"
+  ],
+  "scope": "Retained bytes/log and optional current Git bindings only. Historical mode reports current drift and verifies archived executables; no new compiler execution or timing."
+}

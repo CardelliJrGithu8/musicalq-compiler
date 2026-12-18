@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "command": [
+    "python",
+    "scripts/validate_c013_delivery.py"
+  ],
+  "exit_code": 0,
+  "log_sha256": "74d16044a79039510d25394250b0a6e9b87e415c0553ed1075fffda13319d179",
+  "repair_manifest_sha256": "c257ac7d453bbdd504e54a2a8d1a92b243450bc006c9c3cb292343d988cf0e90"
+}

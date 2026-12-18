@@ -1,0 +1,22 @@
+# C068 current single-method producer review 05
+
+Status: **ACCEPTED — current execution candidate, source only.** This revision supersedes only the prefreeze producer04 acceptance for execution selection. Review04 remains unchanged as a historical draft, SHA **`465c34cba39a4f7fb09485744cfcf02fd76dbfe2520fd017a6d04e79ed5800e4`**; it must not be used to select its old qualifier. No context/helper, staging, model, test, compiler/assembler, auditor or generated code was imported/executed/replayed by this reviewer. Independent literal byte operations here inspect source representation only.
+
+| Current source | SHA-256 |
+|---|---|
+| `c068_context_02.py` | `93c98cbf6c852c9ad9a9b6a8fdc8e697b3f58c603029f8f69d80c1fc8e34ae6a` |
+| `c068_qualify_02.py` | `531dd7c19d4ce81c63568b0de20690a16670dec4ba7493925332d74d4cac5b8b` |
+| Preserved qualifier draft | `d00a9494c714ad10cd21bb0ac99df6976d5c1b7d501225e33bddd05ce417b02c` |
+| Unchanged test02 | `6e85b89495980b9a6a1e22833c2c79b684f63944845cec11d53146e2d6343d4e` |
+
+Review04 missed a byte-level staging issue: the two newly inserted Rust comment/expected-kind lines use LF, while the draft inverse matcher expected CRLF. Root caught their zero match count through source inspection before helper/stage/Cargo02 execution. The original test deliberately retains mixed existing line endings. The preserved draft is `source-history/c068_qualify_02_pre_inverse_newline.py`; no prior source/evidence was replaced.
+
+Direct diff shows **only two Python byte-pattern newline escapes changed from `\r\n` to `\n`**. Independently read the full old/new Rust bytes without newline normalization and applied the five inverse literal changes. Each pattern occurs **exactly once**. The restored source is exactly **18,023 bytes**, physically identical to the full original, SHA **`3af2df74e057d7e960b99e61268ef9569d9cd861056522f91f72a2498ac70815`**; the new source is18,266 bytes. This establishes the narrow representation-only delta rather than relying on rendered diff text. `TEST_SOURCE_REVIEW_02.md` remains valid and unchanged.
+
+The complete context/qualifier review described in04 remains applicable to every unaffected line. Current context preserves all958 original pins, old acceptance, fixed post-failure records and complete inventories of failed source01/source02/A01/build01/temp01 through the narrow parent guard; old ownership rules are not invoked. Stage03 copies52 exact files, changes only the reviewed test and checks unchanged emitter/oracle mirrors. Source discovery scans actual candidate includes while retaining every historical external input hash. Freeze02 starts from all old pins and requires all three current helper/source-snapshot03 pairs; actual freeze membership and physical hashes still require separate acceptance.
+
+Resource arithmetic remains the same shared C068 budget, added **once** to C067 through `base().legacy().resource()`: source01/source02/source03 share8MiB, builds01/02 share1GiB, temps01/02 share256MiB, H/PD/A01/A02 share32MiB, source copies4MiB and ROADMAP128KiB. Required C is **111,062,845,367**, D **4,294,967,296**, cumulative Git32MiB from the same C055 baseline, with no new cap/hold. All prior holds and failed bytes remain charged. No percentage floor or native output is permitted.
+
+The exact offline/locked producer filter selects only `c068_original_event_object_matches_trusted_assembler`; it requires one exact named success and **1/0/0/0** passed/failed/ignored/measured summary. It preserves the first campaign's actual two passes/one failure without replay or conversion to an overall pass, and reports three qualified methods only as **two retained plus one new**. Environment differs solely in new build/artifact/temp roots. Exclusive attempt, unused outputs, fresh root-supplied context, final immediate source/environment/actual-resource/usage checks,180-second outer timeout with partial-stream/root-cleanup evidence, and independent finally source/resource/usage checks remain intact. The two-pattern correction changes no command, gate, assertion or resource boundary.
+
+No current source blocker remains. Actual intake/stage/freeze acceptance, fresh ordinary permission/reset/time/resources, root-only producing execution and independent retained-data/finisher/closure checks remain separate requirements. This review adds no successful QA result or machine/link/native/full-Legacy18/performance authority.

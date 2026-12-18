@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "decision": "C023",
+  "scope": "accepted path-view amendment; standard-library retained-data analysis only",
+  "exit_code": 0,
+  "reader_sha256": "abdaf72c3525484347fd21101fdc3eb8be2bced1f16721c67b2f7626e6817aaf",
+  "freeze_sha256": "c8c81226988f39a279985ebf1bc7e457eb51bea9835e876b2afd6e920c7c2eae",
+  "validation_sha256": "24b803529498252457d1acf494c0f9004be264635d7609d58b77e48e50f8d8aa",
+  "log": "docs/development/C023/evidence/reader-repair-01/reader.log",
+  "log_sha256": "8ffea727c38e0ad55b72dc80c5b74b3bb8ad97ba3917ec99a863d83e92be27ef"
+}

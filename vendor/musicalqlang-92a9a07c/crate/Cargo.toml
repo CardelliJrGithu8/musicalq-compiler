@@ -1,0 +1,108 @@
+[workspace]
+members = ["."]
+resolver = "2"
+
+[package]
+name = "musicalqlang"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.90"
+
+[[example]]
+name = "vp002-profile-assets"
+path = "tests/fixtures/vp002_keel_native/profile_asset_producer.rs"
+
+[[bin]]
+name = "audioc"
+path = "src/main.rs"
+
+[[bin]]
+name = "bench-compare"
+path = "tools/bench_compare.rs"
+
+[[bin]]
+name = "icount"
+path = "tools/icount.rs"
+
+[[bin]]
+name = "poly-demo"
+path = "tools/poly_demo.rs"
+
+[[bin]]
+name = "audiosource"
+path = "tools/audio_source.rs"
+
+[[bin]]
+name = "audiopreset"
+path = "tools/audio_preset.rs"
+
+[[bin]]
+name = "audioautomation"
+path = "tools/audio_automation.rs"
+
+[[bin]]
+name = "automation-play"
+path = "tools/automation_play.rs"
+
+[[bin]]
+name = "score-play"
+path = "tools/score_play.rs"
+
+[[bin]]
+name = "tail-score-play"
+path = "tools/tail_score_play.rs"
+
+[[bin]]
+name = "audiosession"
+path = "tools/audio_session.rs"
+
+[[bin]]
+name = "completion-target"
+path = "tools/completion_target.rs"
+
+[[bin]]
+name = "completion-score-play"
+path = "tools/completion_score_play.rs"
+
+[[bin]]
+name = "completion-session"
+path = "tools/completion_session.rs"
+
+[[bin]]
+name = "automation-interpolate"
+path = "tools/automation_interpolate.rs"
+
+[[bin]]
+name = "interpolation-stream-play"
+path = "tools/interpolation_stream_play.rs"
+
+[[bin]]
+name = "interpolation-bridge"
+path = "tools/interpolation_bridge.rs"
+
+[[bin]]
+name = "interpolation-session"
+path = "tools/interpolation_session_cli.rs"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+panic = "abort"
+
+[dependencies]
+
+[[bin]]
+name = "live-interpolation-play"
+path = "tools/live_interpolation_play.rs"
+
+[[bin]]
+name = "completion-retire-play"
+path = "tools/completion_retire_play.rs"
+
+[[bin]]
+name = "audioplugin"
+path = "tools/audio_plugin.rs"
+
+[[bin]]
+name = "audiorender"
+path = "tools/audio_render.rs"

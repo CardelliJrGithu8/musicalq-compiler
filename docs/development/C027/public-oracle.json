@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "status": "C027_PUBLIC_ORACLE_PREDECLARED",
+  "processor": "CooperationEffect",
+  "language_revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+  "source": {
+    "path": "examples/cooperation_effect.aud",
+    "sha256": "a95c284968d50b55f907db2effdda24e6bdcc9e798a4e7465e4e6a54b5bb1e93"
+  },
+  "source_support": {
+    "artifacts/development-C025/attempt-01/frontend/src/host.rs": "66c7d0106208e032ffbc9c42f25d911288dd16d7a8b61e423da1565e23994da1",
+    "tests/public_modules.rs": "f6b4086150639b4b023f90b0038d5cc3943f20a729e98d7fd44272d1be71832e",
+    "tests/public_events.rs": "5a15372703fa6fcbd47ff62b82ab2f75b5d9315a0ffca4cc0168a7567e29e5dc"
+  },
+  "requirements": [
+    1,
+    48,
+    24,
+    4,
+    1,
+    1,
+    1,
+    4096,
+    0,
+    0,
+    8000,
+    192000
+  ],
+  "event_requirements": [
+    1,
+    20,
+    12,
+    4,
+    4096
+  ],
+  "initial_state_words": [
+    "41554401",
+    "00000010",
+    "473b8000",
+    "00651064",
+    "80000000",
+    "3f000000"
+  ],
+  "input_sixteenths": [
+    -8,
+    4,
+    16,
+    -16,
+    2,
+    0,
+    -4,
+    8,
+    20,
+    -12,
+    1,
+    -1,
+    0,
+    2,
+    4,
+    -8
+  ],
+  "input_words": [
+    "bf000000",
+    "3e800000",
+    "3f800000",
+    "bf800000",
+    "3e000000",
+    "00000000",
+    "be800000",
+    "3f000000",
+    "3fa00000",
+    "bf400000",
+    "3d800000",
+    "bd800000",
+    "00000000",
+    "3e000000",
+    "3e800000",
+    "bf000000"
+  ],
+  "output_words": [
+    "be800000",
+    "be000000",
+    "3f000000",
+    "00000000",
+    "be000000",
+    "00000000",
+    "be800000",
+    "3e800000",
+    "3fd00000",
+    "3f880000",
+    "3ec00000",
+    "3e300000",
+    "3d900000",
+    "3dc80000",
+    "3e520000",
+    "3e948000"
+  ],
+  "state_words": [
+    "be800000",
+    "00000000",
+    "3f000000",
+    "be800000",
+    "00000000",
+    "00000000",
+    "be800000",
+    "3ec00000",
+    "3fb80000",
+    "3eb00000",
+    "3e500000",
+    "3d900000",
+    "3d100000",
+    "3da40000",
+    "3e290000",
+    "3e548000"
+  ],
+  "parameter_words": [
+    "3f000000",
+    "3f000000",
+    "3f000000",
+    "3f000000",
+    "3f800000",
+    "3f800000",
+    "3f800000",
+    "3f800000",
+    "3f800000",
+    "3f000000",
+    "3f000000",
+    "3f000000",
+    "3f000000",
+    "3f000000",
+    "3f000000",
+    "be800000"
+  ],
+  "events": [
+    {
+      "offset": 4,
+      "index": 0,
+      "value_word": "3e800000"
+    },
+    {
+      "offset": 4,
+      "index": 0,
+      "value_word": "3f800000"
+    },
+    {
+      "offset": 9,
+      "index": 0,
+      "value_word": "3f000000"
+    },
+    {
+      "offset": 15,
+      "index": 0,
+      "value_word": "3e800000"
+    },
+    {
+      "offset": 15,
+      "index": 0,
+      "value_word": "be800000"
+    }
+  ],
+  "routes": [
+    {
+      "name": "disjoint",
+      "partition": [
+        16
+      ]
+    },
+    {
+      "name": "in-place",
+      "partition": [
+        0,
+        3,
+        0,
+        5,
+        0,
+        8,
+        0
+      ]
+    }
+  ],
+  "frames_per_dll": 32,
+  "dll_count": 12,
+  "total_frames": 384,
+  "export_calls_per_ordinary_dll": 33,
+  "export_calls_per_event_dll": 18,
+  "total_export_calls": 306,
+  "derivation": "Integer units of 2^-24: driven=input_sixteenths*gain_quarters*2^18; output=driven+memory; memory=memory/2+driven. Ordered same-offset events select the last gain. Every encoding and division is exact.",
+  "limits": [
+    "Only these valid public operations and exact dyadic samples are qualified.",
+    "No caller MXCSR, DAW, listening, timing, or whole ABI qualification is claimed."
+  ]
+}

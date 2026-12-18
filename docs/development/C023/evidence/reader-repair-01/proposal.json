@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "decision": "C023",
+  "status": "AWAITING_ROOT_SOURCE_ACCEPTANCE",
+  "scope": "canonical local-drive extended path view only; original workspace/run confinement and all bytes/schema/numerical/timing gates unchanged",
+  "original_reader_sha256": "aca97fc9396bd5f88b904ebebc541bb8a6d373e101d329a505ec42f300e98fea",
+  "validation_sha256": "24b803529498252457d1acf494c0f9004be264635d7609d58b77e48e50f8d8aa",
+  "files": {
+    "docs/development/C023/evidence/independent_reader.py": "aca97fc9396bd5f88b904ebebc541bb8a6d373e101d329a505ec42f300e98fea",
+    "docs/development/C023/evidence/validation.json": "24b803529498252457d1acf494c0f9004be264635d7609d58b77e48e50f8d8aa",
+    "docs/development/C023/evidence/independent-reader-attempt-01.log": "eacb1e5ac76fe3a3c21dcaec633f53879a242cbdd7771545658f079e54d471fb",
+    "docs/development/C023/evidence/independent-reader-attempt-01-status.json": "fb4203eb15e2d8ef0c7f7fc1137035a50997987c48215118306ab805d8d7a08d",
+    "docs/development/C023/evidence/reader-repair-01/run_reader.py": "abdaf72c3525484347fd21101fdc3eb8be2bced1f16721c67b2f7626e6817aaf"
+  },
+  "source_execution_performed": false,
+  "native_or_producing_rerun_performed": false
+}

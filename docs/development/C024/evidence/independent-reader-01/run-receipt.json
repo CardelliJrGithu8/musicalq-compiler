@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "status": "C024_INDEPENDENT_RETAINED_REVIEW_PASS",
+  "scope": "Standard-library retained-data reads and exclusive independent receipt publication",
+  "original_reader_sha256": "b0751853fc2fcb17c33effd0fa22942c0b97377ae80c1d36c1ef46cd8d80d9a7",
+  "original_failure_log_sha256": "e640c9a8dbfba452fe2b56de3fa1eb51cb5801326bdcf8d389331bddeca02405",
+  "original_failure_status_sha256": "23f1a90b01bf8510a7c9d3826494026b36b5004c75a91ac9c5bebe11884d5d3a",
+  "repaired_reader_sha256": "7957fbbbbe986d5ebdfc3b4b78c1646ca54322fbdc0aa248dcab7bc91b37b304",
+  "repair": "Read the inherited C023 completed_pairs field instead of nonexistent completed_timing_pairs; retain the zero-pair criterion",
+  "validation_sha256": "6fd30d862d3e3b8452c8cb0b29a950d72868efc70fef56b9ad434fa15ca0f183",
+  "independent_receipt_sha256": "b37cf8a502da8e4715d036dd43e22e5958fee328b213311d6fc1c260a3a8d6e2",
+  "retained_immutable_identities": 286,
+  "passed_controls": 24,
+  "unexecuted_controls": 1,
+  "qualification_test_or_native_rerun": false,
+  "performance_measured": false
+}

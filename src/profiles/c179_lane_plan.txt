@@ -1,0 +1,33 @@
+scalar-tick-v8 D6LaneWrap input=false context_words=35 fp_mode=0x9fc0
+state_types [I32, I32, I32, I32]
+tables [[2147483648, 1056964608, 3221225472]]
+v0 = IntConstant(1) @ 361..362
+v1 = IntConstant(2) @ 364..365
+v2 = IntConstant(3) @ 367..368
+v3 = IntConstant(4) @ 370..371
+v4 = Constant(1065353216) @ 383..386
+v5 = Constant(1090519040) @ 388..391
+v6 = Constant(1115684864) @ 393..397
+v7 = Constant(1140850688) @ 399..404
+v8 = Constant(0) @ 346..353
+v9 = State(0) @ 115..116
+v10 = TableReadWrap { resource: 0, index: 9 } @ 176..191
+v11 = Binary(Mul, 10, 4) @ 202..203
+v12 = IntBinary(Add, 9, 0) @ 227..228
+v13 = Binary(Add, 8, 11) @ 346..353
+v14 = State(1) @ 115..116
+v15 = TableReadWrap { resource: 0, index: 14 } @ 176..191
+v16 = Binary(Mul, 15, 5) @ 202..203
+v17 = IntBinary(Add, 14, 1) @ 227..228
+v18 = Binary(Add, 13, 16) @ 346..353
+v19 = State(2) @ 115..116
+v20 = TableReadWrap { resource: 0, index: 19 } @ 176..191
+v21 = Binary(Mul, 20, 6) @ 202..203
+v22 = IntBinary(Add, 19, 2) @ 227..228
+v23 = Binary(Add, 18, 21) @ 346..353
+v24 = State(3) @ 115..116
+v25 = TableReadWrap { resource: 0, index: 24 } @ 176..191
+v26 = Binary(Mul, 25, 7) @ 202..203
+v27 = IntBinary(Add, 24, 3) @ 227..228
+v28 = Binary(Add, 23, 26) @ 346..353
+output v28; commits [(0, 12), (1, 17), (2, 22), (3, 27)]

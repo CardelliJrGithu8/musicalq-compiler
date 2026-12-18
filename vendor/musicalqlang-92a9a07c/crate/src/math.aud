@@ -1,0 +1,117 @@
+fn sin(x: f32) -> f32 {
+    let n = (x * 0.31830987 + 12582912.0) - 12582912.0;
+    let r = ((x - n * 3.140625) - n * 0.00096702576) - n * 6.2783295e-7;
+    let h = n * 0.5;
+    let odd = h != (h + 12582912.0) - 12582912.0;
+    let z = r * r;
+    let v = r + (r * z) * (-0.1666666 + z * (0.0083330665 + z * (-0.00019809595 + z * 2.6057617e-6)));
+    let w = select(odd, -v, v);
+    let y = select(x == 0.0, r, w);
+    let u = select(x > 65536.0, 0.0, y);
+    return select(x < -65536.0, -0.0, u);
+}
+
+fn sin2pi(x: f32) -> f32 {
+    let n = (x + 12582912.0) - 12582912.0;
+    let c = x - n;
+    let a = c - ((c + 12582912.0) - 12582912.0);
+    let p = 0.5 - a;
+    let q = -0.5 - a;
+    let b = select(p < a, p, select(q > a, q, a));
+    let z = b * b;
+    let v = b * 6.2831855 + b * (-2.082313e-7 + z * (-41.34168 + z * (81.602234 + z * (-76.57499 + z * 39.710907))));
+    return select(v == -v, x * 0.0, v);
+}
+
+fn tan(x: f32) -> f32 {
+    let n = (x * 0.63661975 + 12582912.0) - 12582912.0;
+    let r = (((x - n * 1.5703125) - n * 0.0004825592) - n * 1.2665987e-6) - n * 9.920936e-10;
+    let h = n * 0.5;
+    let odd = h != (h + 12582912.0) - 12582912.0;
+    let z = r * r;
+    let t = r + (r * z) * (0.3333335 + z * (0.13332662 + z * (0.054060068 + z * (0.02128139 + z * (0.010837934 + z * (8.678115e-5 + z * 0.004377666))))));
+    let y = select(odd, -1.0, t) / select(odd, t, 1.0);
+    let u = select(x > 65536.0, 0.0, y);
+    return select(x < -65536.0, -0.0, u);
+}
+
+fn tanh(x: f32) -> f32 {
+    let z = (x * x) * 0.25;
+    let r = (-0.3333333 + z * (-0.020994773 + z * (-0.00022395713 + z * -1.16092895e-8))) / (1.0 + z * (0.46298426 + z * (0.023960868 + z * 0.00023345958)));
+    let xz = x * z;
+    let s = x + xz * r;
+    let w = (s * s) * 0.25;
+    let v = s - s * (w / (w + 1.0));
+    let y = select(x == 0.0, xz, v);
+    let u = select(x > 9.010913, 1.0, y);
+    return select(x < -9.010913, -1.0, u);
+}
+
+fn exp(x: f32) -> f32 {
+    let a = select(x < -88.0, -88.0, x);
+    let b = select(a > 88.72283, 88.72283, a);
+    let n = (b * 1.442695 + 12582912.0) - 12582912.0;
+    let r = (b - n * 0.69314575) - n * 1.4286068e-6;
+    let q = 0.49999994 + r * (0.16666521 + r * (0.04166839 + r * (0.008368712 + r * 0.0013814608)));
+    let p = (q * (r * r) + r) + 1.0;
+    let negative = n < 0.0;
+    let k7 = select(negative, -n, n);
+    let s6 = k7 >= 64.0;
+    let k6 = select(s6, k7 - 64.0, k7);
+    let f6 = select(s6, 1.8446744e19, 1.0);
+    let s5 = k6 >= 32.0;
+    let k5 = select(s5, k6 - 32.0, k6);
+    let f5 = select(s5, f6 * 4.2949673e9, f6);
+    let s4 = k5 >= 16.0;
+    let k4 = select(s4, k5 - 16.0, k5);
+    let f4 = select(s4, f5 * 65536.0, f5);
+    let s3 = k4 >= 8.0;
+    let k3 = select(s3, k4 - 8.0, k4);
+    let f3 = select(s3, f4 * 256.0, f4);
+    let s2 = k3 >= 4.0;
+    let k2 = select(s2, k3 - 4.0, k3);
+    let f2 = select(s2, f3 * 16.0, f3);
+    let s1 = k2 >= 2.0;
+    let k1 = select(s1, k2 - 2.0, k2);
+    let f1 = select(s1, f2 * 4.0, f2);
+    let s0 = k1 >= 1.0;
+    let k0 = select(s0, k1 - 1.0, k1);
+    let f0 = select(s0, f1 * 2.0, f1);
+    let y = select(negative, p / f0, p * f0);
+    let e = select(k0 >= 1.0, y * 2.0, y);
+    return select(x > 88.72283, e + e, e);
+}
+
+fn exp2(x: f32) -> f32 {
+    let a = select(x < -127.0, -127.0, x);
+    let b = select(a > 127.99999, 127.99999, a);
+    let n = (b + 12582912.0) - 12582912.0;
+    let r = b - n;
+    let p = 1.0 + r * (0.6931472 + r * (0.24022648 + r * (0.055503324 + r * (0.009618437 + r * (0.0013398877 + r * 0.0001535336)))));
+    let negative = n < 0.0;
+    let k7 = select(negative, -n, n);
+    let s6 = k7 >= 64.0;
+    let k6 = select(s6, k7 - 64.0, k7);
+    let f6 = select(s6, 1.8446744e19, 1.0);
+    let s5 = k6 >= 32.0;
+    let k5 = select(s5, k6 - 32.0, k6);
+    let f5 = select(s5, f6 * 4.2949673e9, f6);
+    let s4 = k5 >= 16.0;
+    let k4 = select(s4, k5 - 16.0, k5);
+    let f4 = select(s4, f5 * 65536.0, f5);
+    let s3 = k4 >= 8.0;
+    let k3 = select(s3, k4 - 8.0, k4);
+    let f3 = select(s3, f4 * 256.0, f4);
+    let s2 = k3 >= 4.0;
+    let k2 = select(s2, k3 - 4.0, k3);
+    let f2 = select(s2, f3 * 16.0, f3);
+    let s1 = k2 >= 2.0;
+    let k1 = select(s1, k2 - 2.0, k2);
+    let f1 = select(s1, f2 * 4.0, f2);
+    let s0 = k1 >= 1.0;
+    let k0 = select(s0, k1 - 1.0, k1);
+    let f0 = select(s0, f1 * 2.0, f1);
+    let y = select(negative, p / f0, p * f0);
+    let e = select(k0 >= 1.0, y * 2.0, y);
+    return select(x > 127.99999, e + e, e);
+}

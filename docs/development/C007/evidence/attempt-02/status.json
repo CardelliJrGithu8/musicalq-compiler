@@ -1,0 +1,234 @@
+{
+  "status": "SELECTED_TYPED_CORRECTNESS_PASS",
+  "commands": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--release",
+        "--offline",
+        "--locked",
+        "--all-targets",
+        "--",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/cargo-test-release.log",
+      "log_sha256": "71043cb1d41cc950fe57c71e62a9b8b45ae1c2dfb78ecccf59bf154754a00b08"
+    },
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "--offline",
+        "--locked",
+        "--bin",
+        "audioc"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/cargo-build-cli.log",
+      "log_sha256": "6bfa9e18ffdef821c711a542cfebd7db0982665615563e5a191285e489609c6f"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/conditional_tone.aud",
+        "--backend",
+        "native",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "tick",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C007\\attempt-02\\cli\\native3-tick"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/cli-native3-tick.log",
+      "log_sha256": "6795bdd824881812d164391a853f1ad004bf65e8c37189977b62efe46f3be5c2"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/conditional_tone.aud",
+        "--backend",
+        "native",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "block",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C007\\attempt-02\\cli\\native3-block"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/cli-native3-block.log",
+      "log_sha256": "09492f14246855bb0aafd62ee03b3edc8ac8d3cc2f0fab15205f5215aac191c1"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/conditional_tone.aud",
+        "--backend",
+        "native-allocated",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "tick",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C007\\attempt-02\\cli\\native-allocated3-tick"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/cli-native-allocated3-tick.log",
+      "log_sha256": "e3182d49052e3ff5d13cd856aa1bf09cc4c0c46c6db2b8400d40adaa616c3c46"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/conditional_tone.aud",
+        "--backend",
+        "native-allocated",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "block",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C007\\attempt-02\\cli\\native-allocated3-block"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/cli-native-allocated3-block.log",
+      "log_sha256": "48e9d85bed540e04c01c85d5bbd6e7c76fd8c663b46afba784da6753516035cf"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/conditional_tone.aud",
+        "--backend",
+        "llvm",
+        "--llvm-opt",
+        "0",
+        "--kernel",
+        "tick",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C007\\attempt-02\\cli\\llvm0-tick"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/cli-llvm0-tick.log",
+      "log_sha256": "35c7eaa0e5133e4c9460112c4635fdbe405a1e1f77f11113457755063b3a3d78"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/conditional_tone.aud",
+        "--backend",
+        "llvm",
+        "--llvm-opt",
+        "0",
+        "--kernel",
+        "block",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C007\\attempt-02\\cli\\llvm0-block"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/cli-llvm0-block.log",
+      "log_sha256": "3c4c260dd8abf70858d01875e1f4420a22c1fba8ddacf1a74731d27c67d6a18e"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/conditional_tone.aud",
+        "--backend",
+        "llvm",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "tick",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C007\\attempt-02\\cli\\llvm3-tick"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/cli-llvm3-tick.log",
+      "log_sha256": "2c29c7d141764ae663b958786eb14c813ca50e808f2e2850d331d2bf7a753529"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/conditional_tone.aud",
+        "--backend",
+        "llvm",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "block",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C007\\attempt-02\\cli\\llvm3-block"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/cli-llvm3-block.log",
+      "log_sha256": "927cfc3130aa0779150af5c3839c5d8d8af6ce7c13aeefcba30d09035f59bf48"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_development.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/historical-C003.log",
+      "log_sha256": "529355d8af553bac95f14cdaa80dfa70b4c32f76f03dbd7cb5578cc527589a89"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_batch_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/historical-C004.log",
+      "log_sha256": "c300b66c442cf005652cf0d766d1e0993bb4e30444ae853796166536de92cdc5"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_allocation_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/historical-C005.log",
+      "log_sha256": "14821401013b4b7363ae6fd0c956e351b58f7357838ef58799a59f96845a1387"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_allocation_benchmark.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C007/evidence/attempt-02/historical-C006.log",
+      "log_sha256": "9aa94d598b0ec51d13b8f1ae1c81ea20ec3e8e8cede767e38fe4082ee9de7611"
+    }
+  ]
+}

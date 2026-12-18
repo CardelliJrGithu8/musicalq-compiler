@@ -1,0 +1,15 @@
+# C096 runner contract
+
+The fixed Windows isolated entry is `scripts/c096_validate.py`. It imports unchanged C095 only for admitted definitions, metadata/source/resource checks, structural joins, actual-work observations and typed discriminator validation. It never invokes C095 main/produce or its failed witness. No module globals are retargeted. C090 construction/semantics and limits remain unchanged.
+
+Normal inherited context is obtained through C095 admission with its exact integrated review. The C096 freeze is a strict extension of the inherited 968 source expectations and unchanged nine tools, plus all consumed current sources/evidence. Its own review must state `C096_SOURCE_ACCEPTED` and bind the actual freeze. Input identity is fixed; all four C095 roots and their 50 files/1,590,430 bytes are checked against an immutable complete map, while inherited C094 and earlier closures retain their own checks.
+
+The retained join reopens the full C095 failure JSON and independent acceptance. It hashes both complete successful call subrecords, verifies normal status/arguments/work, and binds their exact review. It does not rerun an old model or reconstruct missing instruction telemetry. The failed C095 call stays in the initial 3-call/5,412-step actual budget.
+
+Seven fresh positive reports are produced: two single-case Incoming O0 refusal reports and five complete four-case reports. The runner then consumes the twelve original C090 mutant object/listing/structural identities and runs one targeted new case per mutant. Raw refusal diagnostics are saved with `semantic_control_credit:false` before exact stage, reason, case and numeric discriminator validation. Accepted-control records are separate; an interpreter/setup/unrelated assertion refusal never earns semantic credit.
+
+Every constructor receives cumulative actual work. On failure, compact work is saved before the full active trace, with completed and active budgets distinct. No failed call disappears from future accounting. Full source, ordinary usage and resource checks run independently in finally; passing these checks cannot turn a failed action into a pass.
+
+After the bounded child returns, the parent reopens the receipt, all report hashes, exact artifact namespace and retained join. It reconstructs the four-case set for all six roles, refuses duplicate case credit/replay, and independently totals fresh baseline calls/frames, all control work, actual cumulative steps, 34 fresh/37 actual/36 qualifying calls and 762 qualified baseline frames. The child receipt's claimed counts alone are insufficient.
+
+Use the unchanged Job/command helper and capacities in SCOPE_01.md. Preserve explicit architecture environment, absolute usage path and nested integer clock/reset schema before attempt. All stdio, process cleanup, source/resource/usage gates and rejected evidence are retained. There is no native host/generated DSP execution, old campaign replay, fresh toolchain run, new VM arena or percentage floor. All selected results remain finite machine-model evidence only.

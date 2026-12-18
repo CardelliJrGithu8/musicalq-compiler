@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "decision": "C006",
+  "date": "2026-10-02",
+  "base_commit": "f0403e1fd82cbd4d8d32ec93e1c86cdc7970d5e3",
+  "code_commit": "1e654789cf42314984cdc118f3fc40ce052d26e8",
+  "branch": "codex/prepared-block",
+  "delivery": "COMMITTED LOCALLY / UNDELIVERED to another chat",
+  "independent_review": "docs/development/C006/INDEPENDENT_REVIEW.md",
+  "independent_review_sha256": "d61d4cee16088c55811af014d7949ed3a4e2f7580f7203b82e6267ec6cadfece",
+  "execution_record": "docs/development/C006/evidence/validation.json",
+  "execution_status": "EXECUTION_AND_RAW_PROTOCOL_PASS",
+  "declared_runs_executed": 3,
+  "case_observations": 45,
+  "clock_admitted_observations": 45,
+  "unstable_control_rejections": 28,
+  "native_per_run_conditional_benefits": [
+    5,
+    4,
+    3
+  ],
+  "llvm_per_run_conditional_benefits": [
+    6,
+    5,
+    5
+  ],
+  "native_repeat_passes": [
+    "decay-block-127",
+    "recurrence-block-127",
+    "held-out-block-127"
+  ],
+  "llvm_repeat_passes": [
+    "gain-block-4096",
+    "decay-block-127",
+    "recurrence-block-127"
+  ],
+  "gain_block4096_native_uniformly_adverse_with_stable_controls": true,
+  "gain_block4096_paired_stratum_ratio_range": [
+    1.268138,
+    1.410914
+  ],
+  "measured_batch_intervals": 28800,
+  "measured_checked_callbacks": 1536000,
+  "timed_source_frames": 1414348800,
+  "warmup_source_frames": 707174400,
+  "preflight_output_comparisons": 26519040,
+  "same_pinned_group": 0,
+  "same_pinned_logical_processor": 2,
+  "qpc_frequency_hz": 10000000,
+  "recorded_source_files": 36,
+  "generated_and_raw_files": 783,
+  "preserved_stored_older_evidence_files": 51,
+  "compiler_runtime_and_pin_unchanged": true,
+  "emitted_dlls_match_accepted_C005_bytes": true,
+  "new_compiler_test_execution": false,
+  "retained_C005_release_tests": 31,
+  "performance_measured": true,
+  "default_promotion": false,
+  "extra_timing_runs": 0,
+  "integrity_and_git_head_checks": "python scripts/validate_allocation_benchmark.py --check-git-head PASS after code commit; retained bytes/reanalysis, no new timing execution",
+  "publication": "Local Git only; no remote configured, push or external chat message",
+  "raw_data_policy": "Bulk raw pairs/modules/input/reference data remain ignored locally and SHA256-bound; source, protocol, logs, analyses, provenance and review are tracked",
+  "next_step": "C007 deliberate f32 comparison/bool/select coverage with independent type/numerical fixtures; keep frontend pin until compatibility review",
+  "scope": "Three narrow conditional local block127 benefits on unchanged C005, with stable slower Gain and many failed controls. No universal rank/gain, causal layout explanation, individual callback tail bound, new independent horizon oracle, aud_* compatibility, DAW/KEEL, cross-platform or hard-realtime proof."
+}

@@ -1,0 +1,33 @@
+// Four consecutive subsamples exposed independently at the public channel ABI.
+// Each input is the product's already narrowed, finite phase in [0, 1].
+fn tone_b_sine(phase: f32) -> f32 {
+    let nearest = select(phase + 0.5 >= 1.0, 1.0, 0.0);
+    let residual = phase - nearest;
+    let folded = select(residual > 0.25, 0.5 - residual,
+                        select(residual < -0.25, -0.5 - residual, residual));
+    let square = folded * folded;
+    let polynomial = 6.2831851601
+                   + square * (-41.341655033
+                   + square * (81.601004173
+                   + square * (-76.549784263
+                   + square * 39.536719310)));
+    return folded * polynomial;
+}
+
+processor EarthquakeToneBQuadWitness {
+    input phase_0: sample;
+    input phase_1: sample;
+    input phase_2: sample;
+    input phase_3: sample;
+    output sine_0: sample;
+    output sine_1: sample;
+    output sine_2: sample;
+    output sine_3: sample;
+
+    process {
+        sine_0 = tone_b_sine(phase_0);
+        sine_1 = tone_b_sine(phase_1);
+        sine_2 = tone_b_sine(phase_2);
+        sine_3 = tone_b_sine(phase_3);
+    }
+}

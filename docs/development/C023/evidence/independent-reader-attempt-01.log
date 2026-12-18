@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "<stdin>", line 12, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\docs\development\C023\evidence\independent_reader.py", line 726, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\docs\development\C023\evidence\independent_reader.py", line 662, in main
+    verify, _, _ = worker_complete(ROOT/workers[0]['path'], evidence)
+                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\docs\development\C023\evidence\independent_reader.py", line 535, in worker_complete
+    raw, witnesses = read_worker(path, evidence)
+                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\docs\development\C023\evidence\independent_reader.py", line 270, in read_worker
+    source = evidence.record(item['source'], home)
+  File "C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\docs\development\C023\evidence\independent_reader.py", line 98, in record
+    data = self.read(record['path'], confined=run)
+  File "C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\docs\development\C023\evidence\independent_reader.py", line 85, in read
+    need(path.is_relative_to(ROOT) or external_tool and expected_sha is not None,
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         'file escapes compiler workspace')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\docs\development\C023\evidence\independent_reader.py", line 31, in need
+    raise ValueError(reason)
+ValueError: file escapes compiler workspace

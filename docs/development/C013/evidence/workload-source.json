@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "status": "EXACT_PINNED_GIT_BLOB_COPIED_BEFORE_BASELINE_EXECUTION",
+  "revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+  "repository": "C:/Users/profe/OneDrive/Desktop/Claude Projects/MusicalQLang/Repository",
+  "blob": "examples/poly.aud",
+  "local_path": "docs/development/C013/poly.aud",
+  "sha256": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796",
+  "reported_source_derived_values": 2049,
+  "reported_states": 64,
+  "reported_parameters": 37,
+  "predicted_legacy_frame": 8536,
+  "predicted_compact_maximum_frame": 680
+}

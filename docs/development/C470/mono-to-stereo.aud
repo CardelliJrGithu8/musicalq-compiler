@@ -1,0 +1,15 @@
+table shape: f32[3] = [-0.0, 0.625, -0.25];
+
+processor MonoToStereo {
+    input x: sample;
+    param gain: f32 = 0.5;
+    state index: i32 = -1;
+    output left: sample;
+    output right: sample;
+
+    process {
+        left = x * gain + table_read_wrap(shape, index);
+        right = table_read_wrap(shape, index + 1) - x * 0.5;
+        index <- index + 1;
+    }
+}

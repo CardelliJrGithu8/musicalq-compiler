@@ -1,0 +1,15 @@
+table steps: f32[3] = [-0.0, 0.5, -2.0];
+
+processor StereoWrap {
+    state left_index: i32 = -1;
+    state right_index: i32 = 1;
+    output left: sample;
+    output right: sample;
+
+    process {
+        left = table_read_wrap(steps, left_index);
+        right = table_read_wrap(steps, right_index);
+        left_index <- left_index + 1;
+        right_index <- right_index - 1;
+    }
+}

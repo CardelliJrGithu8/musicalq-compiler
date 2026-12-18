@@ -1,0 +1,334 @@
+{
+  "accepted_prefix_calls": 2,
+  "accepted_prefix_frames": 127,
+  "accepted_prefix_steps": 5086,
+  "closed_trees": {
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C095-01": {
+      "directories": [
+        "semantics"
+      ],
+      "exists": true,
+      "files": {
+        "semantics-command.invocation.json": {
+          "bytes": 53022,
+          "sha256": "aaf5a0a722d833ae2713300b0877bb04937f59d9f0415ceb457755b30bdb3796"
+        },
+        "semantics-command.result.json": {
+          "bytes": 42058,
+          "sha256": "0d9a51acdcf2ac06570677fbb5d17ceccfe5d50cdff3a4c1f3b09f3284ea76a6"
+        },
+        "semantics-command.stderr": {
+          "bytes": 691,
+          "sha256": "acfb1e29b5a9ee34e1a09ee6dbbae9faf32fb4b4ec9fb17ef4123a4a7347a62f"
+        },
+        "semantics-command.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "semantics/FAILED_01.json": {
+          "bytes": 527925,
+          "sha256": "15539c51db2ddea65797c75648aa3b8e35aedbc231be69692e86865666c92a9a"
+        },
+        "semantics/FAILURE_WORK_01.json": {
+          "bytes": 1419,
+          "sha256": "72bc797eba9aa15ed21994ea78ed3963be62f637dc97c7a4c821648b975f0d87"
+        }
+      }
+    },
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C095": {
+      "directories": [
+        "source-history"
+      ],
+      "exists": true,
+      "files": {
+        "CHECKPOINT_01.json": {
+          "bytes": 1989,
+          "sha256": "5a376450f7b98ee89c6af8d7f64397e1f34e952b2076207b3bf2656ec6542786"
+        },
+        "CHECKPOINT_POSTCOMMIT_01.json": {
+          "bytes": 55624,
+          "sha256": "ee8b556ee33fc54e4961ed06393f554b33c2446acf31b15a2e8735ed50b94d76"
+        },
+        "CHECKPOINT_PRECOMMIT_01.json": {
+          "bytes": 55624,
+          "sha256": "4a38279d9a3fceede8e7244e8ed7683330cd221a0fe35092fc7e941884b1b6dc"
+        },
+        "CHECKPOINT_USAGE_CONTEXT_01.json": {
+          "bytes": 2288,
+          "sha256": "d86ae5f2b43c0111b4936d7d4e576f192fcbd3f4b1e99a95ace91ace6dd1fabc"
+        },
+        "CLOSED_01.json": {
+          "bytes": 9627,
+          "sha256": "026ba2f2debc12fb22b48d8172ae16b425de02086b4691ec877ae47dd3e538be"
+        },
+        "INPUTS_01.json": {
+          "bytes": 72086,
+          "sha256": "722703699a466579981922b6aa41c78383bd870bf2489d6471ecc9099fec7025"
+        },
+        "METADATA_PREPARATION_ERROR_01.json": {
+          "bytes": 280,
+          "sha256": "60a0a2aa5554192d7975c45d0cc3069f504e09554a3d7e6a8700e18b90543bd6"
+        },
+        "MODEL_CHILD_POSTCHECK_01.json": {
+          "bytes": 54837,
+          "sha256": "89b0165036ed06bfa3521bb04f73aef4597aaccb404ea249db90e463747c9a98"
+        },
+        "NEXT_SLICE_INVENTORY_01.md": {
+          "bytes": 3974,
+          "sha256": "6eda790e05d5e95245edb120b4ffa7f80078dac6157efa3ba3bb11bdfeb276cd"
+        },
+        "ROOT_EXIT_01.json": {
+          "bytes": 627,
+          "sha256": "8954f576d182ff058add86b45ebda2278223d6ec01c927df7b2daf2dbdde7f20"
+        },
+        "USAGE_CONTEXT_01.json": {
+          "bytes": 2288,
+          "sha256": "d6498b0e1563472d069c430edc7992afdee45eac8546786a3f9ab6a6cb1495b5"
+        },
+        "VALIDATE_ATTEMPT_01.json": {
+          "bytes": 1435,
+          "sha256": "46ef4bf427f773ea9d6bed8a486d5e702a302d0a04e5e0bc7a7551c0cbecfb85"
+        },
+        "VALIDATE_FAILED_01.json": {
+          "bytes": 1829,
+          "sha256": "734c7423e67b9cec40708c0c8743abc039d0c32ea862cd4783c535e014334fcd"
+        },
+        "VALIDATE_POSTCHECK_01.json": {
+          "bytes": 55555,
+          "sha256": "6d0c86c54484eba162824af7e7f1a0187fcda72852b660828c7daaf4d264de6e"
+        },
+        "checkpoint_metadata_01.py": {
+          "bytes": 3417,
+          "sha256": "a88f7297b579fb2b39e69cdf3599af2593e929400966985942f5a0fe6d3c9813"
+        },
+        "close_checkpoint_01.py": {
+          "bytes": 3893,
+          "sha256": "7eb96b1e359dddcec59ae4ed38732707d4aad69effeb3c5976150276a4916b96"
+        },
+        "gate-incoming-O0.json": {
+          "bytes": 41013,
+          "sha256": "6836a19b81339f62e4071e9c71c662514a120a7c9231268b5aa9f1808c3e83a4"
+        },
+        "postflight.resources.json": {
+          "bytes": 38562,
+          "sha256": "15a93e3531eccdbe163b16028979dacee61c98302033f37448b1cda754a9b537"
+        },
+        "preflight.resources.json": {
+          "bytes": 38468,
+          "sha256": "e85ade923b9a8ccd0b5eeb40c41d448665ebaed0e91843c986b063396a09de96"
+        },
+        "prepare_freeze_01.py": {
+          "bytes": 5396,
+          "sha256": "1141c11e7d0d14c4b7f8a03e461a253f2071faaaea52165b7f45b62527223f65"
+        },
+        "prepare_inputs_01.py": {
+          "bytes": 5867,
+          "sha256": "9df9ab122781ac53d84a5e1cdef3e7c1ccaf835fb55c523e363df8a9333e79f0"
+        },
+        "prepare_scope_history_01.py": {
+          "bytes": 995,
+          "sha256": "c00b3f21cc17e063db0749d36d998173f7f046722b113f3351fb062f695f0df5"
+        },
+        "prepare_source_history_01.py": {
+          "bytes": 912,
+          "sha256": "2da82806b7f852037de7ce280825aeeaf9cfda93c942e9ee7a8ec27ea6de57df"
+        },
+        "semantics-command-before.resources.json": {
+          "bytes": 38556,
+          "sha256": "fd6f2f4bce43a0b4f88bc10aa9902ee55ca9844cbe61b7a542671ff2ed1ea3c9"
+        },
+        "source-history/SCOPE-before-author-overlap-01.md": {
+          "bytes": 4199,
+          "sha256": "64192e4db56067da6f9667f40f271b3e97fbe2b473596b4e9bf9b43dda775ceb"
+        },
+        "source-history/WITNESS_CONTRACT-before-refusal-normalization.md": {
+          "bytes": 12891,
+          "sha256": "d9f627aebf5c67c8e0714894ea3c9c6af6f25ade886ba0296ad9c01110368046"
+        },
+        "source-history/c095_event_witness-before-refusal-normalization.py": {
+          "bytes": 23998,
+          "sha256": "4fd3f04352aab9610d944ad38452d92de8576d333d49160e018869def63e8cfc"
+        },
+        "source-history/c095_validate-before-compact-failure-01.py": {
+          "bytes": 29410,
+          "sha256": "0eb61fddff62bfb4599b6e61eb23facdc0e78358b623dc0daf4b68caf3d3c5a3"
+        },
+        "source-history/c095_validate-before-control-acceptance-01.py": {
+          "bytes": 26153,
+          "sha256": "826cf9ca5fbe66844b91759971719d854db55a325660784373a9ab47ca7da2e3"
+        }
+      }
+    },
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C095-01": {
+      "directories": [],
+      "exists": true,
+      "files": {}
+    },
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C095": {
+      "directories": [],
+      "exists": true,
+      "files": {
+        "ACTUAL_FAILURE_REVIEW_01.md": {
+          "bytes": 7711,
+          "sha256": "5921b9d8cc365cc1a5529f793ed21aa2be6ea85ddabb307f14dfef60e2f5e8eb"
+        },
+        "ACTUAL_PROCESS_FAILURE_REVIEW_01.md": {
+          "bytes": 10244,
+          "sha256": "ae73a21aa23e7af8c08b175ec8900edccc82c03b40526e7f9cb28b35c7a03268"
+        },
+        "INDEPENDENT_EXPECTATIONS_01.md": {
+          "bytes": 4853,
+          "sha256": "2d94a2ad76866255e5df35fd1fbdef25582c1e7a4fe8acc8de84813f22744eab"
+        },
+        "INPUTS_01.json": {
+          "bytes": 72086,
+          "sha256": "722703699a466579981922b6aa41c78383bd870bf2489d6471ecc9099fec7025"
+        },
+        "RESULTS_01.md": {
+          "bytes": 5887,
+          "sha256": "c165c85e3fd4911a7081a3aab5f9cd7562bf0694b22f7c3d8b2df9b26f5954c7"
+        },
+        "RETAINED_CASE_REVIEW_01.md": {
+          "bytes": 6564,
+          "sha256": "adfbfdc72ef63a0930febfb1fedb274ab7f67d019bdf39dcb639818869341a92"
+        },
+        "ROOT_WITNESS_REVIEW_01.md": {
+          "bytes": 3833,
+          "sha256": "4a44fb5525d049ec87ba524cbdbdde2e0725daadc52a7163ee731136f2d7e6e5"
+        },
+        "RUNNER_CONTRACT_01.md": {
+          "bytes": 4856,
+          "sha256": "6e12e0a08f5090aca5067185d38facf23d3c2586f0723ba1c690ec5a7627de8f"
+        },
+        "RUNNER_SOURCE_REVIEW_01.md": {
+          "bytes": 10776,
+          "sha256": "f44ae1a1b3d4160a61c36fb95652cafff9f8665c4d6a8afa494a2fb2b5a89df1"
+        },
+        "RUNNER_SOURCE_REVIEW_02.md": {
+          "bytes": 2906,
+          "sha256": "20a196cf5978c6d23aac9a605b17ec802e543b654600e4b66bf317e96bcc1e44"
+        },
+        "SCOPE_01.md": {
+          "bytes": 4449,
+          "sha256": "05fbe0702dae2c5eb9cd2a6bfd913d2e1f298f4b012542974bacd3db6734f64d"
+        },
+        "SOURCE_FREEZE_01.json": {
+          "bytes": 207566,
+          "sha256": "579cb3118ba323790078aacaaaff671ac2fd32d7a501a15bc589459c79fe5228"
+        },
+        "SOURCE_REVIEW_01.md": {
+          "bytes": 9901,
+          "sha256": "81f04ddf4956becdfaeccfa8ff358951ae7e5576be95cf46261806cff7085bee"
+        },
+        "WITNESS_CONTRACT_01.md": {
+          "bytes": 13559,
+          "sha256": "2046d85b53af98151b17b72edcea424863a7c87ce01091e343258593d525b1cd"
+        },
+        "WITNESS_SOURCE_REVIEW_01.md": {
+          "bytes": 8331,
+          "sha256": "f3d2caecd9768ba92f8c02a7fc40000e182cdf3ab77522dedbe7e114ee6c190f"
+        }
+      }
+    }
+  },
+  "expected_cumulative_actual_calls": 37,
+  "expected_fresh_baseline_calls": 22,
+  "expected_fresh_baseline_frames": 635,
+  "expected_fresh_calls": 34,
+  "expected_fresh_control_calls": 12,
+  "expected_qualified_baseline_frames": 762,
+  "expected_qualifying_calls": 36,
+  "generated_DSP_execution_authorized": false,
+  "old_campaign_replay_authorized": false,
+  "output_cap_bytes": 33554432,
+  "parent_commit": "47838d5d0412acfe7c149ef97144d76ec4c7b571",
+  "prior_actual_budget": {
+    "calls": 3,
+    "instruction_steps": 5412
+  },
+  "remaining_percentage_floor": null,
+  "required_free_c_bytes": 97784534973,
+  "required_free_d_bytes": 4294967296,
+  "retained_cases": [
+    {
+      "calls": 1,
+      "case_id": "event-64",
+      "complete_record_sha256": "0dfb14dc56bd4948490de317d32272709b14d1430dd82d556c6192dfb86bef35",
+      "instruction_steps": 2556,
+      "record_index": 0,
+      "status": 0,
+      "successful_frames": 64
+    },
+    {
+      "calls": 1,
+      "case_id": "event-63",
+      "complete_record_sha256": "bacfc44daf9d7d3f7897829be1a04ce53fec207b464451c8679a57deb1cb09b5",
+      "instruction_steps": 2530,
+      "record_index": 1,
+      "status": 0,
+      "successful_frames": 63
+    }
+  ],
+  "roles": {
+    "c095_checkpoint": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C095\\CHECKPOINT_01.json",
+      "sha256": "5a376450f7b98ee89c6af8d7f64397e1f34e952b2076207b3bf2656ec6542786"
+    },
+    "c095_checkpoint_postcheck": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C095\\CHECKPOINT_POSTCOMMIT_01.json",
+      "sha256": "ee8b556ee33fc54e4961ed06393f554b33c2446acf31b15a2e8735ed50b94d76"
+    },
+    "c095_closed": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C095\\CLOSED_01.json",
+      "sha256": "026ba2f2debc12fb22b48d8172ae16b425de02086b4691ec877ae47dd3e538be"
+    },
+    "c095_failure": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C095-01\\semantics\\FAILED_01.json",
+      "sha256": "15539c51db2ddea65797c75648aa3b8e35aedbc231be69692e86865666c92a9a"
+    },
+    "c095_failure_review": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C095\\ACTUAL_FAILURE_REVIEW_01.md",
+      "sha256": "5921b9d8cc365cc1a5529f793ed21aa2be6ea85ddabb307f14dfef60e2f5e8eb"
+    },
+    "c095_inputs": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C095\\INPUTS_01.json",
+      "sha256": "722703699a466579981922b6aa41c78383bd870bf2489d6471ecc9099fec7025"
+    },
+    "c095_process_review": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C095\\ACTUAL_PROCESS_FAILURE_REVIEW_01.md",
+      "sha256": "ae73a21aa23e7af8c08b175ec8900edccc82c03b40526e7f9cb28b35c7a03268"
+    },
+    "c095_results": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C095\\RESULTS_01.md",
+      "sha256": "c165c85e3fd4911a7081a3aab5f9cd7562bf0694b22f7c3d8b2df9b26f5954c7"
+    },
+    "c095_retained_review": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C095\\RETAINED_CASE_REVIEW_01.md",
+      "sha256": "adfbfdc72ef63a0930febfb1fedb274ab7f67d019bdf39dcb639818869341a92"
+    },
+    "c095_runner": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c095_validate.py",
+      "sha256": "dead62add6bfd51cd8d51e306d603114b75d7c222b262751137a9c70927a898e"
+    },
+    "c095_source_freeze": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C095\\SOURCE_FREEZE_01.json",
+      "sha256": "579cb3118ba323790078aacaaaff671ac2fd32d7a501a15bc589459c79fe5228"
+    },
+    "c095_source_review": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C095\\SOURCE_REVIEW_01.md",
+      "sha256": "81f04ddf4956becdfaeccfa8ff358951ae7e5576be95cf46261806cff7085bee"
+    },
+    "c095_witness": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c095_event_witness.py",
+      "sha256": "d74ef620ba2cd232ef4de36336a283e6c012cce0858d9ecd1a6290b5f3b2174c"
+    },
+    "c095_work": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C095-01\\semantics\\FAILURE_WORK_01.json",
+      "sha256": "72bc797eba9aa15ed21994ea78ed3963be62f637dc97c7a4c821648b975f0d87"
+    }
+  },
+  "schema": "C096-inputs-v1",
+  "status": "C096_ADDITIVE_WITNESS_INPUTS_READY",
+  "temporary_cap_bytes": 1048576,
+  "unchanged_retry_authorized": false
+}

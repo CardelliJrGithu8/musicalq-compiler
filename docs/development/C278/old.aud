@@ -1,0 +1,16 @@
+processor InputSource {
+    param gain: f32 = 1.0 id 7;
+    param bias: f32 = 0.25 id 8;
+    state previous: f32 = 0.0;
+    state ticks: i32 = 0;
+    state even: bool = true;
+    input dry: sample;
+    output wet: sample;
+
+    process {
+        wet = (dry * gain + bias + previous + to_f32(ticks)) * select(even, 1.0, 2.0);
+        previous <- dry;
+        ticks <- ticks + 1;
+        even <- !even;
+    }
+}

@@ -1,0 +1,16 @@
+processor GeneratedPublicNoInput {
+    param signal: f32 = -0.0;
+    state left: f32 = -0.0;
+    state right: f32 = 0.125;
+    state count: i32 = -2;
+    state gate: bool = true;
+    output y: f32;
+    process {
+        let shifted = (right + (sample_rate / 8000.0)) + (to_f32(count) * 0.25);
+        y = select(gate, left, shifted);
+        left <- right;
+        right <- select(gate, signal, left);
+        count <- count + 1;
+        gate <- !gate;
+    }
+}

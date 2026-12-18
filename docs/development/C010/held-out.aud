@@ -1,0 +1,32 @@
+processor PublicFrozenVoice {
+    input x: f32;
+    note on: f32 = 0.0;
+    note drive: f32 = 0.0;
+    param gain: f32 = 0.375;
+    state count: i32 = -2;
+    state flip: bool = true;
+    state memory: f32 = -0.0;
+    output y: f32;
+    rest when (on == 0.0) && (count >= 1) && flip;
+    process {
+        let ramp = to_f32(count) * 0.0625;
+        let signed_ramp = select(flip, ramp, -ramp);
+        let driven = ((drive * gain) + x) + memory;
+        y = select(drive == 0.0, -drive, driven + signed_ramp);
+        count <- count + 1;
+        flip <- !flip;
+        memory <- (memory * 0.375) + (drive * 0.0625);
+    }
+}
+
+processor PublicHeldOutEffect {
+    input x: f32;
+    state tail: f32 = -0.0;
+    voices pair: PublicFrozenVoice[2];
+    output y: f32;
+    process {
+        let mixed = pair(x);
+        y = (mixed + tail) * 0.5;
+        tail <- (tail * 0.75) + (x * 0.125);
+    }
+}

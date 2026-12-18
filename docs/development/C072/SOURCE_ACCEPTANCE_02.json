@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "status": "C072_OFFLINE_SOURCE_ACCEPTED",
+  "freeze_sha256": "0fb0dd0a30a6943ce5aeacae4626f30910fd7e9ada59018f5b84db9cfe99767c",
+  "review_scope": "Independent additive freeze02 physical file/SHA256/subset and source-review binding acceptance. No project imports or helper/test/model/build/host execution.",
+  "physical_pins_verified": 1253,
+  "preserved_freeze01_pins": 1237,
+  "preserved_C071_parent_source_pins": 1166,
+  "unchanged_operational_source_mirror_pairs": 7,
+  "unchanged_original_helper_mirror_pairs": 4,
+  "current_successor_helper_mirror_pairs": 3,
+  "current_successor_helpers": {
+    "c072_qualify_02": "82f9d0b9cf10bce17e0ec884cfcd10b3a839b84a7d5667d422a2ffbb40bb5603",
+    "c072_parser_02": "4f84688286ade878035d1c088db87a7c101c30b10c991cb7879247089e229b5d",
+    "c072_finish_02": "1cb81b94c511578a31449f8b41b053b73c1e9faf8bdf51b771f12225cb9a531e"
+  },
+  "review_bindings": {
+    "successor_verifier_review_sha256": "8ca02de3e2124baf622f4668eac55d36840d2f9f4355a9f4ed4571e83ee9f70d",
+    "successor_producer_review_sha256": "5b1fda6da08bf29e1bf3692a608f73870b05dc465d8e47974896a546df3a0fa4",
+    "startup_successor_sha256": "dd91f3547aefbe61dbac095b70d3c400e777aeba39db6ff84e4bf9064500b78d"
+  },
+  "prior_evidence_bindings": {
+    "freeze01_sha256": "1ff959950e9758c409b1946f1e6061e745c39d2ad42b766a48c3e0bcce0c009e",
+    "acceptance01_sha256": "25134c028fb781374dafa1dd282756a80b325b799f0fd88fb8ffb3de805a992e",
+    "attempt01_sha256": "fdeff2beaac16a37bc694853e557c7ad9842c4feed9b632386901753e3715806",
+    "failed01_sha256": "51d2db1df7d92c01e32cc433d4af4589c6910762f71d76100a14e03d6dc25937",
+    "failed_final_gates01_sha256": "0aa2a8af2daaacd912b237759d39dd9b73e229541d76a947cf61c198586c8530",
+    "unused_usage_tool01_sha256": "ada4181cf04272a48285328ee2bbbc7c335b3be4dedfa04cc8e6d6274f48858f",
+    "preserved_q02_draft_sha256": "3e841b6877b4928b83557b6a874683f622de33535b6e749ce2cae4536d274f9b"
+  },
+  "preservation": "All prior1237 physical pins match without changes. Original acceptance01 retains the established445-file C071 history validation and original review bindings; no historical archive or model replay was performed.",
+  "startup_wait_seconds": 180,
+  "immediate_usage_age_limit_seconds": 300,
+  "remaining_percentage_floor": null,
+  "resource_policy": "Same prospective64MiB aggregate/C111096399799/D4294967296 requirements and cumulative Git32MiB cap; no per-attempt cap or additional hold.",
+  "artifacts_and_build_absent_at_review": true,
+  "native_execution_authorized": false,
+  "generated_dsp_execution_authorized": false,
+  "host_execution_authorized": false,
+  "runtime_evidence": false,
+  "stage_limits": "Changed root-owned offline producer02 only after fresh ordinary-permission/reset/resources; separate accepted parser plan and fresh gates remain required for parser processes. No DSP link/load/execution admission.",
+  "authorship_disclosure": "Reviewer authored the unchanged composer tests; independent root integration/source reviews retain their semantic authority. This review accepts physical identities and successor references.",
+  "blockers": []
+}

@@ -1,0 +1,177 @@
+fn hz(pitch: f32) -> f32 {
+    return 440.0 * exp2((pitch - 69.0) / 12.0);
+}
+
+fn blep(t: f32, dt: f32) -> f32 {
+    let a = t / dt;
+    let b = (t - 1.0) / dt;
+    return select(t < dt, a + a - a * a - 1.0, select(t > 1.0 - dt, b * b + b + b + 1.0, 0.0));
+}
+
+processor Adsr {
+    input on: f32;
+    input off: f32;
+    input attack: f32;
+    input decay: f32;
+    input sustain: f32;
+    input release: f32;
+    state stage: i32 = 0;
+    state t: f32 = 0.0;
+    state from: f32 = 0.0;
+    state last: f32 = 0.0;
+    state seen_on: f32 = 0.0;
+    state seen_off: f32 = 0.0;
+    output level: f32;
+    output idle: bool;
+    process {
+        let started = on != seen_on;
+        let released = off != seen_off && off == on;
+        let event = started || released;
+        let s0 = select(released, 4, select(started, 1, stage));
+        let t0 = select(event, 0.0, t);
+        let f0 = select(event, last, from);
+        let a = select(attack * sample_rate > 1.0, attack * sample_rate, 1.0);
+        let d = select(decay * sample_rate > 1.0, decay * sample_rate, 1.0);
+        let r = select(release * sample_rate > 1.0, release * sample_rate, 1.0);
+        let value = select(s0 == 1, f0 + (1.0 - f0) * (t0 / a), select(s0 == 2, 1.0 - (1.0 - sustain) * (t0 / d), select(s0 == 3, sustain, select(s0 == 4, f0 * (1.0 - t0 / r), 0.0))));
+        let next = t0 + 1.0;
+        let done = (s0 == 1 && next >= a) || (s0 == 2 && next >= d) || (s0 == 4 && next >= r);
+        let s1 = select(done, select(s0 == 1, 2, select(s0 == 2, 3, 0)), s0);
+        level = value;
+        idle = s1 == 0;
+        stage <- s1;
+        t <- select(done, 0.0, next);
+        from <- select(done, value, f0);
+        last <- value;
+        seen_on <- on;
+        seen_off <- off;
+    }
+}
+
+processor Lfo {
+    input rate: f32;
+    input ticks: f32;
+    state phase: f32 = 0.0;
+    output y: f32;
+    process {
+        y = sin2pi(phase);
+        let next = phase + rate * ticks / sample_rate;
+        phase <- select(next >= 1.0, next - 1.0, next);
+    }
+}
+
+processor Saw {
+    input freq: f32;
+    state phase: f32 = 0.0;
+    output y: sample;
+    process {
+        let dt = freq / sample_rate;
+        y = phase * 2.0 - 1.0 - blep(phase, dt);
+        let advanced = phase + dt;
+        phase <- select(advanced >= 1.0, advanced - 1.0, advanced);
+    }
+}
+
+processor Filter {
+    input x: sample;
+    input g: f32;
+    input k: f32;
+    input a1: f32;
+    state ic1: f32 = 0.0;
+    state ic2: f32 = 0.0;
+    output lp: sample;
+    output bp: sample;
+    process {
+        let a2 = g * a1;
+        let a3 = g * a2;
+        let v3 = x - ic2;
+        let v1 = a1 * ic1 + a2 * v3;
+        let v2 = ic2 + a2 * ic1 + a3 * v3;
+        lp = v2;
+        bp = v1;
+        ic1 <- 2.0 * v1 - ic1;
+        ic2 <- 2.0 * v2 - ic2;
+    }
+}
+
+processor Voice {
+    input on: f32;
+    input off: f32;
+    input pitch: f32;
+    input cutoff: f32;
+    input resonance: f32;
+    input sweep: f32;
+    state awake: bool = false;
+    state heard_on: f32 = 0.0;
+    state heard_off: f32 = 0.0;
+    state freq: f32 = 0.0;
+    state g: f32 = 0.0;
+    state a1: f32 = 1.0;
+    node env: Adsr;
+    node lfo: Lfo;
+    node low: Saw;
+    node high: Saw;
+    node filter: Filter;
+    output y: sample;
+    rest when !awake && on == heard_on && off == heard_off;
+    process {
+        let (level, idle) = env(on: on, off: off, attack: 0.25, decay: 0.6, sustain: 0.55, release: 0.9);
+        let k = 1.0 / resonance;
+        when on != heard_on {
+            freq <- hz(pitch);
+        }
+        when every(16) {
+            let m = lfo(rate: sweep, ticks: 16.0);
+            let w = tan(3.1415927 * cutoff * (0.4 + 2.0 * level) * exp2(1.5 * m) / sample_rate);
+            g <- w;
+            a1 <- 1.0 / (1.0 + w * (w + k));
+        }
+        let x = 0.5 * (low(freq * 0.997) + high(freq * 1.003));
+        let (lp, band) = filter(x: x, g: g, k: k, a1: a1);
+        y = select(idle, 0.0, 0.3 * level * (lp + 0.3 * band));
+        awake <- !idle;
+        heard_on <- on;
+        heard_off <- off;
+    }
+}
+
+processor Chords {
+    input tempo: f32;
+    state clock: f32 = 1.0;
+    state step: i32 = 3;
+    state count: f32 = 0.0;
+    output on: f32;
+    output off: f32;
+    output low: f32;
+    output mid: f32;
+    output high: f32;
+    process {
+        let tick = clock >= 1.0;
+        let next = select(tick, select(step == 3, 0, step + 1), step);
+        let n = select(tick, count + 1.0, count);
+        let now = select(tick, clock - 1.0, clock);
+        on = n;
+        off = select(now >= 0.85, n, n - 1.0);
+        low = select(next == 1, 53.0, select(next == 2, 55.0, select(next == 3, 55.0, 57.0)));
+        mid = select(next == 1, 57.0, select(next == 2, 60.0, select(next == 3, 59.0, 60.0)));
+        high = select(next == 1, 60.0, select(next == 2, 64.0, select(next == 3, 62.0, 64.0)));
+        step <- next;
+        count <- n;
+        clock <- now + tempo / sample_rate;
+    }
+}
+
+processor Sweep {
+    param tempo: f32 = 0.5;
+    param cutoff: f32 = 500.0;
+    param resonance: f32 = 2.5;
+    param gain: f32 = 0.8;
+    node chords: Chords;
+    voices v: Voice[3];
+    output y: sample;
+    process {
+        let (on, off, low, mid, high) = chords(tempo);
+        let mix = v(on: on, off: off, pitch: [low - 12.0, mid, high], cutoff: cutoff, resonance: resonance, sweep: [0.21, 0.27, 0.33]);
+        y = gain * tanh(mix);
+    }
+}

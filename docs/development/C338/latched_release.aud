@@ -1,0 +1,21 @@
+processor LatchedRelease {
+    param on_id: f32 = 0.0 id 900;
+    param off_id: f32 = 0.0 id 901;
+    param gate: f32 = 0.0 id 903;
+    state acknowledged_on: f32 = 0.0;
+    state acknowledged_off: f32 = 0.0;
+    state released: bool = false;
+    output y: sample;
+
+    process {
+        let held = gate > 0.0;
+        let same_owner = on_id == acknowledged_on;
+        let matching_off = on_id == off_id && on_id > 0.0;
+        let finished = !held && same_owner && (released || matching_off);
+        y = 0.0;
+        acknowledged_on <- on_id;
+        acknowledged_off <- off_id;
+        released <- finished;
+        completion finished, acknowledged_on, acknowledged_off using on_id,off_id;
+    }
+}

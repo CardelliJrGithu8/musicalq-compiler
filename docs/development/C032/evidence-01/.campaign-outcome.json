@@ -1,0 +1,8 @@
+{
+  "error": "C032_REFUSED: source/metadata must be frozen clean",
+  "error_type": "RuntimeError",
+  "receipt_present": false,
+  "reservation_sha256": "833228675a8493d8633fb2e2188ceb73359d40668b28f4200eb2ac12ac268cc0",
+  "schema": 1,
+  "status": "FAILED"
+}

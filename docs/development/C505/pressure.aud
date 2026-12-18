@@ -1,0 +1,29 @@
+table steps: f32[3] = [-0.0, 0.5, -2.0];
+table orbit: f32[5] = [0.25, -0.5, 1.0, -1.5, 0.75];
+
+processor AllocatedTableAndRing {
+    input x: sample;
+    param drive: f32 = 0.5;
+    state step: i32 = -7;
+    delay history: sample[17];
+    delay short: sample[3];
+    output y: sample;
+
+    process {
+        let index = to_i32(x) ^ step;
+        let distance = select((step & 1) == 0, x, abs(x));
+        let wrapped = table_read_wrap(steps, index);
+        let clamped = table_read(orbit, index);
+        let fraction = select((step & 1) == 0, 0.5, 0.25);
+        let blend = table_lerp_wrap(orbit, index, fraction);
+        let periodic = table_cycle(orbit, distance);
+        let previous = tap(history, distance);
+        let earlier = tap(short, index);
+        let fixed = tap(short, 2);
+        y = wrapped + periodic + previous * drive + earlier * 0.125 + clamped * 0.25
+            + blend * 0.0625 + fixed * 0.03125;
+        history <- earlier * 0.5 + wrapped + periodic;
+        short <- previous * 0.25 + blend;
+        step <- step + 1;
+    }
+}

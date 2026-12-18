@@ -1,0 +1,4544 @@
+{
+  "schema": 1,
+  "status": "RAW_PROTOCOL_AND_ARITHMETIC_VERIFIED",
+  "raw_sha256": "0fcb3a1d234b2ebb320b69d2dbc48957847ce4d95f3d99f36c9d63f24fd6a2fc",
+  "declaration_sha256": "9761a49bf223ad4ab4b0fd443fadd4c259724dbca581249cc9d972e01d5f4989",
+  "scope": "full",
+  "affinity": {
+    "policy": "pinned benchmark thread only",
+    "active_processor_groups": 1,
+    "selected_group": 0,
+    "selected_processor": 4,
+    "selected_thread_mask": "0x0000000000000010",
+    "original_thread_mask": "0x00000000ffffffff",
+    "restored_thread_mask_readback": "0x00000000ffffffff",
+    "process_mask": "0x00000000ffffffff",
+    "system_mask": "0x00000000ffffffff",
+    "restore_status": "restored and checked"
+  },
+  "observed_cpu_endpoints": [
+    4
+  ],
+  "qpc_frequency_hz": 10000000,
+  "empty_clock_p95_ticks": 1,
+  "required_stratum_median_ticks": 32,
+  "measured_batch_intervals": 27648,
+  "measured_checked_callbacks": 6303744,
+  "measured_source_frames": 701595648,
+  "preflight_output_frames_per_arm": 609024,
+  "cases": [
+    {
+      "workload": "gain",
+      "backend": "native",
+      "frames": 7,
+      "callbacks_per_batch": 512,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.006329113924050667,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 153.0,
+            "b_median_ticks": 49.0,
+            "paired_b_over_a_median": 0.3202614379084967
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 153.0,
+            "b_median_ticks": 49.0,
+            "paired_b_over_a_median": 0.3202614379084967
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 153.0,
+            "b_median_ticks": 49.0,
+            "paired_b_over_a_median": 0.3202614379084967
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 153.0,
+            "b_median_ticks": 49.0,
+            "paired_b_over_a_median": 0.3181952350832806
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 153.0,
+            "b_median_ticks": 47.0,
+            "paired_b_over_a_median": 0.30718954248366015
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 153.0,
+            "b_median_ticks": 47.0,
+            "paired_b_over_a_median": 0.30718954248366015
+          }
+        ],
+        "a_median_average_callback_ns": 29.8828125,
+        "b_median_average_callback_ns": 9.5703125,
+        "a_p99_batch_ticks": 350,
+        "b_p99_batch_ticks": 101,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1253.5,
+            "b_median_ticks": 1256.0,
+            "paired_b_over_a_median": 1.0003940110323088
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1256.0,
+            "b_median_ticks": 1254.5,
+            "paired_b_over_a_median": 0.9992072778367074
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1040.5,
+            "b_median_ticks": 966.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1046.5,
+            "b_median_ticks": 1062.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1192.0,
+            "b_median_ticks": 1193.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1193.0,
+            "b_median_ticks": 1192.5,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 233.3984375,
+        "b_median_average_callback_ns": 233.30078125,
+        "a_p99_batch_ticks": 1305,
+        "b_p99_batch_ticks": 1316,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 316.0,
+            "b_median_ticks": 315.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 315.0,
+            "b_median_ticks": 315.0,
+            "paired_b_over_a_median": 0.9984276729559749
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 315.0,
+            "b_median_ticks": 317.0,
+            "paired_b_over_a_median": 1.0063291139240507
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 315.0,
+            "b_median_ticks": 315.0,
+            "paired_b_over_a_median": 0.998422712933754
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 314.5,
+            "b_median_ticks": 315.0,
+            "paired_b_over_a_median": 1.0031796582751997
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 315.0,
+            "b_median_ticks": 315.0,
+            "paired_b_over_a_median": 0.9968354430379747
+          }
+        ],
+        "a_median_average_callback_ns": 61.5234375,
+        "b_median_average_callback_ns": 61.5234375,
+        "a_p99_batch_ticks": 367,
+        "b_p99_batch_ticks": 430,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "gain",
+      "backend": "native",
+      "frames": 63,
+      "callbacks_per_batch": 256,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.009985347528393973,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4844.5,
+            "b_median_ticks": 255.0,
+            "paired_b_over_a_median": 0.05281182501214332
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4876.5,
+            "b_median_ticks": 255.0,
+            "paired_b_over_a_median": 0.052397637413117065
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4975.0,
+            "b_median_ticks": 266.5,
+            "paired_b_over_a_median": 0.053869833886259905
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4999.5,
+            "b_median_ticks": 261.0,
+            "paired_b_over_a_median": 0.05310166824074204
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4756.5,
+            "b_median_ticks": 255.0,
+            "paired_b_over_a_median": 0.053804455539581124
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4832.5,
+            "b_median_ticks": 254.0,
+            "paired_b_over_a_median": 0.05262612715754582
+          }
+        ],
+        "a_median_average_callback_ns": 1906.8359375,
+        "b_median_average_callback_ns": 101.5625,
+        "a_p99_batch_ticks": 6151,
+        "b_p99_batch_ticks": 451,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4931.5,
+            "b_median_ticks": 4940.0,
+            "paired_b_over_a_median": 0.9956478897918353
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4966.5,
+            "b_median_ticks": 4932.0,
+            "paired_b_over_a_median": 0.9946501310376061
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 5017.0,
+            "b_median_ticks": 4971.0,
+            "paired_b_over_a_median": 1.0000922823741654
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 5003.0,
+            "b_median_ticks": 4972.0,
+            "paired_b_over_a_median": 0.990014652471606
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 5072.5,
+            "b_median_ticks": 5075.5,
+            "paired_b_over_a_median": 1.002585586792275
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 5070.0,
+            "b_median_ticks": 5061.0,
+            "paired_b_over_a_median": 1.0016234909837285
+          }
+        ],
+        "a_median_average_callback_ns": 1952.9296875,
+        "b_median_average_callback_ns": 1943.9453125,
+        "a_p99_batch_ticks": 25448,
+        "b_p99_batch_ticks": 8631,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 260.0,
+            "b_median_ticks": 260.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 260.0,
+            "b_median_ticks": 261.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 260.0,
+            "b_median_ticks": 260.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 260.0,
+            "b_median_ticks": 260.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 260.0,
+            "b_median_ticks": 260.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 260.0,
+            "b_median_ticks": 260.0,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 101.5625,
+        "b_median_average_callback_ns": 101.5625,
+        "a_p99_batch_ticks": 305,
+        "b_p99_batch_ticks": 345,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "gain",
+      "backend": "native",
+      "frames": 127,
+      "callbacks_per_batch": 128,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.006864174548045554,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4933.0,
+            "b_median_ticks": 190.0,
+            "paired_b_over_a_median": 0.03808758142342142
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4988.5,
+            "b_median_ticks": 187.0,
+            "paired_b_over_a_median": 0.037868666561645926
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 5058.0,
+            "b_median_ticks": 203.0,
+            "paired_b_over_a_median": 0.03985664471135219
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 5037.0,
+            "b_median_ticks": 191.0,
+            "paired_b_over_a_median": 0.03811654522597806
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4912.0,
+            "b_median_ticks": 186.5,
+            "paired_b_over_a_median": 0.03805308320351265
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4935.0,
+            "b_median_ticks": 186.0,
+            "paired_b_over_a_median": 0.03800573557254499
+          }
+        ],
+        "a_median_average_callback_ns": 3887.5,
+        "b_median_average_callback_ns": 148.4375,
+        "a_p99_batch_ticks": 6017,
+        "b_p99_batch_ticks": 339,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4643.5,
+            "b_median_ticks": 4601.5,
+            "paired_b_over_a_median": 0.9980425341836398
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4599.5,
+            "b_median_ticks": 4593.5,
+            "paired_b_over_a_median": 0.997129307034317
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4978.0,
+            "b_median_ticks": 4920.5,
+            "paired_b_over_a_median": 0.9956517442010364
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4970.0,
+            "b_median_ticks": 4925.5,
+            "paired_b_over_a_median": 0.9980211275669675
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4584.5,
+            "b_median_ticks": 4577.0,
+            "paired_b_over_a_median": 0.9966378978409294
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4598.0,
+            "b_median_ticks": 4559.0,
+            "paired_b_over_a_median": 0.9931358254519544
+          }
+        ],
+        "a_median_average_callback_ns": 3670.703125,
+        "b_median_average_callback_ns": 3654.296875,
+        "a_p99_batch_ticks": 11129,
+        "b_p99_batch_ticks": 28870,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 169.0,
+            "b_median_ticks": 169.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 170.0,
+            "b_median_ticks": 169.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 169.0,
+            "b_median_ticks": 169.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 169.0,
+            "b_median_ticks": 169.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 176.0,
+            "b_median_ticks": 176.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 176.0,
+            "b_median_ticks": 176.5,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 132.03125,
+        "b_median_average_callback_ns": 132.03125,
+        "a_p99_batch_ticks": 267,
+        "b_p99_batch_ticks": 216,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "gain",
+      "backend": "native",
+      "frames": 4096,
+      "callbacks_per_batch": 16,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.010706638115631772,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 18489.0,
+            "b_median_ticks": 526.0,
+            "paired_b_over_a_median": 0.028514437220950033
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 18376.0,
+            "b_median_ticks": 509.5,
+            "paired_b_over_a_median": 0.027573450815135122
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 18172.5,
+            "b_median_ticks": 532.0,
+            "paired_b_over_a_median": 0.02935349817691814
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 18257.5,
+            "b_median_ticks": 527.5,
+            "paired_b_over_a_median": 0.025271656126872127
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 19007.5,
+            "b_median_ticks": 521.5,
+            "paired_b_over_a_median": 0.02841080795814392
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 19019.5,
+            "b_median_ticks": 484.5,
+            "paired_b_over_a_median": 0.025755773411420324
+          }
+        ],
+        "a_median_average_callback_ns": 115578.125,
+        "b_median_average_callback_ns": 3240.625,
+        "a_p99_batch_ticks": 68999,
+        "b_p99_batch_ticks": 1617,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 17664.5,
+            "b_median_ticks": 17913.5,
+            "paired_b_over_a_median": 0.9977866564058311
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 18099.0,
+            "b_median_ticks": 18003.5,
+            "paired_b_over_a_median": 1.0063280402814003
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 18917.0,
+            "b_median_ticks": 19305.5,
+            "paired_b_over_a_median": 1.0035753696879788
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 19263.5,
+            "b_median_ticks": 19443.0,
+            "paired_b_over_a_median": 1.0087706971227282
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 19300.0,
+            "b_median_ticks": 19514.0,
+            "paired_b_over_a_median": 1.005004156803638
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 19384.0,
+            "b_median_ticks": 19347.0,
+            "paired_b_over_a_median": 1.0000522464144224
+          }
+        ],
+        "a_median_average_callback_ns": 116565.625,
+        "b_median_average_callback_ns": 118653.125,
+        "a_p99_batch_ticks": 45213,
+        "b_p99_batch_ticks": 37307,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 479.0,
+            "b_median_ticks": 484.0,
+            "paired_b_over_a_median": 1.010438413361169
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 484.0,
+            "b_median_ticks": 479.0,
+            "paired_b_over_a_median": 0.989648033126294
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 467.0,
+            "b_median_ticks": 472.0,
+            "paired_b_over_a_median": 1.0107066381156318
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 472.0,
+            "b_median_ticks": 467.0,
+            "paired_b_over_a_median": 0.989406779661017
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 467.0,
+            "b_median_ticks": 472.5,
+            "paired_b_over_a_median": 1.0107066381156318
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 472.0,
+            "b_median_ticks": 467.0,
+            "paired_b_over_a_median": 0.989406779661017
+          }
+        ],
+        "a_median_average_callback_ns": 2950.0,
+        "b_median_average_callback_ns": 2956.25,
+        "a_p99_batch_ticks": 534,
+        "b_p99_batch_ticks": 532,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "gain",
+      "backend": "llvm",
+      "frames": 7,
+      "callbacks_per_batch": 512,
+      "endpoint_cpu_changes": 0,
+      "classification": "not_established_declared_margin",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 6.8108108108108105,
+      "strict_ratio_ceiling_from_declaration": -12.621621621621621,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1170.0,
+            "b_median_ticks": 289.0,
+            "paired_b_over_a_median": 0.24711419651539412
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1175.0,
+            "b_median_ticks": 288.0,
+            "paired_b_over_a_median": 0.24476623855790008
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1170.0,
+            "b_median_ticks": 290.0,
+            "paired_b_over_a_median": 0.24776902147605817
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1169.0,
+            "b_median_ticks": 289.5,
+            "paired_b_over_a_median": 0.2473311348862603
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1175.0,
+            "b_median_ticks": 291.0,
+            "paired_b_over_a_median": 0.24785958276524314
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1175.0,
+            "b_median_ticks": 289.0,
+            "paired_b_over_a_median": 0.24020967880882088
+          }
+        ],
+        "a_median_average_callback_ns": 228.90625,
+        "b_median_average_callback_ns": 56.54296875,
+        "a_p99_batch_ticks": 1538,
+        "b_p99_batch_ticks": 324,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1194.0,
+            "b_median_ticks": 1194.5,
+            "paired_b_over_a_median": 1.00082647394114
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1198.5,
+            "b_median_ticks": 1195.0,
+            "paired_b_over_a_median": 0.9995812395309882
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1198.0,
+            "b_median_ticks": 1198.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1199.0,
+            "b_median_ticks": 1198.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1170.5,
+            "b_median_ticks": 1170.0,
+            "paired_b_over_a_median": 0.9995741056218058
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1169.0,
+            "b_median_ticks": 1167.0,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 233.203125,
+        "b_median_average_callback_ns": 233.203125,
+        "a_p99_batch_ticks": 19198,
+        "b_p99_batch_ticks": 4391,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 37.0,
+            "b_median_ticks": 289.0,
+            "paired_b_over_a_median": 7.8108108108108105
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 37.0,
+            "b_median_ticks": 290.0,
+            "paired_b_over_a_median": 7.8108108108108105
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 198.5,
+            "b_median_ticks": 187.5,
+            "paired_b_over_a_median": 0.9935450394354504
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 186.0,
+            "b_median_ticks": 180.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 37.0,
+            "b_median_ticks": 37.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 37.0,
+            "b_median_ticks": 37.0,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 24.21875,
+        "b_median_average_callback_ns": 56.4453125,
+        "a_p99_batch_ticks": 292,
+        "b_p99_batch_ticks": 358,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "gain",
+      "backend": "llvm",
+      "frames": 63,
+      "callbacks_per_batch": 256,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.017958678735595646,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4762.0,
+            "b_median_ticks": 166.5,
+            "paired_b_over_a_median": 0.0352292083841149
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4786.5,
+            "b_median_ticks": 167.0,
+            "paired_b_over_a_median": 0.03512855821785149
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4825.0,
+            "b_median_ticks": 170.0,
+            "paired_b_over_a_median": 0.03528552079378151
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4827.0,
+            "b_median_ticks": 170.0,
+            "paired_b_over_a_median": 0.03527350912807352
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4805.0,
+            "b_median_ticks": 170.0,
+            "paired_b_over_a_median": 0.035379814227497336
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4844.0,
+            "b_median_ticks": 170.0,
+            "paired_b_over_a_median": 0.03500909836388343
+          }
+        ],
+        "a_median_average_callback_ns": 1880.46875,
+        "b_median_average_callback_ns": 66.40625,
+        "a_p99_batch_ticks": 18505,
+        "b_p99_batch_ticks": 270,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4883.0,
+            "b_median_ticks": 4844.0,
+            "paired_b_over_a_median": 0.9978762437352142
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4930.0,
+            "b_median_ticks": 4917.5,
+            "paired_b_over_a_median": 0.9820413212644044
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4839.5,
+            "b_median_ticks": 4825.5,
+            "paired_b_over_a_median": 0.996991936380653
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4828.0,
+            "b_median_ticks": 4820.5,
+            "paired_b_over_a_median": 0.9996896755071218
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4716.5,
+            "b_median_ticks": 4701.0,
+            "paired_b_over_a_median": 0.9997872340425532
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4729.5,
+            "b_median_ticks": 4720.0,
+            "paired_b_over_a_median": 0.9944979462513237
+          }
+        ],
+        "a_median_average_callback_ns": 1886.9140625,
+        "b_median_average_callback_ns": 1882.6171875,
+        "a_p99_batch_ticks": 15129,
+        "b_p99_batch_ticks": 7389,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 166.0,
+            "b_median_ticks": 166.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 166.0,
+            "b_median_ticks": 166.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 163.0,
+            "b_median_ticks": 163.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 163.0,
+            "b_median_ticks": 163.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 163.0,
+            "b_median_ticks": 163.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 163.0,
+            "b_median_ticks": 163.0,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 64.84375,
+        "b_median_average_callback_ns": 64.84375,
+        "a_p99_batch_ticks": 231,
+        "b_p99_batch_ticks": 213,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "gain",
+      "backend": "llvm",
+      "frames": 127,
+      "callbacks_per_batch": 128,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.0023849188164974944,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4685.0,
+            "b_median_ticks": 97.5,
+            "paired_b_over_a_median": 0.020822113502364195
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4682.0,
+            "b_median_ticks": 97.0,
+            "paired_b_over_a_median": 0.020925791738473754
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4649.5,
+            "b_median_ticks": 100.0,
+            "paired_b_over_a_median": 0.02154849323064881
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4617.5,
+            "b_median_ticks": 101.5,
+            "paired_b_over_a_median": 0.02161635909565335
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4550.5,
+            "b_median_ticks": 98.5,
+            "paired_b_over_a_median": 0.02110605694950521
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4637.5,
+            "b_median_ticks": 96.5,
+            "paired_b_over_a_median": 0.020808114689326182
+          }
+        ],
+        "a_median_average_callback_ns": 3632.421875,
+        "b_median_average_callback_ns": 76.953125,
+        "a_p99_batch_ticks": 16279,
+        "b_p99_batch_ticks": 156,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4374.5,
+            "b_median_ticks": 4364.5,
+            "paired_b_over_a_median": 1.0005747142848982
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4362.5,
+            "b_median_ticks": 4358.5,
+            "paired_b_over_a_median": 1.0008980252192923
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4353.0,
+            "b_median_ticks": 4359.0,
+            "paired_b_over_a_median": 1.0022481253585238
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4368.5,
+            "b_median_ticks": 4359.0,
+            "paired_b_over_a_median": 0.999765562795762
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4248.5,
+            "b_median_ticks": 4246.0,
+            "paired_b_over_a_median": 0.9976150811835025
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4283.0,
+            "b_median_ticks": 4242.5,
+            "paired_b_over_a_median": 1.001196687305933
+          }
+        ],
+        "a_median_average_callback_ns": 3403.515625,
+        "b_median_average_callback_ns": 3398.046875,
+        "a_p99_batch_ticks": 7148,
+        "b_p99_batch_ticks": 6037,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 88.0,
+            "b_median_ticks": 88.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 88.0,
+            "b_median_ticks": 89.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 89.0,
+            "b_median_ticks": 89.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 89.0,
+            "b_median_ticks": 89.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 95.0,
+            "b_median_ticks": 95.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 95.0,
+            "b_median_ticks": 95.0,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 69.53125,
+        "b_median_average_callback_ns": 69.53125,
+        "a_p99_batch_ticks": 101,
+        "b_p99_batch_ticks": 163,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "gain",
+      "backend": "llvm",
+      "frames": 4096,
+      "callbacks_per_batch": 16,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.04132231404958686,
+      "strict_ratio_ceiling_from_declaration": 0.9173553719008263,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 17642.0,
+            "b_median_ticks": 140.0,
+            "paired_b_over_a_median": 0.0067127962367773495
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 17642.0,
+            "b_median_ticks": 127.5,
+            "paired_b_over_a_median": 0.007066533930567578
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 18641.5,
+            "b_median_ticks": 141.0,
+            "paired_b_over_a_median": 0.007661668000962189
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 18880.0,
+            "b_median_ticks": 119.0,
+            "paired_b_over_a_median": 0.006264948000038711
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 17663.0,
+            "b_median_ticks": 143.5,
+            "paired_b_over_a_median": 0.007542841334088072
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 17829.5,
+            "b_median_ticks": 129.0,
+            "paired_b_over_a_median": 0.007010878718136824
+          }
+        ],
+        "a_median_average_callback_ns": 110878.125,
+        "b_median_average_callback_ns": 800.0,
+        "a_p99_batch_ticks": 55695,
+        "b_p99_batch_ticks": 438,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 18784.0,
+            "b_median_ticks": 18906.5,
+            "paired_b_over_a_median": 1.0007679944969752
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 18564.0,
+            "b_median_ticks": 18799.5,
+            "paired_b_over_a_median": 1.0024053589427375
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 19024.5,
+            "b_median_ticks": 19103.5,
+            "paired_b_over_a_median": 1.0026967556712616
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 19040.5,
+            "b_median_ticks": 18960.0,
+            "paired_b_over_a_median": 1.0034354299310992
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 19693.0,
+            "b_median_ticks": 19531.0,
+            "paired_b_over_a_median": 1.0004611023653993
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 19078.5,
+            "b_median_ticks": 19806.0,
+            "paired_b_over_a_median": 1.0031375397910351
+          }
+        ],
+        "a_median_average_callback_ns": 118203.125,
+        "b_median_average_callback_ns": 118621.875,
+        "a_p99_batch_ticks": 151605,
+        "b_p99_batch_ticks": 34390,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 122.0,
+            "b_median_ticks": 124.0,
+            "paired_b_over_a_median": 1.0163934426229508
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 122.0,
+            "b_median_ticks": 124.0,
+            "paired_b_over_a_median": 1.0163268026122885
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 122.0,
+            "b_median_ticks": 124.0,
+            "paired_b_over_a_median": 1.0205595447771305
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 122.0,
+            "b_median_ticks": 124.0,
+            "paired_b_over_a_median": 1.0122284419565508
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 120.5,
+            "b_median_ticks": 125.0,
+            "paired_b_over_a_median": 1.0413223140495869
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 123.0,
+            "b_median_ticks": 122.0,
+            "paired_b_over_a_median": 0.9919027012850774
+          }
+        ],
+        "a_median_average_callback_ns": 762.5,
+        "b_median_average_callback_ns": 775.0,
+        "a_p99_batch_ticks": 162,
+        "b_p99_batch_ticks": 171,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "decay",
+      "backend": "native",
+      "frames": 7,
+      "callbacks_per_batch": 512,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.015034042486280819,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1011.0,
+            "b_median_ticks": 204.0,
+            "paired_b_over_a_median": 0.20503749033047936
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1100.5,
+            "b_median_ticks": 204.0,
+            "paired_b_over_a_median": 0.2020879038155461
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1013.0,
+            "b_median_ticks": 220.5,
+            "paired_b_over_a_median": 0.209722030503682
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1040.5,
+            "b_median_ticks": 221.5,
+            "paired_b_over_a_median": 0.2112373092945623
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 992.5,
+            "b_median_ticks": 203.0,
+            "paired_b_over_a_median": 0.2021382943421271
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1247.5,
+            "b_median_ticks": 203.0,
+            "paired_b_over_a_median": 0.16326595970905253
+          }
+        ],
+        "a_median_average_callback_ns": 209.375,
+        "b_median_average_callback_ns": 39.84375,
+        "a_p99_batch_ticks": 1278,
+        "b_p99_batch_ticks": 269,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1250.5,
+            "b_median_ticks": 1250.0,
+            "paired_b_over_a_median": 1.000801282051282
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1253.0,
+            "b_median_ticks": 1247.0,
+            "paired_b_over_a_median": 0.9849659575137192
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1115.0,
+            "b_median_ticks": 1136.5,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1198.0,
+            "b_median_ticks": 1247.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1010.0,
+            "b_median_ticks": 1045.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1046.5,
+            "b_median_ticks": 1251.0,
+            "paired_b_over_a_median": 1.0045036912213128
+          }
+        ],
+        "a_median_average_callback_ns": 243.5546875,
+        "b_median_average_callback_ns": 243.5546875,
+        "a_p99_batch_ticks": 1389,
+        "b_p99_batch_ticks": 3838,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 209.0,
+            "b_median_ticks": 209.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 208.5,
+            "b_median_ticks": 209.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 203.0,
+            "b_median_ticks": 203.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 203.0,
+            "b_median_ticks": 203.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 204.5,
+            "b_median_ticks": 204.5,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 206.5,
+            "b_median_ticks": 206.0,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 40.234375,
+        "b_median_average_callback_ns": 40.0390625,
+        "a_p99_batch_ticks": 313,
+        "b_p99_batch_ticks": 211,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "decay",
+      "backend": "native",
+      "frames": 63,
+      "callbacks_per_batch": 256,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.020860376244394185,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 5139.0,
+            "b_median_ticks": 925.0,
+            "paired_b_over_a_median": 0.1797221686282076
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 5103.5,
+            "b_median_ticks": 917.0,
+            "paired_b_over_a_median": 0.1783758347495153
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4985.0,
+            "b_median_ticks": 887.5,
+            "paired_b_over_a_median": 0.1788544391073244
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4964.5,
+            "b_median_ticks": 887.0,
+            "paired_b_over_a_median": 0.17901855621672408
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4742.5,
+            "b_median_ticks": 853.0,
+            "paired_b_over_a_median": 0.17942597037644165
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4763.0,
+            "b_median_ticks": 847.0,
+            "paired_b_over_a_median": 0.1798029373844301
+          }
+        ],
+        "a_median_average_callback_ns": 1936.71875,
+        "b_median_average_callback_ns": 346.484375,
+        "a_p99_batch_ticks": 7044,
+        "b_p99_batch_ticks": 1029,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4801.5,
+            "b_median_ticks": 4806.0,
+            "paired_b_over_a_median": 0.9928480864377469
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4793.5,
+            "b_median_ticks": 4757.5,
+            "paired_b_over_a_median": 0.9978276838725312
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4806.5,
+            "b_median_ticks": 4742.0,
+            "paired_b_over_a_median": 0.9993791313005287
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4860.0,
+            "b_median_ticks": 4870.5,
+            "paired_b_over_a_median": 0.9978704655360978
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4689.0,
+            "b_median_ticks": 4658.5,
+            "paired_b_over_a_median": 1.0006620253894725
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4694.0,
+            "b_median_ticks": 4769.5,
+            "paired_b_over_a_median": 1.0208603762443942
+          }
+        ],
+        "a_median_average_callback_ns": 1875.9765625,
+        "b_median_average_callback_ns": 1865.8203125,
+        "a_p99_batch_ticks": 9722,
+        "b_p99_batch_ticks": 44062,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 973.0,
+            "b_median_ticks": 967.0,
+            "paired_b_over_a_median": 0.9995215311004785
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 966.0,
+            "b_median_ticks": 964.5,
+            "paired_b_over_a_median": 0.9995069033530573
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 944.5,
+            "b_median_ticks": 940.5,
+            "paired_b_over_a_median": 0.998946811484247
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 942.0,
+            "b_median_ticks": 941.5,
+            "paired_b_over_a_median": 1.0005296610169492
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 885.0,
+            "b_median_ticks": 884.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 885.5,
+            "b_median_ticks": 886.0,
+            "paired_b_over_a_median": 1.0011293058371913
+          }
+        ],
+        "a_median_average_callback_ns": 365.234375,
+        "b_median_average_callback_ns": 364.453125,
+        "a_p99_batch_ticks": 1405,
+        "b_p99_batch_ticks": 3137,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "decay",
+      "backend": "native",
+      "frames": 127,
+      "callbacks_per_batch": 128,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.014145696813882225,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4583.0,
+            "b_median_ticks": 834.0,
+            "paired_b_over_a_median": 0.18153808977517225
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4579.5,
+            "b_median_ticks": 832.0,
+            "paired_b_over_a_median": 0.18220034535186647
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4839.5,
+            "b_median_ticks": 888.0,
+            "paired_b_over_a_median": 0.18166851192139644
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4807.0,
+            "b_median_ticks": 889.5,
+            "paired_b_over_a_median": 0.183523667900849
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4908.5,
+            "b_median_ticks": 893.0,
+            "paired_b_over_a_median": 0.1819755070859033
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4909.5,
+            "b_median_ticks": 893.0,
+            "paired_b_over_a_median": 0.18186459631345991
+          }
+        ],
+        "a_median_average_callback_ns": 3776.953125,
+        "b_median_average_callback_ns": 689.453125,
+        "a_p99_batch_ticks": 7029,
+        "b_p99_batch_ticks": 1381,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4883.5,
+            "b_median_ticks": 4924.0,
+            "paired_b_over_a_median": 1.0044648026525018
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4906.0,
+            "b_median_ticks": 4967.5,
+            "paired_b_over_a_median": 1.010689479634023
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 5205.5,
+            "b_median_ticks": 5134.5,
+            "paired_b_over_a_median": 0.9863135416683881
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 5157.0,
+            "b_median_ticks": 5188.0,
+            "paired_b_over_a_median": 1.0073992029204577
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 5463.5,
+            "b_median_ticks": 5377.5,
+            "paired_b_over_a_median": 0.9874880620596685
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 5261.0,
+            "b_median_ticks": 5330.5,
+            "paired_b_over_a_median": 1.0141456968138822
+          }
+        ],
+        "a_median_average_callback_ns": 3971.875,
+        "b_median_average_callback_ns": 3972.265625,
+        "a_p99_batch_ticks": 55096,
+        "b_p99_batch_ticks": 37581,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1058.0,
+            "b_median_ticks": 1059.0,
+            "paired_b_over_a_median": 0.9985688170491172
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1055.5,
+            "b_median_ticks": 1055.0,
+            "paired_b_over_a_median": 0.9995265151515151
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 987.0,
+            "b_median_ticks": 988.0,
+            "paired_b_over_a_median": 1.0010147156942693
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 987.0,
+            "b_median_ticks": 986.5,
+            "paired_b_over_a_median": 1.0014957565056881
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 976.5,
+            "b_median_ticks": 983.5,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 975.5,
+            "b_median_ticks": 983.0,
+            "paired_b_over_a_median": 1.0015503430384771
+          }
+        ],
+        "a_median_average_callback_ns": 787.890625,
+        "b_median_average_callback_ns": 785.9375,
+        "a_p99_batch_ticks": 26866,
+        "b_p99_batch_ticks": 20372,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "decay",
+      "backend": "native",
+      "frames": 4096,
+      "callbacks_per_batch": 16,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.026006880834607227,
+      "strict_ratio_ceiling_from_declaration": 0.9479862383307855,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 21533.5,
+            "b_median_ticks": 4086.0,
+            "paired_b_over_a_median": 0.18853825205042735
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 21515.0,
+            "b_median_ticks": 4189.5,
+            "paired_b_over_a_median": 0.1958192731617321
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 20264.5,
+            "b_median_ticks": 4079.0,
+            "paired_b_over_a_median": 0.19788664089006103
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 20273.5,
+            "b_median_ticks": 4006.0,
+            "paired_b_over_a_median": 0.19122493744563918
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 20238.0,
+            "b_median_ticks": 4075.0,
+            "paired_b_over_a_median": 0.20452484203326726
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 19851.0,
+            "b_median_ticks": 3974.0,
+            "paired_b_over_a_median": 0.1988352041210452
+          }
+        ],
+        "a_median_average_callback_ns": 128062.5,
+        "b_median_average_callback_ns": 25509.375,
+        "a_p99_batch_ticks": 121083,
+        "b_p99_batch_ticks": 7261,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 20494.0,
+            "b_median_ticks": 20979.0,
+            "paired_b_over_a_median": 1.0260068808346072
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 20414.5,
+            "b_median_ticks": 20674.5,
+            "paired_b_over_a_median": 0.9971578055707808
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 20012.0,
+            "b_median_ticks": 19846.5,
+            "paired_b_over_a_median": 1.0000540173503827
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 20293.5,
+            "b_median_ticks": 20378.5,
+            "paired_b_over_a_median": 1.0062855251509406
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 19907.0,
+            "b_median_ticks": 20188.5,
+            "paired_b_over_a_median": 1.0211871411776923
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 20208.0,
+            "b_median_ticks": 19896.0,
+            "paired_b_over_a_median": 0.9917610595006334
+          }
+        ],
+        "a_median_average_callback_ns": 126475.0,
+        "b_median_average_callback_ns": 127078.125,
+        "a_p99_batch_ticks": 35937,
+        "b_p99_batch_ticks": 46637,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3762.5,
+            "b_median_ticks": 3756.5,
+            "paired_b_over_a_median": 1.0016111844913307
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3761.5,
+            "b_median_ticks": 3758.0,
+            "paired_b_over_a_median": 0.9997348887090745
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3502.0,
+            "b_median_ticks": 3509.0,
+            "paired_b_over_a_median": 1.003132726350359
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3521.5,
+            "b_median_ticks": 3507.5,
+            "paired_b_over_a_median": 1.0015731256635654
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3405.5,
+            "b_median_ticks": 3372.5,
+            "paired_b_over_a_median": 0.9974686868219269
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3418.0,
+            "b_median_ticks": 3408.5,
+            "paired_b_over_a_median": 1.0007455121131703
+          }
+        ],
+        "a_median_average_callback_ns": 22337.5,
+        "b_median_average_callback_ns": 22287.5,
+        "a_p99_batch_ticks": 5325,
+        "b_p99_batch_ticks": 4493,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "decay",
+      "backend": "llvm",
+      "frames": 7,
+      "callbacks_per_batch": 512,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.14993959343757113,
+      "strict_ratio_ceiling_from_declaration": 0.7001208131248577,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1223.0,
+            "b_median_ticks": 78.0,
+            "paired_b_over_a_median": 0.06382978723404255
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 968.5,
+            "b_median_ticks": 78.0,
+            "paired_b_over_a_median": 0.07995923913043479
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1251.5,
+            "b_median_ticks": 80.0,
+            "paired_b_over_a_median": 0.0639488409272582
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1249.5,
+            "b_median_ticks": 79.0,
+            "paired_b_over_a_median": 0.07019029824343856
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1223.5,
+            "b_median_ticks": 78.0,
+            "paired_b_over_a_median": 0.06380377703907116
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 964.0,
+            "b_median_ticks": 78.0,
+            "paired_b_over_a_median": 0.08160008125969823
+          }
+        ],
+        "a_median_average_callback_ns": 238.4765625,
+        "b_median_average_callback_ns": 15.234375,
+        "a_p99_batch_ticks": 1635,
+        "b_p99_batch_ticks": 170,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1193.5,
+            "b_median_ticks": 1151.0,
+            "paired_b_over_a_median": 1.0024410219002304
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1065.5,
+            "b_median_ticks": 1032.5,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1185.0,
+            "b_median_ticks": 950.0,
+            "paired_b_over_a_median": 0.8500604065624289
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1114.5,
+            "b_median_ticks": 1042.0,
+            "paired_b_over_a_median": 1.0030838392140238
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 944.5,
+            "b_median_ticks": 943.5,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 944.5,
+            "b_median_ticks": 943.5,
+            "paired_b_over_a_median": 1.0010621375871485
+          }
+        ],
+        "a_median_average_callback_ns": 223.33984375,
+        "b_median_average_callback_ns": 190.13671875,
+        "a_p99_batch_ticks": 1279,
+        "b_p99_batch_ticks": 1572,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 74.0,
+            "b_median_ticks": 74.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 74.0,
+            "b_median_ticks": 74.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 75.0,
+            "b_median_ticks": 76.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 76.5,
+            "b_median_ticks": 76.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 75.0,
+            "b_median_ticks": 75.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 75.0,
+            "b_median_ticks": 75.0,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 14.6484375,
+        "b_median_average_callback_ns": 14.6484375,
+        "a_p99_batch_ticks": 245,
+        "b_p99_batch_ticks": 173,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "decay",
+      "backend": "llvm",
+      "frames": 63,
+      "callbacks_per_batch": 256,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.023543794061408496,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 5174.0,
+            "b_median_ticks": 364.0,
+            "paired_b_over_a_median": 0.0701686753506743
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 5082.5,
+            "b_median_ticks": 364.0,
+            "paired_b_over_a_median": 0.07161375731932747
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 5205.5,
+            "b_median_ticks": 372.0,
+            "paired_b_over_a_median": 0.0709121837510532
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 5204.5,
+            "b_median_ticks": 370.0,
+            "paired_b_over_a_median": 0.07118542470043498
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4818.5,
+            "b_median_ticks": 339.0,
+            "paired_b_over_a_median": 0.07086164986608706
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4787.0,
+            "b_median_ticks": 339.0,
+            "paired_b_over_a_median": 0.07131591117798701
+          }
+        ],
+        "a_median_average_callback_ns": 1978.125,
+        "b_median_average_callback_ns": 142.1875,
+        "a_p99_batch_ticks": 5481,
+        "b_p99_batch_ticks": 410,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4985.0,
+            "b_median_ticks": 5028.5,
+            "paired_b_over_a_median": 1.002045802260076
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4923.0,
+            "b_median_ticks": 4981.5,
+            "paired_b_over_a_median": 1.0029494731345752
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4833.0,
+            "b_median_ticks": 4841.5,
+            "paired_b_over_a_median": 1.0095092126193002
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4773.5,
+            "b_median_ticks": 4846.0,
+            "paired_b_over_a_median": 0.9983674920518968
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4514.5,
+            "b_median_ticks": 4732.5,
+            "paired_b_over_a_median": 1.0235437940614085
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4527.0,
+            "b_median_ticks": 4677.0,
+            "paired_b_over_a_median": 1.0130748077842768
+          }
+        ],
+        "a_median_average_callback_ns": 1876.3671875,
+        "b_median_average_callback_ns": 1898.4375,
+        "a_p99_batch_ticks": 8128,
+        "b_p99_batch_ticks": 11698,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 334.5,
+            "b_median_ticks": 331.5,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 334.0,
+            "b_median_ticks": 331.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 331.0,
+            "b_median_ticks": 331.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 331.0,
+            "b_median_ticks": 331.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 339.0,
+            "b_median_ticks": 339.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 339.0,
+            "b_median_ticks": 339.0,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 132.03125,
+        "b_median_average_callback_ns": 132.03125,
+        "a_p99_batch_ticks": 545,
+        "b_p99_batch_ticks": 444,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "decay",
+      "backend": "llvm",
+      "frames": 127,
+      "callbacks_per_batch": 128,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.008107234963678822,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4599.5,
+            "b_median_ticks": 326.0,
+            "paired_b_over_a_median": 0.07123373155385973
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4599.0,
+            "b_median_ticks": 326.0,
+            "paired_b_over_a_median": 0.07107468468143707
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4718.0,
+            "b_median_ticks": 350.0,
+            "paired_b_over_a_median": 0.07375724594966776
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4775.0,
+            "b_median_ticks": 371.0,
+            "paired_b_over_a_median": 0.07626084991188017
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4460.0,
+            "b_median_ticks": 333.0,
+            "paired_b_over_a_median": 0.07619492205504619
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4449.0,
+            "b_median_ticks": 326.5,
+            "paired_b_over_a_median": 0.07430820026882123
+          }
+        ],
+        "a_median_average_callback_ns": 3578.125,
+        "b_median_average_callback_ns": 260.9375,
+        "a_p99_batch_ticks": 5348,
+        "b_p99_batch_ticks": 598,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4630.0,
+            "b_median_ticks": 4573.5,
+            "paired_b_over_a_median": 0.9918927650363212
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4594.0,
+            "b_median_ticks": 4609.0,
+            "paired_b_over_a_median": 1.0025444118551783
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4909.5,
+            "b_median_ticks": 4943.5,
+            "paired_b_over_a_median": 1.0036802787045178
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4992.5,
+            "b_median_ticks": 4941.5,
+            "paired_b_over_a_median": 0.996355395261977
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 4952.5,
+            "b_median_ticks": 4907.0,
+            "paired_b_over_a_median": 0.9922711754993607
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 4983.0,
+            "b_median_ticks": 4974.0,
+            "paired_b_over_a_median": 0.9977702289716462
+          }
+        ],
+        "a_median_average_callback_ns": 3827.34375,
+        "b_median_average_callback_ns": 3819.921875,
+        "a_p99_batch_ticks": 25417,
+        "b_p99_batch_ticks": 12232,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 388.5,
+            "b_median_ticks": 389.5,
+            "paired_b_over_a_median": 1.0025807525807524
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 388.0,
+            "b_median_ticks": 388.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 390.5,
+            "b_median_ticks": 391.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 390.5,
+            "b_median_ticks": 391.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 393.5,
+            "b_median_ticks": 394.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 394.0,
+            "b_median_ticks": 393.5,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 304.6875,
+        "b_median_average_callback_ns": 305.46875,
+        "a_p99_batch_ticks": 681,
+        "b_p99_batch_ticks": 580,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "decay",
+      "backend": "llvm",
+      "frames": 4096,
+      "callbacks_per_batch": 16,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.014812945281000633,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 17832.0,
+            "b_median_ticks": 1381.5,
+            "paired_b_over_a_median": 0.07611803410501328
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 18509.0,
+            "b_median_ticks": 1376.0,
+            "paired_b_over_a_median": 0.07510665239380529
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 18795.0,
+            "b_median_ticks": 1519.5,
+            "paired_b_over_a_median": 0.08145421861138348
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 18703.5,
+            "b_median_ticks": 1499.5,
+            "paired_b_over_a_median": 0.0806196215875008
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 19276.5,
+            "b_median_ticks": 1703.0,
+            "paired_b_over_a_median": 0.08495478082665048
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 19172.5,
+            "b_median_ticks": 1613.5,
+            "paired_b_over_a_median": 0.08453875184162644
+          }
+        ],
+        "a_median_average_callback_ns": 116496.875,
+        "b_median_average_callback_ns": 9443.75,
+        "a_p99_batch_ticks": 62752,
+        "b_p99_batch_ticks": 2033,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 18565.5,
+            "b_median_ticks": 18566.0,
+            "paired_b_over_a_median": 0.9851870547189994
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 18541.5,
+            "b_median_ticks": 18333.0,
+            "paired_b_over_a_median": 0.9922209715473924
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 19791.5,
+            "b_median_ticks": 19576.5,
+            "paired_b_over_a_median": 0.9912737758387788
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 19988.0,
+            "b_median_ticks": 19716.5,
+            "paired_b_over_a_median": 0.9902866877820168
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 19985.0,
+            "b_median_ticks": 19827.5,
+            "paired_b_over_a_median": 1.0023570695823545
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 19498.5,
+            "b_median_ticks": 19754.0,
+            "paired_b_over_a_median": 1.0028244834962772
+          }
+        ],
+        "a_median_average_callback_ns": 122490.625,
+        "b_median_average_callback_ns": 120753.125,
+        "a_p99_batch_ticks": 111407,
+        "b_p99_batch_ticks": 67118,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1763.0,
+            "b_median_ticks": 1761.5,
+            "paired_b_over_a_median": 0.9956022548263108
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1772.5,
+            "b_median_ticks": 1773.0,
+            "paired_b_over_a_median": 0.9905563287361965
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1595.0,
+            "b_median_ticks": 1559.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1621.5,
+            "b_median_ticks": 1585.5,
+            "paired_b_over_a_median": 0.9912930875363388
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1410.5,
+            "b_median_ticks": 1503.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1410.5,
+            "b_median_ticks": 1415.5,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 10221.875,
+        "b_median_average_callback_ns": 10200.0,
+        "a_p99_batch_ticks": 1993,
+        "b_p99_batch_ticks": 3973,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "recurrence",
+      "backend": "native",
+      "frames": 7,
+      "callbacks_per_batch": 512,
+      "endpoint_cpu_changes": 0,
+      "classification": "not_established_order_or_round_reversal",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.011826153792404703,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 329.0,
+            "b_median_ticks": 338.0,
+            "paired_b_over_a_median": 1.0076174888940845
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 327.0,
+            "b_median_ticks": 340.0,
+            "paired_b_over_a_median": 1.0215384615384617
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 327.0,
+            "b_median_ticks": 334.5,
+            "paired_b_over_a_median": 1.0091883829571677
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 326.5,
+            "b_median_ticks": 339.0,
+            "paired_b_over_a_median": 1.02750526069675
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 327.0,
+            "b_median_ticks": 339.0,
+            "paired_b_over_a_median": 1.023076923076923
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 326.0,
+            "b_median_ticks": 336.0,
+            "paired_b_over_a_median": 1.0246153846153847
+          }
+        ],
+        "a_median_average_callback_ns": 63.76953125,
+        "b_median_average_callback_ns": 66.015625,
+        "a_p99_batch_ticks": 1561,
+        "b_p99_batch_ticks": 408,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 327.0,
+            "b_median_ticks": 326.0,
+            "paired_b_over_a_median": 0.9969512195121951
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 327.0,
+            "b_median_ticks": 326.0,
+            "paired_b_over_a_median": 0.9969325153374233
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 319.0,
+            "b_median_ticks": 319.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 319.0,
+            "b_median_ticks": 319.0,
+            "paired_b_over_a_median": 0.9996721311475409
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 319.0,
+            "b_median_ticks": 324.5,
+            "paired_b_over_a_median": 1.0045984351025
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 320.0,
+            "b_median_ticks": 324.5,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 62.6953125,
+        "b_median_average_callback_ns": 63.4765625,
+        "a_p99_batch_ticks": 1528,
+        "b_p99_batch_ticks": 1525,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 337.0,
+            "b_median_ticks": 339.5,
+            "paired_b_over_a_median": 0.9972527472527473
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 337.0,
+            "b_median_ticks": 337.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 335.0,
+            "b_median_ticks": 332.0,
+            "paired_b_over_a_median": 0.9940652818991098
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 335.0,
+            "b_median_ticks": 335.0,
+            "paired_b_over_a_median": 1.0030260579757915
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 339.0,
+            "b_median_ticks": 332.0,
+            "paired_b_over_a_median": 0.9881738462075953
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 333.5,
+            "b_median_ticks": 332.0,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 65.625,
+        "b_median_average_callback_ns": 65.4296875,
+        "a_p99_batch_ticks": 442,
+        "b_p99_batch_ticks": 372,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "recurrence",
+      "backend": "native",
+      "frames": 63,
+      "callbacks_per_batch": 256,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.009966790500200107,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 2540.5,
+            "b_median_ticks": 1745.5,
+            "paired_b_over_a_median": 0.7286834120356552
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 2569.5,
+            "b_median_ticks": 1733.0,
+            "paired_b_over_a_median": 0.7167247477164833
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 2699.5,
+            "b_median_ticks": 1776.0,
+            "paired_b_over_a_median": 0.6596995748131589
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 2791.5,
+            "b_median_ticks": 1757.5,
+            "paired_b_over_a_median": 0.6427271334155771
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3065.5,
+            "b_median_ticks": 2003.5,
+            "paired_b_over_a_median": 0.6688662369102685
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3041.0,
+            "b_median_ticks": 1881.5,
+            "paired_b_over_a_median": 0.6413981557434261
+          }
+        ],
+        "a_median_average_callback_ns": 1064.453125,
+        "b_median_average_callback_ns": 705.078125,
+        "a_p99_batch_ticks": 90573,
+        "b_p99_batch_ticks": 31238,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 2457.0,
+            "b_median_ticks": 2614.0,
+            "paired_b_over_a_median": 1.0006150061500616
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 2662.5,
+            "b_median_ticks": 2871.0,
+            "paired_b_over_a_median": 1.0099667905002
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1512.0,
+            "b_median_ticks": 1513.0,
+            "paired_b_over_a_median": 0.9999776682730162
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1501.0,
+            "b_median_ticks": 1501.0,
+            "paired_b_over_a_median": 0.9989839702392895
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1472.5,
+            "b_median_ticks": 1467.0,
+            "paired_b_over_a_median": 0.9975558516289125
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1459.5,
+            "b_median_ticks": 1465.5,
+            "paired_b_over_a_median": 1.0083071704273903
+          }
+        ],
+        "a_median_average_callback_ns": 595.8984375,
+        "b_median_average_callback_ns": 597.8515625,
+        "a_p99_batch_ticks": 4280,
+        "b_p99_batch_ticks": 6213,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1567.5,
+            "b_median_ticks": 1573.5,
+            "paired_b_over_a_median": 1.0007433314434144
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1579.5,
+            "b_median_ticks": 1568.0,
+            "paired_b_over_a_median": 1.00035884072174
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1862.0,
+            "b_median_ticks": 1868.0,
+            "paired_b_over_a_median": 1.0032133855076395
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1805.0,
+            "b_median_ticks": 1812.0,
+            "paired_b_over_a_median": 1.001272323999046
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1792.5,
+            "b_median_ticks": 1803.5,
+            "paired_b_over_a_median": 1.0036473421245171
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1788.5,
+            "b_median_ticks": 1807.0,
+            "paired_b_over_a_median": 1.000253576256355
+          }
+        ],
+        "a_median_average_callback_ns": 659.5703125,
+        "b_median_average_callback_ns": 654.8828125,
+        "a_p99_batch_ticks": 2653,
+        "b_p99_batch_ticks": 4305,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "recurrence",
+      "backend": "native",
+      "frames": 127,
+      "callbacks_per_batch": 128,
+      "endpoint_cpu_changes": 0,
+      "classification": "not_established_declared_margin",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.009894476323745183,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1988.5,
+            "b_median_ticks": 1744.5,
+            "paired_b_over_a_median": 0.8981199803995801
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1918.5,
+            "b_median_ticks": 1709.0,
+            "paired_b_over_a_median": 0.8651152320644611
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1641.5,
+            "b_median_ticks": 1642.0,
+            "paired_b_over_a_median": 0.9912545787545788
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1650.5,
+            "b_median_ticks": 1648.0,
+            "paired_b_over_a_median": 0.9779928504615947
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1638.5,
+            "b_median_ticks": 1645.5,
+            "paired_b_over_a_median": 0.9944935412993761
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1639.0,
+            "b_median_ticks": 1652.0,
+            "paired_b_over_a_median": 0.9904579681708268
+          }
+        ],
+        "a_median_average_callback_ns": 1298.828125,
+        "b_median_average_callback_ns": 1302.34375,
+        "a_p99_batch_ticks": 5915,
+        "b_p99_batch_ticks": 4816,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3198.5,
+            "b_median_ticks": 3172.5,
+            "paired_b_over_a_median": 0.9994528217981888
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3277.5,
+            "b_median_ticks": 3219.0,
+            "paired_b_over_a_median": 0.9902936449696296
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 2774.5,
+            "b_median_ticks": 2736.0,
+            "paired_b_over_a_median": 1.0075889634519521
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 2587.0,
+            "b_median_ticks": 2600.5,
+            "paired_b_over_a_median": 1.0001936474007846
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1695.5,
+            "b_median_ticks": 1687.0,
+            "paired_b_over_a_median": 0.9979214381553358
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1688.0,
+            "b_median_ticks": 1691.5,
+            "paired_b_over_a_median": 0.9997064004697592
+          }
+        ],
+        "a_median_average_callback_ns": 2225.390625,
+        "b_median_average_callback_ns": 2196.484375,
+        "a_p99_batch_ticks": 34522,
+        "b_p99_batch_ticks": 15911,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1554.0,
+            "b_median_ticks": 1563.0,
+            "paired_b_over_a_median": 1.0047700632831211
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1559.0,
+            "b_median_ticks": 1567.5,
+            "paired_b_over_a_median": 1.0019328100048803
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1486.0,
+            "b_median_ticks": 1500.0,
+            "paired_b_over_a_median": 1.003303925059454
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1511.0,
+            "b_median_ticks": 1505.0,
+            "paired_b_over_a_median": 0.9965380218064193
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 1530.0,
+            "b_median_ticks": 1534.5,
+            "paired_b_over_a_median": 1.0098944763237452
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 1530.0,
+            "b_median_ticks": 1543.0,
+            "paired_b_over_a_median": 1.0098925097138318
+          }
+        ],
+        "a_median_average_callback_ns": 1197.65625,
+        "b_median_average_callback_ns": 1204.6875,
+        "a_p99_batch_ticks": 2158,
+        "b_p99_batch_ticks": 3666,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "recurrence",
+      "backend": "native",
+      "frames": 4096,
+      "callbacks_per_batch": 16,
+      "endpoint_cpu_changes": 0,
+      "classification": "not_established_order_or_round_reversal",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.013611477595105503,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 10244.5,
+            "b_median_ticks": 7598.5,
+            "paired_b_over_a_median": 0.7850046015609649
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 12695.0,
+            "b_median_ticks": 7882.0,
+            "paired_b_over_a_median": 0.6358614193676191
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 6133.5,
+            "b_median_ticks": 6294.5,
+            "paired_b_over_a_median": 1.0256830849219227
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 6129.0,
+            "b_median_ticks": 6291.5,
+            "paired_b_over_a_median": 1.0242582328242753
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 10605.5,
+            "b_median_ticks": 6654.5,
+            "paired_b_over_a_median": 0.6988777203737437
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 11193.0,
+            "b_median_ticks": 6875.0,
+            "paired_b_over_a_median": 0.6378727560733948
+          }
+        ],
+        "a_median_average_callback_ns": 46290.625,
+        "b_median_average_callback_ns": 41681.25,
+        "a_p99_batch_ticks": 43058,
+        "b_p99_batch_ticks": 41040,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 9689.0,
+            "b_median_ticks": 10280.5,
+            "paired_b_over_a_median": 1.0049145987199835
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 9874.5,
+            "b_median_ticks": 10020.5,
+            "paired_b_over_a_median": 1.0116448427800147
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 7481.5,
+            "b_median_ticks": 10300.0,
+            "paired_b_over_a_median": 0.9977628812109414
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 8917.0,
+            "b_median_ticks": 8409.5,
+            "paired_b_over_a_median": 0.9899685064824169
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 8990.5,
+            "b_median_ticks": 8028.5,
+            "paired_b_over_a_median": 0.9934077496186333
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 8748.5,
+            "b_median_ticks": 7327.5,
+            "paired_b_over_a_median": 1.0009287513935008
+          }
+        ],
+        "a_median_average_callback_ns": 58818.75,
+        "b_median_average_callback_ns": 60884.375,
+        "a_p99_batch_ticks": 31456,
+        "b_p99_batch_ticks": 38367,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 6510.5,
+            "b_median_ticks": 6443.5,
+            "paired_b_over_a_median": 1.0028174035220165
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 6588.5,
+            "b_median_ticks": 6447.5,
+            "paired_b_over_a_median": 0.9999433026116654
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 7770.0,
+            "b_median_ticks": 8087.5,
+            "paired_b_over_a_median": 1.0020371213599746
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 8255.0,
+            "b_median_ticks": 7780.5,
+            "paired_b_over_a_median": 0.9863885224048945
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 7602.5,
+            "b_median_ticks": 7027.0,
+            "paired_b_over_a_median": 0.9901010181380115
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 7144.5,
+            "b_median_ticks": 7181.0,
+            "paired_b_over_a_median": 0.9998949192677535
+          }
+        ],
+        "a_median_average_callback_ns": 45868.75,
+        "b_median_average_callback_ns": 46071.875,
+        "a_p99_batch_ticks": 72758,
+        "b_p99_batch_ticks": 77653,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "recurrence",
+      "backend": "llvm",
+      "frames": 7,
+      "callbacks_per_batch": 512,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.016408524271807945,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 672.5,
+            "b_median_ticks": 212.5,
+            "paired_b_over_a_median": 0.3135237211767824
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 675.5,
+            "b_median_ticks": 211.0,
+            "paired_b_over_a_median": 0.31014135437212365
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 685.0,
+            "b_median_ticks": 200.5,
+            "paired_b_over_a_median": 0.2912712136843366
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 697.0,
+            "b_median_ticks": 201.0,
+            "paired_b_over_a_median": 0.29003623188405797
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 691.0,
+            "b_median_ticks": 217.0,
+            "paired_b_over_a_median": 0.3083464288520468
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 664.5,
+            "b_median_ticks": 216.0,
+            "paired_b_over_a_median": 0.31867559523809524
+          }
+        ],
+        "a_median_average_callback_ns": 133.7890625,
+        "b_median_average_callback_ns": 40.8203125,
+        "a_p99_batch_ticks": 1879,
+        "b_p99_batch_ticks": 565,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 729.0,
+            "b_median_ticks": 729.5,
+            "paired_b_over_a_median": 1.0026388163620539
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 734.0,
+            "b_median_ticks": 729.5,
+            "paired_b_over_a_median": 1.000768049155146
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 710.0,
+            "b_median_ticks": 757.5,
+            "paired_b_over_a_median": 0.9997128087306146
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 666.0,
+            "b_median_ticks": 734.0,
+            "paired_b_over_a_median": 1.0148825503355705
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 740.5,
+            "b_median_ticks": 753.5,
+            "paired_b_over_a_median": 1.016408524271808
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 751.0,
+            "b_median_ticks": 757.0,
+            "paired_b_over_a_median": 1.0
+          }
+        ],
+        "a_median_average_callback_ns": 143.45703125,
+        "b_median_average_callback_ns": 145.3125,
+        "a_p99_batch_ticks": 1741,
+        "b_p99_batch_ticks": 1742,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 197.0,
+            "b_median_ticks": 196.0,
+            "paired_b_over_a_median": 1.0076166810717373
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 193.5,
+            "b_median_ticks": 197.0,
+            "paired_b_over_a_median": 1.0071685508735868
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 216.5,
+            "b_median_ticks": 218.0,
+            "paired_b_over_a_median": 1.0045871559633026
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 217.5,
+            "b_median_ticks": 216.0,
+            "paired_b_over_a_median": 0.9955257046764894
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 208.5,
+            "b_median_ticks": 208.0,
+            "paired_b_over_a_median": 0.990430402930403
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 207.5,
+            "b_median_ticks": 211.5,
+            "paired_b_over_a_median": 1.0093898783283373
+          }
+        ],
+        "a_median_average_callback_ns": 41.11328125,
+        "b_median_average_callback_ns": 41.2109375,
+        "a_p99_batch_ticks": 387,
+        "b_p99_batch_ticks": 275,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "recurrence",
+      "backend": "llvm",
+      "frames": 63,
+      "callbacks_per_batch": 256,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.23692164612880728,
+      "strict_ratio_ceiling_from_declaration": 0.5261567077423854,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3269.0,
+            "b_median_ticks": 632.0,
+            "paired_b_over_a_median": 0.19471939316938722
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3363.5,
+            "b_median_ticks": 643.0,
+            "paired_b_over_a_median": 0.21004700902723153
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3303.0,
+            "b_median_ticks": 670.0,
+            "paired_b_over_a_median": 0.20557058791178573
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3237.5,
+            "b_median_ticks": 671.0,
+            "paired_b_over_a_median": 0.21369777714356136
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3153.0,
+            "b_median_ticks": 665.5,
+            "paired_b_over_a_median": 0.21660410329264818
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3223.0,
+            "b_median_ticks": 665.5,
+            "paired_b_over_a_median": 0.20786396977618762
+          }
+        ],
+        "a_median_average_callback_ns": 1258.984375,
+        "b_median_average_callback_ns": 260.3515625,
+        "a_p99_batch_ticks": 6702,
+        "b_p99_batch_ticks": 6087,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3291.5,
+            "b_median_ticks": 3130.5,
+            "paired_b_over_a_median": 0.9531002047917385
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3155.5,
+            "b_median_ticks": 3225.0,
+            "paired_b_over_a_median": 0.9965015534618202
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3203.5,
+            "b_median_ticks": 5262.0,
+            "paired_b_over_a_median": 1.2369216461288073
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3976.5,
+            "b_median_ticks": 3246.0,
+            "paired_b_over_a_median": 0.9780482595014337
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 2956.0,
+            "b_median_ticks": 2829.5,
+            "paired_b_over_a_median": 0.9851632361187348
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 2987.0,
+            "b_median_ticks": 2788.0,
+            "paired_b_over_a_median": 0.9904816414553363
+          }
+        ],
+        "a_median_average_callback_ns": 1229.6875,
+        "b_median_average_callback_ns": 1223.6328125,
+        "a_p99_batch_ticks": 6543,
+        "b_p99_batch_ticks": 22142,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 658.0,
+            "b_median_ticks": 657.5,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 656.5,
+            "b_median_ticks": 658.5,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 645.5,
+            "b_median_ticks": 645.0,
+            "paired_b_over_a_median": 0.9984459975078002
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 647.0,
+            "b_median_ticks": 645.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 629.0,
+            "b_median_ticks": 629.5,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 630.5,
+            "b_median_ticks": 628.5,
+            "paired_b_over_a_median": 0.9983998525304092
+          }
+        ],
+        "a_median_average_callback_ns": 251.5625,
+        "b_median_average_callback_ns": 251.5625,
+        "a_p99_batch_ticks": 815,
+        "b_p99_batch_ticks": 1014,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "recurrence",
+      "backend": "llvm",
+      "frames": 127,
+      "callbacks_per_batch": 128,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.018139282848395943,
+      "strict_ratio_ceiling_from_declaration": 0.95,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3584.5,
+            "b_median_ticks": 584.0,
+            "paired_b_over_a_median": 0.16861590722739844
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3517.0,
+            "b_median_ticks": 583.0,
+            "paired_b_over_a_median": 0.16577399766653167
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3606.5,
+            "b_median_ticks": 601.0,
+            "paired_b_over_a_median": 0.17275379418319706
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3622.5,
+            "b_median_ticks": 598.0,
+            "paired_b_over_a_median": 0.17000101514248805
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3331.0,
+            "b_median_ticks": 635.5,
+            "paired_b_over_a_median": 0.1938209448480238
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3392.5,
+            "b_median_ticks": 636.5,
+            "paired_b_over_a_median": 0.18938810339979822
+          }
+        ],
+        "a_median_average_callback_ns": 2725.390625,
+        "b_median_average_callback_ns": 467.1875,
+        "a_p99_batch_ticks": 9781,
+        "b_p99_batch_ticks": 889,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3586.0,
+            "b_median_ticks": 3594.0,
+            "paired_b_over_a_median": 1.0015273518532892
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3491.0,
+            "b_median_ticks": 3581.0,
+            "paired_b_over_a_median": 0.9960263127733908
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3227.5,
+            "b_median_ticks": 3162.0,
+            "paired_b_over_a_median": 0.9939275450145522
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3205.5,
+            "b_median_ticks": 3447.0,
+            "paired_b_over_a_median": 0.9975423530656579
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 3294.5,
+            "b_median_ticks": 3344.0,
+            "paired_b_over_a_median": 1.0066838285481712
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 3314.0,
+            "b_median_ticks": 3467.0,
+            "paired_b_over_a_median": 1.018139282848396
+          }
+        ],
+        "a_median_average_callback_ns": 2607.8125,
+        "b_median_average_callback_ns": 2660.9375,
+        "a_p99_batch_ticks": 14771,
+        "b_p99_batch_ticks": 10767,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 679.0,
+            "b_median_ticks": 681.0,
+            "paired_b_over_a_median": 1.002962969466051
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 679.0,
+            "b_median_ticks": 683.0,
+            "paired_b_over_a_median": 1.0029411828312778
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 671.0,
+            "b_median_ticks": 669.0,
+            "paired_b_over_a_median": 0.9970413942210901
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 672.0,
+            "b_median_ticks": 671.0,
+            "paired_b_over_a_median": 0.9985207100591715
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 649.0,
+            "b_median_ticks": 661.5,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 671.0,
+            "b_median_ticks": 664.5,
+            "paired_b_over_a_median": 0.999266862170088
+          }
+        ],
+        "a_median_average_callback_ns": 528.515625,
+        "b_median_average_callback_ns": 528.90625,
+        "a_p99_batch_ticks": 1323,
+        "b_p99_batch_ticks": 1845,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    },
+    {
+      "workload": "recurrence",
+      "backend": "llvm",
+      "frames": 4096,
+      "callbacks_per_batch": 16,
+      "endpoint_cpu_changes": 0,
+      "classification": "conditional_mean_cost_advantage",
+      "all_comparisons_clock_resolved": true,
+      "largest_control_stratum_absolute_ratio_bias": 0.03280892842565852,
+      "strict_ratio_ceiling_from_declaration": 0.934382143148683,
+      "tick_block": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 17586.0,
+            "b_median_ticks": 2690.5,
+            "paired_b_over_a_median": 0.15324961731252132
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 16238.0,
+            "b_median_ticks": 2666.5,
+            "paired_b_over_a_median": 0.16924654378509224
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 19220.5,
+            "b_median_ticks": 2560.5,
+            "paired_b_over_a_median": 0.12990526327212884
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 18237.5,
+            "b_median_ticks": 2536.0,
+            "paired_b_over_a_median": 0.13325273244024904
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 18645.0,
+            "b_median_ticks": 2644.5,
+            "paired_b_over_a_median": 0.1448601650640185
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 17473.0,
+            "b_median_ticks": 2733.0,
+            "paired_b_over_a_median": 0.16128645923638896
+          }
+        ],
+        "a_median_average_callback_ns": 111440.625,
+        "b_median_average_callback_ns": 16568.75,
+        "a_p99_batch_ticks": 90558,
+        "b_p99_batch_ticks": 11646,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "tick_tick_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 16421.0,
+            "b_median_ticks": 17703.0,
+            "paired_b_over_a_median": 1.0328089284256585
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 17011.0,
+            "b_median_ticks": 16366.5,
+            "paired_b_over_a_median": 1.0138628228944184
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 14176.5,
+            "b_median_ticks": 14777.0,
+            "paired_b_over_a_median": 1.018457447089288
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 14542.0,
+            "b_median_ticks": 14576.5,
+            "paired_b_over_a_median": 0.9849560157065534
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 16663.5,
+            "b_median_ticks": 16296.0,
+            "paired_b_over_a_median": 1.0101119612495313
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 17215.0,
+            "b_median_ticks": 16525.5,
+            "paired_b_over_a_median": 0.9992507084155257
+          }
+        ],
+        "a_median_average_callback_ns": 98787.5,
+        "b_median_average_callback_ns": 99943.75,
+        "a_p99_batch_ticks": 44356,
+        "b_p99_batch_ticks": 60837,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      },
+      "block_block_control": {
+        "clock_resolved": true,
+        "zero_batch_intervals": 0,
+        "strata": [
+          {
+            "round": 0,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 2143.0,
+            "b_median_ticks": 2143.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 0,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 2143.0,
+            "b_median_ticks": 2144.0,
+            "paired_b_over_a_median": 1.0
+          },
+          {
+            "round": 1,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 2231.5,
+            "b_median_ticks": 2239.5,
+            "paired_b_over_a_median": 1.0011534014381351
+          },
+          {
+            "round": 1,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 2234.0,
+            "b_median_ticks": 2233.0,
+            "paired_b_over_a_median": 1.0006701433789096
+          },
+          {
+            "round": 2,
+            "first": "a",
+            "pairs": 32,
+            "a_median_ticks": 2729.5,
+            "b_median_ticks": 2738.5,
+            "paired_b_over_a_median": 1.0030747971084835
+          },
+          {
+            "round": 2,
+            "first": "b",
+            "pairs": 32,
+            "a_median_ticks": 2729.5,
+            "b_median_ticks": 2703.5,
+            "paired_b_over_a_median": 0.9972177845053092
+          }
+        ],
+        "a_median_average_callback_ns": 13956.25,
+        "b_median_average_callback_ns": 13993.75,
+        "a_p99_batch_ticks": 3915,
+        "b_p99_batch_ticks": 3582,
+        "scope": "Medians of per-batch average callback costs; p99 fields are whole-batch intervals, not individual callback tails."
+      }
+    }
+  ],
+  "interpretation": "Conditional within-run average-cost classification under frozen rules. No confidence interval, individual tail bound, affinity-only causality or cross-backend ranking."
+}

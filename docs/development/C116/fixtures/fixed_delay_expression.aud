@@ -1,0 +1,11 @@
+processor FixedDelayExpression {
+    input x: f32;
+    delay history: f32[8];
+    output y: f32;
+    process {
+        let half = 1 + 1;
+        let distance = half * half;
+        y = tap(history, distance);
+        history <- x;
+    }
+}

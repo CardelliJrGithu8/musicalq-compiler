@@ -1,0 +1,3 @@
+{"schema": 1, "status": "C025_INDEPENDENT_RETAINED_REVIEW_PASS", "validation_sha256": "87d145fe68f68f4ea691b268585f665d161e473512bcb6e46de3f89c7cf0a42b", "snapshot_receipt_sha256": "375db093e3e70bb2ac34ab7f1edf7d2e98137e8477d5b96eaf9482557f520fa1", "reader_sha256": "519d8c06537b956d1779b75b85ccffe7e598077f45ca50cc1e15053710f775f9", "controls": 28, "source_files": 20, "source_bytes": 299858, "git_trees": 5, "frozen_sources": 10, "inherited_sources": 178, "historical_files": 48, "artifact_files": 37, "immutable_identities": 287, "compiler_or_native_execution": false, "performance_measured": false, "two_checkout_reproduction_verified": false}
+independent_receipt_sha256=d0b2b171a2e45d589fd0ff072c81e08cfd6f7a5afe3da4af86d2d496d3f7080e
+

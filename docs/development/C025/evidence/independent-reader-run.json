@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "status": "C025_INDEPENDENT_RETAINED_REVIEW_PASS",
+  "scope": "Separately authored standard-library retained-data reads and exclusive independent receipt publication",
+  "reader_source_retained_before_execution": true,
+  "reader_sha256": "519d8c06537b956d1779b75b85ccffe7e598077f45ca50cc1e15053710f775f9",
+  "argv": ["C:/Python313/python.exe", "docs/development/C025/evidence/independent_reader.py"],
+  "exit_code": 0,
+  "log_sha256": "1fa28a138aa5aa0b0d8571c674c1a0669adde72745f0d9f9e176f2d93476544f",
+  "validation_sha256": "87d145fe68f68f4ea691b268585f665d161e473512bcb6e46de3f89c7cf0a42b",
+  "snapshot_receipt_sha256": "375db093e3e70bb2ac34ab7f1edf7d2e98137e8477d5b96eaf9482557f520fa1",
+  "independent_receipt_sha256": "d0b2b171a2e45d589fd0ff072c81e08cfd6f7a5afe3da4af86d2d496d3f7080e",
+  "immutable_identities": 287,
+  "provision_controls": 28,
+  "source_files": 20,
+  "source_bytes": 299858,
+  "git_trees": 5,
+  "qualification_extraction_test_or_native_rerun": false,
+  "two_checkout_compiler_reproduction_verified": false,
+  "performance_measured": false
+}

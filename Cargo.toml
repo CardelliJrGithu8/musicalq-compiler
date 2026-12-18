@@ -1,0 +1,27 @@
+[package]
+name = "musicalqcompiler"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.90"
+
+[[bin]]
+name = "audioc"
+path = "src/main.rs"
+
+[dependencies]
+musicalqlang = { path = "vendor/musicalqlang-92a9a07c/crate" }
+
+# Compiler-owned expectations supplied independently of the private export.
+[package.metadata.musicalqlang]
+revision = "92a9a07c04f36af034839e90415157a72ad70714"
+export-manifest-sha256 = "9a502dc0684664947052a2213f01108ddc030b9aa5693da589291e880a193037"
+source-content-id = "975436922a17d06083b250f033d313f4a9a0ba3689abb5fe96e78c6633442830"
+export-path = "vendor/musicalqlang-92a9a07c"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+panic = "abort"
+
+[workspace]
+exclude = ["vendor/musicalqlang-92a9a07c/crate"]

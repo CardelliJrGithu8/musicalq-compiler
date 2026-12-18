@@ -1,0 +1,10 @@
+table steps: f32[3] = [-0.0, 0.5, -2.0];
+processor D6Lerp {
+    input fraction: sample;
+    state n: i32 = -1;
+    output y: sample;
+    process {
+        y = table_lerp_wrap(steps, n, fraction);
+        n <- n + 1;
+    }
+}

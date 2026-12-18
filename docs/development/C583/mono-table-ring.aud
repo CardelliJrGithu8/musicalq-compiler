@@ -1,0 +1,22 @@
+
+table Step: f32[3] = [-0.0, 0.5, -0.25];
+processor Mono {
+    input x: sample;
+    output y: sample;
+    state index: i32 = -1;
+    param distance: f32 = 1.5;
+    param on_id: f32 = 1.0;
+    param off_id: f32 = 2.0;
+    delay recent: f32[4];
+    delay tail: f32[3];
+    process {
+        let cell = table_read_wrap(Step, index);
+        let old = tap(recent, distance);
+        let older = tap(tail, 3);
+        y = (x + old) - older;
+        recent <- cell;
+        tail <- old;
+        index <- index + 1;
+        completion old > older, on_id, off_id using on_id, off_id;
+    }
+}

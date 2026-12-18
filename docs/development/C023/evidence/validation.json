@@ -1,0 +1,1652 @@
+{
+  "schema": 1,
+  "decision": "C023",
+  "date": "2026-10-08",
+  "status": "INCONCLUSIVE_QUIET",
+  "base_commit": "d527bc1d8ec376c5c17245e088496e3aa4bc4f9d",
+  "source_hashes": {
+    "Cargo.lock": "af233c6a7b20ee77effd96ae5234519272be25b8f60fde73612a5ceb9db0938e",
+    "Cargo.toml": "320be9af8d9eef3e0a56f0c10f8201896c3fb26162d5b5a2d783672c1f673f73",
+    "docs/development/C005/held-out.aud": "2f85e9f93cc3bc0299c48faa701f758f635c9f97b6b48bf907f2e25f074f347e",
+    "docs/development/C005/held-out.json": "a2d233ce3e1bcc19dad4841b7ef99890f08c30d26aa6babade5a2a6d3540a652",
+    "docs/development/C007/held-out.aud": "32089e9f155321c2c75f348a2076724e660edcbda1824e8daadd24e40b35fb12",
+    "docs/development/C007/held-out.json": "bc570127f06cdd35274bed2093c9193d3434cab1913327ce6c860eb300b6e619",
+    "docs/development/C008/held-out.aud": "0032fa4aa20e8517503ab21c62e80dda7ee07641a5b7e93aea80c5496912fda5",
+    "docs/development/C008/held-out.json": "036f3c5efbaa210d523b9fac1b48e1dbba9e7ebae16c0895476a62c73bae0b61",
+    "docs/development/C009/held-out.aud": "9a5ef5c6db9edc533284eafaca21acb2f666b90535950715a595d2ca90fba0cf",
+    "docs/development/C009/held-out.json": "d4b5f70745cea6c9a2ebb4c34f7c97de1b164d0f3956833aaef6fd72e54dbcd2",
+    "docs/development/C010/held-out.aud": "517b84777dad922f83f085a0c6218153a48d3dc64a390ccdf14d4d6a6216a8c3",
+    "docs/development/C010/held-out.json": "9089d5d3e97833f39f49673fc1ca3db78be7c95a9a064fe1f183189aad349867",
+    "docs/development/C011/held-out-v2.aud": "5f3974bafca2e5748828cc604ce531fc9fec617fe591bbd6971d9b5d1d0f291d",
+    "docs/development/C011/held-out-v2.json": "b2097e6cf1cfe43c2613f42e994fcb210b7a5ad2c7cb8550538f0fbc89462f18",
+    "docs/development/C011/held-out.aud": "4ec6ee7a6f33ef89c2b17caf953c4f2a67dc919065b92f0b6c2484441df36f7b",
+    "docs/development/C011/held-out.json": "f74711fae4990e248344d2011fa34997938cd99217fd72aae639c64e559f1621",
+    "docs/development/C012/held-out.aud": "506448006cc145e6fcfc88295f21e5243dc419e7833a5727456de677d3ecdea5",
+    "docs/development/C012/held-out.json": "57bab054a0594891d4709261a7177e19be11e0ac5d4137d67418660166d9fe17",
+    "docs/development/C013/held-out.aud": "cd5c23f336d96ed1757474c00fbea23dffc7ea443ac803f342e6328d69ab8dd1",
+    "docs/development/C013/held-out.json": "4d44ba4a1ac5adb11c1aba3c1ccf067d26e2f96902935f7be904084495bd5ac0",
+    "docs/development/C013/poly.aud": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796",
+    "docs/development/C014/held-out.aud": "ec49e98c1722560e387143230fc39cfa3bfe6236a0716c799e0fddaaa43c9189",
+    "docs/development/C021/ANALYSIS_DESIGN.md": "b5117ce1a406346660898c3460f341dd946801ac6518ff64bf0b513758507527",
+    "docs/development/C021/CONTRACT_AUDIT.md": "9c6c2c7cd048e85e64804904bb48ad0b988be2482ffca0ca0712f8b972ce7ff4",
+    "docs/development/C021/evidence/independent_reader.py": "5b5b0d9836c96f3ccb556dd4e6c6c12c620c4878cda224587f5c34ef1da26f9c",
+    "docs/development/C021/EXPERIMENT.md": "d51bc00f208fffc4d2e0b785769feffe5f20ffc6646ec2d20109919cb9edd822",
+    "docs/development/C022/CONTROLS.md": "6be7711c5e69ecc317c1978e6e2c15574dc1cb2d464c68862a805c75ae6a345f",
+    "docs/development/C022/evidence/attempt-03/pre-execution-review.md": "5ff798d307933c16acccf9e8fbadc2db655b8d1e12fd72ed6d10f01f133a6e80",
+    "docs/development/C022/evidence/independent_reader.py": "be42e516102c18cbfdf6dff09170c8aade1cb9e0848ac01a747d6496ac762744",
+    "docs/development/C022/evidence/machine_reader.py": "6b245aa0584c1a7a070d39d4888227f12fa480ba121326d2c1fa05ddef8fe95d",
+    "docs/development/C022/EXPERIMENT.md": "db3da4b1f4cdbc8db0f716956575aaa8c2a949a1f4f8f363d35a46077ea9cbee",
+    "docs/development/C022/LEGALITY_AUDIT.md": "cc7acc05054a119496d55afbdf6d4c92d8466d6cc1e6dc0fdf5ab8c07527c3ee",
+    "docs/development/C022/MECHANISM_AUDIT.md": "aa2345b7b1cb3788f032844076cfefeaaf42e51ece8c22ee2a693d9b92791cf8",
+    "docs/development/C022/PROPOSAL.md": "6ec49c5e5c0ee3c52cd69099cc30e5a6b340baadf0611b9edf96a19809109223",
+    "docs/development/C022/ratio-timeline.aud": "7f237a18d8178ef4b18fec5be0f45dd935cee6e47ed28569ac68c5ad1aa284b5",
+    "docs/development/C023/declaration.json": "6d8fce36b87b352eb3c4db51cb2fdb828d14dc55ccafe9cf54c9f5a9f5cf7bfa",
+    "docs/development/C023/evidence/attempt-01/pre-execution-review.md": "c5f31f70c7ac50bafca02331740dcaaa164f5787742a7fd6f346592a885ac498",
+    "docs/development/C023/evidence/independent_reader.py": "aca97fc9396bd5f88b904ebebc541bb8a6d373e101d329a505ec42f300e98fea",
+    "docs/development/C023/EXPERIMENT.md": "48d9c7d21c4532606e564a29aab254aca291feda336cd5f39fd84230e228a5ac",
+    "docs/development/C023/METHOD_REVIEW.md": "683b29484c30d88ce153f206a18bc99fa9cf9cd92aafae3c5dcdd23acf649bb1",
+    "examples/accumulator.aud": "9cf3f423711888efa6078241a9fbd4bcb5287eef38cd33fa54d83647f338b15b",
+    "examples/allocation_benchmark.rs": "3121514ea0603b9991e4812fc063b8670728e444550b928611ca9b8b0b68095b",
+    "examples/batch_benchmark.rs": "5ef143e923ca8da0fe8868377f7b284eec36175dfc0e3a0b4a9c89efbe96ac65",
+    "examples/block_benchmark.rs": "f3bf938be936d5666e2a6f55773e161196d6d61a207a4fe4252c57d3c6818342",
+    "examples/conditional.aud": "61515c59d74392e03be6fa99ade6d587b21fa4d61616a82e855ddb652d39cfa1",
+    "examples/conditional_tone.aud": "64380290d59fbc6289115adf8f3802ea1f42413c8d31844fcef0f81a35535eec",
+    "examples/cooperation_effect.aud": "a95c284968d50b55f907db2effdda24e6bdcc9e798a4e7465e4e6a54b5bb1e93",
+    "examples/decay.aud": "33ca2892659cfeec73425b2d7d3f9131a5cc536517b566e1a14cfb1fec301626",
+    "examples/gain.aud": "5c1854518709830c2e0b840ca727f4ffc8f9e6e1a7d8b93cd9305552d09a59c6",
+    "examples/inspect_public_object.rs": "f4b951a9e2a254b0f732c22fd3a80ec62baf0b39c97f1e9473bdf94965ac1e33",
+    "examples/integer_pulse.aud": "0a69debfc84012d9f4ed155f2810e9b458afe2c2c5a84cc06920477a244ef565",
+    "examples/interval_benchmark.rs": "60e46ed52804be756656e2c7f648056e9cfd97a137e87a3df2562af14930d2fa",
+    "examples/math_voice.aud": "a1a77b9665672885d09b80c7988eeab53909bb58e4e8845809c7443b9d74d448",
+    "examples/pressure.aud": "0f74e60e75467e4b59fcd22772e85195557541732ec4122a1b2d84cacce4d361",
+    "examples/recurrence.aud": "e7f9c89a629cb97c2bb6544cb01d2ba7c96ab887ab8a0a5a68fee8b808e4e1c8",
+    "examples/tick_compile_inputs.rs": "d1f3719383447c80bcfdcfe28214dc09898fb35bdc9c747652ba24ee60cc7279",
+    "MusicalQLang_Codex_Claude_Compiler_Master_Prompt.md": "55e24aa2bd92dbeb586e50b6632e280e919ca6a96d8607f7bf77642202851088",
+    "rust-toolchain.toml": "c8ca4d59d91d1a0cdff09a489b9c892be97597af7cf6853bfc937293b08456d8",
+    "scripts/analyze_allocation_benchmark.py": "d899c70e36d2fe4db7474bb2a5337e479691378469b204a1099ab76c14eaf13a",
+    "scripts/analyze_batch_benchmark.py": "d91e6f9c57f1942f23733b1c054b58d71f3b40c5831acd1b08b09b404d04c18a",
+    "scripts/analyze_c023.py": "e9603b921f83361569f896717dcb7d48e27105eeea324a38eff0e97b40069d5d",
+    "scripts/audit_c014.py": "65509d58335b17be24d56b383ebd60129347169f17d4be0df84e0b6373d395d8",
+    "scripts/audit_c015.py": "0c854e6390e206d4526816123653921ae2c2a5af6ab86c685906dfacc3ba0239",
+    "scripts/audit_c016.py": "025b61787034072d060cccab2a85b86d53fb8e35f293a6989baa8b2278ac3828",
+    "scripts/audit_c018.py": "6da92ae27702c34b4b288bf16446ad4d9e59cdc3fb1d998334e73d7d27de41b4",
+    "scripts/build_research_pack.py": "ff6c256d72eb1b18ebd0010123d8e97a434cdbc0e7495b9ef525a39118034e6b",
+    "scripts/cooperation_artifacts.py": "fc59d5e47735e830e50cba3f2fcbc7c0167ae8a65d07fedbdde6779b7ed73a9d",
+    "scripts/env.ps1": "b5b79eed4dc0c4836cd02cce26d2ef19272629a2a9db522373b24e486cad6044",
+    "scripts/evidence_integrity.py": "c4a1857c1074ec2cefd3528bd2d2b241f90d44475a66b5c4b2187a73f616b269",
+    "scripts/inventory_research.py": "7d4a4d665d17a04d6bac574af017ebf309f0cc753443cd8fbaf0ceef41ceb10e",
+    "scripts/observe_c015_baseline.py": "1247a9a9556eb4f47ee50d7c4e324b1c16cb6d8bb3178f674399cdea862403a1",
+    "scripts/reconcile_research_intake.py": "2d5f39337e09f75073ee6cae7fa3e0f6165085758bbc6cae2935b6a837bcf7d1",
+    "scripts/record_allocation_benchmark.py": "0b4c6acb636d8b38bb81831e7151bc2007f6e499538425a76a0fe55ac2e9cfcd",
+    "scripts/record_allocation_validation.py": "634e9564db28974c92120a2fb35d353d91d4ef82069c3e96ad92b52bbca220b0",
+    "scripts/record_batch_validation.py": "e481734c6aced059969530e50b3656fdfdfe722c86375e837612f9fafb7b5397",
+    "scripts/record_c011.py": "fdc1974794096d1a9ba4c5d64884bde86461d73724a12487f9fc05c7084065ad",
+    "scripts/record_c012.py": "77762f03bf724f9ce796e117ed8aa7898814bd8c78c9fe6ce77d20464abc3bbc",
+    "scripts/record_c013.py": "7c715677de8f3ed9a7f127aadb8ddbf8bd9281d47da1c128ce61f0e9369ce68b",
+    "scripts/record_c014.py": "23d614981f40ae1423b126ee268802320dfed2518f40beaf4fe6e0b18bb7931e",
+    "scripts/record_c015.py": "d9339c1ad96ffda8be101f20b27361f99669473689dcd6d8ac3fe4c09733dfac",
+    "scripts/record_c016.py": "9de81745fdfcf85310196f5b42251dd18f26bda4bfdd102275f45bf73f69ae93",
+    "scripts/record_c017.py": "fd9b23f3fafbc4f67ec5272b3230d6559bbcc054c2fea3f74d1be5928305a4cb",
+    "scripts/record_c018.py": "e75bc9eeeeb0f8cbfda6af229f40509b0a2e3003fb0fc2842802b64260fce0cb",
+    "scripts/record_c019.py": "0ac1a0467e69ca5e9a62ad567115850ed8755092c252ff8395f56adb8ad1c50b",
+    "scripts/record_c020.py": "39f57aca762af6ea8243d6a917b839459f9c1e7b242e02c6426d757248c0e508",
+    "scripts/record_c021.py": "231458f0514acbf586a9ff7a312059e4758761c65eebd977be92c3f4a0942673",
+    "scripts/record_c022.py": "8b82fd6f3ce2ad2c56c419e0723ca620f113878339a32238affcd1dd57e43f4c",
+    "scripts/record_c023.py": "96583c7d3e3d27595a85c68aa5ffa24c17d4d219e5be8b47259577f3a41c6566",
+    "scripts/record_compiler_validation.py": "e08dc3f0eb24ef3d41b8a6de54bd520e2697219a0001b6e269830a82a628e8c3",
+    "scripts/record_cooperation_validation.py": "3331c4053ab676d1ad48fe5a9cb7998f3a921e5274dc4170a546a93897ba2213",
+    "scripts/record_development_validation.py": "3b2f648a73804c19b579ae30e564102f7796ade16343d30e0b2ed8eb986fe6c4",
+    "scripts/record_frontend_validation.py": "f25bff77098f10dd29710cc91445d87adc162c71eef09b07473e08fc2d8e9c86",
+    "scripts/record_typed_state_validation.py": "20b38dce986b22557b417a96e87c7d36b174052089f3c84f4664ba7e7c4ffbec",
+    "scripts/record_typed_validation.py": "400080d33cf572753b861246e65badb012502e734d49c12c013450d6c172680b",
+    "scripts/research_counterexamples.py": "abc093572e7a77821398e6c21651e8d66b256e87765fe893f3596f1c55447e7f",
+    "scripts/research_topics.py": "376193c303342e6c490e21d41e7f4a4786de051706f94f2147c95e2f72aa1137",
+    "scripts/validate_allocation_benchmark.py": "f41002b04714fb64d639cbb01fe775832347e99b404c7e25869ecbff515415b1",
+    "scripts/validate_allocation_validation.py": "e52389eaa9e4b7c9065ec5cc9c62117a2d1da8df6a4baf9d1cf8e21eb2467465",
+    "scripts/validate_batch_validation.py": "e97e6d7dd40fa00d233bcb65b53f3968a01fcceb49dc48a0972a310afd211766",
+    "scripts/validate_c011.py": "0a1955d2a98ed8b073322ff352c363cce6c4cde4681d395c5a90ae1994728c3c",
+    "scripts/validate_c012.py": "d086536dcae79813d86585b429949446bb0b4e91ebba8f628e8dc889bfb2268c",
+    "scripts/validate_c013.py": "89fb1a2014835cd59825c06757bf0bafa054b41071900d6740e25d3705fd2130",
+    "scripts/validate_c013_delivery.py": "107b7787dc05d112057be318228ab5375f2fb8650a5bf38a5f7df75c369fc754",
+    "scripts/validate_c014.py": "4805cfe201b7ba19fddde50a79989f9f9abc09c84ae03411dce599f6e9d64133",
+    "scripts/validate_c014_delivery.py": "6416dbe63023929219e22834d0587718b6d537c2debcd651eec0a5227fc61172",
+    "scripts/validate_c015.py": "2f6154d6e9865a78973b82ce38bde4ba051618f61ca8ecea5d5872f669a47058",
+    "scripts/validate_c016.py": "798dd718e7df52ee4280b4a5775e1686e1fc5f5b39681f849258d1a155c102f9",
+    "scripts/validate_c017.py": "68e2d9d6e151027a319bf9ff7582cc9903f8f9fb387dbafe22e44782ff46398a",
+    "scripts/validate_c018.py": "1cbeb9d4c06ec642c7ebe5aecd9d979546aa2af61deabc0a106a319de6e95c0d",
+    "scripts/validate_c019.py": "ca4727977d695d2e60c805f0c379d4a383cc32bbd64530e360a959c1d86b8d42",
+    "scripts/validate_c020.py": "0bd7a29f962e98d8813b009abc10bc1df585187ac08b1be6e5c1f8bfd0f44bdf",
+    "scripts/validate_c021.py": "e418f577f8d71f6d6bc92662a19a080c8c1d32b94e98a81b5d6abe1f755f4f58",
+    "scripts/validate_c022.py": "ba66ccd0cf090de749f41b9c5218fced44fb3b72972045dac472bc2864c25883",
+    "scripts/validate_c023.py": "a7317cd900f67339a6d9405ecc1fa645a78b65b5fb9b1a0836a668d2b6275ab1",
+    "scripts/validate_cooperation_validation.py": "f9a22c5feaeaaaf0186ed207810815ba0f3fc9e028f27f9d83572eba2330d3fd",
+    "scripts/validate_development.py": "f45dc19012b9d806aa8d6cd68caa9535876e3f3d9994d09f98c73a771c9dc160",
+    "scripts/validate_frontend_validation.py": "dfc6bc786d166f5c1da08564948bc0fa8f75bfdc768c92270065953b0fad722f",
+    "scripts/validate_research_pack.py": "4a7d4b8140622b52aa5bee903e1d0e6dd3767347324ec5c89f3414eb63a767cc",
+    "scripts/validate_research_review.py": "57456fe527a17ba51224764edc9fbee65740c12da2c9b5e5ac471316c6c36862",
+    "scripts/validate_typed_state_validation.py": "a66849445fa465c37fa93d87a9f69b705b64ae324107214d84c54e23d5fd256d",
+    "scripts/validate_typed_validation.py": "8ff75ed1679fd2675f604d1efc6497bef8ba2bb3fe1556eaefbbe5bfd8e63186",
+    "src/artifact.rs": "a1425493b50c639e782c9e17d497332dec233b49416de14bb59615d62caa5040",
+    "src/compact.rs": "1eadb35941eca8cdb20e063e51fd0d45d70979de76033b92f6500ad334f17c8d",
+    "src/host.rs": "ead833d053504ad741a00ea308905d630ccdba010d1a8c3f3c40efa9dacbf712",
+    "src/invariants.rs": "2bd3ee817ec3f83719e6501d0d60c50ca0c4a610b6672befda96a3d5b692ba2e",
+    "src/lib.rs": "b71054f2e934716376675fe0d41f1e4237daeba7cf89403082a37173cef083b2",
+    "src/llvm.rs": "69f8174bfdd81b94f4472a05b565faba54f8f1ac0ae771a6937cba79e726af37",
+    "src/main.rs": "ebdb53456f1b1d5e84aeaffc694860b06b0656ee3377561aef7d3ab87fe20344",
+    "src/module.rs": "79c95657b235e36c7fa56932794efcb57e1ca5ecbff9d55ab88a1b429651b5a9",
+    "src/native.rs": "417f8a95d0f9b03979d601f214b48cfcb0f3558f4b3f69b055d969f4cff68dfd",
+    "src/native_alloc.rs": "8c670ba6904f0b87c01312c41cead6839feef2f7641237a9ed6eb720012fbefc",
+    "src/native_public.rs": "5d591bc401438dd38261df01c909b07fbbe4f4bd20d9c5f848ae90009f4ddb4f",
+    "src/output.rs": "539710164da311e935b5d99eaee038059a1e60406058b93f82f3f193f2f06cda",
+    "src/plan.rs": "e7a8794c15e1f7e645e51ca07998f171de71dbfd8487c66ff219583e0cf19cfb",
+    "src/public.rs": "3fbffa81290ffeea41b4465ba134bfb81dcfa0ec08234abd2ea07222e8cac2fe",
+    "src/public_events.rs": "4283b6e1fe5ab111d62a024cb5c80389a084e0a018e182dccc46f24490a234aa",
+    "src/public_image.rs": "e7ab26687c5316824623613c8c175cca7d6b25badcad4755c4d382ab18cfc541",
+    "src/public_object.rs": "60e3eb3a4ae75d04e518cf29eff0cf478606210901d10e5b4df750383f63b35f",
+    "src/reference.rs": "e91c42aabdb3524d2d215c9335afededfbf3fc66e4de410ee3ec821dfb8d1da0",
+    "src/voice.rs": "3b7314cacc7c77a7a3add6bc6870394438be56ca51d5e6c36da83837a19e801f",
+    "tests/allocation.rs": "4e8a036f738d28803a3c8f3409dc081cffae749ad90623e9e2a27276ecd14636",
+    "tests/artifact_reuse.rs": "3cd502c5a46a858f6ca2d25295336d65a75382ff208a60bc86d07ef662ae791c",
+    "tests/compact_encoding.rs": "b725dd1130a1d60aea6cab70111f8abf49974877d84689f68f02d5d987e35a75",
+    "tests/conformance.rs": "4f6770ababad284dd3a27a49369a42c3f4e178414c23ee401c7d745042373d81",
+    "tests/fixtures/cooperation_held_out_data.rs": "f0d1e7feb6bcc934f465c78e9a0d03c06ed3ec0aabf70ec7a77bafcc44ec8a72",
+    "tests/fixtures/frontend_held_out_data.rs": "055db03f56022450e0dce1ffa2a937d54d1343bab32cfe2eb2dfa5182b152c4f",
+    "tests/fixtures/held_out_data.rs": "0df3cfe7e23507bf02a196de12809d2d0144add835b43ac94d46c8514a1137b7",
+    "tests/fixtures/public_compact_held_out_data.rs": "627c0df5eee80dfdfd33d54516b49f48913787c745fe42b0856fdf13cd4eab6c",
+    "tests/fixtures/public_events_held_out_data.rs": "052be167e643624c9a73a22cf7fc9f5ed3e79aab0d54d1dd7a8972c94e5159cd",
+    "tests/fixtures/public_held_out_data.rs": "8a26a4f61931f68b3a3dd4e810896c19f239b452b9fa39f59b93f3815530117b",
+    "tests/fixtures/typed_held_out_data.rs": "a5bccf03537b253874e647537ea712a063b26f063274360ee1df7c42f6cf8771",
+    "tests/fixtures/typed_state_held_out_data.rs": "01606b1b31ba7657846df100099f259c21da4bf2c25b274f1217516a09b51ed3",
+    "tests/frontend_compatibility.rs": "ce06faa1356d308255408eebf19c76403f107987022a8ab8cc6b75ca7d64bb93",
+    "tests/host_cooperation.rs": "ff1ac506a2e7f2711d8794e93c1821e276b14da70c556d294430ebd793f4d9ae",
+    "tests/invariants.rs": "24f554f960880474b773e78cc7ec9a3df66c7b9e3d1a16465c10de3654f6b9c4",
+    "tests/llvm_interval_divisions.rs": "33a10229392e7b8188d58fe8d3c18eb80768defde16c3efda57a4947fe58fff1",
+    "tests/llvm_literals.rs": "3e816ab646a8f32a654bec056ecd6d5df067d273f5c9355de214ff8e53f58745",
+    "tests/llvm_tick_policy.rs": "d649f93bf31597dec334a812e58391aa49f314a88fed3479ebdca42674b9628d",
+    "tests/module_boundary.rs": "64a83c9f1249cca4b0a1f692f59a37196862ea432ea87256c12101ed340a5718",
+    "tests/native_public_encoding.rs": "5e1096cd930d65de776ae90f979994ee0a01ca3a4a698c3f0a223d0064e8c4d4",
+    "tests/public_compact.rs": "6dc95219eca2d642d01ebcb4f37d45ad0244438babec0bfb2d3b46831651141a",
+    "tests/public_event_encoding.rs": "df44d3f5cc1def0a6296ebf3fb99b24495bb3d5467e841b9e785c63580f87698",
+    "tests/public_events.rs": "5a15372703fa6fcbd47ff62b82ab2f75b5d9315a0ffca4cc0168a7567e29e5dc",
+    "tests/public_llvm_literals.rs": "d4a7b1ecb685e4c0ed4c1ab353403aba9ceefdb8c88f8be3f0029c0cce45000c",
+    "tests/public_llvm_ssa.rs": "5ecb6e45185faad776d80a1ff5f162c310dc8181d60a99a2b63f7be4825a7c63",
+    "tests/public_modules.rs": "f6b4086150639b4b023f90b0038d5cc3943f20a729e98d7fd44272d1be71832e",
+    "tests/public_object_diagnostics.rs": "b8b7e4a675dd9d68ce31a469cdb2561c35da68c306ad5d6efc06f4b84433df3d",
+    "tests/public_pointer_lifetimes.rs": "86a2605078922a354e862dd4c7afeee3bb513c60b9f26e388746a14d3147314c",
+    "tests/support/cooperation.rs": "c2dcaf8729725cb986fd8613c2811729c0967d71c91b328d2c5565c24831340d",
+    "tests/support/output_guard.rs": "9b756b46b8910a3cfdeaada601d4104fbb3dda8cb951eb7e449ebf44c598c2ee",
+    "tests/typed_scalar.rs": "c630670a6ddd68b89b0998e58da7cdb1a84299651ddcc2500173aac51e2245a9",
+    "tests/typed_state.rs": "bfd5b3b7a91be822b70f5d2f43bf2f9122f6c881260b336cc815db4b715b033d"
+  },
+  "source_archive": {
+    "Cargo.lock": {
+      "path": "artifacts/development-C023/attempt-01/sources/Cargo.lock",
+      "sha256": "af233c6a7b20ee77effd96ae5234519272be25b8f60fde73612a5ceb9db0938e"
+    },
+    "Cargo.toml": {
+      "path": "artifacts/development-C023/attempt-01/sources/Cargo.toml",
+      "sha256": "320be9af8d9eef3e0a56f0c10f8201896c3fb26162d5b5a2d783672c1f673f73"
+    },
+    "docs/development/C005/held-out.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C005/held-out.aud",
+      "sha256": "2f85e9f93cc3bc0299c48faa701f758f635c9f97b6b48bf907f2e25f074f347e"
+    },
+    "docs/development/C005/held-out.json": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C005/held-out.json",
+      "sha256": "a2d233ce3e1bcc19dad4841b7ef99890f08c30d26aa6babade5a2a6d3540a652"
+    },
+    "docs/development/C007/held-out.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C007/held-out.aud",
+      "sha256": "32089e9f155321c2c75f348a2076724e660edcbda1824e8daadd24e40b35fb12"
+    },
+    "docs/development/C007/held-out.json": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C007/held-out.json",
+      "sha256": "bc570127f06cdd35274bed2093c9193d3434cab1913327ce6c860eb300b6e619"
+    },
+    "docs/development/C008/held-out.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C008/held-out.aud",
+      "sha256": "0032fa4aa20e8517503ab21c62e80dda7ee07641a5b7e93aea80c5496912fda5"
+    },
+    "docs/development/C008/held-out.json": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C008/held-out.json",
+      "sha256": "036f3c5efbaa210d523b9fac1b48e1dbba9e7ebae16c0895476a62c73bae0b61"
+    },
+    "docs/development/C009/held-out.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C009/held-out.aud",
+      "sha256": "9a5ef5c6db9edc533284eafaca21acb2f666b90535950715a595d2ca90fba0cf"
+    },
+    "docs/development/C009/held-out.json": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C009/held-out.json",
+      "sha256": "d4b5f70745cea6c9a2ebb4c34f7c97de1b164d0f3956833aaef6fd72e54dbcd2"
+    },
+    "docs/development/C010/held-out.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C010/held-out.aud",
+      "sha256": "517b84777dad922f83f085a0c6218153a48d3dc64a390ccdf14d4d6a6216a8c3"
+    },
+    "docs/development/C010/held-out.json": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C010/held-out.json",
+      "sha256": "9089d5d3e97833f39f49673fc1ca3db78be7c95a9a064fe1f183189aad349867"
+    },
+    "docs/development/C011/held-out-v2.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C011/held-out-v2.aud",
+      "sha256": "5f3974bafca2e5748828cc604ce531fc9fec617fe591bbd6971d9b5d1d0f291d"
+    },
+    "docs/development/C011/held-out-v2.json": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C011/held-out-v2.json",
+      "sha256": "b2097e6cf1cfe43c2613f42e994fcb210b7a5ad2c7cb8550538f0fbc89462f18"
+    },
+    "docs/development/C011/held-out.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C011/held-out.aud",
+      "sha256": "4ec6ee7a6f33ef89c2b17caf953c4f2a67dc919065b92f0b6c2484441df36f7b"
+    },
+    "docs/development/C011/held-out.json": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C011/held-out.json",
+      "sha256": "f74711fae4990e248344d2011fa34997938cd99217fd72aae639c64e559f1621"
+    },
+    "docs/development/C012/held-out.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C012/held-out.aud",
+      "sha256": "506448006cc145e6fcfc88295f21e5243dc419e7833a5727456de677d3ecdea5"
+    },
+    "docs/development/C012/held-out.json": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C012/held-out.json",
+      "sha256": "57bab054a0594891d4709261a7177e19be11e0ac5d4137d67418660166d9fe17"
+    },
+    "docs/development/C013/held-out.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C013/held-out.aud",
+      "sha256": "cd5c23f336d96ed1757474c00fbea23dffc7ea443ac803f342e6328d69ab8dd1"
+    },
+    "docs/development/C013/held-out.json": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C013/held-out.json",
+      "sha256": "4d44ba4a1ac5adb11c1aba3c1ccf067d26e2f96902935f7be904084495bd5ac0"
+    },
+    "docs/development/C013/poly.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C013/poly.aud",
+      "sha256": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796"
+    },
+    "docs/development/C014/held-out.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C014/held-out.aud",
+      "sha256": "ec49e98c1722560e387143230fc39cfa3bfe6236a0716c799e0fddaaa43c9189"
+    },
+    "docs/development/C021/ANALYSIS_DESIGN.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C021/ANALYSIS_DESIGN.md",
+      "sha256": "b5117ce1a406346660898c3460f341dd946801ac6518ff64bf0b513758507527"
+    },
+    "docs/development/C021/CONTRACT_AUDIT.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C021/CONTRACT_AUDIT.md",
+      "sha256": "9c6c2c7cd048e85e64804904bb48ad0b988be2482ffca0ca0712f8b972ce7ff4"
+    },
+    "docs/development/C021/evidence/independent_reader.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C021/evidence/independent_reader.py",
+      "sha256": "5b5b0d9836c96f3ccb556dd4e6c6c12c620c4878cda224587f5c34ef1da26f9c"
+    },
+    "docs/development/C021/EXPERIMENT.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C021/EXPERIMENT.md",
+      "sha256": "d51bc00f208fffc4d2e0b785769feffe5f20ffc6646ec2d20109919cb9edd822"
+    },
+    "docs/development/C022/CONTROLS.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C022/CONTROLS.md",
+      "sha256": "6be7711c5e69ecc317c1978e6e2c15574dc1cb2d464c68862a805c75ae6a345f"
+    },
+    "docs/development/C022/evidence/attempt-03/pre-execution-review.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C022/evidence/attempt-03/pre-execution-review.md",
+      "sha256": "5ff798d307933c16acccf9e8fbadc2db655b8d1e12fd72ed6d10f01f133a6e80"
+    },
+    "docs/development/C022/evidence/independent_reader.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C022/evidence/independent_reader.py",
+      "sha256": "be42e516102c18cbfdf6dff09170c8aade1cb9e0848ac01a747d6496ac762744"
+    },
+    "docs/development/C022/evidence/machine_reader.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C022/evidence/machine_reader.py",
+      "sha256": "6b245aa0584c1a7a070d39d4888227f12fa480ba121326d2c1fa05ddef8fe95d"
+    },
+    "docs/development/C022/EXPERIMENT.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C022/EXPERIMENT.md",
+      "sha256": "db3da4b1f4cdbc8db0f716956575aaa8c2a949a1f4f8f363d35a46077ea9cbee"
+    },
+    "docs/development/C022/LEGALITY_AUDIT.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C022/LEGALITY_AUDIT.md",
+      "sha256": "cc7acc05054a119496d55afbdf6d4c92d8466d6cc1e6dc0fdf5ab8c07527c3ee"
+    },
+    "docs/development/C022/MECHANISM_AUDIT.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C022/MECHANISM_AUDIT.md",
+      "sha256": "aa2345b7b1cb3788f032844076cfefeaaf42e51ece8c22ee2a693d9b92791cf8"
+    },
+    "docs/development/C022/PROPOSAL.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C022/PROPOSAL.md",
+      "sha256": "6ec49c5e5c0ee3c52cd69099cc30e5a6b340baadf0611b9edf96a19809109223"
+    },
+    "docs/development/C022/ratio-timeline.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C022/ratio-timeline.aud",
+      "sha256": "7f237a18d8178ef4b18fec5be0f45dd935cee6e47ed28569ac68c5ad1aa284b5"
+    },
+    "docs/development/C023/declaration.json": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C023/declaration.json",
+      "sha256": "6d8fce36b87b352eb3c4db51cb2fdb828d14dc55ccafe9cf54c9f5a9f5cf7bfa"
+    },
+    "docs/development/C023/evidence/attempt-01/pre-execution-review.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C023/evidence/attempt-01/pre-execution-review.md",
+      "sha256": "c5f31f70c7ac50bafca02331740dcaaa164f5787742a7fd6f346592a885ac498"
+    },
+    "docs/development/C023/evidence/independent_reader.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C023/evidence/independent_reader.py",
+      "sha256": "aca97fc9396bd5f88b904ebebc541bb8a6d373e101d329a505ec42f300e98fea"
+    },
+    "docs/development/C023/EXPERIMENT.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C023/EXPERIMENT.md",
+      "sha256": "48d9c7d21c4532606e564a29aab254aca291feda336cd5f39fd84230e228a5ac"
+    },
+    "docs/development/C023/METHOD_REVIEW.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/docs/development/C023/METHOD_REVIEW.md",
+      "sha256": "683b29484c30d88ce153f206a18bc99fa9cf9cd92aafae3c5dcdd23acf649bb1"
+    },
+    "examples/accumulator.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/accumulator.aud",
+      "sha256": "9cf3f423711888efa6078241a9fbd4bcb5287eef38cd33fa54d83647f338b15b"
+    },
+    "examples/allocation_benchmark.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/allocation_benchmark.rs",
+      "sha256": "3121514ea0603b9991e4812fc063b8670728e444550b928611ca9b8b0b68095b"
+    },
+    "examples/batch_benchmark.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/batch_benchmark.rs",
+      "sha256": "5ef143e923ca8da0fe8868377f7b284eec36175dfc0e3a0b4a9c89efbe96ac65"
+    },
+    "examples/block_benchmark.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/block_benchmark.rs",
+      "sha256": "f3bf938be936d5666e2a6f55773e161196d6d61a207a4fe4252c57d3c6818342"
+    },
+    "examples/conditional.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/conditional.aud",
+      "sha256": "61515c59d74392e03be6fa99ade6d587b21fa4d61616a82e855ddb652d39cfa1"
+    },
+    "examples/conditional_tone.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/conditional_tone.aud",
+      "sha256": "64380290d59fbc6289115adf8f3802ea1f42413c8d31844fcef0f81a35535eec"
+    },
+    "examples/cooperation_effect.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/cooperation_effect.aud",
+      "sha256": "a95c284968d50b55f907db2effdda24e6bdcc9e798a4e7465e4e6a54b5bb1e93"
+    },
+    "examples/decay.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/decay.aud",
+      "sha256": "33ca2892659cfeec73425b2d7d3f9131a5cc536517b566e1a14cfb1fec301626"
+    },
+    "examples/gain.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/gain.aud",
+      "sha256": "5c1854518709830c2e0b840ca727f4ffc8f9e6e1a7d8b93cd9305552d09a59c6"
+    },
+    "examples/inspect_public_object.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/inspect_public_object.rs",
+      "sha256": "f4b951a9e2a254b0f732c22fd3a80ec62baf0b39c97f1e9473bdf94965ac1e33"
+    },
+    "examples/integer_pulse.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/integer_pulse.aud",
+      "sha256": "0a69debfc84012d9f4ed155f2810e9b458afe2c2c5a84cc06920477a244ef565"
+    },
+    "examples/interval_benchmark.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/interval_benchmark.rs",
+      "sha256": "60e46ed52804be756656e2c7f648056e9cfd97a137e87a3df2562af14930d2fa"
+    },
+    "examples/math_voice.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/math_voice.aud",
+      "sha256": "a1a77b9665672885d09b80c7988eeab53909bb58e4e8845809c7443b9d74d448"
+    },
+    "examples/pressure.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/pressure.aud",
+      "sha256": "0f74e60e75467e4b59fcd22772e85195557541732ec4122a1b2d84cacce4d361"
+    },
+    "examples/recurrence.aud": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/recurrence.aud",
+      "sha256": "e7f9c89a629cb97c2bb6544cb01d2ba7c96ab887ab8a0a5a68fee8b808e4e1c8"
+    },
+    "examples/tick_compile_inputs.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/examples/tick_compile_inputs.rs",
+      "sha256": "d1f3719383447c80bcfdcfe28214dc09898fb35bdc9c747652ba24ee60cc7279"
+    },
+    "MusicalQLang_Codex_Claude_Compiler_Master_Prompt.md": {
+      "path": "artifacts/development-C023/attempt-01/sources/MusicalQLang_Codex_Claude_Compiler_Master_Prompt.md",
+      "sha256": "55e24aa2bd92dbeb586e50b6632e280e919ca6a96d8607f7bf77642202851088"
+    },
+    "rust-toolchain.toml": {
+      "path": "artifacts/development-C023/attempt-01/sources/rust-toolchain.toml",
+      "sha256": "c8ca4d59d91d1a0cdff09a489b9c892be97597af7cf6853bfc937293b08456d8"
+    },
+    "scripts/analyze_allocation_benchmark.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/analyze_allocation_benchmark.py",
+      "sha256": "d899c70e36d2fe4db7474bb2a5337e479691378469b204a1099ab76c14eaf13a"
+    },
+    "scripts/analyze_batch_benchmark.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/analyze_batch_benchmark.py",
+      "sha256": "d91e6f9c57f1942f23733b1c054b58d71f3b40c5831acd1b08b09b404d04c18a"
+    },
+    "scripts/analyze_c023.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/analyze_c023.py",
+      "sha256": "e9603b921f83361569f896717dcb7d48e27105eeea324a38eff0e97b40069d5d"
+    },
+    "scripts/audit_c014.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/audit_c014.py",
+      "sha256": "65509d58335b17be24d56b383ebd60129347169f17d4be0df84e0b6373d395d8"
+    },
+    "scripts/audit_c015.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/audit_c015.py",
+      "sha256": "0c854e6390e206d4526816123653921ae2c2a5af6ab86c685906dfacc3ba0239"
+    },
+    "scripts/audit_c016.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/audit_c016.py",
+      "sha256": "025b61787034072d060cccab2a85b86d53fb8e35f293a6989baa8b2278ac3828"
+    },
+    "scripts/audit_c018.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/audit_c018.py",
+      "sha256": "6da92ae27702c34b4b288bf16446ad4d9e59cdc3fb1d998334e73d7d27de41b4"
+    },
+    "scripts/build_research_pack.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/build_research_pack.py",
+      "sha256": "ff6c256d72eb1b18ebd0010123d8e97a434cdbc0e7495b9ef525a39118034e6b"
+    },
+    "scripts/cooperation_artifacts.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/cooperation_artifacts.py",
+      "sha256": "fc59d5e47735e830e50cba3f2fcbc7c0167ae8a65d07fedbdde6779b7ed73a9d"
+    },
+    "scripts/env.ps1": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/env.ps1",
+      "sha256": "b5b79eed4dc0c4836cd02cce26d2ef19272629a2a9db522373b24e486cad6044"
+    },
+    "scripts/evidence_integrity.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/evidence_integrity.py",
+      "sha256": "c4a1857c1074ec2cefd3528bd2d2b241f90d44475a66b5c4b2187a73f616b269"
+    },
+    "scripts/inventory_research.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/inventory_research.py",
+      "sha256": "7d4a4d665d17a04d6bac574af017ebf309f0cc753443cd8fbaf0ceef41ceb10e"
+    },
+    "scripts/observe_c015_baseline.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/observe_c015_baseline.py",
+      "sha256": "1247a9a9556eb4f47ee50d7c4e324b1c16cb6d8bb3178f674399cdea862403a1"
+    },
+    "scripts/reconcile_research_intake.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/reconcile_research_intake.py",
+      "sha256": "2d5f39337e09f75073ee6cae7fa3e0f6165085758bbc6cae2935b6a837bcf7d1"
+    },
+    "scripts/record_allocation_benchmark.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_allocation_benchmark.py",
+      "sha256": "0b4c6acb636d8b38bb81831e7151bc2007f6e499538425a76a0fe55ac2e9cfcd"
+    },
+    "scripts/record_allocation_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_allocation_validation.py",
+      "sha256": "634e9564db28974c92120a2fb35d353d91d4ef82069c3e96ad92b52bbca220b0"
+    },
+    "scripts/record_batch_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_batch_validation.py",
+      "sha256": "e481734c6aced059969530e50b3656fdfdfe722c86375e837612f9fafb7b5397"
+    },
+    "scripts/record_c011.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c011.py",
+      "sha256": "fdc1974794096d1a9ba4c5d64884bde86461d73724a12487f9fc05c7084065ad"
+    },
+    "scripts/record_c012.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c012.py",
+      "sha256": "77762f03bf724f9ce796e117ed8aa7898814bd8c78c9fe6ce77d20464abc3bbc"
+    },
+    "scripts/record_c013.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c013.py",
+      "sha256": "7c715677de8f3ed9a7f127aadb8ddbf8bd9281d47da1c128ce61f0e9369ce68b"
+    },
+    "scripts/record_c014.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c014.py",
+      "sha256": "23d614981f40ae1423b126ee268802320dfed2518f40beaf4fe6e0b18bb7931e"
+    },
+    "scripts/record_c015.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c015.py",
+      "sha256": "d9339c1ad96ffda8be101f20b27361f99669473689dcd6d8ac3fe4c09733dfac"
+    },
+    "scripts/record_c016.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c016.py",
+      "sha256": "9de81745fdfcf85310196f5b42251dd18f26bda4bfdd102275f45bf73f69ae93"
+    },
+    "scripts/record_c017.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c017.py",
+      "sha256": "fd9b23f3fafbc4f67ec5272b3230d6559bbcc054c2fea3f74d1be5928305a4cb"
+    },
+    "scripts/record_c018.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c018.py",
+      "sha256": "e75bc9eeeeb0f8cbfda6af229f40509b0a2e3003fb0fc2842802b64260fce0cb"
+    },
+    "scripts/record_c019.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c019.py",
+      "sha256": "0ac1a0467e69ca5e9a62ad567115850ed8755092c252ff8395f56adb8ad1c50b"
+    },
+    "scripts/record_c020.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c020.py",
+      "sha256": "39f57aca762af6ea8243d6a917b839459f9c1e7b242e02c6426d757248c0e508"
+    },
+    "scripts/record_c021.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c021.py",
+      "sha256": "231458f0514acbf586a9ff7a312059e4758761c65eebd977be92c3f4a0942673"
+    },
+    "scripts/record_c022.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c022.py",
+      "sha256": "8b82fd6f3ce2ad2c56c419e0723ca620f113878339a32238affcd1dd57e43f4c"
+    },
+    "scripts/record_c023.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_c023.py",
+      "sha256": "96583c7d3e3d27595a85c68aa5ffa24c17d4d219e5be8b47259577f3a41c6566"
+    },
+    "scripts/record_compiler_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_compiler_validation.py",
+      "sha256": "e08dc3f0eb24ef3d41b8a6de54bd520e2697219a0001b6e269830a82a628e8c3"
+    },
+    "scripts/record_cooperation_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_cooperation_validation.py",
+      "sha256": "3331c4053ab676d1ad48fe5a9cb7998f3a921e5274dc4170a546a93897ba2213"
+    },
+    "scripts/record_development_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_development_validation.py",
+      "sha256": "3b2f648a73804c19b579ae30e564102f7796ade16343d30e0b2ed8eb986fe6c4"
+    },
+    "scripts/record_frontend_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_frontend_validation.py",
+      "sha256": "f25bff77098f10dd29710cc91445d87adc162c71eef09b07473e08fc2d8e9c86"
+    },
+    "scripts/record_typed_state_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_typed_state_validation.py",
+      "sha256": "20b38dce986b22557b417a96e87c7d36b174052089f3c84f4664ba7e7c4ffbec"
+    },
+    "scripts/record_typed_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/record_typed_validation.py",
+      "sha256": "400080d33cf572753b861246e65badb012502e734d49c12c013450d6c172680b"
+    },
+    "scripts/research_counterexamples.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/research_counterexamples.py",
+      "sha256": "abc093572e7a77821398e6c21651e8d66b256e87765fe893f3596f1c55447e7f"
+    },
+    "scripts/research_topics.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/research_topics.py",
+      "sha256": "376193c303342e6c490e21d41e7f4a4786de051706f94f2147c95e2f72aa1137"
+    },
+    "scripts/validate_allocation_benchmark.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_allocation_benchmark.py",
+      "sha256": "f41002b04714fb64d639cbb01fe775832347e99b404c7e25869ecbff515415b1"
+    },
+    "scripts/validate_allocation_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_allocation_validation.py",
+      "sha256": "e52389eaa9e4b7c9065ec5cc9c62117a2d1da8df6a4baf9d1cf8e21eb2467465"
+    },
+    "scripts/validate_batch_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_batch_validation.py",
+      "sha256": "e97e6d7dd40fa00d233bcb65b53f3968a01fcceb49dc48a0972a310afd211766"
+    },
+    "scripts/validate_c011.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c011.py",
+      "sha256": "0a1955d2a98ed8b073322ff352c363cce6c4cde4681d395c5a90ae1994728c3c"
+    },
+    "scripts/validate_c012.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c012.py",
+      "sha256": "d086536dcae79813d86585b429949446bb0b4e91ebba8f628e8dc889bfb2268c"
+    },
+    "scripts/validate_c013.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c013.py",
+      "sha256": "89fb1a2014835cd59825c06757bf0bafa054b41071900d6740e25d3705fd2130"
+    },
+    "scripts/validate_c013_delivery.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c013_delivery.py",
+      "sha256": "107b7787dc05d112057be318228ab5375f2fb8650a5bf38a5f7df75c369fc754"
+    },
+    "scripts/validate_c014.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c014.py",
+      "sha256": "4805cfe201b7ba19fddde50a79989f9f9abc09c84ae03411dce599f6e9d64133"
+    },
+    "scripts/validate_c014_delivery.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c014_delivery.py",
+      "sha256": "6416dbe63023929219e22834d0587718b6d537c2debcd651eec0a5227fc61172"
+    },
+    "scripts/validate_c015.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c015.py",
+      "sha256": "2f6154d6e9865a78973b82ce38bde4ba051618f61ca8ecea5d5872f669a47058"
+    },
+    "scripts/validate_c016.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c016.py",
+      "sha256": "798dd718e7df52ee4280b4a5775e1686e1fc5f5b39681f849258d1a155c102f9"
+    },
+    "scripts/validate_c017.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c017.py",
+      "sha256": "68e2d9d6e151027a319bf9ff7582cc9903f8f9fb387dbafe22e44782ff46398a"
+    },
+    "scripts/validate_c018.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c018.py",
+      "sha256": "1cbeb9d4c06ec642c7ebe5aecd9d979546aa2af61deabc0a106a319de6e95c0d"
+    },
+    "scripts/validate_c019.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c019.py",
+      "sha256": "ca4727977d695d2e60c805f0c379d4a383cc32bbd64530e360a959c1d86b8d42"
+    },
+    "scripts/validate_c020.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c020.py",
+      "sha256": "0bd7a29f962e98d8813b009abc10bc1df585187ac08b1be6e5c1f8bfd0f44bdf"
+    },
+    "scripts/validate_c021.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c021.py",
+      "sha256": "e418f577f8d71f6d6bc92662a19a080c8c1d32b94e98a81b5d6abe1f755f4f58"
+    },
+    "scripts/validate_c022.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c022.py",
+      "sha256": "ba66ccd0cf090de749f41b9c5218fced44fb3b72972045dac472bc2864c25883"
+    },
+    "scripts/validate_c023.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_c023.py",
+      "sha256": "a7317cd900f67339a6d9405ecc1fa645a78b65b5fb9b1a0836a668d2b6275ab1"
+    },
+    "scripts/validate_cooperation_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_cooperation_validation.py",
+      "sha256": "f9a22c5feaeaaaf0186ed207810815ba0f3fc9e028f27f9d83572eba2330d3fd"
+    },
+    "scripts/validate_development.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_development.py",
+      "sha256": "f45dc19012b9d806aa8d6cd68caa9535876e3f3d9994d09f98c73a771c9dc160"
+    },
+    "scripts/validate_frontend_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_frontend_validation.py",
+      "sha256": "dfc6bc786d166f5c1da08564948bc0fa8f75bfdc768c92270065953b0fad722f"
+    },
+    "scripts/validate_research_pack.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_research_pack.py",
+      "sha256": "4a7d4b8140622b52aa5bee903e1d0e6dd3767347324ec5c89f3414eb63a767cc"
+    },
+    "scripts/validate_research_review.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_research_review.py",
+      "sha256": "57456fe527a17ba51224764edc9fbee65740c12da2c9b5e5ac471316c6c36862"
+    },
+    "scripts/validate_typed_state_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_typed_state_validation.py",
+      "sha256": "a66849445fa465c37fa93d87a9f69b705b64ae324107214d84c54e23d5fd256d"
+    },
+    "scripts/validate_typed_validation.py": {
+      "path": "artifacts/development-C023/attempt-01/sources/scripts/validate_typed_validation.py",
+      "sha256": "8ff75ed1679fd2675f604d1efc6497bef8ba2bb3fe1556eaefbbe5bfd8e63186"
+    },
+    "src/artifact.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/artifact.rs",
+      "sha256": "a1425493b50c639e782c9e17d497332dec233b49416de14bb59615d62caa5040"
+    },
+    "src/compact.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/compact.rs",
+      "sha256": "1eadb35941eca8cdb20e063e51fd0d45d70979de76033b92f6500ad334f17c8d"
+    },
+    "src/host.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/host.rs",
+      "sha256": "ead833d053504ad741a00ea308905d630ccdba010d1a8c3f3c40efa9dacbf712"
+    },
+    "src/invariants.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/invariants.rs",
+      "sha256": "2bd3ee817ec3f83719e6501d0d60c50ca0c4a610b6672befda96a3d5b692ba2e"
+    },
+    "src/lib.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/lib.rs",
+      "sha256": "b71054f2e934716376675fe0d41f1e4237daeba7cf89403082a37173cef083b2"
+    },
+    "src/llvm.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/llvm.rs",
+      "sha256": "69f8174bfdd81b94f4472a05b565faba54f8f1ac0ae771a6937cba79e726af37"
+    },
+    "src/main.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/main.rs",
+      "sha256": "ebdb53456f1b1d5e84aeaffc694860b06b0656ee3377561aef7d3ab87fe20344"
+    },
+    "src/module.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/module.rs",
+      "sha256": "79c95657b235e36c7fa56932794efcb57e1ca5ecbff9d55ab88a1b429651b5a9"
+    },
+    "src/native.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/native.rs",
+      "sha256": "417f8a95d0f9b03979d601f214b48cfcb0f3558f4b3f69b055d969f4cff68dfd"
+    },
+    "src/native_alloc.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/native_alloc.rs",
+      "sha256": "8c670ba6904f0b87c01312c41cead6839feef2f7641237a9ed6eb720012fbefc"
+    },
+    "src/native_public.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/native_public.rs",
+      "sha256": "5d591bc401438dd38261df01c909b07fbbe4f4bd20d9c5f848ae90009f4ddb4f"
+    },
+    "src/output.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/output.rs",
+      "sha256": "539710164da311e935b5d99eaee038059a1e60406058b93f82f3f193f2f06cda"
+    },
+    "src/plan.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/plan.rs",
+      "sha256": "e7a8794c15e1f7e645e51ca07998f171de71dbfd8487c66ff219583e0cf19cfb"
+    },
+    "src/public.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/public.rs",
+      "sha256": "3fbffa81290ffeea41b4465ba134bfb81dcfa0ec08234abd2ea07222e8cac2fe"
+    },
+    "src/public_events.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/public_events.rs",
+      "sha256": "4283b6e1fe5ab111d62a024cb5c80389a084e0a018e182dccc46f24490a234aa"
+    },
+    "src/public_image.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/public_image.rs",
+      "sha256": "e7ab26687c5316824623613c8c175cca7d6b25badcad4755c4d382ab18cfc541"
+    },
+    "src/public_object.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/public_object.rs",
+      "sha256": "60e3eb3a4ae75d04e518cf29eff0cf478606210901d10e5b4df750383f63b35f"
+    },
+    "src/reference.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/reference.rs",
+      "sha256": "e91c42aabdb3524d2d215c9335afededfbf3fc66e4de410ee3ec821dfb8d1da0"
+    },
+    "src/voice.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/src/voice.rs",
+      "sha256": "3b7314cacc7c77a7a3add6bc6870394438be56ca51d5e6c36da83837a19e801f"
+    },
+    "tests/allocation.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/allocation.rs",
+      "sha256": "4e8a036f738d28803a3c8f3409dc081cffae749ad90623e9e2a27276ecd14636"
+    },
+    "tests/artifact_reuse.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/artifact_reuse.rs",
+      "sha256": "3cd502c5a46a858f6ca2d25295336d65a75382ff208a60bc86d07ef662ae791c"
+    },
+    "tests/compact_encoding.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/compact_encoding.rs",
+      "sha256": "b725dd1130a1d60aea6cab70111f8abf49974877d84689f68f02d5d987e35a75"
+    },
+    "tests/conformance.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/conformance.rs",
+      "sha256": "4f6770ababad284dd3a27a49369a42c3f4e178414c23ee401c7d745042373d81"
+    },
+    "tests/fixtures/cooperation_held_out_data.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/fixtures/cooperation_held_out_data.rs",
+      "sha256": "f0d1e7feb6bcc934f465c78e9a0d03c06ed3ec0aabf70ec7a77bafcc44ec8a72"
+    },
+    "tests/fixtures/frontend_held_out_data.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/fixtures/frontend_held_out_data.rs",
+      "sha256": "055db03f56022450e0dce1ffa2a937d54d1343bab32cfe2eb2dfa5182b152c4f"
+    },
+    "tests/fixtures/held_out_data.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/fixtures/held_out_data.rs",
+      "sha256": "0df3cfe7e23507bf02a196de12809d2d0144add835b43ac94d46c8514a1137b7"
+    },
+    "tests/fixtures/public_compact_held_out_data.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/fixtures/public_compact_held_out_data.rs",
+      "sha256": "627c0df5eee80dfdfd33d54516b49f48913787c745fe42b0856fdf13cd4eab6c"
+    },
+    "tests/fixtures/public_events_held_out_data.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/fixtures/public_events_held_out_data.rs",
+      "sha256": "052be167e643624c9a73a22cf7fc9f5ed3e79aab0d54d1dd7a8972c94e5159cd"
+    },
+    "tests/fixtures/public_held_out_data.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/fixtures/public_held_out_data.rs",
+      "sha256": "8a26a4f61931f68b3a3dd4e810896c19f239b452b9fa39f59b93f3815530117b"
+    },
+    "tests/fixtures/typed_held_out_data.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/fixtures/typed_held_out_data.rs",
+      "sha256": "a5bccf03537b253874e647537ea712a063b26f063274360ee1df7c42f6cf8771"
+    },
+    "tests/fixtures/typed_state_held_out_data.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/fixtures/typed_state_held_out_data.rs",
+      "sha256": "01606b1b31ba7657846df100099f259c21da4bf2c25b274f1217516a09b51ed3"
+    },
+    "tests/frontend_compatibility.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/frontend_compatibility.rs",
+      "sha256": "ce06faa1356d308255408eebf19c76403f107987022a8ab8cc6b75ca7d64bb93"
+    },
+    "tests/host_cooperation.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/host_cooperation.rs",
+      "sha256": "ff1ac506a2e7f2711d8794e93c1821e276b14da70c556d294430ebd793f4d9ae"
+    },
+    "tests/invariants.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/invariants.rs",
+      "sha256": "24f554f960880474b773e78cc7ec9a3df66c7b9e3d1a16465c10de3654f6b9c4"
+    },
+    "tests/llvm_interval_divisions.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/llvm_interval_divisions.rs",
+      "sha256": "33a10229392e7b8188d58fe8d3c18eb80768defde16c3efda57a4947fe58fff1"
+    },
+    "tests/llvm_literals.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/llvm_literals.rs",
+      "sha256": "3e816ab646a8f32a654bec056ecd6d5df067d273f5c9355de214ff8e53f58745"
+    },
+    "tests/llvm_tick_policy.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/llvm_tick_policy.rs",
+      "sha256": "d649f93bf31597dec334a812e58391aa49f314a88fed3479ebdca42674b9628d"
+    },
+    "tests/module_boundary.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/module_boundary.rs",
+      "sha256": "64a83c9f1249cca4b0a1f692f59a37196862ea432ea87256c12101ed340a5718"
+    },
+    "tests/native_public_encoding.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/native_public_encoding.rs",
+      "sha256": "5e1096cd930d65de776ae90f979994ee0a01ca3a4a698c3f0a223d0064e8c4d4"
+    },
+    "tests/public_compact.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/public_compact.rs",
+      "sha256": "6dc95219eca2d642d01ebcb4f37d45ad0244438babec0bfb2d3b46831651141a"
+    },
+    "tests/public_event_encoding.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/public_event_encoding.rs",
+      "sha256": "df44d3f5cc1def0a6296ebf3fb99b24495bb3d5467e841b9e785c63580f87698"
+    },
+    "tests/public_events.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/public_events.rs",
+      "sha256": "5a15372703fa6fcbd47ff62b82ab2f75b5d9315a0ffca4cc0168a7567e29e5dc"
+    },
+    "tests/public_llvm_literals.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/public_llvm_literals.rs",
+      "sha256": "d4a7b1ecb685e4c0ed4c1ab353403aba9ceefdb8c88f8be3f0029c0cce45000c"
+    },
+    "tests/public_llvm_ssa.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/public_llvm_ssa.rs",
+      "sha256": "5ecb6e45185faad776d80a1ff5f162c310dc8181d60a99a2b63f7be4825a7c63"
+    },
+    "tests/public_modules.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/public_modules.rs",
+      "sha256": "f6b4086150639b4b023f90b0038d5cc3943f20a729e98d7fd44272d1be71832e"
+    },
+    "tests/public_object_diagnostics.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/public_object_diagnostics.rs",
+      "sha256": "b8b7e4a675dd9d68ce31a469cdb2561c35da68c306ad5d6efc06f4b84433df3d"
+    },
+    "tests/public_pointer_lifetimes.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/public_pointer_lifetimes.rs",
+      "sha256": "86a2605078922a354e862dd4c7afeee3bb513c60b9f26e388746a14d3147314c"
+    },
+    "tests/support/cooperation.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/support/cooperation.rs",
+      "sha256": "c2dcaf8729725cb986fd8613c2811729c0967d71c91b328d2c5565c24831340d"
+    },
+    "tests/support/output_guard.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/support/output_guard.rs",
+      "sha256": "9b756b46b8910a3cfdeaada601d4104fbb3dda8cb951eb7e449ebf44c598c2ee"
+    },
+    "tests/typed_scalar.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/typed_scalar.rs",
+      "sha256": "c630670a6ddd68b89b0998e58da7cdb1a84299651ddcc2500173aac51e2245a9"
+    },
+    "tests/typed_state.rs": {
+      "path": "artifacts/development-C023/attempt-01/sources/tests/typed_state.rs",
+      "sha256": "bfd5b3b7a91be822b70f5d2f43bf2f9122f6c881260b336cc815db4b715b033d"
+    }
+  },
+  "historical_evidence_hashes": {
+    "docs/development/C022/CONTROLS.md": "6be7711c5e69ecc317c1978e6e2c15574dc1cb2d464c68862a805c75ae6a345f",
+    "docs/development/C022/evidence/allocation-failure.json": "95bb070668ece7e39c59e4ebf535a6432b26b298bc8b6adb2e58dae93c515dbe",
+    "docs/development/C022/evidence/attempt-01/cargo-build.log": "b5434f67231963e353d0df8981f6dccdd40976ef384be3c784ca5b92ced560cf",
+    "docs/development/C022/evidence/attempt-01/cargo-tests.log": "f63457ef1a003fb37272c08fd2c85048a379bad5597b3fa5eedd402f64722fd9",
+    "docs/development/C022/evidence/attempt-01/pre-execution-hashes.json": "74c2416692ce5e716acc808478d100e04d28a3e0ce3d3b825f854e574416ec9a",
+    "docs/development/C022/evidence/attempt-01/pre-execution-review.md": "27120454a7b2ccee8ee832b3730fb5bc53c539d79deb14743a9909f4735cf278",
+    "docs/development/C022/evidence/attempt-01/pre-execution-tools.json": "d94a33e39a3bbc9784b8a8aaf7d47957cc4278d3495c2f9fd698f9882f9c014e",
+    "docs/development/C022/evidence/attempt-01/predecessor-validation.log": "21494432ded3dc8e2fecc3474c4846349daee7a8566cd116138b666e3c5df61b",
+    "docs/development/C022/evidence/attempt-01/status.json": "181ed7077a29e7ac305d975897922cb1b8caeca1ea5df1458f1eddf58eb5123f",
+    "docs/development/C022/evidence/attempt-01/version-clang.log": "af10fa8230ec750ef97a58251ff307b83992508ca88a3cd081895ac21513532a",
+    "docs/development/C022/evidence/attempt-01/version-lld-link.log": "9beef411a11c2c6db5aebc9e78f9dcf454d19e80cff09fd185ec458ed3385ad5",
+    "docs/development/C022/evidence/attempt-01-cause.json": "fa9df45f0f8ccc2a514f4859eb7ff221a5a4575ad3598817aa41d04bd2e4d959",
+    "docs/development/C022/evidence/attempt-02/cargo-build.log": "6bfa9e18ffdef821c711a542cfebd7db0982665615563e5a191285e489609c6f",
+    "docs/development/C022/evidence/attempt-02/cargo-tests.log": "4935fda42e58c183fcc963b7ae3a7d002731a5e9b97aec26ed0a620fcdd73209",
+    "docs/development/C022/evidence/attempt-02/pre-execution-hashes.json": "42e3ef5d9d63f596bf2ddac5f4cb92be871f33495e677b8e6a873024cec7b8e2",
+    "docs/development/C022/evidence/attempt-02/pre-execution-review.md": "a7faa538c3ee6977daca28e1986f185b22ae1d4fcb6c3b46b494f895fe9a5bae",
+    "docs/development/C022/evidence/attempt-02/pre-execution-tools.json": "d94a33e39a3bbc9784b8a8aaf7d47957cc4278d3495c2f9fd698f9882f9c014e",
+    "docs/development/C022/evidence/attempt-02/predecessor-validation.log": "21494432ded3dc8e2fecc3474c4846349daee7a8566cd116138b666e3c5df61b",
+    "docs/development/C022/evidence/attempt-02/status.json": "59e95019ebe2592b9975000c04b57e54f76f95b4f66b37b002c7a5777c613807",
+    "docs/development/C022/evidence/attempt-02/version-clang.log": "af10fa8230ec750ef97a58251ff307b83992508ca88a3cd081895ac21513532a",
+    "docs/development/C022/evidence/attempt-02/version-lld-link.log": "9beef411a11c2c6db5aebc9e78f9dcf454d19e80cff09fd185ec458ed3385ad5",
+    "docs/development/C022/evidence/attempt-02-cause.json": "ccf0b776eca600ab2e5c3bcc217ce4a8277e1d55375aa9eff1bd0c42932396eb",
+    "docs/development/C022/evidence/attempt-03/cargo-build.log": "222a02ed477d249a21359df8cae975864a62d848f4739cadc5b00b6190a963c6",
+    "docs/development/C022/evidence/attempt-03/cargo-tests.log": "6436e629453233a1254ad9537a75e00bed1bdfc1c52396c007d52c96e8d7a111",
+    "docs/development/C022/evidence/attempt-03/cli-invalid-backend.log": "6346745dd625dd04b8cd41a3a93ee0a1f4b46bea7dc45af898b6168c38b1160a",
+    "docs/development/C022/evidence/attempt-03/cli-invalid-command.log": "6346745dd625dd04b8cd41a3a93ee0a1f4b46bea7dc45af898b6168c38b1160a",
+    "docs/development/C022/evidence/attempt-03/cli-invalid-policy.log": "4721523bc81959422c6c7917957f385163b58665f4f22dab668e656a725d75e3",
+    "docs/development/C022/evidence/attempt-03/cli-invalid-public.log": "6346745dd625dd04b8cd41a3a93ee0a1f4b46bea7dc45af898b6168c38b1160a",
+    "docs/development/C022/evidence/attempt-03/cli-invalid-tick-render.log": "6346745dd625dd04b8cd41a3a93ee0a1f4b46bea7dc45af898b6168c38b1160a",
+    "docs/development/C022/evidence/attempt-03/cli-render-first-frame.log": "69cc757ca54fe9bc6141de54d9e722ff1a17485f2c49529bab36cafdd0712662",
+    "docs/development/C022/evidence/attempt-03/cli-render-legacy.log": "9506ffeb4d4b70def10195586d2598b438ecac5e89203163b2d16dd2675f3822",
+    "docs/development/C022/evidence/attempt-03/decode-00-dll.log": "75359628aa6bfa9ea9d4e3dd8d2a7d7d47a4ae9d76b1c8d87e47999035bde7e8",
+    "docs/development/C022/evidence/attempt-03/decode-00-object.log": "a0473216c0ae7047b2f0fb9c2d5787ba0be5ce00ac330bf6b44dcede35c26916",
+    "docs/development/C022/evidence/attempt-03/decode-01-dll.log": "0dc6b5f648d853cb3edc9f5a309454a767306d4484125015e13c3985df530ecc",
+    "docs/development/C022/evidence/attempt-03/decode-01-object.log": "6ad82c8dbb2a159356aac788d506d9a7c35348b9e6e2566b3ba5b16f7e9f70ae",
+    "docs/development/C022/evidence/attempt-03/decode-02-dll.log": "b3867ddf295cd3de54af8e29c680912ee6acb67a6a91e323feddb083ae1ff7f0",
+    "docs/development/C022/evidence/attempt-03/decode-02-object.log": "36d02d013624e31408d309f95adc0a5847688cb84385d88323e6b85269b70c8d",
+    "docs/development/C022/evidence/attempt-03/decode-03-dll.log": "c5c09c562187ac7f66d57d666239bdf28a8dace118997a8f17f6c1b770a9c21e",
+    "docs/development/C022/evidence/attempt-03/decode-03-object.log": "55734043c0874ef63da5ce29db2978039c58e1f6aa0790f3bc41eea867f3ae84",
+    "docs/development/C022/evidence/attempt-03/decode-04-dll.log": "1842bc800225fd89f7c79118b9845d1c8c49f8b531303a8a0f7d9e4288728990",
+    "docs/development/C022/evidence/attempt-03/decode-04-object.log": "b77aed5d83825d81fb6a0b2d9c6cca877648653ee7f5baecef2c581a795dff1b",
+    "docs/development/C022/evidence/attempt-03/decode-05-dll.log": "24656525935f9331e4103382b40de940e9004846374754fcab9f9050334dffd2",
+    "docs/development/C022/evidence/attempt-03/decode-05-object.log": "2f08ca255d0d8ce1febd9e3d86e3d778022d2c0da0d559737644d8d48bf52ddd",
+    "docs/development/C022/evidence/attempt-03/decode-06-dll.log": "c6a42ac198e7095f0184e8717d740bf1871da6e35e58e948e4c363961cdbc980",
+    "docs/development/C022/evidence/attempt-03/decode-06-object.log": "dd268610708fa53ca586868408d8c86676f8e16820e44c1f00c3bf978ed9332c",
+    "docs/development/C022/evidence/attempt-03/decode-07-dll.log": "d35107221bea649d5f9f0385c62001208d4ca38261b836d3a0ddf0805b7b0503",
+    "docs/development/C022/evidence/attempt-03/decode-07-object.log": "fafd9d2f0b6d2d2149461e9e318bb2e411ed3199c66914229845ddb11b6c5550",
+    "docs/development/C022/evidence/attempt-03/decode-08-dll.log": "bc120d729122662b9c1de90b4b16dbf8a6d9d0cd45876cd2398526cde66a389f",
+    "docs/development/C022/evidence/attempt-03/decode-08-object.log": "d3b6920b915f226c1e0f64b2d91109bfed47382a197f6a7ae9ff0c2ee3505268",
+    "docs/development/C022/evidence/attempt-03/decode-09-dll.log": "af34125e8dd21164bcf556ddba8b4a027e9cc0da95e36b9170b9c2bb8b67fc49",
+    "docs/development/C022/evidence/attempt-03/decode-09-object.log": "e2333d9e94a57bdb21508c08f2c39695588a825cdd4d1f5e7f45fcb0bb198cf9",
+    "docs/development/C022/evidence/attempt-03/decode-10-dll.log": "28b31dae5d5832e7fd9b9c5512f60ba0a98eade4cd0d8d97a6a3a1715e86b514",
+    "docs/development/C022/evidence/attempt-03/decode-10-object.log": "8381956150eab84742b8ccf4f9b0263887b740ee8af17323991c46a4c81c5d9d",
+    "docs/development/C022/evidence/attempt-03/decode-11-dll.log": "2be64a84c580393506923ba6e4513dc1457d5dad07ee0a1e36e976087aab40ee",
+    "docs/development/C022/evidence/attempt-03/decode-11-object.log": "fb1b59756df5ba74a7bf98f8db76802c1879fd645c33f706ffff4912dea15a7c",
+    "docs/development/C022/evidence/attempt-03/decode-12-dll.log": "bdc27b2de08bdcd4c6e4a81b6b6a7528d2c81fe27bdea262c392f5edc79ab070",
+    "docs/development/C022/evidence/attempt-03/decode-12-object.log": "85becd75949e1015aab03ef6221cf334dd33ff9266e35b100e04911a3a02b7ed",
+    "docs/development/C022/evidence/attempt-03/decode-13-dll.log": "54aee6980c50a20f64da1b7d144a324a7dad2fd9a6f486d19f8ca1cb53c3a4fb",
+    "docs/development/C022/evidence/attempt-03/decode-13-object.log": "b7c6ff74059f23ff45791421aefce38fa866c20a23c225df9bde2ef7eddb5fcb",
+    "docs/development/C022/evidence/attempt-03/decode-14-dll.log": "fcbb561708e5e3af9ceec492fa9774fdaeae87f07e787ef72f92d7793dab6339",
+    "docs/development/C022/evidence/attempt-03/decode-14-object.log": "514dded5a87cda38085517405b85202092f5a5e9162956433893b946868c99c7",
+    "docs/development/C022/evidence/attempt-03/decode-15-dll.log": "687f61ffb9827a3f95117c9948cbe21ffb50011d4c8168dba6342b64e8a344ab",
+    "docs/development/C022/evidence/attempt-03/decode-15-object.log": "488f13af8bc541e850fa6252c9aba3540499fd64e58c0ebc8e1fadd0999fa762",
+    "docs/development/C022/evidence/attempt-03/decode-16-dll.log": "4c9cf2e70d322b583a57dab9e3cd582baae8759a280015528ce6d501541d552c",
+    "docs/development/C022/evidence/attempt-03/decode-16-object.log": "ff53225976e90568e65f032dc8e27486c59ce55b6c9c17d369d6f6b6aff9a820",
+    "docs/development/C022/evidence/attempt-03/decode-17-dll.log": "d9d51453428c48a9fb518c4cfffacb9cf7f01e734ed7c0660f5a92101be06288",
+    "docs/development/C022/evidence/attempt-03/decode-17-object.log": "a2bdf4eb4046f0d570cd9c49fa2472ab20a18dd1124792de2da0427d45d8a1ba",
+    "docs/development/C022/evidence/attempt-03/decode-18-dll.log": "726b6e8cedec3bb00f1a22eec62d57ac34e81510b315dbecd9d7be1a4f9402eb",
+    "docs/development/C022/evidence/attempt-03/decode-18-object.log": "d26d685a1e86069ec4390a30de323cd982421255f38b0c14daf5afaef1ae6c66",
+    "docs/development/C022/evidence/attempt-03/decode-19-dll.log": "bce7ec4ca22429247bc4e5847bffe3a35030f52067b3a9e7c45ea731c70dd62b",
+    "docs/development/C022/evidence/attempt-03/decode-19-object.log": "d380489f4ce347f09d497195ca9369037727ffb1b87b9bd85fa7707cf2dd4c31",
+    "docs/development/C022/evidence/attempt-03/machine/00-dll.txt": "75359628aa6bfa9ea9d4e3dd8d2a7d7d47a4ae9d76b1c8d87e47999035bde7e8",
+    "docs/development/C022/evidence/attempt-03/machine/00-object.txt": "a0473216c0ae7047b2f0fb9c2d5787ba0be5ce00ac330bf6b44dcede35c26916",
+    "docs/development/C022/evidence/attempt-03/machine/01-dll.txt": "0dc6b5f648d853cb3edc9f5a309454a767306d4484125015e13c3985df530ecc",
+    "docs/development/C022/evidence/attempt-03/machine/01-object.txt": "6ad82c8dbb2a159356aac788d506d9a7c35348b9e6e2566b3ba5b16f7e9f70ae",
+    "docs/development/C022/evidence/attempt-03/machine/02-dll.txt": "b3867ddf295cd3de54af8e29c680912ee6acb67a6a91e323feddb083ae1ff7f0",
+    "docs/development/C022/evidence/attempt-03/machine/02-object.txt": "36d02d013624e31408d309f95adc0a5847688cb84385d88323e6b85269b70c8d",
+    "docs/development/C022/evidence/attempt-03/machine/03-dll.txt": "c5c09c562187ac7f66d57d666239bdf28a8dace118997a8f17f6c1b770a9c21e",
+    "docs/development/C022/evidence/attempt-03/machine/03-object.txt": "55734043c0874ef63da5ce29db2978039c58e1f6aa0790f3bc41eea867f3ae84",
+    "docs/development/C022/evidence/attempt-03/machine/04-dll.txt": "1842bc800225fd89f7c79118b9845d1c8c49f8b531303a8a0f7d9e4288728990",
+    "docs/development/C022/evidence/attempt-03/machine/04-object.txt": "b77aed5d83825d81fb6a0b2d9c6cca877648653ee7f5baecef2c581a795dff1b",
+    "docs/development/C022/evidence/attempt-03/machine/05-dll.txt": "24656525935f9331e4103382b40de940e9004846374754fcab9f9050334dffd2",
+    "docs/development/C022/evidence/attempt-03/machine/05-object.txt": "2f08ca255d0d8ce1febd9e3d86e3d778022d2c0da0d559737644d8d48bf52ddd",
+    "docs/development/C022/evidence/attempt-03/machine/06-dll.txt": "c6a42ac198e7095f0184e8717d740bf1871da6e35e58e948e4c363961cdbc980",
+    "docs/development/C022/evidence/attempt-03/machine/06-object.txt": "dd268610708fa53ca586868408d8c86676f8e16820e44c1f00c3bf978ed9332c",
+    "docs/development/C022/evidence/attempt-03/machine/07-dll.txt": "d35107221bea649d5f9f0385c62001208d4ca38261b836d3a0ddf0805b7b0503",
+    "docs/development/C022/evidence/attempt-03/machine/07-object.txt": "fafd9d2f0b6d2d2149461e9e318bb2e411ed3199c66914229845ddb11b6c5550",
+    "docs/development/C022/evidence/attempt-03/machine/08-dll.txt": "bc120d729122662b9c1de90b4b16dbf8a6d9d0cd45876cd2398526cde66a389f",
+    "docs/development/C022/evidence/attempt-03/machine/08-object.txt": "d3b6920b915f226c1e0f64b2d91109bfed47382a197f6a7ae9ff0c2ee3505268",
+    "docs/development/C022/evidence/attempt-03/machine/09-dll.txt": "af34125e8dd21164bcf556ddba8b4a027e9cc0da95e36b9170b9c2bb8b67fc49",
+    "docs/development/C022/evidence/attempt-03/machine/09-object.txt": "e2333d9e94a57bdb21508c08f2c39695588a825cdd4d1f5e7f45fcb0bb198cf9",
+    "docs/development/C022/evidence/attempt-03/machine/10-dll.txt": "28b31dae5d5832e7fd9b9c5512f60ba0a98eade4cd0d8d97a6a3a1715e86b514",
+    "docs/development/C022/evidence/attempt-03/machine/10-object.txt": "8381956150eab84742b8ccf4f9b0263887b740ee8af17323991c46a4c81c5d9d",
+    "docs/development/C022/evidence/attempt-03/machine/11-dll.txt": "2be64a84c580393506923ba6e4513dc1457d5dad07ee0a1e36e976087aab40ee",
+    "docs/development/C022/evidence/attempt-03/machine/11-object.txt": "fb1b59756df5ba74a7bf98f8db76802c1879fd645c33f706ffff4912dea15a7c",
+    "docs/development/C022/evidence/attempt-03/machine/12-dll.txt": "bdc27b2de08bdcd4c6e4a81b6b6a7528d2c81fe27bdea262c392f5edc79ab070",
+    "docs/development/C022/evidence/attempt-03/machine/12-object.txt": "85becd75949e1015aab03ef6221cf334dd33ff9266e35b100e04911a3a02b7ed",
+    "docs/development/C022/evidence/attempt-03/machine/13-dll.txt": "54aee6980c50a20f64da1b7d144a324a7dad2fd9a6f486d19f8ca1cb53c3a4fb",
+    "docs/development/C022/evidence/attempt-03/machine/13-object.txt": "b7c6ff74059f23ff45791421aefce38fa866c20a23c225df9bde2ef7eddb5fcb",
+    "docs/development/C022/evidence/attempt-03/machine/14-dll.txt": "fcbb561708e5e3af9ceec492fa9774fdaeae87f07e787ef72f92d7793dab6339",
+    "docs/development/C022/evidence/attempt-03/machine/14-object.txt": "514dded5a87cda38085517405b85202092f5a5e9162956433893b946868c99c7",
+    "docs/development/C022/evidence/attempt-03/machine/15-dll.txt": "687f61ffb9827a3f95117c9948cbe21ffb50011d4c8168dba6342b64e8a344ab",
+    "docs/development/C022/evidence/attempt-03/machine/15-object.txt": "488f13af8bc541e850fa6252c9aba3540499fd64e58c0ebc8e1fadd0999fa762",
+    "docs/development/C022/evidence/attempt-03/machine/16-dll.txt": "4c9cf2e70d322b583a57dab9e3cd582baae8759a280015528ce6d501541d552c",
+    "docs/development/C022/evidence/attempt-03/machine/16-object.txt": "ff53225976e90568e65f032dc8e27486c59ce55b6c9c17d369d6f6b6aff9a820",
+    "docs/development/C022/evidence/attempt-03/machine/17-dll.txt": "d9d51453428c48a9fb518c4cfffacb9cf7f01e734ed7c0660f5a92101be06288",
+    "docs/development/C022/evidence/attempt-03/machine/17-object.txt": "a2bdf4eb4046f0d570cd9c49fa2472ab20a18dd1124792de2da0427d45d8a1ba",
+    "docs/development/C022/evidence/attempt-03/machine/18-dll.txt": "726b6e8cedec3bb00f1a22eec62d57ac34e81510b315dbecd9d7be1a4f9402eb",
+    "docs/development/C022/evidence/attempt-03/machine/18-object.txt": "d26d685a1e86069ec4390a30de323cd982421255f38b0c14daf5afaef1ae6c66",
+    "docs/development/C022/evidence/attempt-03/machine/19-dll.txt": "bce7ec4ca22429247bc4e5847bffe3a35030f52067b3a9e7c45ea731c70dd62b",
+    "docs/development/C022/evidence/attempt-03/machine/19-object.txt": "d380489f4ce347f09d497195ca9369037727ffb1b87b9bd85fa7707cf2dd4c31",
+    "docs/development/C022/evidence/attempt-03/pre-execution-hashes.json": "32716132d6332c4dd233d3bc96445eef21e7ddda32fb3e33aea2c024039f0d6a",
+    "docs/development/C022/evidence/attempt-03/pre-execution-review.md": "5ff798d307933c16acccf9e8fbadc2db655b8d1e12fd72ed6d10f01f133a6e80",
+    "docs/development/C022/evidence/attempt-03/pre-execution-tools.json": "d94a33e39a3bbc9784b8a8aaf7d47957cc4278d3495c2f9fd698f9882f9c014e",
+    "docs/development/C022/evidence/attempt-03/predecessor-validation.log": "21494432ded3dc8e2fecc3474c4846349daee7a8566cd116138b666e3c5df61b",
+    "docs/development/C022/evidence/attempt-03/status.json": "edcc2e86d06c080a19ef970aec7ed846f122e5ebe13fc44f4214fd0e010b6a10",
+    "docs/development/C022/evidence/attempt-03/version-clang.log": "af10fa8230ec750ef97a58251ff307b83992508ca88a3cd081895ac21513532a",
+    "docs/development/C022/evidence/attempt-03/version-lld-link.log": "9beef411a11c2c6db5aebc9e78f9dcf454d19e80cff09fd185ec458ed3385ad5",
+    "docs/development/C022/evidence/baseline-decoders.json": "13e4e2ea7a473988f2b2c87f450782d724e2e2cdf132838978343cb7426bdce8",
+    "docs/development/C022/evidence/delivery.json": "1779c96ca91121569f3868fa72e69ccae0c6b944963f19847f8dec21c3a9d04f",
+    "docs/development/C022/evidence/independent-reader-attempt-03.log": "0cf95c8a739a07232dac38f8d0bb4984c5542927818e919543fb0932ce57b5fa",
+    "docs/development/C022/evidence/independent-reader-failure.json": "4d008001dbb226421b2219c31daaabd53fefe8987104182761a79544f04e0e2c",
+    "docs/development/C022/evidence/independent-review.json": "91f15561079376107d0b4fb91487f4e4d80fe2240da075dd08b4a3891672b754",
+    "docs/development/C022/evidence/independent_reader.py": "be42e516102c18cbfdf6dff09170c8aade1cb9e0848ac01a747d6496ac762744",
+    "docs/development/C022/evidence/interned-O0-baseline-disassembly.txt": "e8a412615ea8c3ca9d7beab4c3de26d3240b98a2384074f386ecb96d7cf265c8",
+    "docs/development/C022/evidence/interned-O0-baseline-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/development/C022/evidence/interned-O3-baseline-disassembly.txt": "fe80c73bdd55c6fb86b190215d64fbc9e7b04e38f618dd8e5401bc9072be1325",
+    "docs/development/C022/evidence/interned-O3-baseline-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/development/C022/evidence/legacy-O0-baseline-disassembly.txt": "ad85bfe37749a5018e971080f1ce5452f6801c266c7e1e9c283db1cd2995f6b3",
+    "docs/development/C022/evidence/legacy-O0-baseline-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/development/C022/evidence/legacy-O3-baseline-disassembly.txt": "26f62b33b8eb8cae4462b22aadfaa8f715977cdbbc86ca266913041e574109a0",
+    "docs/development/C022/evidence/legacy-O3-baseline-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/development/C022/evidence/machine_reader.py": "6b245aa0584c1a7a070d39d4888227f12fa480ba121326d2c1fa05ddef8fe95d",
+    "docs/development/C022/evidence/predecessor-check.json": "77ab1a8417d3a0634afa4accea92b6bf08aa5528b3459021e1f1188fda75e70a",
+    "docs/development/C022/evidence/predecessor-current-head-validation.log": "21494432ded3dc8e2fecc3474c4846349daee7a8566cd116138b666e3c5df61b",
+    "docs/development/C022/evidence/reader-repair-01/freeze.json": "79a34bce669e173e1955ef15ddb699ebd44c216de0f999adcb33ec4a71c5de03",
+    "docs/development/C022/evidence/reader-repair-01/held.json": "fc560d8f217eb5c645b5fff0170566211242852d05f3eadb2ca3a60fdc574cfb",
+    "docs/development/C022/evidence/reader-repair-01/machine_reader.py": "91edddfb11ddc1befdbd1794f937d82f4979c315b3452ab98da1d68302e4e58c",
+    "docs/development/C022/evidence/reader-repair-01/pre-use-review.md": "44d08ae8edd80ee11e6916b60d30a8d338d3d4a82614da3d59ebab1a02e0f3b3",
+    "docs/development/C022/evidence/reader-repair-01/run_reader.py": "ad6efb4d0e68bc2aa5dda17a9ec85c93441a7ebf2e12b2d81eaa3d86df5d1151",
+    "docs/development/C022/evidence/reader-repair-02/failure.json": "7d6dfeea078d1cf5d45f4885f507fafd934cefe58467f386cd7dc04e10a40dc5",
+    "docs/development/C022/evidence/reader-repair-02/freeze.json": "d35d5bd696e0a8dadf8ac3a4937303961b49ec0f61a718f0c80339576ebf908a",
+    "docs/development/C022/evidence/reader-repair-02/machine_reader.py": "dffc9379a2081006df79c92fefe93486fa0e699719dead005b6b8013e1a2ad37",
+    "docs/development/C022/evidence/reader-repair-02/pre-use-review.md": "f868f542ec115e2201a5074aace7c6f49fd151f4869b96d93593dc3807fd6c95",
+    "docs/development/C022/evidence/reader-repair-02/reader.log": "6a8fd21afba8fae73d54bbc958f2454019879fd2760d20436053ec0b9bd90327",
+    "docs/development/C022/evidence/reader-repair-02/run_reader.py": "e2f94a0691f8e1d5dcd2dd82a47fd698edbd8da1c7f57b45dafe3f0548fda6fc",
+    "docs/development/C022/evidence/reader-repair-03/freeze.json": "152f8766e645211b722620d4e4ea907bd3c9d4d2fda1a01872d1de87a5995baa",
+    "docs/development/C022/evidence/reader-repair-03/machine_reader.py": "119f4b5b55fd182461f62380d8db49453283a32ded538866282f1acac56eecc2",
+    "docs/development/C022/evidence/reader-repair-03/pre-use-review.md": "82be70dfed8bb64ea5e1f68864ad8e502324eae4227f4357c402cf245fa6f726",
+    "docs/development/C022/evidence/reader-repair-03/reader.log": "a912513e0ecd484a274c059b488f17f44753d01abfffe1c3a7d5a2eabb7a6286",
+    "docs/development/C022/evidence/reader-repair-03/run-receipt.json": "1de5bbc034d4824c3dfc391df9c561b40cb214c5022167cd3830686510bc6330",
+    "docs/development/C022/evidence/reader-repair-03/run_reader.py": "4bb7d62cc42c7e4906405d69ed8959e31ee093a40ebcd6c946a31c90ab7379a3",
+    "docs/development/C022/evidence/validation.json": "29fdb288de1d9b95fd40fef6afd15eed35015a2dde3efd0efe360b3b0ee5115a",
+    "docs/development/C022/EXPERIMENT.md": "db3da4b1f4cdbc8db0f716956575aaa8c2a949a1f4f8f363d35a46077ea9cbee",
+    "docs/development/C022/INDEPENDENT_REVIEW.md": "b85869c0c58637ee4cb830844de128e18f8e67747706fe94638c93fbbbc6b6f7",
+    "docs/development/C022/LEGALITY_AUDIT.md": "cc7acc05054a119496d55afbdf6d4c92d8466d6cc1e6dc0fdf5ab8c07527c3ee",
+    "docs/development/C022/MECHANISM_AUDIT.md": "aa2345b7b1cb3788f032844076cfefeaaf42e51ece8c22ee2a693d9b92791cf8",
+    "docs/development/C022/PROPOSAL.md": "6ec49c5e5c0ee3c52cd69099cc30e5a6b340baadf0611b9edf96a19809109223",
+    "docs/development/C022/ratio-timeline.aud": "7f237a18d8178ef4b18fec5be0f45dd935cee6e47ed28569ac68c5ad1aa284b5",
+    "docs/development/C022/README.md": "202693f746dac1d528a8539661b620bbf2dcf727df9a44d7320e4f0f6b66f87d",
+    "docs/development/C022/RESULTS.md": "34120318fe66262b5d11bb5a3f58227ed0b7e22a3a1f94fdaa221e48f47ed902"
+  },
+  "tool_hashes": {
+    "C:\\Program Files\\LLVM\\bin\\clang.exe": "986af49c2d1eefeac324f724ff54597753d1053927fa5d58a37a457f578e1cf8",
+    "C:\\Program Files\\LLVM\\bin\\lld-link.exe": "72de1900946337aba56616b14713a2efa293ecdf54b945a9d7d0f6676c3b9ecd",
+    "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe": "bfdc5de7c990d201a1393dea95a9dae6dac2dd42f50f5f367b215ec73ae1f5aa",
+    "C:\\Program Files\\LLVM\\bin\\llvm-readobj.exe": "0d4c7679f1fca788f765623116e77cef96571d8ff12e3b6dbe36693e472af571",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\rustc.exe": "1a9f8c489a90009ce5db828d0a7436a1354789c42590d73ff5cc8b4e53695612",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\cargo.exe": "5615085f39570e13b4abd6f23e3302521a0ec570b2dd5182e39a98a87e5e9584",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\..\\MusicalQ\\.tools\\cargo\\bin\\cargo.EXE": "6f4bef66261261fcb43131be8720bab817d403a09edec7455c371974b90bdb7e",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\..\\MusicalQ\\.tools\\cargo\\bin\\rustc.EXE": "6f4bef66261261fcb43131be8720bab817d403a09edec7455c371974b90bdb7e",
+    "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe": "8bb6fa8c283b4d92120b1ef249a9b311b0f804d4cabbe9981159976c8be76a5e",
+    "C:\\Python313\\python.exe": "7d96a4ed35d6e596cd9dd8933feafc66349cc21f75be3b15c89fd336e50140c1",
+    "C:\\Windows\\System32\\kernel32.dll": "8f8629741558b5df71def4e1dd8ef9645d4f806b949762c47757c50fea1a9e6d",
+    "C:\\Windows\\System32\\pdh.dll": "e19f792a1e033870b263027f181274adff7d7ee1198471336547a77498a6ef4e"
+  },
+  "hardware": {
+    "processors": [
+      {
+        "Name": "Intel(R) Core(TM) i9-14900HX",
+        "NumberOfCores": 24,
+        "NumberOfLogicalProcessors": 32
+      }
+    ],
+    "os": {
+      "Caption": "Microsoft Windows 11 Home",
+      "Version": "10.0.26200",
+      "BuildNumber": "26200",
+      "OSArchitecture": "64-bit"
+    }
+  },
+  "attempt": "docs/development/C023/evidence/attempt-01",
+  "executable": {
+    "path": "artifacts/development-C023/attempt-01/compiler/interval_benchmark.exe",
+    "sha256": "bc7ccf5a347b7303d52370e46166a0ac593fe215f734a4cedbd1cf9374f3e8ed"
+  },
+  "incoming_handoff": {
+    "path": "artifacts/development-C023/attempt-01/incoming-handoff.md",
+    "sha256": "e2931e4ffcfa92f914ca35f64c8b8b69e17551f6fb46317989092572e0950ea0"
+  },
+  "commands": [
+    {
+      "argv": [
+        "rustc",
+        "--print",
+        "sysroot"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C023/evidence/attempt-01/version-sysroot.log",
+      "sha256": "3d346cdc2f4cf251f3251a6b0475e34adc9a31a3e2e3ab4301ae6e8aa8442d12",
+      "scope": "tool identity query before producing build"
+    },
+    {
+      "argv": [
+        "C:\\Python313\\python.exe",
+        "scripts/validate_c022.py",
+        "--historical",
+        "--require-independent-review"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C023/evidence/attempt-01/predecessor-validation.log",
+      "sha256": "06fe9463b0b4fb0f23b1a7653638e9878c081c71c233177e6e3fb067db718a26"
+    },
+    {
+      "argv": [
+        "C:\\Python313\\python.exe",
+        "scripts/analyze_c023.py",
+        "--self-test"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C023/evidence/attempt-01/analyzer-controls.log",
+      "sha256": "bbe9e80c6abd94bcacf6ef11b65dc34dd348b0a9ec8c02b5537e702113980668"
+    },
+    {
+      "argv": [
+        "rustc",
+        "--version"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C023/evidence/attempt-01/version-rustc.log",
+      "sha256": "3397f54a03033c1b027496d83acc64e8f3ceeb4017e0575150f78726edce8a1a"
+    },
+    {
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C023/evidence/attempt-01/version-cargo.log",
+      "sha256": "5f9bdc5e0a6960db4a3cc66e9b3ae15bad5b9b506e8b7c49739c88dc5355c3f1"
+    },
+    {
+      "argv": [
+        "powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false); @{processors=@(Get-CimInstance Win32_Processor | Select-Object Name,NumberOfCores,NumberOfLogicalProcessors); os=(Get-CimInstance Win32_OperatingSystem | Select-Object Caption,Version,BuildNumber,OSArchitecture)} | ConvertTo-Json -Depth 4"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C023/evidence/attempt-01/hardware.log",
+      "sha256": "ef0646e8ec4a6eb745ab8a895fd260a1369dcbf1c920fc21020c43ed8dbfcbbc"
+    },
+    {
+      "argv": [
+        "cargo",
+        "build",
+        "--release",
+        "--offline",
+        "--locked",
+        "--example",
+        "interval_benchmark"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C023/evidence/attempt-01/cargo-build.log",
+      "sha256": "2a8436e25af15e983f8e129093791c302328b3d209aa41c9c3d70f34ffa9abe1"
+    },
+    {
+      "argv": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C023\\attempt-01\\compiler\\interval_benchmark.exe",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C023\\attempt-01\\verify",
+        "--run-index",
+        "0",
+        "--phase",
+        "verify"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C023/evidence/attempt-01/verify.log",
+      "sha256": "c056fae75f3ce1b30b956646b8894364017f4c7c79503bb87fa267961e62b080"
+    },
+    {
+      "argv": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C023\\attempt-01\\compiler\\interval_benchmark.exe",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C023\\attempt-01\\run-0",
+        "--run-index",
+        "0",
+        "--phase",
+        "measure"
+      ],
+      "exit_code": 1,
+      "log": "docs/development/C023/evidence/attempt-01/measure-0.log",
+      "sha256": "9dd04d292fec2f28451af3f83e947261c16a90377ac900c7788eb7a7ad64b369"
+    }
+  ],
+  "workers": [
+    {
+      "phase": "verify",
+      "path": "artifacts/development-C023/attempt-01/verify/results.json"
+    },
+    {
+      "phase": "measure",
+      "run_index": 0,
+      "directory": "artifacts/development-C023/attempt-01/run-0"
+    }
+  ],
+  "quiet_gates": [
+    {
+      "run_index": 0,
+      "path": "docs/development/C023/evidence/attempt-01/quiet-0.json",
+      "sha256": "ab6dd2ae878a6e3d0a34d7b3c7a1837a1df538c5a23db2732af21fee1bacc6f7",
+      "gate_pass": false
+    }
+  ],
+  "analyses": [],
+  "campaign_decisions": [
+    {
+      "case": 0,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 1,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 2,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 3,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 4,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 5,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 6,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 7,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 8,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 9,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 10,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    },
+    {
+      "case": 11,
+      "run_statuses": [],
+      "decision": "INCONCLUSIVE_NO_COMPLETE_CAMPAIGN"
+    }
+  ],
+  "compiler_changed": false,
+  "default_changed": false,
+  "frontend_revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+  "performance_measured": false,
+  "completed_timing_runs": 0,
+  "completed_pairs": 0,
+  "artifact_hashes": {
+    "artifacts/development-C023/attempt-01/compiler/interval_benchmark.exe": "bc7ccf5a347b7303d52370e46166a0ac593fe215f734a4cedbd1cf9374f3e8ed",
+    "artifacts/development-C023/attempt-01/incoming-handoff.md": "e2931e4ffcfa92f914ca35f64c8b8b69e17551f6fb46317989092572e0950ea0",
+    "artifacts/development-C023/attempt-01/run-0/abort.json": "a2fa64fb195badcfe4bbb1a416357f743f76d3e0588be501ba8dbee1bffaabc6",
+    "artifacts/development-C023/attempt-01/run-0/cases/00/case.json": "d07ccfbbd3c2fd0f2308e475fa62252c60c9430edefe313cbac5581958507019",
+    "artifacts/development-C023/attempt-01/run-0/cases/00/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/00/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/run-0/cases/00/reference-parameters.bin": "c8c6d2a1425fd56ab0215c9b44681eeaea032ec8a76ead7a11c2865ed91ea959",
+    "artifacts/development-C023/attempt-01/run-0/cases/00/reference-states.bin": "9c0aaf69fc209ce8e387ff66e71d284e9b781f17a008c5afa25b0fc6fbed2b67",
+    "artifacts/development-C023/attempt-01/run-0/cases/01/case.json": "51c56cbc54ad1633f127c705b71011a7eb8109e1f42230e21efc0e52e7aaca0e",
+    "artifacts/development-C023/attempt-01/run-0/cases/01/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/01/reference-output.bin": "d964b10bb6eb4fe7760806f5478d50ec38da7243e2acda6e963daff6cd2cc34c",
+    "artifacts/development-C023/attempt-01/run-0/cases/01/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/run-0/cases/01/reference-states.bin": "9706836649f24347d17660dd904036dcd4751101bce8e53ae1173f48b261431b",
+    "artifacts/development-C023/attempt-01/run-0/cases/02/case.json": "c2fce1a3fb508ab859647d2ab0ec74cc518f949e6cc27712b47b9d3a71555885",
+    "artifacts/development-C023/attempt-01/run-0/cases/02/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/02/reference-output.bin": "07aae83a94bd2f7d3bef29f104591ca5744c6c2c7812b503bf566c24f9d9f47a",
+    "artifacts/development-C023/attempt-01/run-0/cases/02/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/run-0/cases/02/reference-states.bin": "31f13430075707fa87905528a5d867b092ca2cfaf026bcb5156ea48bc200c1ba",
+    "artifacts/development-C023/attempt-01/run-0/cases/03/case.json": "324df62b80cc6b12bed4302b5e6382f8932bc5df20e0b371b427f577d8c69365",
+    "artifacts/development-C023/attempt-01/run-0/cases/03/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/03/reference-output.bin": "16e18b4a34f9e86f385143a76ec16ce240af480dfdd36c95664d18203aee9a89",
+    "artifacts/development-C023/attempt-01/run-0/cases/03/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/run-0/cases/03/reference-states.bin": "e9206fe7f80b0d90f9e781d74b3c98e4700832644483bb74d8d8bd6cbbbbaffd",
+    "artifacts/development-C023/attempt-01/run-0/cases/04/case.json": "c1fc6c0ab62d26f196edeec6667b122844bcb3ed10c3deec30b0541401ba37a3",
+    "artifacts/development-C023/attempt-01/run-0/cases/04/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/04/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/run-0/cases/04/reference-parameters.bin": "f2bca005daaac791d2cd53cee1cd0467cb471e9f111bfff5592dddef3ef5a435",
+    "artifacts/development-C023/attempt-01/run-0/cases/04/reference-states.bin": "85fead79ec54957b133387d20d38c189278cda0725f64d9c27aeedc22c640e26",
+    "artifacts/development-C023/attempt-01/run-0/cases/05/case.json": "b1a98a6678e27443b303c74018cd531b1016b45741b4c646037d8bfc38699451",
+    "artifacts/development-C023/attempt-01/run-0/cases/05/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/05/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/run-0/cases/05/reference-parameters.bin": "39bfe711c23f4f62da64988cebea87accdb87548265b90aa2e18e6a7ab909ec9",
+    "artifacts/development-C023/attempt-01/run-0/cases/05/reference-states.bin": "3b87d06318cc2b6a166ae725a913e446f3b07d73ee8591364d29b26664edbffa",
+    "artifacts/development-C023/attempt-01/run-0/cases/06/case.json": "45f0eb127b53b3f9f751f0e07f645ce97fbe957fee673cc594ff46f9d905e994",
+    "artifacts/development-C023/attempt-01/run-0/cases/06/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/06/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/run-0/cases/06/reference-parameters.bin": "c8c6d2a1425fd56ab0215c9b44681eeaea032ec8a76ead7a11c2865ed91ea959",
+    "artifacts/development-C023/attempt-01/run-0/cases/06/reference-states.bin": "9c0aaf69fc209ce8e387ff66e71d284e9b781f17a008c5afa25b0fc6fbed2b67",
+    "artifacts/development-C023/attempt-01/run-0/cases/07/case.json": "8902eeeb90d8bd1a1c58f46db72ccd537eb61285a560521cf85d5f0bac4c06d2",
+    "artifacts/development-C023/attempt-01/run-0/cases/07/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/07/reference-output.bin": "d964b10bb6eb4fe7760806f5478d50ec38da7243e2acda6e963daff6cd2cc34c",
+    "artifacts/development-C023/attempt-01/run-0/cases/07/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/run-0/cases/07/reference-states.bin": "9706836649f24347d17660dd904036dcd4751101bce8e53ae1173f48b261431b",
+    "artifacts/development-C023/attempt-01/run-0/cases/08/case.json": "3f61f5f3a322473cc95a7e8bfa159be0f850cc2703d0029007403a7c61f30ccf",
+    "artifacts/development-C023/attempt-01/run-0/cases/08/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/08/reference-output.bin": "07aae83a94bd2f7d3bef29f104591ca5744c6c2c7812b503bf566c24f9d9f47a",
+    "artifacts/development-C023/attempt-01/run-0/cases/08/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/run-0/cases/08/reference-states.bin": "31f13430075707fa87905528a5d867b092ca2cfaf026bcb5156ea48bc200c1ba",
+    "artifacts/development-C023/attempt-01/run-0/cases/09/case.json": "c2f46a749c25e48f6c4d969a4ff0c36b55dd47ebb40f4c70d05c04ede5e9c3a5",
+    "artifacts/development-C023/attempt-01/run-0/cases/09/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/09/reference-output.bin": "16e18b4a34f9e86f385143a76ec16ce240af480dfdd36c95664d18203aee9a89",
+    "artifacts/development-C023/attempt-01/run-0/cases/09/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/run-0/cases/09/reference-states.bin": "e9206fe7f80b0d90f9e781d74b3c98e4700832644483bb74d8d8bd6cbbbbaffd",
+    "artifacts/development-C023/attempt-01/run-0/cases/10/case.json": "3b23f21bdbdb4216f109842bd702575474434aca80a27a1b700e916e4d78c19d",
+    "artifacts/development-C023/attempt-01/run-0/cases/10/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/10/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/run-0/cases/10/reference-parameters.bin": "f2bca005daaac791d2cd53cee1cd0467cb471e9f111bfff5592dddef3ef5a435",
+    "artifacts/development-C023/attempt-01/run-0/cases/10/reference-states.bin": "85fead79ec54957b133387d20d38c189278cda0725f64d9c27aeedc22c640e26",
+    "artifacts/development-C023/attempt-01/run-0/cases/11/case.json": "d2de68b3bbe0cfbe90d257e69e03e316a1db63f5e59a01e751f671be5af7022f",
+    "artifacts/development-C023/attempt-01/run-0/cases/11/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/11/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/run-0/cases/11/reference-parameters.bin": "39bfe711c23f4f62da64988cebea87accdb87548265b90aa2e18e6a7ab909ec9",
+    "artifacts/development-C023/attempt-01/run-0/cases/11/reference-states.bin": "3b87d06318cc2b6a166ae725a913e446f3b07d73ee8591364d29b26664edbffa",
+    "artifacts/development-C023/attempt-01/run-0/cases/12/case.json": "635a1156041a186394888d0a07033627ef57a2946df705a5783917394c6e470f",
+    "artifacts/development-C023/attempt-01/run-0/cases/12/input.bin": "c68830a25204a09f8e77aada6bc5807f607cccaaa0ebb2a7122d317584478a8b",
+    "artifacts/development-C023/attempt-01/run-0/cases/12/reference-output.bin": "26fddb7cfcb6426b83beabfeb19e294d9f8b3e24a0bd66862838d67c01016d11",
+    "artifacts/development-C023/attempt-01/run-0/cases/12/reference-parameters.bin": "40a496d6efd78b7b8957911a0a97a1c694dbedc2ee37ec3ec12cd42f89bbd50d",
+    "artifacts/development-C023/attempt-01/run-0/cases/12/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/13/case.json": "ba78d5afec6a7a256f4c9ac0ec2895b7acc17ec8ca40f1c9ba56c7d6b799728c",
+    "artifacts/development-C023/attempt-01/run-0/cases/13/input.bin": "24137455a3d7dc9b03cbdc2ffb927241f9665a1cada1adce09d151e5a6c2b6b3",
+    "artifacts/development-C023/attempt-01/run-0/cases/13/reference-output.bin": "359b4f1113663032d75016f00ca8929dcbeb2c56a5f9a400c4a728137e80e58b",
+    "artifacts/development-C023/attempt-01/run-0/cases/13/reference-parameters.bin": "0358736256df06c69655836839c1c761227306a739049c59ef95a9a91bc78d38",
+    "artifacts/development-C023/attempt-01/run-0/cases/13/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/14/case.json": "3c39c935ce4c3909b7e0eff5aee97702523d28d33b0223f6cca240589fb4bd94",
+    "artifacts/development-C023/attempt-01/run-0/cases/14/input.bin": "24137455a3d7dc9b03cbdc2ffb927241f9665a1cada1adce09d151e5a6c2b6b3",
+    "artifacts/development-C023/attempt-01/run-0/cases/14/reference-output.bin": "47cc4adf4532ce7fdd914ef8d1bc1d62966c69befb9f5f655b4deda6326af41f",
+    "artifacts/development-C023/attempt-01/run-0/cases/14/reference-parameters.bin": "0358736256df06c69655836839c1c761227306a739049c59ef95a9a91bc78d38",
+    "artifacts/development-C023/attempt-01/run-0/cases/14/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/15/case.json": "2455d44d3a94cf930f8c75cdc83dc9e179af5518ca329c0c7a82ad660938ba74",
+    "artifacts/development-C023/attempt-01/run-0/cases/15/input.bin": "24137455a3d7dc9b03cbdc2ffb927241f9665a1cada1adce09d151e5a6c2b6b3",
+    "artifacts/development-C023/attempt-01/run-0/cases/15/reference-output.bin": "532a9996bf0a0ebe62328b52890331c98fc3d6eb316dbe2a2125bec4d860f7e2",
+    "artifacts/development-C023/attempt-01/run-0/cases/15/reference-parameters.bin": "0358736256df06c69655836839c1c761227306a739049c59ef95a9a91bc78d38",
+    "artifacts/development-C023/attempt-01/run-0/cases/15/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/16/case.json": "28c9a0a09fcdcf54452402e5f6c63c83a1a4c86c571d085fcb6a297048f3d04f",
+    "artifacts/development-C023/attempt-01/run-0/cases/16/input.bin": "24137455a3d7dc9b03cbdc2ffb927241f9665a1cada1adce09d151e5a6c2b6b3",
+    "artifacts/development-C023/attempt-01/run-0/cases/16/reference-output.bin": "0556828d3ce6949d4268ee5ff557cb64f915901e37757047f4108f8ef4ed6080",
+    "artifacts/development-C023/attempt-01/run-0/cases/16/reference-parameters.bin": "66e39e41bccc0a57ae90a77b426f4075e81ba877b0653c3aabe0a9e00762769c",
+    "artifacts/development-C023/attempt-01/run-0/cases/16/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/cases/17/case.json": "6254d938c42f5966a43cf95a6e4ff6cc340a8cf2cb246fc2b5ec882ab9b36200",
+    "artifacts/development-C023/attempt-01/run-0/cases/17/input.bin": "011baf6523cb1d0ac876ad4acd0662534a9bf8599b65eb33918260292d74fa99",
+    "artifacts/development-C023/attempt-01/run-0/cases/17/reference-output.bin": "0556828d3ce6949d4268ee5ff557cb64f915901e37757047f4108f8ef4ed6080",
+    "artifacts/development-C023/attempt-01/run-0/cases/17/reference-parameters.bin": "f6266df512f071ac505eed191ae133d690a7755f1f079e31cd24da47ac98e3ae",
+    "artifacts/development-C023/attempt-01/run-0/cases/17/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/run-0/gate-aborted.json": "dd4cab13064f8f1ee9a91e1027db5e58742008f91546244cbc8301a462052b1b",
+    "artifacts/development-C023/attempt-01/run-0/gate-stop.json": "3570d496a1f8d80572616086dc64557239549fcf654b6ada9b56605e8ffa2a96",
+    "artifacts/development-C023/attempt-01/run-0/modules/gain-O3/descriptor.bin": "0a512cc11c6d89e60e7eeee48ec2d7dc62cb0255069955a7bdc6ca2623e1eb9f",
+    "artifacts/development-C023/attempt-01/run-0/modules/gain-O3/gain-first-frame.ll": "f3708bb5838dc5f2690137fb4e1b2f8e4804c8206d5790bfb16b3c99886dcff8",
+    "artifacts/development-C023/attempt-01/run-0/modules/gain-O3/gain-legacy.ll": "f3708bb5838dc5f2690137fb4e1b2f8e4804c8206d5790bfb16b3c99886dcff8",
+    "artifacts/development-C023/attempt-01/run-0/modules/gain-O3/initial-parameters.bin": "d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57",
+    "artifacts/development-C023/attempt-01/run-0/modules/gain-O3/source.aud": "5c1854518709830c2e0b840ca727f4ffc8f9e6e1a7d8b93cd9305552d09a59c6",
+    "artifacts/development-C023/attempt-01/run-0/modules/poly-O0/descriptor.bin": "5a3c66e5aa41f3f175f1f08c066338c40c1a74e256899e1ed46d6e2599b47e4d",
+    "artifacts/development-C023/attempt-01/run-0/modules/poly-O0/initial-parameters.bin": "fac4eb4c54d53809a7a012b96129064aa014f7661cefbf677f06aa69e667a598",
+    "artifacts/development-C023/attempt-01/run-0/modules/poly-O0/source.aud": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796",
+    "artifacts/development-C023/attempt-01/run-0/modules/poly-O3/descriptor.bin": "5a3c66e5aa41f3f175f1f08c066338c40c1a74e256899e1ed46d6e2599b47e4d",
+    "artifacts/development-C023/attempt-01/run-0/modules/poly-O3/initial-parameters.bin": "fac4eb4c54d53809a7a012b96129064aa014f7661cefbf677f06aa69e667a598",
+    "artifacts/development-C023/attempt-01/run-0/modules/poly-O3/source.aud": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796",
+    "artifacts/development-C023/attempt-01/run-0/prepared.json": "bfd45e170c4401c4d66e2ed42fb220977fb30c3caf6f672ae972fdcda914cf4c",
+    "artifacts/development-C023/attempt-01/run-0/ready.json": "fb315553f64e266ca8de65421bfa786bc4796949c908b372ac578ef19f7d9941",
+    "artifacts/development-C023/attempt-01/run-0/schedule.json": "9f847f72f4f3f82a15b0325cea8758194c0cf1381b58311bd860767a85fbf842",
+    "artifacts/development-C023/attempt-01/sources/Cargo.lock": "af233c6a7b20ee77effd96ae5234519272be25b8f60fde73612a5ceb9db0938e",
+    "artifacts/development-C023/attempt-01/sources/Cargo.toml": "320be9af8d9eef3e0a56f0c10f8201896c3fb26162d5b5a2d783672c1f673f73",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C005/held-out.aud": "2f85e9f93cc3bc0299c48faa701f758f635c9f97b6b48bf907f2e25f074f347e",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C005/held-out.json": "a2d233ce3e1bcc19dad4841b7ef99890f08c30d26aa6babade5a2a6d3540a652",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C007/held-out.aud": "32089e9f155321c2c75f348a2076724e660edcbda1824e8daadd24e40b35fb12",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C007/held-out.json": "bc570127f06cdd35274bed2093c9193d3434cab1913327ce6c860eb300b6e619",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C008/held-out.aud": "0032fa4aa20e8517503ab21c62e80dda7ee07641a5b7e93aea80c5496912fda5",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C008/held-out.json": "036f3c5efbaa210d523b9fac1b48e1dbba9e7ebae16c0895476a62c73bae0b61",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C009/held-out.aud": "9a5ef5c6db9edc533284eafaca21acb2f666b90535950715a595d2ca90fba0cf",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C009/held-out.json": "d4b5f70745cea6c9a2ebb4c34f7c97de1b164d0f3956833aaef6fd72e54dbcd2",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C010/held-out.aud": "517b84777dad922f83f085a0c6218153a48d3dc64a390ccdf14d4d6a6216a8c3",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C010/held-out.json": "9089d5d3e97833f39f49673fc1ca3db78be7c95a9a064fe1f183189aad349867",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C011/held-out-v2.aud": "5f3974bafca2e5748828cc604ce531fc9fec617fe591bbd6971d9b5d1d0f291d",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C011/held-out-v2.json": "b2097e6cf1cfe43c2613f42e994fcb210b7a5ad2c7cb8550538f0fbc89462f18",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C011/held-out.aud": "4ec6ee7a6f33ef89c2b17caf953c4f2a67dc919065b92f0b6c2484441df36f7b",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C011/held-out.json": "f74711fae4990e248344d2011fa34997938cd99217fd72aae639c64e559f1621",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C012/held-out.aud": "506448006cc145e6fcfc88295f21e5243dc419e7833a5727456de677d3ecdea5",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C012/held-out.json": "57bab054a0594891d4709261a7177e19be11e0ac5d4137d67418660166d9fe17",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C013/held-out.aud": "cd5c23f336d96ed1757474c00fbea23dffc7ea443ac803f342e6328d69ab8dd1",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C013/held-out.json": "4d44ba4a1ac5adb11c1aba3c1ccf067d26e2f96902935f7be904084495bd5ac0",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C013/poly.aud": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C014/held-out.aud": "ec49e98c1722560e387143230fc39cfa3bfe6236a0716c799e0fddaaa43c9189",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C021/ANALYSIS_DESIGN.md": "b5117ce1a406346660898c3460f341dd946801ac6518ff64bf0b513758507527",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C021/CONTRACT_AUDIT.md": "9c6c2c7cd048e85e64804904bb48ad0b988be2482ffca0ca0712f8b972ce7ff4",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C021/evidence/independent_reader.py": "5b5b0d9836c96f3ccb556dd4e6c6c12c620c4878cda224587f5c34ef1da26f9c",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C021/EXPERIMENT.md": "d51bc00f208fffc4d2e0b785769feffe5f20ffc6646ec2d20109919cb9edd822",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C022/CONTROLS.md": "6be7711c5e69ecc317c1978e6e2c15574dc1cb2d464c68862a805c75ae6a345f",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C022/evidence/attempt-03/pre-execution-review.md": "5ff798d307933c16acccf9e8fbadc2db655b8d1e12fd72ed6d10f01f133a6e80",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C022/evidence/independent_reader.py": "be42e516102c18cbfdf6dff09170c8aade1cb9e0848ac01a747d6496ac762744",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C022/evidence/machine_reader.py": "6b245aa0584c1a7a070d39d4888227f12fa480ba121326d2c1fa05ddef8fe95d",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C022/EXPERIMENT.md": "db3da4b1f4cdbc8db0f716956575aaa8c2a949a1f4f8f363d35a46077ea9cbee",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C022/LEGALITY_AUDIT.md": "cc7acc05054a119496d55afbdf6d4c92d8466d6cc1e6dc0fdf5ab8c07527c3ee",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C022/MECHANISM_AUDIT.md": "aa2345b7b1cb3788f032844076cfefeaaf42e51ece8c22ee2a693d9b92791cf8",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C022/PROPOSAL.md": "6ec49c5e5c0ee3c52cd69099cc30e5a6b340baadf0611b9edf96a19809109223",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C022/ratio-timeline.aud": "7f237a18d8178ef4b18fec5be0f45dd935cee6e47ed28569ac68c5ad1aa284b5",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C023/declaration.json": "6d8fce36b87b352eb3c4db51cb2fdb828d14dc55ccafe9cf54c9f5a9f5cf7bfa",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C023/evidence/attempt-01/pre-execution-review.md": "c5f31f70c7ac50bafca02331740dcaaa164f5787742a7fd6f346592a885ac498",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C023/evidence/independent_reader.py": "aca97fc9396bd5f88b904ebebc541bb8a6d373e101d329a505ec42f300e98fea",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C023/EXPERIMENT.md": "48d9c7d21c4532606e564a29aab254aca291feda336cd5f39fd84230e228a5ac",
+    "artifacts/development-C023/attempt-01/sources/docs/development/C023/METHOD_REVIEW.md": "683b29484c30d88ce153f206a18bc99fa9cf9cd92aafae3c5dcdd23acf649bb1",
+    "artifacts/development-C023/attempt-01/sources/examples/accumulator.aud": "9cf3f423711888efa6078241a9fbd4bcb5287eef38cd33fa54d83647f338b15b",
+    "artifacts/development-C023/attempt-01/sources/examples/allocation_benchmark.rs": "3121514ea0603b9991e4812fc063b8670728e444550b928611ca9b8b0b68095b",
+    "artifacts/development-C023/attempt-01/sources/examples/batch_benchmark.rs": "5ef143e923ca8da0fe8868377f7b284eec36175dfc0e3a0b4a9c89efbe96ac65",
+    "artifacts/development-C023/attempt-01/sources/examples/block_benchmark.rs": "f3bf938be936d5666e2a6f55773e161196d6d61a207a4fe4252c57d3c6818342",
+    "artifacts/development-C023/attempt-01/sources/examples/conditional.aud": "61515c59d74392e03be6fa99ade6d587b21fa4d61616a82e855ddb652d39cfa1",
+    "artifacts/development-C023/attempt-01/sources/examples/conditional_tone.aud": "64380290d59fbc6289115adf8f3802ea1f42413c8d31844fcef0f81a35535eec",
+    "artifacts/development-C023/attempt-01/sources/examples/cooperation_effect.aud": "a95c284968d50b55f907db2effdda24e6bdcc9e798a4e7465e4e6a54b5bb1e93",
+    "artifacts/development-C023/attempt-01/sources/examples/decay.aud": "33ca2892659cfeec73425b2d7d3f9131a5cc536517b566e1a14cfb1fec301626",
+    "artifacts/development-C023/attempt-01/sources/examples/gain.aud": "5c1854518709830c2e0b840ca727f4ffc8f9e6e1a7d8b93cd9305552d09a59c6",
+    "artifacts/development-C023/attempt-01/sources/examples/inspect_public_object.rs": "f4b951a9e2a254b0f732c22fd3a80ec62baf0b39c97f1e9473bdf94965ac1e33",
+    "artifacts/development-C023/attempt-01/sources/examples/integer_pulse.aud": "0a69debfc84012d9f4ed155f2810e9b458afe2c2c5a84cc06920477a244ef565",
+    "artifacts/development-C023/attempt-01/sources/examples/interval_benchmark.rs": "60e46ed52804be756656e2c7f648056e9cfd97a137e87a3df2562af14930d2fa",
+    "artifacts/development-C023/attempt-01/sources/examples/math_voice.aud": "a1a77b9665672885d09b80c7988eeab53909bb58e4e8845809c7443b9d74d448",
+    "artifacts/development-C023/attempt-01/sources/examples/pressure.aud": "0f74e60e75467e4b59fcd22772e85195557541732ec4122a1b2d84cacce4d361",
+    "artifacts/development-C023/attempt-01/sources/examples/recurrence.aud": "e7f9c89a629cb97c2bb6544cb01d2ba7c96ab887ab8a0a5a68fee8b808e4e1c8",
+    "artifacts/development-C023/attempt-01/sources/examples/tick_compile_inputs.rs": "d1f3719383447c80bcfdcfe28214dc09898fb35bdc9c747652ba24ee60cc7279",
+    "artifacts/development-C023/attempt-01/sources/MusicalQLang_Codex_Claude_Compiler_Master_Prompt.md": "55e24aa2bd92dbeb586e50b6632e280e919ca6a96d8607f7bf77642202851088",
+    "artifacts/development-C023/attempt-01/sources/rust-toolchain.toml": "c8ca4d59d91d1a0cdff09a489b9c892be97597af7cf6853bfc937293b08456d8",
+    "artifacts/development-C023/attempt-01/sources/scripts/analyze_allocation_benchmark.py": "d899c70e36d2fe4db7474bb2a5337e479691378469b204a1099ab76c14eaf13a",
+    "artifacts/development-C023/attempt-01/sources/scripts/analyze_batch_benchmark.py": "d91e6f9c57f1942f23733b1c054b58d71f3b40c5831acd1b08b09b404d04c18a",
+    "artifacts/development-C023/attempt-01/sources/scripts/analyze_c023.py": "e9603b921f83361569f896717dcb7d48e27105eeea324a38eff0e97b40069d5d",
+    "artifacts/development-C023/attempt-01/sources/scripts/audit_c014.py": "65509d58335b17be24d56b383ebd60129347169f17d4be0df84e0b6373d395d8",
+    "artifacts/development-C023/attempt-01/sources/scripts/audit_c015.py": "0c854e6390e206d4526816123653921ae2c2a5af6ab86c685906dfacc3ba0239",
+    "artifacts/development-C023/attempt-01/sources/scripts/audit_c016.py": "025b61787034072d060cccab2a85b86d53fb8e35f293a6989baa8b2278ac3828",
+    "artifacts/development-C023/attempt-01/sources/scripts/audit_c018.py": "6da92ae27702c34b4b288bf16446ad4d9e59cdc3fb1d998334e73d7d27de41b4",
+    "artifacts/development-C023/attempt-01/sources/scripts/build_research_pack.py": "ff6c256d72eb1b18ebd0010123d8e97a434cdbc0e7495b9ef525a39118034e6b",
+    "artifacts/development-C023/attempt-01/sources/scripts/cooperation_artifacts.py": "fc59d5e47735e830e50cba3f2fcbc7c0167ae8a65d07fedbdde6779b7ed73a9d",
+    "artifacts/development-C023/attempt-01/sources/scripts/env.ps1": "b5b79eed4dc0c4836cd02cce26d2ef19272629a2a9db522373b24e486cad6044",
+    "artifacts/development-C023/attempt-01/sources/scripts/evidence_integrity.py": "c4a1857c1074ec2cefd3528bd2d2b241f90d44475a66b5c4b2187a73f616b269",
+    "artifacts/development-C023/attempt-01/sources/scripts/inventory_research.py": "7d4a4d665d17a04d6bac574af017ebf309f0cc753443cd8fbaf0ceef41ceb10e",
+    "artifacts/development-C023/attempt-01/sources/scripts/observe_c015_baseline.py": "1247a9a9556eb4f47ee50d7c4e324b1c16cb6d8bb3178f674399cdea862403a1",
+    "artifacts/development-C023/attempt-01/sources/scripts/reconcile_research_intake.py": "2d5f39337e09f75073ee6cae7fa3e0f6165085758bbc6cae2935b6a837bcf7d1",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_allocation_benchmark.py": "0b4c6acb636d8b38bb81831e7151bc2007f6e499538425a76a0fe55ac2e9cfcd",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_allocation_validation.py": "634e9564db28974c92120a2fb35d353d91d4ef82069c3e96ad92b52bbca220b0",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_batch_validation.py": "e481734c6aced059969530e50b3656fdfdfe722c86375e837612f9fafb7b5397",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c011.py": "fdc1974794096d1a9ba4c5d64884bde86461d73724a12487f9fc05c7084065ad",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c012.py": "77762f03bf724f9ce796e117ed8aa7898814bd8c78c9fe6ce77d20464abc3bbc",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c013.py": "7c715677de8f3ed9a7f127aadb8ddbf8bd9281d47da1c128ce61f0e9369ce68b",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c014.py": "23d614981f40ae1423b126ee268802320dfed2518f40beaf4fe6e0b18bb7931e",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c015.py": "d9339c1ad96ffda8be101f20b27361f99669473689dcd6d8ac3fe4c09733dfac",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c016.py": "9de81745fdfcf85310196f5b42251dd18f26bda4bfdd102275f45bf73f69ae93",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c017.py": "fd9b23f3fafbc4f67ec5272b3230d6559bbcc054c2fea3f74d1be5928305a4cb",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c018.py": "e75bc9eeeeb0f8cbfda6af229f40509b0a2e3003fb0fc2842802b64260fce0cb",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c019.py": "0ac1a0467e69ca5e9a62ad567115850ed8755092c252ff8395f56adb8ad1c50b",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c020.py": "39f57aca762af6ea8243d6a917b839459f9c1e7b242e02c6426d757248c0e508",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c021.py": "231458f0514acbf586a9ff7a312059e4758761c65eebd977be92c3f4a0942673",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c022.py": "8b82fd6f3ce2ad2c56c419e0723ca620f113878339a32238affcd1dd57e43f4c",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_c023.py": "96583c7d3e3d27595a85c68aa5ffa24c17d4d219e5be8b47259577f3a41c6566",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_compiler_validation.py": "e08dc3f0eb24ef3d41b8a6de54bd520e2697219a0001b6e269830a82a628e8c3",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_cooperation_validation.py": "3331c4053ab676d1ad48fe5a9cb7998f3a921e5274dc4170a546a93897ba2213",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_development_validation.py": "3b2f648a73804c19b579ae30e564102f7796ade16343d30e0b2ed8eb986fe6c4",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_frontend_validation.py": "f25bff77098f10dd29710cc91445d87adc162c71eef09b07473e08fc2d8e9c86",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_typed_state_validation.py": "20b38dce986b22557b417a96e87c7d36b174052089f3c84f4664ba7e7c4ffbec",
+    "artifacts/development-C023/attempt-01/sources/scripts/record_typed_validation.py": "400080d33cf572753b861246e65badb012502e734d49c12c013450d6c172680b",
+    "artifacts/development-C023/attempt-01/sources/scripts/research_counterexamples.py": "abc093572e7a77821398e6c21651e8d66b256e87765fe893f3596f1c55447e7f",
+    "artifacts/development-C023/attempt-01/sources/scripts/research_topics.py": "376193c303342e6c490e21d41e7f4a4786de051706f94f2147c95e2f72aa1137",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_allocation_benchmark.py": "f41002b04714fb64d639cbb01fe775832347e99b404c7e25869ecbff515415b1",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_allocation_validation.py": "e52389eaa9e4b7c9065ec5cc9c62117a2d1da8df6a4baf9d1cf8e21eb2467465",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_batch_validation.py": "e97e6d7dd40fa00d233bcb65b53f3968a01fcceb49dc48a0972a310afd211766",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c011.py": "0a1955d2a98ed8b073322ff352c363cce6c4cde4681d395c5a90ae1994728c3c",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c012.py": "d086536dcae79813d86585b429949446bb0b4e91ebba8f628e8dc889bfb2268c",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c013.py": "89fb1a2014835cd59825c06757bf0bafa054b41071900d6740e25d3705fd2130",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c013_delivery.py": "107b7787dc05d112057be318228ab5375f2fb8650a5bf38a5f7df75c369fc754",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c014.py": "4805cfe201b7ba19fddde50a79989f9f9abc09c84ae03411dce599f6e9d64133",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c014_delivery.py": "6416dbe63023929219e22834d0587718b6d537c2debcd651eec0a5227fc61172",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c015.py": "2f6154d6e9865a78973b82ce38bde4ba051618f61ca8ecea5d5872f669a47058",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c016.py": "798dd718e7df52ee4280b4a5775e1686e1fc5f5b39681f849258d1a155c102f9",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c017.py": "68e2d9d6e151027a319bf9ff7582cc9903f8f9fb387dbafe22e44782ff46398a",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c018.py": "1cbeb9d4c06ec642c7ebe5aecd9d979546aa2af61deabc0a106a319de6e95c0d",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c019.py": "ca4727977d695d2e60c805f0c379d4a383cc32bbd64530e360a959c1d86b8d42",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c020.py": "0bd7a29f962e98d8813b009abc10bc1df585187ac08b1be6e5c1f8bfd0f44bdf",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c021.py": "e418f577f8d71f6d6bc92662a19a080c8c1d32b94e98a81b5d6abe1f755f4f58",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c022.py": "ba66ccd0cf090de749f41b9c5218fced44fb3b72972045dac472bc2864c25883",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_c023.py": "a7317cd900f67339a6d9405ecc1fa645a78b65b5fb9b1a0836a668d2b6275ab1",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_cooperation_validation.py": "f9a22c5feaeaaaf0186ed207810815ba0f3fc9e028f27f9d83572eba2330d3fd",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_development.py": "f45dc19012b9d806aa8d6cd68caa9535876e3f3d9994d09f98c73a771c9dc160",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_frontend_validation.py": "dfc6bc786d166f5c1da08564948bc0fa8f75bfdc768c92270065953b0fad722f",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_research_pack.py": "4a7d4b8140622b52aa5bee903e1d0e6dd3767347324ec5c89f3414eb63a767cc",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_research_review.py": "57456fe527a17ba51224764edc9fbee65740c12da2c9b5e5ac471316c6c36862",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_typed_state_validation.py": "a66849445fa465c37fa93d87a9f69b705b64ae324107214d84c54e23d5fd256d",
+    "artifacts/development-C023/attempt-01/sources/scripts/validate_typed_validation.py": "8ff75ed1679fd2675f604d1efc6497bef8ba2bb3fe1556eaefbbe5bfd8e63186",
+    "artifacts/development-C023/attempt-01/sources/src/artifact.rs": "a1425493b50c639e782c9e17d497332dec233b49416de14bb59615d62caa5040",
+    "artifacts/development-C023/attempt-01/sources/src/compact.rs": "1eadb35941eca8cdb20e063e51fd0d45d70979de76033b92f6500ad334f17c8d",
+    "artifacts/development-C023/attempt-01/sources/src/host.rs": "ead833d053504ad741a00ea308905d630ccdba010d1a8c3f3c40efa9dacbf712",
+    "artifacts/development-C023/attempt-01/sources/src/invariants.rs": "2bd3ee817ec3f83719e6501d0d60c50ca0c4a610b6672befda96a3d5b692ba2e",
+    "artifacts/development-C023/attempt-01/sources/src/lib.rs": "b71054f2e934716376675fe0d41f1e4237daeba7cf89403082a37173cef083b2",
+    "artifacts/development-C023/attempt-01/sources/src/llvm.rs": "69f8174bfdd81b94f4472a05b565faba54f8f1ac0ae771a6937cba79e726af37",
+    "artifacts/development-C023/attempt-01/sources/src/main.rs": "ebdb53456f1b1d5e84aeaffc694860b06b0656ee3377561aef7d3ab87fe20344",
+    "artifacts/development-C023/attempt-01/sources/src/module.rs": "79c95657b235e36c7fa56932794efcb57e1ca5ecbff9d55ab88a1b429651b5a9",
+    "artifacts/development-C023/attempt-01/sources/src/native.rs": "417f8a95d0f9b03979d601f214b48cfcb0f3558f4b3f69b055d969f4cff68dfd",
+    "artifacts/development-C023/attempt-01/sources/src/native_alloc.rs": "8c670ba6904f0b87c01312c41cead6839feef2f7641237a9ed6eb720012fbefc",
+    "artifacts/development-C023/attempt-01/sources/src/native_public.rs": "5d591bc401438dd38261df01c909b07fbbe4f4bd20d9c5f848ae90009f4ddb4f",
+    "artifacts/development-C023/attempt-01/sources/src/output.rs": "539710164da311e935b5d99eaee038059a1e60406058b93f82f3f193f2f06cda",
+    "artifacts/development-C023/attempt-01/sources/src/plan.rs": "e7a8794c15e1f7e645e51ca07998f171de71dbfd8487c66ff219583e0cf19cfb",
+    "artifacts/development-C023/attempt-01/sources/src/public.rs": "3fbffa81290ffeea41b4465ba134bfb81dcfa0ec08234abd2ea07222e8cac2fe",
+    "artifacts/development-C023/attempt-01/sources/src/public_events.rs": "4283b6e1fe5ab111d62a024cb5c80389a084e0a018e182dccc46f24490a234aa",
+    "artifacts/development-C023/attempt-01/sources/src/public_image.rs": "e7ab26687c5316824623613c8c175cca7d6b25badcad4755c4d382ab18cfc541",
+    "artifacts/development-C023/attempt-01/sources/src/public_object.rs": "60e3eb3a4ae75d04e518cf29eff0cf478606210901d10e5b4df750383f63b35f",
+    "artifacts/development-C023/attempt-01/sources/src/reference.rs": "e91c42aabdb3524d2d215c9335afededfbf3fc66e4de410ee3ec821dfb8d1da0",
+    "artifacts/development-C023/attempt-01/sources/src/voice.rs": "3b7314cacc7c77a7a3add6bc6870394438be56ca51d5e6c36da83837a19e801f",
+    "artifacts/development-C023/attempt-01/sources/tests/allocation.rs": "4e8a036f738d28803a3c8f3409dc081cffae749ad90623e9e2a27276ecd14636",
+    "artifacts/development-C023/attempt-01/sources/tests/artifact_reuse.rs": "3cd502c5a46a858f6ca2d25295336d65a75382ff208a60bc86d07ef662ae791c",
+    "artifacts/development-C023/attempt-01/sources/tests/compact_encoding.rs": "b725dd1130a1d60aea6cab70111f8abf49974877d84689f68f02d5d987e35a75",
+    "artifacts/development-C023/attempt-01/sources/tests/conformance.rs": "4f6770ababad284dd3a27a49369a42c3f4e178414c23ee401c7d745042373d81",
+    "artifacts/development-C023/attempt-01/sources/tests/fixtures/cooperation_held_out_data.rs": "f0d1e7feb6bcc934f465c78e9a0d03c06ed3ec0aabf70ec7a77bafcc44ec8a72",
+    "artifacts/development-C023/attempt-01/sources/tests/fixtures/frontend_held_out_data.rs": "055db03f56022450e0dce1ffa2a937d54d1343bab32cfe2eb2dfa5182b152c4f",
+    "artifacts/development-C023/attempt-01/sources/tests/fixtures/held_out_data.rs": "0df3cfe7e23507bf02a196de12809d2d0144add835b43ac94d46c8514a1137b7",
+    "artifacts/development-C023/attempt-01/sources/tests/fixtures/public_compact_held_out_data.rs": "627c0df5eee80dfdfd33d54516b49f48913787c745fe42b0856fdf13cd4eab6c",
+    "artifacts/development-C023/attempt-01/sources/tests/fixtures/public_events_held_out_data.rs": "052be167e643624c9a73a22cf7fc9f5ed3e79aab0d54d1dd7a8972c94e5159cd",
+    "artifacts/development-C023/attempt-01/sources/tests/fixtures/public_held_out_data.rs": "8a26a4f61931f68b3a3dd4e810896c19f239b452b9fa39f59b93f3815530117b",
+    "artifacts/development-C023/attempt-01/sources/tests/fixtures/typed_held_out_data.rs": "a5bccf03537b253874e647537ea712a063b26f063274360ee1df7c42f6cf8771",
+    "artifacts/development-C023/attempt-01/sources/tests/fixtures/typed_state_held_out_data.rs": "01606b1b31ba7657846df100099f259c21da4bf2c25b274f1217516a09b51ed3",
+    "artifacts/development-C023/attempt-01/sources/tests/frontend_compatibility.rs": "ce06faa1356d308255408eebf19c76403f107987022a8ab8cc6b75ca7d64bb93",
+    "artifacts/development-C023/attempt-01/sources/tests/host_cooperation.rs": "ff1ac506a2e7f2711d8794e93c1821e276b14da70c556d294430ebd793f4d9ae",
+    "artifacts/development-C023/attempt-01/sources/tests/invariants.rs": "24f554f960880474b773e78cc7ec9a3df66c7b9e3d1a16465c10de3654f6b9c4",
+    "artifacts/development-C023/attempt-01/sources/tests/llvm_interval_divisions.rs": "33a10229392e7b8188d58fe8d3c18eb80768defde16c3efda57a4947fe58fff1",
+    "artifacts/development-C023/attempt-01/sources/tests/llvm_literals.rs": "3e816ab646a8f32a654bec056ecd6d5df067d273f5c9355de214ff8e53f58745",
+    "artifacts/development-C023/attempt-01/sources/tests/llvm_tick_policy.rs": "d649f93bf31597dec334a812e58391aa49f314a88fed3479ebdca42674b9628d",
+    "artifacts/development-C023/attempt-01/sources/tests/module_boundary.rs": "64a83c9f1249cca4b0a1f692f59a37196862ea432ea87256c12101ed340a5718",
+    "artifacts/development-C023/attempt-01/sources/tests/native_public_encoding.rs": "5e1096cd930d65de776ae90f979994ee0a01ca3a4a698c3f0a223d0064e8c4d4",
+    "artifacts/development-C023/attempt-01/sources/tests/public_compact.rs": "6dc95219eca2d642d01ebcb4f37d45ad0244438babec0bfb2d3b46831651141a",
+    "artifacts/development-C023/attempt-01/sources/tests/public_event_encoding.rs": "df44d3f5cc1def0a6296ebf3fb99b24495bb3d5467e841b9e785c63580f87698",
+    "artifacts/development-C023/attempt-01/sources/tests/public_events.rs": "5a15372703fa6fcbd47ff62b82ab2f75b5d9315a0ffca4cc0168a7567e29e5dc",
+    "artifacts/development-C023/attempt-01/sources/tests/public_llvm_literals.rs": "d4a7b1ecb685e4c0ed4c1ab353403aba9ceefdb8c88f8be3f0029c0cce45000c",
+    "artifacts/development-C023/attempt-01/sources/tests/public_llvm_ssa.rs": "5ecb6e45185faad776d80a1ff5f162c310dc8181d60a99a2b63f7be4825a7c63",
+    "artifacts/development-C023/attempt-01/sources/tests/public_modules.rs": "f6b4086150639b4b023f90b0038d5cc3943f20a729e98d7fd44272d1be71832e",
+    "artifacts/development-C023/attempt-01/sources/tests/public_object_diagnostics.rs": "b8b7e4a675dd9d68ce31a469cdb2561c35da68c306ad5d6efc06f4b84433df3d",
+    "artifacts/development-C023/attempt-01/sources/tests/public_pointer_lifetimes.rs": "86a2605078922a354e862dd4c7afeee3bb513c60b9f26e388746a14d3147314c",
+    "artifacts/development-C023/attempt-01/sources/tests/support/cooperation.rs": "c2dcaf8729725cb986fd8613c2811729c0967d71c91b328d2c5565c24831340d",
+    "artifacts/development-C023/attempt-01/sources/tests/support/output_guard.rs": "9b756b46b8910a3cfdeaada601d4104fbb3dda8cb951eb7e449ebf44c598c2ee",
+    "artifacts/development-C023/attempt-01/sources/tests/typed_scalar.rs": "c630670a6ddd68b89b0998e58da7cdb1a84299651ddcc2500173aac51e2245a9",
+    "artifacts/development-C023/attempt-01/sources/tests/typed_state.rs": "bfd5b3b7a91be822b70f5d2f43bf2f9122f6c881260b336cc815db4b715b033d",
+    "artifacts/development-C023/attempt-01/verify/cases/00/case.json": "9f64b051b9728f0ff19e619c0168f821eda7881c545b7e812693b05d874cc08f",
+    "artifacts/development-C023/attempt-01/verify/cases/00/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/00/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/verify/cases/00/reference-parameters.bin": "c8c6d2a1425fd56ab0215c9b44681eeaea032ec8a76ead7a11c2865ed91ea959",
+    "artifacts/development-C023/attempt-01/verify/cases/00/reference-states.bin": "9c0aaf69fc209ce8e387ff66e71d284e9b781f17a008c5afa25b0fc6fbed2b67",
+    "artifacts/development-C023/attempt-01/verify/cases/01/case.json": "9c2e2b66cacb9520cbda639fbb9d15501ce075f6d62e0bacf1c3886eeb012b90",
+    "artifacts/development-C023/attempt-01/verify/cases/01/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/01/reference-output.bin": "d964b10bb6eb4fe7760806f5478d50ec38da7243e2acda6e963daff6cd2cc34c",
+    "artifacts/development-C023/attempt-01/verify/cases/01/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/verify/cases/01/reference-states.bin": "9706836649f24347d17660dd904036dcd4751101bce8e53ae1173f48b261431b",
+    "artifacts/development-C023/attempt-01/verify/cases/02/case.json": "e0b5c2677246da6ce3e1a5e10bd192a854ad100a708995820aeae39574bccfcc",
+    "artifacts/development-C023/attempt-01/verify/cases/02/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/02/reference-output.bin": "07aae83a94bd2f7d3bef29f104591ca5744c6c2c7812b503bf566c24f9d9f47a",
+    "artifacts/development-C023/attempt-01/verify/cases/02/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/verify/cases/02/reference-states.bin": "31f13430075707fa87905528a5d867b092ca2cfaf026bcb5156ea48bc200c1ba",
+    "artifacts/development-C023/attempt-01/verify/cases/03/case.json": "2bac75417519c8619faf2dca2365d55b8f0362b540a4546f07ff442dc743fa4f",
+    "artifacts/development-C023/attempt-01/verify/cases/03/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/03/reference-output.bin": "16e18b4a34f9e86f385143a76ec16ce240af480dfdd36c95664d18203aee9a89",
+    "artifacts/development-C023/attempt-01/verify/cases/03/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/verify/cases/03/reference-states.bin": "e9206fe7f80b0d90f9e781d74b3c98e4700832644483bb74d8d8bd6cbbbbaffd",
+    "artifacts/development-C023/attempt-01/verify/cases/04/case.json": "6975784e4af89996b6c7b1a3ddca382548153d18d2fc7512900a7201fc6af655",
+    "artifacts/development-C023/attempt-01/verify/cases/04/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/04/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/verify/cases/04/reference-parameters.bin": "f2bca005daaac791d2cd53cee1cd0467cb471e9f111bfff5592dddef3ef5a435",
+    "artifacts/development-C023/attempt-01/verify/cases/04/reference-states.bin": "85fead79ec54957b133387d20d38c189278cda0725f64d9c27aeedc22c640e26",
+    "artifacts/development-C023/attempt-01/verify/cases/05/case.json": "b0d59dde660088a5523f79a5dcc9139e64e0e7a3bbc732d8ddc44412370a9379",
+    "artifacts/development-C023/attempt-01/verify/cases/05/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/05/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/verify/cases/05/reference-parameters.bin": "39bfe711c23f4f62da64988cebea87accdb87548265b90aa2e18e6a7ab909ec9",
+    "artifacts/development-C023/attempt-01/verify/cases/05/reference-states.bin": "3b87d06318cc2b6a166ae725a913e446f3b07d73ee8591364d29b26664edbffa",
+    "artifacts/development-C023/attempt-01/verify/cases/06/case.json": "4e669b23e06cc133b39c6b9ec3f5174032bd1d5ddac58a82fa84984eb6d7be41",
+    "artifacts/development-C023/attempt-01/verify/cases/06/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/06/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/verify/cases/06/reference-parameters.bin": "c8c6d2a1425fd56ab0215c9b44681eeaea032ec8a76ead7a11c2865ed91ea959",
+    "artifacts/development-C023/attempt-01/verify/cases/06/reference-states.bin": "9c0aaf69fc209ce8e387ff66e71d284e9b781f17a008c5afa25b0fc6fbed2b67",
+    "artifacts/development-C023/attempt-01/verify/cases/07/case.json": "9e24b6f8d31c02c7eaddb3e6d5d9b83b82f43414f38739cf2ef63e003c3ca583",
+    "artifacts/development-C023/attempt-01/verify/cases/07/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/07/reference-output.bin": "d964b10bb6eb4fe7760806f5478d50ec38da7243e2acda6e963daff6cd2cc34c",
+    "artifacts/development-C023/attempt-01/verify/cases/07/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/verify/cases/07/reference-states.bin": "9706836649f24347d17660dd904036dcd4751101bce8e53ae1173f48b261431b",
+    "artifacts/development-C023/attempt-01/verify/cases/08/case.json": "e7ad502f07c467066e5a60aecf7da0f3e08fea235e1dbd03920a9c8668bdeb3f",
+    "artifacts/development-C023/attempt-01/verify/cases/08/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/08/reference-output.bin": "07aae83a94bd2f7d3bef29f104591ca5744c6c2c7812b503bf566c24f9d9f47a",
+    "artifacts/development-C023/attempt-01/verify/cases/08/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/verify/cases/08/reference-states.bin": "31f13430075707fa87905528a5d867b092ca2cfaf026bcb5156ea48bc200c1ba",
+    "artifacts/development-C023/attempt-01/verify/cases/09/case.json": "26920974dc06ea0ddc86f859364e1aeba0e305fc5f170dbaa9a20f56e8ecf013",
+    "artifacts/development-C023/attempt-01/verify/cases/09/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/09/reference-output.bin": "16e18b4a34f9e86f385143a76ec16ce240af480dfdd36c95664d18203aee9a89",
+    "artifacts/development-C023/attempt-01/verify/cases/09/reference-parameters.bin": "100565ba179f83c45347ae742e465d4b7ad492cf0168be7aa67c4365a023561b",
+    "artifacts/development-C023/attempt-01/verify/cases/09/reference-states.bin": "e9206fe7f80b0d90f9e781d74b3c98e4700832644483bb74d8d8bd6cbbbbaffd",
+    "artifacts/development-C023/attempt-01/verify/cases/10/case.json": "6c674fedfd8e32e62a3c7d0291f1b289d079f3f0bdf7868d3a2a0dc33ffd907d",
+    "artifacts/development-C023/attempt-01/verify/cases/10/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/10/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/verify/cases/10/reference-parameters.bin": "f2bca005daaac791d2cd53cee1cd0467cb471e9f111bfff5592dddef3ef5a435",
+    "artifacts/development-C023/attempt-01/verify/cases/10/reference-states.bin": "85fead79ec54957b133387d20d38c189278cda0725f64d9c27aeedc22c640e26",
+    "artifacts/development-C023/attempt-01/verify/cases/11/case.json": "751f7d9523a43c8608d77815f2032419cb81ac862481a7adc2197e6c616ce289",
+    "artifacts/development-C023/attempt-01/verify/cases/11/input.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/11/reference-output.bin": "4c054c14e213bf89809ff78f6143459fd8d135e7be1ae9861b70fff547ff63b9",
+    "artifacts/development-C023/attempt-01/verify/cases/11/reference-parameters.bin": "39bfe711c23f4f62da64988cebea87accdb87548265b90aa2e18e6a7ab909ec9",
+    "artifacts/development-C023/attempt-01/verify/cases/11/reference-states.bin": "3b87d06318cc2b6a166ae725a913e446f3b07d73ee8591364d29b26664edbffa",
+    "artifacts/development-C023/attempt-01/verify/cases/12/case.json": "60bf9b4d223999c3408c6e7b6ff8845ef3dfd5babca5df4285e5385a1aefe099",
+    "artifacts/development-C023/attempt-01/verify/cases/12/input.bin": "c68830a25204a09f8e77aada6bc5807f607cccaaa0ebb2a7122d317584478a8b",
+    "artifacts/development-C023/attempt-01/verify/cases/12/reference-output.bin": "26fddb7cfcb6426b83beabfeb19e294d9f8b3e24a0bd66862838d67c01016d11",
+    "artifacts/development-C023/attempt-01/verify/cases/12/reference-parameters.bin": "40a496d6efd78b7b8957911a0a97a1c694dbedc2ee37ec3ec12cd42f89bbd50d",
+    "artifacts/development-C023/attempt-01/verify/cases/12/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/13/case.json": "5595eafc2b5ad5e4bd85d88b8afb7c6a380e934a63e74ef7595bf78a9e209e6b",
+    "artifacts/development-C023/attempt-01/verify/cases/13/input.bin": "24137455a3d7dc9b03cbdc2ffb927241f9665a1cada1adce09d151e5a6c2b6b3",
+    "artifacts/development-C023/attempt-01/verify/cases/13/reference-output.bin": "359b4f1113663032d75016f00ca8929dcbeb2c56a5f9a400c4a728137e80e58b",
+    "artifacts/development-C023/attempt-01/verify/cases/13/reference-parameters.bin": "0358736256df06c69655836839c1c761227306a739049c59ef95a9a91bc78d38",
+    "artifacts/development-C023/attempt-01/verify/cases/13/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/14/case.json": "aec79af4355a9802f9cd81923da414e9ea73f3a9ea832c783adba0be9f13ba73",
+    "artifacts/development-C023/attempt-01/verify/cases/14/input.bin": "24137455a3d7dc9b03cbdc2ffb927241f9665a1cada1adce09d151e5a6c2b6b3",
+    "artifacts/development-C023/attempt-01/verify/cases/14/reference-output.bin": "47cc4adf4532ce7fdd914ef8d1bc1d62966c69befb9f5f655b4deda6326af41f",
+    "artifacts/development-C023/attempt-01/verify/cases/14/reference-parameters.bin": "0358736256df06c69655836839c1c761227306a739049c59ef95a9a91bc78d38",
+    "artifacts/development-C023/attempt-01/verify/cases/14/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/15/case.json": "d1e5cd7dfc8d0157b5f1f2b52527bbd5bc40d26be68733e9772f1fd9c2830bba",
+    "artifacts/development-C023/attempt-01/verify/cases/15/input.bin": "24137455a3d7dc9b03cbdc2ffb927241f9665a1cada1adce09d151e5a6c2b6b3",
+    "artifacts/development-C023/attempt-01/verify/cases/15/reference-output.bin": "532a9996bf0a0ebe62328b52890331c98fc3d6eb316dbe2a2125bec4d860f7e2",
+    "artifacts/development-C023/attempt-01/verify/cases/15/reference-parameters.bin": "0358736256df06c69655836839c1c761227306a739049c59ef95a9a91bc78d38",
+    "artifacts/development-C023/attempt-01/verify/cases/15/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/16/case.json": "872eedf3ee65c7568e8c44caf802d2b80723487ee311ab899fcf74286c72cd5f",
+    "artifacts/development-C023/attempt-01/verify/cases/16/input.bin": "24137455a3d7dc9b03cbdc2ffb927241f9665a1cada1adce09d151e5a6c2b6b3",
+    "artifacts/development-C023/attempt-01/verify/cases/16/reference-output.bin": "0556828d3ce6949d4268ee5ff557cb64f915901e37757047f4108f8ef4ed6080",
+    "artifacts/development-C023/attempt-01/verify/cases/16/reference-parameters.bin": "66e39e41bccc0a57ae90a77b426f4075e81ba877b0653c3aabe0a9e00762769c",
+    "artifacts/development-C023/attempt-01/verify/cases/16/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/cases/17/case.json": "42bacad607616726f2b5e9f79ef755bb2a8aaddda202e88a00b16e2d0b6bb15a",
+    "artifacts/development-C023/attempt-01/verify/cases/17/input.bin": "011baf6523cb1d0ac876ad4acd0662534a9bf8599b65eb33918260292d74fa99",
+    "artifacts/development-C023/attempt-01/verify/cases/17/reference-output.bin": "0556828d3ce6949d4268ee5ff557cb64f915901e37757047f4108f8ef4ed6080",
+    "artifacts/development-C023/attempt-01/verify/cases/17/reference-parameters.bin": "f6266df512f071ac505eed191ae133d690a7755f1f079e31cd24da47ac98e3ae",
+    "artifacts/development-C023/attempt-01/verify/cases/17/reference-states.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/development-C023/attempt-01/verify/modules/gain-O3/descriptor.bin": "0a512cc11c6d89e60e7eeee48ec2d7dc62cb0255069955a7bdc6ca2623e1eb9f",
+    "artifacts/development-C023/attempt-01/verify/modules/gain-O3/gain-first-frame.ll": "f3708bb5838dc5f2690137fb4e1b2f8e4804c8206d5790bfb16b3c99886dcff8",
+    "artifacts/development-C023/attempt-01/verify/modules/gain-O3/gain-legacy.ll": "f3708bb5838dc5f2690137fb4e1b2f8e4804c8206d5790bfb16b3c99886dcff8",
+    "artifacts/development-C023/attempt-01/verify/modules/gain-O3/initial-parameters.bin": "d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57",
+    "artifacts/development-C023/attempt-01/verify/modules/gain-O3/source.aud": "5c1854518709830c2e0b840ca727f4ffc8f9e6e1a7d8b93cd9305552d09a59c6",
+    "artifacts/development-C023/attempt-01/verify/modules/poly-O0/descriptor.bin": "5a3c66e5aa41f3f175f1f08c066338c40c1a74e256899e1ed46d6e2599b47e4d",
+    "artifacts/development-C023/attempt-01/verify/modules/poly-O0/initial-parameters.bin": "fac4eb4c54d53809a7a012b96129064aa014f7661cefbf677f06aa69e667a598",
+    "artifacts/development-C023/attempt-01/verify/modules/poly-O0/source.aud": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796",
+    "artifacts/development-C023/attempt-01/verify/modules/poly-O3/descriptor.bin": "5a3c66e5aa41f3f175f1f08c066338c40c1a74e256899e1ed46d6e2599b47e4d",
+    "artifacts/development-C023/attempt-01/verify/modules/poly-O3/initial-parameters.bin": "fac4eb4c54d53809a7a012b96129064aa014f7661cefbf677f06aa69e667a598",
+    "artifacts/development-C023/attempt-01/verify/modules/poly-O3/source.aud": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796",
+    "artifacts/development-C023/attempt-01/verify/prepared.json": "31686a696914da72ec0647d4c4f460856918d45c394dbf983168b2cf30033deb",
+    "artifacts/development-C023/attempt-01/verify/results.json": "ac325396bdd0f24975bcb8ff4286b4711b046c6d7b452ba4aef542d5c9115d8f",
+    "artifacts/development-C023/attempt-01/verify/schedule.json": "9f847f72f4f3f82a15b0325cea8758194c0cf1381b58311bd860767a85fbf842"
+  }
+}

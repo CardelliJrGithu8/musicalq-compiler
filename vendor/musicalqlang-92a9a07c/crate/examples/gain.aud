@@ -1,0 +1,9 @@
+processor Gain {
+    input x: sample;
+    param level: f32 = 0.25;
+    output y: sample;
+    process {
+        let unused = (x * x + 0.7) / (x * x + 1.0);
+        y = x * level;
+    }
+}

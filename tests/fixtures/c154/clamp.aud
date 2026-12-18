@@ -1,0 +1,9 @@
+table steps: f32[3] = [-0.0, 0.5, -2.0];
+processor D6Clamp {
+    state n: i32 = -1;
+    output y: sample;
+    process {
+        y = table_read(steps, n);
+        n <- n + 1;
+    }
+}

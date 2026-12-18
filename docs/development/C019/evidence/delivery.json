@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "decision": "C019",
+  "date": "2026-10-07",
+  "status": "LOCAL_SOURCE_EVIDENCE_GIT_HEAD_PASS",
+  "base_commit": "f14af236d9dc0337689b07246e3d4d35f72914a2",
+  "code_evidence_checkpoint": "508154d96d55266e2f1b9fffa256a6e4b4c9249d",
+  "branch": "codex/prepared-block",
+  "record_hashes": {
+    "validation.json": "211e3b0f586b1e71cedab33f773c3347b962916da6c3a9987e2c7f462863b64d",
+    "independent-review.json": "1d6996cbf59b30cd330ebb2dfb5ba6951d1a0ab618a6b3bcc00f60b9ddf69e60",
+    "independent_reader.py": "7ed7276dae16806497e02f8421157ef9f73b1b139c5cc3f6a7cf3337e262e2a4"
+  },
+  "producing_executables": {
+    "artifacts/development-C019/attempt-02/compiler/audioc.exe": "22c7cc8de6bc2997d7bb136adb23b954e0e9dcd889d7cddb5f00c6671a7a1029",
+    "artifacts/development-C019/attempt-02/compiler/inspect_public_object.exe": "cc905ee6ae651e426a3689fd5e865ded430c74594922486de10234785f32dd7f"
+  },
+  "current_cli_sha256": "22c7cc8de6bc2997d7bb136adb23b954e0e9dcd889d7cddb5f00c6671a7a1029",
+  "git_head_validation": {
+    "path": "artifacts/development-C019/delivery/code-git-head-validation.log",
+    "sha256": "850252c7f810a75f2ed0c2890c87465346dfc87f1379e24e3e90c917502f9676",
+    "exit_code": 0,
+    "command": "python scripts/validate_c019.py --require-independent-review --check-git-head"
+  },
+  "documentation_hashes": {
+    "CODEX HANDOFF.md": "86b9b285c38cf247f8b051e2d9744eb419138be29605aa3d1dd3ff470cd64f83",
+    "README.md": "9d8dac90719675bd169efca38d9fb7afd1925af78ffb2989a333fff0aa107a92",
+    "ROADMAP.md": "eec3b8fcef348db806b8e682e0e90c5dd0e5df5001f6eb709245c71d0dc3da9e",
+    "docs/development/C019/RESULTS.md": "6a4983f50b1f239f8f31367419296cbc5fa6f0352f981b77ff5a2e43dd0f5d10"
+  },
+  "counts": {
+    "tests": 116,
+    "inherited_bin": 585,
+    "inherited_dll": 364,
+    "inherited_total": 949,
+    "unchanged_public_emissions": 175,
+    "sidecars": 65,
+    "accepted_sidecars": 61,
+    "rejected_sidecars": 4,
+    "original_raw_objects": 6,
+    "unwind_records": 32
+  },
+  "incoming_handoff_preserved_byte_for_byte": true,
+  "admission_changed": false,
+  "default_options_changed": false,
+  "new_machine_instruction_proof": false,
+  "performance_measured": false,
+  "push_performed": false,
+  "remote_configured": false
+}

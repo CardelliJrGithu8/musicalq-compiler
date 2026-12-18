@@ -1,0 +1,7 @@
+{
+  "docs/development/C004/EXPERIMENT.md": "3e0db88453d092f42bb15b7d4f834cf364d924ac538822c697cb36b881199656",
+  "docs/development/C004/declaration.json": "9761a49bf223ad4ab4b0fd443fadd4c259724dbca581249cc9d972e01d5f4989",
+  "examples/batch_benchmark.rs": "5ef143e923ca8da0fe8868377f7b284eec36175dfc0e3a0b4a9c89efbe96ac65",
+  "scripts/analyze_batch_benchmark.py": "d91e6f9c57f1942f23733b1c054b58d71f3b40c5831acd1b08b09b404d04c18a",
+  "scripts/record_batch_validation.py": "e481734c6aced059969530e50b3656fdfdfe722c86375e837612f9fafb7b5397"
+}

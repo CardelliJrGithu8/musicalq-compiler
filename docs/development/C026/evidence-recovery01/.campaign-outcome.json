@@ -1,0 +1,8 @@
+{
+  "error": "command rejected: version-link exit=1100 None: ",
+  "error_type": "RelocationError",
+  "receipt_present": false,
+  "reservation_sha256": "76e27f351ef8eb86d53583f4de835463013417d6e8d508456311ce6d9ea25157",
+  "schema": 1,
+  "status": "FAILED"
+}

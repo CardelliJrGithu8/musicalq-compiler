@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "decision": "C023",
+  "scope": "frozen independent standard-library retained-data analysis only",
+  "exit_code": 1,
+  "reader_sha256": "aca97fc9396bd5f88b904ebebc541bb8a6d373e101d329a505ec42f300e98fea",
+  "validation_sha256": "24b803529498252457d1acf494c0f9004be264635d7609d58b77e48e50f8d8aa",
+  "log": "docs/development/C023/evidence/independent-reader-attempt-01.log",
+  "log_sha256": "eacb1e5ac76fe3a3c21dcaec633f53879a242cbdd7771545658f079e54d471fb"
+}

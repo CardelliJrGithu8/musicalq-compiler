@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "decision": "C009",
+  "base_commit": "e31f5b890c0edf348ca73105b1262ca249676fa5",
+  "previous_frontend_revision": "ef52a4ccac4463223e30ddf43c72fa12e3538d58",
+  "frontend_revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+  "upstream_tree": "588297c4c8a021832e92efc1ecd4d108316b4e1f",
+  "upstream_repository": "C:/Users/profe/OneDrive/Desktop/Claude Projects/MusicalQLang/Repository",
+  "upstream_blob_sha256": {
+    "src/frontend.rs": "042c3998d10e3648bd55288f3d753093cad318e2ef145feda970b3cdfb73d6af",
+    "src/syntax.rs": "0ebe733b33a5da4812a40f4bea31e70da319b06e705f0e853c3f00db626383b4",
+    "src/ir.rs": "6043ca78817af5d6467d6cb57b7196547512dd02b43f0672bbde27542e11ec8e",
+    "src/math.aud": "4111a2d362a3689d20fa8946a91130745ba342c7dee40f5a789d9343358dbb51"
+  },
+  "release_test_group_counts": [
+    10,
+    8,
+    13,
+    8,
+    4,
+    9,
+    8
+  ],
+  "cli_source": "examples/math_voice.aud",
+  "cli_frames_each": 480,
+  "cli_variants": 8,
+  "performance_measured": false,
+  "held_out_source_sha256": "9a5ef5c6db9edc533284eafaca21acb2f666b90535950715a595d2ca90fba0cf",
+  "held_out_oracle_sha256": "d4b5f70745cea6c9a2ebb4c34f7c97de1b164d0f3956833aaef6fd72e54dbcd2",
+  "cli_oracle": "Exact quarter-cycle lattice sin2pi at phase 0,1/4,1/2,3/4 gives +0,+1,+0,-1; each of four active voices scales by1/8 then shared gain1 and left folds from +0, giving +0,+1/2,+0,-1/2 for480frames at48k; rest clause is on==off, all default on1/off0.",
+  "legacy_generated_byte_comparisons": 514,
+  "math_comparison_policy": "Exact bits except arithmetic NaNs compared by class; selected payload traffic independently tested by exact bits. Bounded source-definition parity, not exhaustive approximation accuracy.",
+  "metadata_mutations": 16,
+  "plan_admission_mutations": 3
+}

@@ -1,0 +1,14 @@
+table response: f32[3] = [-0.0, 0.625, -0.25];
+
+processor TableDownmix {
+    input x0: sample;
+    input x1: sample;
+    param amount: f32 = 0.5;
+    state index: i32 = -1;
+    output y0: sample;
+
+    process {
+        y0 = (x0 - x1) * amount + table_read_wrap(response, index);
+        index <- index + 1;
+    }
+}

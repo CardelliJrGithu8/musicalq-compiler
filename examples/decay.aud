@@ -1,0 +1,9 @@
+processor Decay {
+    state z: sample = 1.0;
+    param decay: f32 = 0.9995;
+    output y: sample;
+    process {
+        y = z;
+        z <- z * decay;
+    }
+}

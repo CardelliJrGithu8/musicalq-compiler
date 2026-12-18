@@ -1,0 +1,11 @@
+processor MigrationSource {
+    state level: f32 = 0.5;
+    state ticks: i32 = 2;
+    output wet: sample;
+
+    process {
+        wet = level + to_f32(ticks) * 0.125;
+        level <- level + 0.25;
+        ticks <- ticks + 1;
+    }
+}

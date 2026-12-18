@@ -1,0 +1,45 @@
+// Independent C013 storage witness. The 300 half/double pairs are a
+// deliberate storage-pressure witness, not a performance workload.
+processor PublicCompactFoldWitness {
+    input x: f32;
+    param gain: f32 = 0.5;
+    param bias: f32 = -0.0;
+    state left: f32 = 0.5;
+    state right: f32 = -0.25;
+    state held: f32 = 0.125;
+    state count: i32 = -1;
+    state flip: bool = true;
+    output y: f32;
+    process {
+        let next_left = right + bias;
+        let next_right = left - bias;
+        let next_count = count + 1;
+        let next_flip = !flip;
+        let chosen = select(flip, left, right);
+        let driven = x * gain;
+        let stepped = to_f32(count) * 0.125;
+        let history = chosen + held;
+        y = history + (driven + stepped);
+        let half0 = x * 0.5;
+        let restored0 = half0 * 2.0;
+        let half1 = restored0 * 0.5;
+        let restored1 = half1 * 2.0;
+        let half2 = restored1 * 0.5;
+        let restored2 = half2 * 2.0;
+        let half3 = restored2 * 0.5;
+        let restored3 = half3 * 2.0;
+        let half4 = restored3 * 0.5;
+        let restored4 = half4 * 2.0;
+        let half5 = restored4 * 0.5;
+        let restored5 = half5 * 2.0;
+        let half6 = restored5 * 0.5;
+        let restored6 = half6 * 2.0;
+        let half7 = restored6 * 0.5;
+        let restored7 = half7 * 2.0;
+        left <- next_left;
+        right <- next_right;
+        count <- next_count;
+        flip <- next_flip;
+        held <- restored7;
+    }
+}

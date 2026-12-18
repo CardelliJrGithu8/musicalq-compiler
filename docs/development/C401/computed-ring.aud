@@ -1,0 +1,17 @@
+processor ComputedHistory {
+    input x: sample;
+    param feedback: f32 = 0.5;
+    state count: i32 = 0;
+    delay history: sample[1025];
+    output y: sample;
+
+    process {
+        let distance = select(count == 1, -2147483647 - 1,
+            select(count == 2, 2147483647, (count - 17) * 3));
+        let recent = tap(history, distance);
+        let oldest = tap(history, 1025);
+        y = oldest + recent * 0.25;
+        history <- x + recent * feedback;
+        count <- count + 1;
+    }
+}

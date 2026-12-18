@@ -1,0 +1,14 @@
+{
+  "C:\\Program Files\\LLVM\\bin\\clang.exe": "986af49c2d1eefeac324f724ff54597753d1053927fa5d58a37a457f578e1cf8",
+  "C:\\Program Files\\LLVM\\bin\\lld-link.exe": "72de1900946337aba56616b14713a2efa293ecdf54b945a9d7d0f6676c3b9ecd",
+  "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe": "bfdc5de7c990d201a1393dea95a9dae6dac2dd42f50f5f367b215ec73ae1f5aa",
+  "C:\\Program Files\\LLVM\\bin\\llvm-readobj.exe": "0d4c7679f1fca788f765623116e77cef96571d8ff12e3b6dbe36693e472af571",
+  "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\rustc.exe": "1a9f8c489a90009ce5db828d0a7436a1354789c42590d73ff5cc8b4e53695612",
+  "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\cargo.exe": "5615085f39570e13b4abd6f23e3302521a0ec570b2dd5182e39a98a87e5e9584",
+  "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\..\\MusicalQ\\.tools\\cargo\\bin\\cargo.EXE": "6f4bef66261261fcb43131be8720bab817d403a09edec7455c371974b90bdb7e",
+  "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\..\\MusicalQ\\.tools\\cargo\\bin\\rustc.EXE": "6f4bef66261261fcb43131be8720bab817d403a09edec7455c371974b90bdb7e",
+  "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe": "8bb6fa8c283b4d92120b1ef249a9b311b0f804d4cabbe9981159976c8be76a5e",
+  "C:\\Python313\\python.exe": "7d96a4ed35d6e596cd9dd8933feafc66349cc21f75be3b15c89fd336e50140c1",
+  "C:\\Windows\\System32\\kernel32.dll": "8f8629741558b5df71def4e1dd8ef9645d4f806b949762c47757c50fea1a9e6d",
+  "C:\\Windows\\System32\\pdh.dll": "e19f792a1e033870b263027f181274adff7d7ee1198471336547a77498a6ef4e"
+}

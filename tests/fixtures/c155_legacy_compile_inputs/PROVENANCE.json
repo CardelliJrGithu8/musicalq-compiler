@@ -1,0 +1,86 @@
+{
+  "schema": "musicalqcompiler.curated-legacy-compile-inputs/1",
+  "purpose": "Byte-exact historical golden copies for source-tree-relative compilation; no new execution or qualification",
+  "source_baseline": {
+    "path": "artifacts/development-C155/review-01/baseline.json",
+    "sha256": "0a26c635f62b65d4bdf2c337257951161676d40479085aca0d469941ec4d474c",
+    "inputs": 371
+  },
+  "payload_files": 8,
+  "payload_bytes": 253538,
+  "originals_preserved": true,
+  "entries": [
+    {
+      "fixture": "tests/fixtures/c155_legacy_compile_inputs/c104_math_voice.plan",
+      "consumer": "tests/fixed_delay.rs",
+      "origin_relative": "artifacts/checkpoint-C104-01/emission/llvm.plan",
+      "origin_absolute": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C104-01\\emission\\llvm.plan",
+      "bytes": 11582,
+      "sha256": "d409bf33b53733a9f53741a8973c004517a7867eba6df7fa47893e5abba7ea72",
+      "payload_transformation": "none"
+    },
+    {
+      "fixture": "tests/fixtures/c155_legacy_compile_inputs/c104_math_voice.descriptor.bin",
+      "consumer": "tests/fixed_delay.rs",
+      "origin_relative": "artifacts/checkpoint-C104-01/emission/llvm.descriptor.bin",
+      "origin_absolute": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C104-01\\emission\\llvm.descriptor.bin",
+      "bytes": 5424,
+      "sha256": "af9363c9766b8fc198f91c18b2109653e0f6f0f400cb06324e5570dda645bd20",
+      "payload_transformation": "none"
+    },
+    {
+      "fixture": "tests/fixtures/c155_legacy_compile_inputs/c104_math_voice.ll",
+      "consumer": "tests/fixed_delay.rs",
+      "origin_relative": "artifacts/checkpoint-C104-01/emission/llvm.ll",
+      "origin_absolute": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C104-01\\emission\\llvm.ll",
+      "bytes": 178128,
+      "sha256": "5f8418a2fea77183a00ffd33b342f518316d637a83408dab99026583a0d95a30",
+      "payload_transformation": "none"
+    },
+    {
+      "fixture": "tests/fixtures/c155_legacy_compile_inputs/c117_fixed_delay_expression.plan",
+      "consumer": "tests/fixed_delay.rs",
+      "origin_relative": "artifacts/checkpoint-C117-01/native-01/native.plan",
+      "origin_absolute": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C117-01\\native-01\\native.plan",
+      "bytes": 1159,
+      "sha256": "6e58b6d854e85938eb6e3a831ba8c99bb85fd89f77c4533b0db84847db12bb07",
+      "payload_transformation": "none"
+    },
+    {
+      "fixture": "tests/fixtures/c155_legacy_compile_inputs/c117_fixed_delay_expression.descriptor.bin",
+      "consumer": "tests/fixed_delay.rs",
+      "origin_relative": "artifacts/checkpoint-C117-01/native-01/native.descriptor.bin",
+      "origin_absolute": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C117-01\\native-01\\native.descriptor.bin",
+      "bytes": 736,
+      "sha256": "ec736f07b90748531014627875f446c5d34ae1972f39c28fbd65e3af9b9747ce",
+      "payload_transformation": "none"
+    },
+    {
+      "fixture": "tests/fixtures/c155_legacy_compile_inputs/c011_effect_native_o3.bin",
+      "consumer": "tests/fixed_delay.rs",
+      "origin_relative": "artifacts/development-C011/attempt-03/regression/public-modules/effect/native-O3/public-native.bin",
+      "origin_absolute": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C011\\attempt-03\\regression\\public-modules\\effect\\native-O3\\public-native.bin",
+      "bytes": 1797,
+      "sha256": "9f5f5d07af9750ca2b8850bd1a3809d062a5a2b43c689e1809a3589b8d545188",
+      "payload_transformation": "none"
+    },
+    {
+      "fixture": "tests/fixtures/c155_legacy_compile_inputs/c011_effect_llvm_o0.ll",
+      "consumer": "tests/fixed_delay.rs",
+      "origin_relative": "artifacts/development-C011/attempt-03/regression/public-modules/effect/llvm-O0/public-llvm.ll",
+      "origin_absolute": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C011\\attempt-03\\regression\\public-modules\\effect\\llvm-O0\\public-llvm.ll",
+      "bytes": 15624,
+      "sha256": "88bfca8d370590c5624649de2835a88b3bc20fcf83acb3ac0a7be0a15baf1741",
+      "payload_transformation": "none"
+    },
+    {
+      "fixture": "tests/fixtures/c155_legacy_compile_inputs/c016_poly.reference.json",
+      "consumer": "tests/public_pointer_lifetimes.rs",
+      "origin_relative": "artifacts/development-C016/attempt-01/regression/public-literals/poly/reference.json",
+      "origin_absolute": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C016\\attempt-01\\regression\\public-literals\\poly\\reference.json",
+      "bytes": 39088,
+      "sha256": "4d2280c87220e7bb9a8cd5ebd8d81bcadde0591a222490d91ac550a22b93fe1c",
+      "payload_transformation": "none"
+    }
+  ]
+}

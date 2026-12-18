@@ -1,0 +1,31 @@
+// CL04 review, B1: D024's `when every(4) { held <- mix; }` lowered by hand, with the clock's compare written after
+// the voice call (D024 itself numbers its clock before every group).
+processor Voice {
+    note on: f32 = 0.0;
+    note pitch: f32 = 220.0;
+    state phase: f32 = 0.0;
+    state level: f32 = 0.0;
+    output y: f32;
+    rest when on == 0.0 && level < 0.0001;
+    process {
+        let dt = pitch / sample_rate;
+        let tone = sin2pi(phase) + tanh(phase * 3.0) * 0.5 + exp2(phase) * 0.25;
+        y = tone * level;
+        level <- select(on > 0.0, level + (1.0 - level) * 0.01, level * 0.99);
+        phase <- select(phase + dt >= 1.0, phase + dt - 1.0, phase + dt);
+    }
+}
+
+processor Decimate {
+    state clock: i32 = 0;
+    state held: f32 = 0.0;
+    voices v: Voice[4];
+    output y: f32;
+    process {
+        let mix = v();
+        let due = clock == 0;
+        clock <- select(due, 3, clock - 1);
+        held <- select(due, mix, held);
+        y = held;
+    }
+}

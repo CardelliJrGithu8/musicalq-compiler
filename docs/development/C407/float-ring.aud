@@ -1,0 +1,14 @@
+processor FloatHistory {
+    input distance: sample;
+    state position: i32 = 0;
+    delay history: sample[1025];
+    output y: sample;
+
+    process {
+        let selected = tap(history, distance);
+        let recent = tap(history, 1);
+        y = selected + recent * 0.125;
+        history <- to_f32(position) * 0.125;
+        position <- position + 1;
+    }
+}

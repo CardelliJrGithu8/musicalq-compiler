@@ -1,0 +1,1271 @@
+{
+  "additional_sources": [
+    "artifacts/development-C025/attempt-01/frontend/src/host.rs",
+    "docs/development/C016/evidence/validation.json",
+    "docs/development/C022/evidence/validation.json",
+    "docs/development/C026/oracles.json",
+    "docs/development/C027/public-baselines.json",
+    "docs/development/C027/public-oracle.json",
+    "tests/conformance.rs",
+    "tests/frontend_compatibility.rs",
+    "tests/llvm_interval_divisions.rs",
+    "tests/public_events.rs",
+    "tests/public_modules.rs",
+    "tests/typed_state.rs"
+  ],
+  "base_commit": "5d7edb733910afb9040ef1147220a3e3b8150ec8",
+  "cells": [
+    {
+      "backend": "native",
+      "fixture": "gain",
+      "id": "gain-native-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "Gain",
+      "source": "examples/gain.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "gain",
+      "id": "gain-llvm-O0",
+      "literals": "legacy",
+      "opt": 0,
+      "processor": "Gain",
+      "source": "examples/gain.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "gain",
+      "id": "gain-llvm-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "Gain",
+      "source": "examples/gain.aud"
+    },
+    {
+      "backend": "native",
+      "fixture": "memory",
+      "id": "memory-native-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "Memory",
+      "source": "examples/recurrence.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "memory",
+      "id": "memory-llvm-O0",
+      "literals": "legacy",
+      "opt": 0,
+      "processor": "Memory",
+      "source": "examples/recurrence.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "memory",
+      "id": "memory-llvm-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "Memory",
+      "source": "examples/recurrence.aud"
+    },
+    {
+      "backend": "native",
+      "fixture": "pulse",
+      "id": "pulse-native-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "IntegerPulse",
+      "source": "examples/integer_pulse.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "pulse",
+      "id": "pulse-llvm-O0",
+      "literals": "legacy",
+      "opt": 0,
+      "processor": "IntegerPulse",
+      "source": "examples/integer_pulse.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "pulse",
+      "id": "pulse-llvm-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "IntegerPulse",
+      "source": "examples/integer_pulse.aud"
+    },
+    {
+      "backend": "native",
+      "fixture": "math",
+      "id": "math-native-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "MathVoice",
+      "source": "examples/math_voice.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "math",
+      "id": "math-llvm-O0",
+      "literals": "legacy",
+      "opt": 0,
+      "processor": "MathVoice",
+      "source": "examples/math_voice.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "math",
+      "id": "math-llvm-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "MathVoice",
+      "source": "examples/math_voice.aud"
+    },
+    {
+      "backend": "native",
+      "fixture": "steps",
+      "id": "steps-native-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "RelocatedSteps",
+      "source": "docs/development/C026/literal-steps.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "steps",
+      "id": "steps-llvm-O0",
+      "literals": "legacy",
+      "opt": 0,
+      "processor": "RelocatedSteps",
+      "source": "docs/development/C026/literal-steps.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "steps",
+      "id": "steps-llvm-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "RelocatedSteps",
+      "source": "docs/development/C026/literal-steps.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "poly",
+      "id": "poly-llvm-O0",
+      "literals": "interned",
+      "opt": 0,
+      "processor": "Poly",
+      "source": "docs/development/C013/poly.aud"
+    },
+    {
+      "backend": "llvm",
+      "fixture": "poly",
+      "id": "poly-llvm-O3",
+      "literals": "interned",
+      "opt": 3,
+      "processor": "Poly",
+      "source": "docs/development/C013/poly.aud"
+    }
+  ],
+  "compiler_sources": [
+    "src/artifact.rs",
+    "src/compact.rs",
+    "src/host.rs",
+    "src/invariants.rs",
+    "src/lib.rs",
+    "src/llvm.rs",
+    "src/main.rs",
+    "src/module.rs",
+    "src/native.rs",
+    "src/native_alloc.rs",
+    "src/native_public.rs",
+    "src/output.rs",
+    "src/plan.rs",
+    "src/public.rs",
+    "src/public_events.rs",
+    "src/public_image.rs",
+    "src/public_object.rs",
+    "src/reference.rs",
+    "src/voice.rs"
+  ],
+  "control_count": 24,
+  "control_names": [
+    "__main__.CompilerRelocationControls.test_concrete_completed_recorder_refuses_before_queries_or_artifacts",
+    "__main__.CompilerRelocationControls.test_configuration_inventory_refuses_cargo_home_legacy_config",
+    "__main__.CompilerRelocationControls.test_configuration_inventory_refuses_owned_ancestor_configs",
+    "__main__.CompilerRelocationControls.test_copy_closed_file_extent_bound_refuses",
+    "__main__.CompilerRelocationControls.test_copy_closed_fresh_destination_preserves_exact_bytes",
+    "__main__.CompilerRelocationControls.test_copy_closed_mutated_extent_or_content_refuses_before_writes",
+    "__main__.CompilerRelocationControls.test_copy_closed_occupied_destination_preserves_bytes",
+    "__main__.CompilerRelocationControls.test_copy_closed_traversal_outside_and_alias_destination_refuse",
+    "__main__.CompilerRelocationControls.test_copy_fault_preserves_partial_and_requires_fresh_recovery",
+    "__main__.CompilerRelocationControls.test_environment_profile_source_runner_or_config_overrides_refuse",
+    "__main__.CompilerRelocationControls.test_environment_retains_only_declared_relevant_inputs",
+    "__main__.CompilerRelocationControls.test_environment_wrappers_flags_and_bootstrap_refuse_even_empty",
+    "__main__.CompilerRelocationControls.test_manifest_changes_only_dependency_and_workspace",
+    "__main__.CompilerRelocationControls.test_manifest_extra_dependency_workspace_or_patch_refuses",
+    "__main__.CompilerRelocationControls.test_manifest_malformed_or_duplicate_key_refuses",
+    "__main__.CompilerRelocationControls.test_manifest_wrong_pin_refuses",
+    "__main__.CompilerRelocationControls.test_metadata_dependency_overrides_refuse",
+    "__main__.CompilerRelocationControls.test_metadata_exact_two_package_graph_admits",
+    "__main__.CompilerRelocationControls.test_metadata_extra_or_git_package_refuses",
+    "__main__.CompilerRelocationControls.test_metadata_outside_manifest_source_or_target_refuses",
+    "__main__.CompilerRelocationControls.test_metadata_targets_missing_added_or_wrong_kind_refuse",
+    "__main__.CompilerRelocationControls.test_metadata_workspace_edges_or_features_refuse",
+    "__main__.CompilerRelocationControls.test_source_mutation_during_copy_cannot_return_accepted_copy",
+    "__main__.CompilerRelocationControls.test_tool_identity_change_refuses_before_runner_subprocess"
+  ],
+  "controls_script": "tests/compiler_relocation.py",
+  "decision": "C027",
+  "determinism_control_count": 20,
+  "determinism_control_names": [
+    "__main__.CompilerDeterminismControls.test_changed_auxiliary_symbol_byte_refuses",
+    "__main__.CompilerDeterminismControls.test_changed_code_byte_and_missing_object_option_refuse",
+    "__main__.CompilerDeterminismControls.test_changed_descriptor_complete_raw_gate_refuses",
+    "__main__.CompilerDeterminismControls.test_changed_dll_complete_raw_gate_refuses",
+    "__main__.CompilerDeterminismControls.test_changed_offsets_and_raw_byte_values_are_exact",
+    "__main__.CompilerDeterminismControls.test_changed_plan_complete_raw_gate_refuses",
+    "__main__.CompilerDeterminismControls.test_changed_valid_defined_symbol_value_refuses",
+    "__main__.CompilerDeterminismControls.test_changed_valid_relocation_address_refuses",
+    "__main__.CompilerDeterminismControls.test_changed_valid_relocation_primary_symbol_refuses",
+    "__main__.CompilerDeterminismControls.test_changed_valid_section_characteristics_refuses",
+    "__main__.CompilerDeterminismControls.test_changed_valid_string_table_name_refuses",
+    "__main__.CompilerDeterminismControls.test_extra_extent_and_truncated_tables_refuse",
+    "__main__.CompilerDeterminismControls.test_historical_zero_timestamp_refuses_intentional_difference_claim",
+    "__main__.CompilerDeterminismControls.test_machine_bigobj_and_optional_header_refuse",
+    "__main__.CompilerDeterminismControls.test_new_nonzero_timestamp_refuses",
+    "__main__.CompilerDeterminismControls.test_overlapping_tables_bad_string_and_auxiliary_extent_refuse",
+    "__main__.CompilerDeterminismControls.test_pulse_literal_words_wrong_sample_and_nonfinite_refuse",
+    "__main__.CompilerDeterminismControls.test_relocation_auxiliary_outside_width_and_type_refuse",
+    "__main__.CompilerDeterminismControls.test_steps_literal_words_and_wav_header_extent_refuse",
+    "__main__.CompilerDeterminismControls.test_valid_timestamp_only_witness_parses_code_relocations_symbols"
+  ],
+  "determinism_controls_script": "tests/compiler_determinism.py",
+  "fixed_commit": "500860040cb5b024bf8b398c2f60394eb16703b5",
+  "fixed_source": "C:\\Users\\profe\\.codex\\worktrees\\c027-deterministic-coff\\MusicalQCompiler",
+  "fixed_source_hashes": {
+    "Cargo.lock": "af233c6a7b20ee77effd96ae5234519272be25b8f60fde73612a5ceb9db0938e",
+    "Cargo.toml": "320be9af8d9eef3e0a56f0c10f8201896c3fb26162d5b5a2d783672c1f673f73",
+    "rust-toolchain.toml": "c8ca4d59d91d1a0cdff09a489b9c892be97597af7cf6853bfc937293b08456d8",
+    "src/artifact.rs": "a295cd47fead68e6d746152d1978320619fe35debec958c759a71d2fc59604f7",
+    "src/compact.rs": "1eadb35941eca8cdb20e063e51fd0d45d70979de76033b92f6500ad334f17c8d",
+    "src/host.rs": "ead833d053504ad741a00ea308905d630ccdba010d1a8c3f3c40efa9dacbf712",
+    "src/invariants.rs": "2bd3ee817ec3f83719e6501d0d60c50ca0c4a610b6672befda96a3d5b692ba2e",
+    "src/lib.rs": "b71054f2e934716376675fe0d41f1e4237daeba7cf89403082a37173cef083b2",
+    "src/llvm.rs": "69f8174bfdd81b94f4472a05b565faba54f8f1ac0ae771a6937cba79e726af37",
+    "src/main.rs": "ebdb53456f1b1d5e84aeaffc694860b06b0656ee3377561aef7d3ab87fe20344",
+    "src/module.rs": "79c95657b235e36c7fa56932794efcb57e1ca5ecbff9d55ab88a1b429651b5a9",
+    "src/native.rs": "417f8a95d0f9b03979d601f214b48cfcb0f3558f4b3f69b055d969f4cff68dfd",
+    "src/native_alloc.rs": "8c670ba6904f0b87c01312c41cead6839feef2f7641237a9ed6eb720012fbefc",
+    "src/native_public.rs": "5d591bc401438dd38261df01c909b07fbbe4f4bd20d9c5f848ae90009f4ddb4f",
+    "src/output.rs": "539710164da311e935b5d99eaee038059a1e60406058b93f82f3f193f2f06cda",
+    "src/plan.rs": "e7a8794c15e1f7e645e51ca07998f171de71dbfd8487c66ff219583e0cf19cfb",
+    "src/public.rs": "311f7952c93a74dc188a2f6400cdbae073b780afc703479eaa78ea4297112ef0",
+    "src/public_events.rs": "4283b6e1fe5ab111d62a024cb5c80389a084e0a018e182dccc46f24490a234aa",
+    "src/public_image.rs": "e7ab26687c5316824623613c8c175cca7d6b25badcad4755c4d382ab18cfc541",
+    "src/public_object.rs": "60e3eb3a4ae75d04e518cf29eff0cf478606210901d10e5b4df750383f63b35f",
+    "src/reference.rs": "e91c42aabdb3524d2d215c9335afededfbf3fc66e4de410ee3ec821dfb8d1da0",
+    "src/voice.rs": "3b7314cacc7c77a7a3add6bc6870394438be56ca51d5e6c36da83837a19e801f"
+  },
+  "fixture_hashes": {
+    "docs/development/C013/poly.aud": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796",
+    "docs/development/C026/literal-steps.aud": "7cc44cd6597b3d9b079cba73d2bbd1d31534f3a7605c2a33a63cc8fa4ef1df61",
+    "examples/cooperation_effect.aud": "a95c284968d50b55f907db2effdda24e6bdcc9e798a4e7465e4e6a54b5bb1e93",
+    "examples/gain.aud": "5c1854518709830c2e0b840ca727f4ffc8f9e6e1a7d8b93cd9305552d09a59c6",
+    "examples/integer_pulse.aud": "0a69debfc84012d9f4ed155f2810e9b458afe2c2c5a84cc06920477a244ef565",
+    "examples/math_voice.aud": "a1a77b9665672885d09b80c7988eeab53909bb58e4e8845809c7443b9d74d448",
+    "examples/recurrence.aud": "e7f9c89a629cb97c2bb6544cb01d2ba7c96ab887ab8a0a5a68fee8b808e4e1c8"
+  },
+  "frontend_sources": [
+    ".cargo/config.toml",
+    "Cargo.lock",
+    "Cargo.toml",
+    "build.rs",
+    "rust-toolchain.toml",
+    "src/accounting.rs",
+    "src/backend.rs",
+    "src/bench.rs",
+    "src/bin/audiorun.rs",
+    "src/frontend.rs",
+    "src/host.rs",
+    "src/ir.rs",
+    "src/lib.rs",
+    "src/main.rs",
+    "src/math.aud",
+    "src/syntax.rs",
+    "tools/bench_compare.rs",
+    "tools/icount.rs",
+    "tools/json.rs",
+    "tools/stats.rs"
+  ],
+  "historical_bindings": [
+    {
+      "cell": "gain-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-native/native.plan",
+      "sha256": "3990cbe9814a65ace726aada21d95bfaeb77c0e627c885851490847ff1f2bb2a",
+      "suffix": "plan"
+    },
+    {
+      "cell": "gain-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-native/native.descriptor.bin",
+      "sha256": "0a512cc11c6d89e60e7eeee48ec2d7dc62cb0255069955a7bdc6ca2623e1eb9f",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "gain-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-native/native.obj",
+      "sha256": "57184c2a45601ec631b34421ff9bbdb6d141f3420036fb539e71ee32796a02bc",
+      "suffix": "obj"
+    },
+    {
+      "cell": "gain-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-native/native.dll",
+      "sha256": "4a66756ccb9fc4efa6bcfb55e92db2c3492525e265f88f1bd7b5a99f5262a601",
+      "suffix": "dll"
+    },
+    {
+      "cell": "gain-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-native/native.bin",
+      "sha256": "391bbd38e827f16db4238d60f3d94a4c65670e81eb940e26b146bc61a7740249",
+      "suffix": "bin"
+    },
+    {
+      "cell": "gain-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-native/native.s",
+      "sha256": "1a585a7b471e82752bedd000a6307a0ad85419a371c94686456bad0a1e449213",
+      "suffix": "s"
+    },
+    {
+      "cell": "gain-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-llvm0/llvm.plan",
+      "sha256": "3990cbe9814a65ace726aada21d95bfaeb77c0e627c885851490847ff1f2bb2a",
+      "suffix": "plan"
+    },
+    {
+      "cell": "gain-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-llvm0/llvm.descriptor.bin",
+      "sha256": "0a512cc11c6d89e60e7eeee48ec2d7dc62cb0255069955a7bdc6ca2623e1eb9f",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "gain-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-llvm0/llvm.obj",
+      "sha256": "f885ddac0a600730698fee6bfac3231fccd77268ee1a4160adf17e93deb471e7",
+      "suffix": "obj"
+    },
+    {
+      "cell": "gain-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-llvm0/llvm.dll",
+      "sha256": "5ecda822a3ceee970fdef40414c6ae14ec94f34409193913e7b68c726ca18224",
+      "suffix": "dll"
+    },
+    {
+      "cell": "gain-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-llvm0/llvm.ll",
+      "sha256": "0c85b4887672fdfffd71a626f095535e8c9d4d519aa4d2c23fbc270a9c013c5e",
+      "suffix": "ll"
+    },
+    {
+      "cell": "gain-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-llvm3/llvm.plan",
+      "sha256": "3990cbe9814a65ace726aada21d95bfaeb77c0e627c885851490847ff1f2bb2a",
+      "suffix": "plan"
+    },
+    {
+      "cell": "gain-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-llvm3/llvm.descriptor.bin",
+      "sha256": "0a512cc11c6d89e60e7eeee48ec2d7dc62cb0255069955a7bdc6ca2623e1eb9f",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "gain-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-llvm3/llvm.obj",
+      "sha256": "7a12cfaafef06e6033d07ddebf69679a45047db48655d2d09ea6ef39d712335d",
+      "suffix": "obj"
+    },
+    {
+      "cell": "gain-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-llvm3/llvm.dll",
+      "sha256": "967cc8a7817ef009feb741612b20ec72af483d8455ca877904be7112eec3dc8a",
+      "suffix": "dll"
+    },
+    {
+      "cell": "gain-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/events-llvm3/llvm.ll",
+      "sha256": "0c85b4887672fdfffd71a626f095535e8c9d4d519aa4d2c23fbc270a9c013c5e",
+      "suffix": "ll"
+    },
+    {
+      "cell": "memory-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-native/native.plan",
+      "sha256": "72c1ee6ba604f2aefd1e0ec871d56159dbdc95b6df1bb73e941cb88480a5b723",
+      "suffix": "plan"
+    },
+    {
+      "cell": "memory-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-native/native.descriptor.bin",
+      "sha256": "5134db9e1af23dd05f89841400a8b79c463b9a6adc02bfd31784a53f5572ad87",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "memory-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-native/native.obj",
+      "sha256": "d04f9ef4174dfc853a3e8e69ff60162ca4e3afca4fccae48cd20b0bbd47a14c6",
+      "suffix": "obj"
+    },
+    {
+      "cell": "memory-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-native/native.dll",
+      "sha256": "66f47c00dffb6163b7345d038b8c4da1e615e95830f4ea360e81c359e9269dc3",
+      "suffix": "dll"
+    },
+    {
+      "cell": "memory-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-native/native.bin",
+      "sha256": "2a309765bf03fc7b7f1e33ebafef85be9cdae39779a0f4307cb1a532a9420303",
+      "suffix": "bin"
+    },
+    {
+      "cell": "memory-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-native/native.s",
+      "sha256": "c3e06d751253f00ea6e60cfe2d139d7f114fd3bf33cd29e5a9062a6795fd0890",
+      "suffix": "s"
+    },
+    {
+      "cell": "memory-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-llvm0/llvm.plan",
+      "sha256": "72c1ee6ba604f2aefd1e0ec871d56159dbdc95b6df1bb73e941cb88480a5b723",
+      "suffix": "plan"
+    },
+    {
+      "cell": "memory-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-llvm0/llvm.descriptor.bin",
+      "sha256": "5134db9e1af23dd05f89841400a8b79c463b9a6adc02bfd31784a53f5572ad87",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "memory-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-llvm0/llvm.obj",
+      "sha256": "c29caa08e064e22dad959a1cf7188530e30b509f0902592c599bdcd52c4515c1",
+      "suffix": "obj"
+    },
+    {
+      "cell": "memory-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-llvm0/llvm.dll",
+      "sha256": "70e78c1466897d09707ebefb99841988e01ee2f738447855529391592b8c36e0",
+      "suffix": "dll"
+    },
+    {
+      "cell": "memory-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-llvm0/llvm.ll",
+      "sha256": "0b8fadf1c8dde46ac77ff6b735cbcdb7548ff29db06fe29b0ff88cb9276a5988",
+      "suffix": "ll"
+    },
+    {
+      "cell": "memory-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-llvm3/llvm.plan",
+      "sha256": "72c1ee6ba604f2aefd1e0ec871d56159dbdc95b6df1bb73e941cb88480a5b723",
+      "suffix": "plan"
+    },
+    {
+      "cell": "memory-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-llvm3/llvm.descriptor.bin",
+      "sha256": "5134db9e1af23dd05f89841400a8b79c463b9a6adc02bfd31784a53f5572ad87",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "memory-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-llvm3/llvm.obj",
+      "sha256": "bb8201bba11f68ecddb36b8a46b8c3901c0d054ec0d21f9714a33bbff3ea2ed2",
+      "suffix": "obj"
+    },
+    {
+      "cell": "memory-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-llvm3/llvm.dll",
+      "sha256": "f2bd10959fe4b4349be574226f11c5f68f0bc0906c94c1d228c40c6bbc853bde",
+      "suffix": "dll"
+    },
+    {
+      "cell": "memory-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/conformance/recurrence-48000-llvm3/llvm.ll",
+      "sha256": "0b8fadf1c8dde46ac77ff6b735cbcdb7548ff29db06fe29b0ff88cb9276a5988",
+      "suffix": "ll"
+    },
+    {
+      "cell": "pulse-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-native-o3/native.plan",
+      "sha256": "25b89653ab94645dc6580a3002ee145ba7bd35b9039f308d98e07e15ff9c635e",
+      "suffix": "plan"
+    },
+    {
+      "cell": "pulse-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-native-o3/native.descriptor.bin",
+      "sha256": "aef6f3845892089ad46d41c3339e6706232687f0e1c3c5133c23f738ed798f6d",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "pulse-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-native-o3/native.obj",
+      "sha256": "d30679041d0b052a90e5b2752932d4d7a2add62306bf8cd8c28d5d0acf76ef38",
+      "suffix": "obj"
+    },
+    {
+      "cell": "pulse-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-native-o3/native.dll",
+      "sha256": "3fb165034f81765b639650e0e33c2490da17eac403b6ec22f6a2b8aa2b342648",
+      "suffix": "dll"
+    },
+    {
+      "cell": "pulse-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-native-o3/native.bin",
+      "sha256": "80f0a3553f082350da88fb3ae585990beaefb69df12deab4dc8e7a883009ccd6",
+      "suffix": "bin"
+    },
+    {
+      "cell": "pulse-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-native-o3/native.s",
+      "sha256": "42d74a79c3118771fad0e6ea828a0e6d16ff6114f895a474a84a892ba3d5635d",
+      "suffix": "s"
+    },
+    {
+      "cell": "pulse-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-llvm-o0/llvm.plan",
+      "sha256": "25b89653ab94645dc6580a3002ee145ba7bd35b9039f308d98e07e15ff9c635e",
+      "suffix": "plan"
+    },
+    {
+      "cell": "pulse-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-llvm-o0/llvm.descriptor.bin",
+      "sha256": "aef6f3845892089ad46d41c3339e6706232687f0e1c3c5133c23f738ed798f6d",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "pulse-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-llvm-o0/llvm.obj",
+      "sha256": "70e385690adc905a7e88cf58a7b225c92561f226ea3ad8f40cb55605d7539525",
+      "suffix": "obj"
+    },
+    {
+      "cell": "pulse-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-llvm-o0/llvm.dll",
+      "sha256": "06856976a1161270dad60a4e2d8786dcb4d892f9734f04e47ad096479738de11",
+      "suffix": "dll"
+    },
+    {
+      "cell": "pulse-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-llvm-o0/llvm.ll",
+      "sha256": "ddf87a05c69fced3fe539c79b91e01ca4c05e05441412ef48d915c021ef81dfc",
+      "suffix": "ll"
+    },
+    {
+      "cell": "pulse-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-llvm-o3/llvm.plan",
+      "sha256": "25b89653ab94645dc6580a3002ee145ba7bd35b9039f308d98e07e15ff9c635e",
+      "suffix": "plan"
+    },
+    {
+      "cell": "pulse-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-llvm-o3/llvm.descriptor.bin",
+      "sha256": "aef6f3845892089ad46d41c3339e6706232687f0e1c3c5133c23f738ed798f6d",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "pulse-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-llvm-o3/llvm.obj",
+      "sha256": "00bccd26f9a8717a9991d8f2847f2c33b31e75b350702adaa7380c2415e1cd25",
+      "suffix": "obj"
+    },
+    {
+      "cell": "pulse-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-llvm-o3/llvm.dll",
+      "sha256": "b96bf65c44f9d1247529461bfeee8cf7d67b4a76248561b50ee55f8889629205",
+      "suffix": "dll"
+    },
+    {
+      "cell": "pulse-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/typed-state/integer-pulse-llvm-o3/llvm.ll",
+      "sha256": "ddf87a05c69fced3fe539c79b91e01ca4c05e05441412ef48d915c021ef81dfc",
+      "suffix": "ll"
+    },
+    {
+      "cell": "math-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-native-o3/native.plan",
+      "sha256": "d409bf33b53733a9f53741a8973c004517a7867eba6df7fa47893e5abba7ea72",
+      "suffix": "plan"
+    },
+    {
+      "cell": "math-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-native-o3/native.descriptor.bin",
+      "sha256": "af9363c9766b8fc198f91c18b2109653e0f6f0f400cb06324e5570dda645bd20",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "math-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-native-o3/native.obj",
+      "sha256": "e6b24000802cda0c1f8943220ac6a99abc6e576ed30278cfb2bdded48df3d744",
+      "suffix": "obj"
+    },
+    {
+      "cell": "math-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-native-o3/native.dll",
+      "sha256": "63b11e66529b735f4cf73464cf6f73c8fc62997e5baf8ca7c2e81abfd192256a",
+      "suffix": "dll"
+    },
+    {
+      "cell": "math-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-native-o3/native.bin",
+      "sha256": "a7807d401c8dbaf9481a57b182c5812bc1833c80a54e85451c1bad8de2bb23f4",
+      "suffix": "bin"
+    },
+    {
+      "cell": "math-native-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-native-o3/native.s",
+      "sha256": "129c6bd25d428551fcaaffa09782714c0bd393d9217af8c206f7a093379f5040",
+      "suffix": "s"
+    },
+    {
+      "cell": "math-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-llvm-o0/llvm.plan",
+      "sha256": "d409bf33b53733a9f53741a8973c004517a7867eba6df7fa47893e5abba7ea72",
+      "suffix": "plan"
+    },
+    {
+      "cell": "math-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-llvm-o0/llvm.descriptor.bin",
+      "sha256": "af9363c9766b8fc198f91c18b2109653e0f6f0f400cb06324e5570dda645bd20",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "math-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-llvm-o0/llvm.obj",
+      "sha256": "6d8b9317beb44ee1034cec114d4608b79cf5cde8fa3e3153a74e527aaccbb721",
+      "suffix": "obj"
+    },
+    {
+      "cell": "math-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-llvm-o0/llvm.dll",
+      "sha256": "9e3006442c825b38fc82cdc6468761f7ed439bd4d5aef15033eebbb3baed47fa",
+      "suffix": "dll"
+    },
+    {
+      "cell": "math-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-llvm-o0/llvm.ll",
+      "sha256": "5f8418a2fea77183a00ffd33b342f518316d637a83408dab99026583a0d95a30",
+      "suffix": "ll"
+    },
+    {
+      "cell": "math-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-llvm-o3/llvm.plan",
+      "sha256": "d409bf33b53733a9f53741a8973c004517a7867eba6df7fa47893e5abba7ea72",
+      "suffix": "plan"
+    },
+    {
+      "cell": "math-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-llvm-o3/llvm.descriptor.bin",
+      "sha256": "af9363c9766b8fc198f91c18b2109653e0f6f0f400cb06324e5570dda645bd20",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "math-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-llvm-o3/llvm.obj",
+      "sha256": "fdc5f5052b5d61d6ec926923c2aba9ba608c0630329b02bcb42ee9a64ea94470",
+      "suffix": "obj"
+    },
+    {
+      "cell": "math-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-llvm-o3/llvm.dll",
+      "sha256": "52924114c99b4d3d3679a55e99fce128543acc2a105db271afa0043873008347",
+      "suffix": "dll"
+    },
+    {
+      "cell": "math-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/frontend-compatibility/math-voice-llvm-o3/llvm.ll",
+      "sha256": "5f8418a2fea77183a00ffd33b342f518316d637a83408dab99026583a0d95a30",
+      "suffix": "ll"
+    },
+    {
+      "cell": "poly-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/llvm-interval-divisions/poly/baseline-O0/llvm.plan",
+      "sha256": "67aad9301bce558e8750100a5f03a3e6cbb821501c8b0b64a4ee9913805032f8",
+      "suffix": "plan"
+    },
+    {
+      "cell": "poly-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/llvm-interval-divisions/poly/baseline-O0/llvm.descriptor.bin",
+      "sha256": "5a3c66e5aa41f3f175f1f08c066338c40c1a74e256899e1ed46d6e2599b47e4d",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "poly-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/llvm-interval-divisions/poly/baseline-O0/llvm.obj",
+      "sha256": "e31ae01ea622115cf96da51fabb85567f7baf402f36a36dc180a65cd58492344",
+      "suffix": "obj"
+    },
+    {
+      "cell": "poly-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/llvm-interval-divisions/poly/baseline-O0/llvm.dll",
+      "sha256": "27e0958b7802b1aad9295d8c560f8e3da7701ea6d62419b756e53a24f689208b",
+      "suffix": "dll"
+    },
+    {
+      "cell": "poly-llvm-O0",
+      "path": "artifacts/development-C022/attempt-03/regression/llvm-interval-divisions/poly/baseline-O0/llvm.ll",
+      "sha256": "d2cf7094f260d15bc4e8a931ae6582af77a258805dce07ef08fab286fa1dfc6c",
+      "suffix": "ll"
+    },
+    {
+      "cell": "poly-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/llvm-interval-divisions/poly/baseline-O3/llvm.plan",
+      "sha256": "67aad9301bce558e8750100a5f03a3e6cbb821501c8b0b64a4ee9913805032f8",
+      "suffix": "plan"
+    },
+    {
+      "cell": "poly-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/llvm-interval-divisions/poly/baseline-O3/llvm.descriptor.bin",
+      "sha256": "5a3c66e5aa41f3f175f1f08c066338c40c1a74e256899e1ed46d6e2599b47e4d",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "poly-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/llvm-interval-divisions/poly/baseline-O3/llvm.obj",
+      "sha256": "47704d4ea228555414072d3b103fc605157c46c6d2e58104f4e9d6b5a65031e0",
+      "suffix": "obj"
+    },
+    {
+      "cell": "poly-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/llvm-interval-divisions/poly/baseline-O3/llvm.dll",
+      "sha256": "1718cb780daa63a0b783329cc1e84dfa7b9dd48d82982bec67abe261c736f26c",
+      "suffix": "dll"
+    },
+    {
+      "cell": "poly-llvm-O3",
+      "path": "artifacts/development-C022/attempt-03/regression/llvm-interval-divisions/poly/baseline-O3/llvm.ll",
+      "sha256": "d2cf7094f260d15bc4e8a931ae6582af77a258805dce07ef08fab286fa1dfc6c",
+      "suffix": "ll"
+    }
+  ],
+  "historical_source_basis": {
+    "gain": "tests/conformance.rs:parameters_at_exact_split_reset_and_instance_isolation",
+    "math": "tests/frontend_compatibility.rs:math_voice_events_rest_mixed_state_and_partitions_match_independent_tick_trace",
+    "memory": "tests/conformance.rs:native_llvm_reference_match_and_state_survives_partitions",
+    "poly": "tests/llvm_interval_divisions.rs:original_poly_eight_voice_o0_o3_baseline_candidate_and_complete_state_event_differential",
+    "pulse": "tests/typed_state.rs:integer-pulse source include_str"
+  },
+  "main_command_names": [
+    "predecessor-validation",
+    "relocation-controls",
+    "version-git",
+    "version-rustc",
+    "version-cargo",
+    "version-link",
+    "version-clang",
+    "version-lld-link",
+    "version-llvm-objdump",
+    "version-llvm-readobj",
+    "rust-sysroot",
+    "determinism-controls",
+    "reference-lock",
+    "reference-metadata",
+    "reference-build",
+    "reference-gain-check",
+    "reference-gain-inspect",
+    "reference-memory-check",
+    "reference-memory-inspect",
+    "reference-pulse-check",
+    "reference-pulse-inspect",
+    "reference-math-check",
+    "reference-math-inspect",
+    "reference-steps-check",
+    "reference-steps-inspect",
+    "reference-poly-check",
+    "reference-poly-inspect",
+    "reference-gain-native-o3",
+    "reference-gain-llvm-o0",
+    "reference-gain-llvm-o3",
+    "reference-memory-native-o3",
+    "reference-memory-llvm-o0",
+    "reference-memory-llvm-o3",
+    "reference-pulse-native-o3",
+    "reference-pulse-llvm-o0",
+    "reference-pulse-llvm-o3",
+    "reference-math-native-o3",
+    "reference-math-llvm-o0",
+    "reference-math-llvm-o3",
+    "reference-steps-native-o3",
+    "reference-steps-llvm-o0",
+    "reference-steps-llvm-o3",
+    "reference-poly-llvm-o0",
+    "reference-poly-llvm-o3",
+    "reference-public-effect-ordinary-llvm-o0-build",
+    "reference-public-effect-ordinary-llvm-o0-witness",
+    "reference-public-effect-ordinary-llvm-o3-build",
+    "reference-public-effect-ordinary-llvm-o3-witness",
+    "reference-public-effect-events-llvm-o0-build",
+    "reference-public-effect-events-llvm-o0-witness",
+    "reference-public-effect-events-llvm-o3-build",
+    "reference-public-effect-events-llvm-o3-witness",
+    "reference-refuse-interned",
+    "reference-refuse-first-frame",
+    "a-lock",
+    "a-metadata",
+    "a-build",
+    "a-gain-check",
+    "a-gain-inspect",
+    "a-memory-check",
+    "a-memory-inspect",
+    "a-pulse-check",
+    "a-pulse-inspect",
+    "a-math-check",
+    "a-math-inspect",
+    "a-steps-check",
+    "a-steps-inspect",
+    "a-poly-check",
+    "a-poly-inspect",
+    "a-gain-native-o3",
+    "a-gain-llvm-o0",
+    "a-gain-llvm-o3",
+    "a-memory-native-o3",
+    "a-memory-llvm-o0",
+    "a-memory-llvm-o3",
+    "a-pulse-native-o3",
+    "a-pulse-llvm-o0",
+    "a-pulse-llvm-o3",
+    "a-math-native-o3",
+    "a-math-llvm-o0",
+    "a-math-llvm-o3",
+    "a-steps-native-o3",
+    "a-steps-llvm-o0",
+    "a-steps-llvm-o3",
+    "a-poly-llvm-o0",
+    "a-poly-llvm-o3",
+    "a-public-effect-ordinary-llvm-o0-build",
+    "a-public-effect-ordinary-llvm-o0-witness",
+    "a-public-effect-ordinary-llvm-o3-build",
+    "a-public-effect-ordinary-llvm-o3-witness",
+    "a-public-effect-events-llvm-o0-build",
+    "a-public-effect-events-llvm-o0-witness",
+    "a-public-effect-events-llvm-o3-build",
+    "a-public-effect-events-llvm-o3-witness",
+    "a-refuse-interned",
+    "a-refuse-first-frame",
+    "b-lock",
+    "b-metadata",
+    "b-build",
+    "b-gain-check",
+    "b-gain-inspect",
+    "b-memory-check",
+    "b-memory-inspect",
+    "b-pulse-check",
+    "b-pulse-inspect",
+    "b-math-check",
+    "b-math-inspect",
+    "b-steps-check",
+    "b-steps-inspect",
+    "b-poly-check",
+    "b-poly-inspect",
+    "b-gain-native-o3",
+    "b-gain-llvm-o0",
+    "b-gain-llvm-o3",
+    "b-memory-native-o3",
+    "b-memory-llvm-o0",
+    "b-memory-llvm-o3",
+    "b-pulse-native-o3",
+    "b-pulse-llvm-o0",
+    "b-pulse-llvm-o3",
+    "b-math-native-o3",
+    "b-math-llvm-o0",
+    "b-math-llvm-o3",
+    "b-steps-native-o3",
+    "b-steps-llvm-o0",
+    "b-steps-llvm-o3",
+    "b-poly-llvm-o0",
+    "b-poly-llvm-o3",
+    "b-public-effect-ordinary-llvm-o0-build",
+    "b-public-effect-ordinary-llvm-o0-witness",
+    "b-public-effect-ordinary-llvm-o3-build",
+    "b-public-effect-ordinary-llvm-o3-witness",
+    "b-public-effect-events-llvm-o0-build",
+    "b-public-effect-events-llvm-o0-witness",
+    "b-public-effect-events-llvm-o3-build",
+    "b-public-effect-events-llvm-o3-witness",
+    "b-refuse-interned",
+    "b-refuse-first-frame"
+  ],
+  "negative_policy_names": [
+    "interned",
+    "first-frame"
+  ],
+  "parent_source_hashes": {
+    "Cargo.lock": "af233c6a7b20ee77effd96ae5234519272be25b8f60fde73612a5ceb9db0938e",
+    "Cargo.toml": "320be9af8d9eef3e0a56f0c10f8201896c3fb26162d5b5a2d783672c1f673f73",
+    "rust-toolchain.toml": "c8ca4d59d91d1a0cdff09a489b9c892be97597af7cf6853bfc937293b08456d8",
+    "src/artifact.rs": "a1425493b50c639e782c9e17d497332dec233b49416de14bb59615d62caa5040",
+    "src/compact.rs": "1eadb35941eca8cdb20e063e51fd0d45d70979de76033b92f6500ad334f17c8d",
+    "src/host.rs": "ead833d053504ad741a00ea308905d630ccdba010d1a8c3f3c40efa9dacbf712",
+    "src/invariants.rs": "2bd3ee817ec3f83719e6501d0d60c50ca0c4a610b6672befda96a3d5b692ba2e",
+    "src/lib.rs": "b71054f2e934716376675fe0d41f1e4237daeba7cf89403082a37173cef083b2",
+    "src/llvm.rs": "69f8174bfdd81b94f4472a05b565faba54f8f1ac0ae771a6937cba79e726af37",
+    "src/main.rs": "ebdb53456f1b1d5e84aeaffc694860b06b0656ee3377561aef7d3ab87fe20344",
+    "src/module.rs": "79c95657b235e36c7fa56932794efcb57e1ca5ecbff9d55ab88a1b429651b5a9",
+    "src/native.rs": "417f8a95d0f9b03979d601f214b48cfcb0f3558f4b3f69b055d969f4cff68dfd",
+    "src/native_alloc.rs": "8c670ba6904f0b87c01312c41cead6839feef2f7641237a9ed6eb720012fbefc",
+    "src/native_public.rs": "5d591bc401438dd38261df01c909b07fbbe4f4bd20d9c5f848ae90009f4ddb4f",
+    "src/output.rs": "539710164da311e935b5d99eaee038059a1e60406058b93f82f3f193f2f06cda",
+    "src/plan.rs": "e7a8794c15e1f7e645e51ca07998f171de71dbfd8487c66ff219583e0cf19cfb",
+    "src/public.rs": "3fbffa81290ffeea41b4465ba134bfb81dcfa0ec08234abd2ea07222e8cac2fe",
+    "src/public_events.rs": "4283b6e1fe5ab111d62a024cb5c80389a084e0a018e182dccc46f24490a234aa",
+    "src/public_image.rs": "e7ab26687c5316824623613c8c175cca7d6b25badcad4755c4d382ab18cfc541",
+    "src/public_object.rs": "60e3eb3a4ae75d04e518cf29eff0cf478606210901d10e5b4df750383f63b35f",
+    "src/reference.rs": "e91c42aabdb3524d2d215c9335afededfbf3fc66e4de410ee3ec821dfb8d1da0",
+    "src/voice.rs": "3b7314cacc7c77a7a3add6bc6870394438be56ca51d5e6c36da83837a19e801f"
+  },
+  "planned_checkpoint_commands": 4,
+  "planned_frames": 24480,
+  "planned_fresh_compiler_builds": 3,
+  "planned_main_commands": 138,
+  "planned_negative_requests": 6,
+  "planned_positive_cells": 51,
+  "planned_public_cells": 12,
+  "planned_public_frames": 384,
+  "planned_read_only_requests": 36,
+  "planned_relocated_builds": 2,
+  "public_baseline_manifest": {
+    "path": "docs/development/C027/public-baselines.json",
+    "sha256": "88a019c4e803390cf2dc3e4f1cf4568f041903399f5dafed8c805ed83e104635"
+  },
+  "public_cells": [
+    {
+      "backend": "llvm",
+      "events": false,
+      "id": "public-effect-ordinary-llvm-O0",
+      "literals": "legacy",
+      "opt": 0,
+      "processor": "CooperationEffect",
+      "source": "examples/cooperation_effect.aud",
+      "storage": "legacy"
+    },
+    {
+      "backend": "llvm",
+      "events": false,
+      "id": "public-effect-ordinary-llvm-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "CooperationEffect",
+      "source": "examples/cooperation_effect.aud",
+      "storage": "legacy"
+    },
+    {
+      "backend": "llvm",
+      "events": true,
+      "id": "public-effect-events-llvm-O0",
+      "literals": "legacy",
+      "opt": 0,
+      "processor": "CooperationEffect",
+      "source": "examples/cooperation_effect.aud",
+      "storage": "legacy"
+    },
+    {
+      "backend": "llvm",
+      "events": true,
+      "id": "public-effect-events-llvm-O3",
+      "literals": "legacy",
+      "opt": 3,
+      "processor": "CooperationEffect",
+      "source": "examples/cooperation_effect.aud",
+      "storage": "legacy"
+    }
+  ],
+  "public_historical_bindings": [
+    {
+      "cell": "public-effect-ordinary-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.descriptor.bin",
+      "sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.dll",
+      "sha256": "7efd33e18f47f78557f286b64d7e07ffc4cebab0df072915cf73747c94bcfd99",
+      "suffix": "dll"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.ll",
+      "sha256": "88bfca8d370590c5624649de2835a88b3bc20fcf83acb3ac0a7be0a15baf1741",
+      "suffix": "ll"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.obj",
+      "sha256": "d529eb5ff50955f21764b0adc2a3f3b4b1abf299baf9ec550a02f706cb41523d",
+      "suffix": "obj"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.plan",
+      "sha256": "e7fa326384461b83a74214d163659c0af2e7539c8a041b7ea6c29ef9e5705fdb",
+      "suffix": "plan"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.program.txt",
+      "sha256": "83beed574ff93544dfd778c1183df571de2eb11776b51f326833255c6d9ea910",
+      "suffix": "program.txt"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.descriptor.bin",
+      "sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.dll",
+      "sha256": "68c473c92e42d70f49cd3e8b0a77f523a1759253562e46bcbd6abd69a3d3767f",
+      "suffix": "dll"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.ll",
+      "sha256": "88bfca8d370590c5624649de2835a88b3bc20fcf83acb3ac0a7be0a15baf1741",
+      "suffix": "ll"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.obj",
+      "sha256": "55373f942e4458b5aad3e75760accd419a8c7461e5aaf0b2cce1d2b3da8f50f5",
+      "suffix": "obj"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.plan",
+      "sha256": "e7fa326384461b83a74214d163659c0af2e7539c8a041b7ea6c29ef9e5705fdb",
+      "suffix": "plan"
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.program.txt",
+      "sha256": "83beed574ff93544dfd778c1183df571de2eb11776b51f326833255c6d9ea910",
+      "suffix": "program.txt"
+    },
+    {
+      "cell": "public-effect-events-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.descriptor.bin",
+      "sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "public-effect-events-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.dll",
+      "sha256": "5c57983ac03c8e5b00fc5326f68b5e4bb5964fa48e447322e2744e6ca4698eb6",
+      "suffix": "dll"
+    },
+    {
+      "cell": "public-effect-events-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.ll",
+      "sha256": "b8decfccacc29901075f8b402e9056693bd297d7255ae551ce0c5b7033a0385d",
+      "suffix": "ll"
+    },
+    {
+      "cell": "public-effect-events-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.obj",
+      "sha256": "393ee3557b96f7aee4d277ec5551dd63e5c36d112b7d2549df8bb1a5a369a573",
+      "suffix": "obj"
+    },
+    {
+      "cell": "public-effect-events-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.plan",
+      "sha256": "e7fa326384461b83a74214d163659c0af2e7539c8a041b7ea6c29ef9e5705fdb",
+      "suffix": "plan"
+    },
+    {
+      "cell": "public-effect-events-llvm-O0",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.program.txt",
+      "sha256": "83beed574ff93544dfd778c1183df571de2eb11776b51f326833255c6d9ea910",
+      "suffix": "program.txt"
+    },
+    {
+      "cell": "public-effect-events-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.descriptor.bin",
+      "sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d",
+      "suffix": "descriptor.bin"
+    },
+    {
+      "cell": "public-effect-events-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.dll",
+      "sha256": "075768c728ea023408ccd9828a907d88443ee98e6726f50cd3eaeccb8031a5b7",
+      "suffix": "dll"
+    },
+    {
+      "cell": "public-effect-events-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.ll",
+      "sha256": "b8decfccacc29901075f8b402e9056693bd297d7255ae551ce0c5b7033a0385d",
+      "suffix": "ll"
+    },
+    {
+      "cell": "public-effect-events-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.obj",
+      "sha256": "21ac0467c91b03db4c7af83e97da5ab226ece05a6eb15889912a60fe8c9ac17d",
+      "suffix": "obj"
+    },
+    {
+      "cell": "public-effect-events-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.plan",
+      "sha256": "e7fa326384461b83a74214d163659c0af2e7539c8a041b7ea6c29ef9e5705fdb",
+      "suffix": "plan"
+    },
+    {
+      "cell": "public-effect-events-llvm-O3",
+      "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.program.txt",
+      "sha256": "83beed574ff93544dfd778c1183df571de2eb11776b51f326833255c6d9ea910",
+      "suffix": "program.txt"
+    }
+  ],
+  "public_witness": {
+    "oracle": "docs/development/C027/public-oracle.json",
+    "oracle_sha256": "0b76cef5c89f87dfb55b513ba81e223668ba57982ae171f87a9c66d4c23a1fef",
+    "script": "scripts/c027_public_witness.py",
+    "script_sha256": "c4e3515bcb846e2c420e6c17b46a55bcf55985309c3a892f221f39bfb5af3655"
+  },
+  "result_status": "PRE_EXECUTION_DECLARATION_ONLY",
+  "schema": 1,
+  "source_binding_names": [
+    "Cargo.lock",
+    "Cargo.toml",
+    "artifacts/development-C025/attempt-01/frontend/src/host.rs",
+    "artifacts/development-C026/delivery/negative-git-closure.json",
+    "artifacts/development-C026/recovery-preflight/original-entry-refusal.json",
+    "docs/development/C013/poly.aud",
+    "docs/development/C016/evidence/validation.json",
+    "docs/development/C022/evidence/validation.json",
+    "docs/development/C026/FAILED_ATTEMPT_01.json",
+    "docs/development/C026/FAILED_ATTEMPT_02.json",
+    "docs/development/C026/FAILED_ATTEMPT_03.json",
+    "docs/development/C026/INDEPENDENT_REVIEW.md",
+    "docs/development/C026/declaration.json",
+    "docs/development/C026/independent_negative_reader.py",
+    "docs/development/C026/literal-steps.aud",
+    "docs/development/C026/negative-reader.stderr",
+    "docs/development/C026/negative-reader.stdout",
+    "docs/development/C026/negative-review.json",
+    "docs/development/C026/oracles.json",
+    "docs/development/C027/EXPERIMENT.md",
+    "docs/development/C027/public-baselines.json",
+    "docs/development/C027/public-oracle.json",
+    "examples/cooperation_effect.aud",
+    "examples/gain.aud",
+    "examples/integer_pulse.aud",
+    "examples/math_voice.aud",
+    "examples/recurrence.aud",
+    "rust-toolchain.toml",
+    "scripts/c027_public_witness.py",
+    "scripts/campaign_entry.py",
+    "scripts/provision_frontend.py",
+    "scripts/record_c026.py",
+    "scripts/record_c027.py",
+    "scripts/validate_c026.py",
+    "scripts/validate_c027.py",
+    "src/artifact.rs",
+    "src/compact.rs",
+    "src/host.rs",
+    "src/invariants.rs",
+    "src/lib.rs",
+    "src/llvm.rs",
+    "src/main.rs",
+    "src/module.rs",
+    "src/native.rs",
+    "src/native_alloc.rs",
+    "src/native_public.rs",
+    "src/output.rs",
+    "src/plan.rs",
+    "src/public.rs",
+    "src/public_events.rs",
+    "src/public_image.rs",
+    "src/public_object.rs",
+    "src/reference.rs",
+    "src/voice.rs",
+    "tests/compiler_determinism.py",
+    "tests/compiler_relocation.py",
+    "tests/conformance.rs",
+    "tests/frontend_compatibility.rs",
+    "tests/llvm_interval_divisions.rs",
+    "tests/public_events.rs",
+    "tests/public_modules.rs",
+    "tests/typed_state.rs"
+  ],
+  "source_bindings": {
+    "Cargo.lock": "af233c6a7b20ee77effd96ae5234519272be25b8f60fde73612a5ceb9db0938e",
+    "Cargo.toml": "320be9af8d9eef3e0a56f0c10f8201896c3fb26162d5b5a2d783672c1f673f73",
+    "artifacts/development-C025/attempt-01/frontend/src/host.rs": "66c7d0106208e032ffbc9c42f25d911288dd16d7a8b61e423da1565e23994da1",
+    "artifacts/development-C026/delivery/negative-git-closure.json": "3adb8fea5c65e40d115ff25aecb4d286cae7b49ebfc7395b96aa190c3f178bc1",
+    "artifacts/development-C026/recovery-preflight/original-entry-refusal.json": "2ccf4681d9365de314d54908b3a3b1f8fd083fc3f7cc7d98bb45d1f7af6e0df7",
+    "docs/development/C013/poly.aud": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796",
+    "docs/development/C016/evidence/validation.json": "56718b885d274bb3fdf5824234b263ba456562a5cc647c3da8bfc12403fb505c",
+    "docs/development/C022/evidence/validation.json": "29fdb288de1d9b95fd40fef6afd15eed35015a2dde3efd0efe360b3b0ee5115a",
+    "docs/development/C026/FAILED_ATTEMPT_01.json": "55c1584cb5bb7c583cb6ccbd7b9a84c1f651258e65bf8b101a3043f6a72f5103",
+    "docs/development/C026/FAILED_ATTEMPT_02.json": "b417177306b180670d02e0455bfdf3f962568c14230a4b2b6f4e66a999947631",
+    "docs/development/C026/FAILED_ATTEMPT_03.json": "6004226dbe7c5188cdce7c517881ea78ae4a9abb830788c26ef941e0814d558b",
+    "docs/development/C026/INDEPENDENT_REVIEW.md": "90e3344e1c61578af3538680ce597a30632e66df47e3fde1faa8cde2c5ebf3ce",
+    "docs/development/C026/declaration.json": "832b8512bf3f3b5c47366aefb8e6542bfc082eb939c040a3fdbd50f6195a4bef",
+    "docs/development/C026/independent_negative_reader.py": "0884ddea377f66e93c8343fe9a7b2aa373c240edfa504e520594695c9f4c1244",
+    "docs/development/C026/literal-steps.aud": "7cc44cd6597b3d9b079cba73d2bbd1d31534f3a7605c2a33a63cc8fa4ef1df61",
+    "docs/development/C026/negative-reader.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/development/C026/negative-reader.stdout": "56a3c98e863e3c2293875752e9f556e83d3692d5e57a7fefa96cce7f895d9f32",
+    "docs/development/C026/negative-review.json": "c0ad666aac0d39edd76a73a857a6030a53d0b767b46aa25d15498802cf53d99d",
+    "docs/development/C026/oracles.json": "8e3c6ce2688a84f654a9062a14f7531d9dcc7ecf80b82f9a395d49a185fec528",
+    "docs/development/C027/EXPERIMENT.md": "7e1491dcafc5f6c6d800950ebef371776f45b8a81f5da6e33279dabb95816793",
+    "docs/development/C027/public-baselines.json": "88a019c4e803390cf2dc3e4f1cf4568f041903399f5dafed8c805ed83e104635",
+    "docs/development/C027/public-oracle.json": "0b76cef5c89f87dfb55b513ba81e223668ba57982ae171f87a9c66d4c23a1fef",
+    "examples/cooperation_effect.aud": "a95c284968d50b55f907db2effdda24e6bdcc9e798a4e7465e4e6a54b5bb1e93",
+    "examples/gain.aud": "5c1854518709830c2e0b840ca727f4ffc8f9e6e1a7d8b93cd9305552d09a59c6",
+    "examples/integer_pulse.aud": "0a69debfc84012d9f4ed155f2810e9b458afe2c2c5a84cc06920477a244ef565",
+    "examples/math_voice.aud": "a1a77b9665672885d09b80c7988eeab53909bb58e4e8845809c7443b9d74d448",
+    "examples/recurrence.aud": "e7f9c89a629cb97c2bb6544cb01d2ba7c96ab887ab8a0a5a68fee8b808e4e1c8",
+    "rust-toolchain.toml": "c8ca4d59d91d1a0cdff09a489b9c892be97597af7cf6853bfc937293b08456d8",
+    "scripts/c027_public_witness.py": "c4e3515bcb846e2c420e6c17b46a55bcf55985309c3a892f221f39bfb5af3655",
+    "scripts/campaign_entry.py": "07f8b30e9d89b212174ac719d014ea6c23bb9d8d0db2f1547d2ee0838c9ef0d1",
+    "scripts/provision_frontend.py": "031c240695d71990280b16f009a395827dd0364cfe730b546d54f2d281bd909d",
+    "scripts/record_c026.py": "cf056897019354b7e88e61c75d41ba235b0130533920079db5452fded0748400",
+    "scripts/record_c027.py": "a25e837d65d1caa303f011658f82631def73f17b65f3f032c8f79a987fb3c3ca",
+    "scripts/validate_c026.py": "fd1af180644627b10df9dee0209c5295d3c06adc73c3eeb24a696bfefef1dc74",
+    "scripts/validate_c027.py": "6a84f2e1b526abf651d66baf5dde54654b2cee7f0b981166b1162c8407305ea4",
+    "src/artifact.rs": "a1425493b50c639e782c9e17d497332dec233b49416de14bb59615d62caa5040",
+    "src/compact.rs": "1eadb35941eca8cdb20e063e51fd0d45d70979de76033b92f6500ad334f17c8d",
+    "src/host.rs": "ead833d053504ad741a00ea308905d630ccdba010d1a8c3f3c40efa9dacbf712",
+    "src/invariants.rs": "2bd3ee817ec3f83719e6501d0d60c50ca0c4a610b6672befda96a3d5b692ba2e",
+    "src/lib.rs": "b71054f2e934716376675fe0d41f1e4237daeba7cf89403082a37173cef083b2",
+    "src/llvm.rs": "69f8174bfdd81b94f4472a05b565faba54f8f1ac0ae771a6937cba79e726af37",
+    "src/main.rs": "ebdb53456f1b1d5e84aeaffc694860b06b0656ee3377561aef7d3ab87fe20344",
+    "src/module.rs": "79c95657b235e36c7fa56932794efcb57e1ca5ecbff9d55ab88a1b429651b5a9",
+    "src/native.rs": "417f8a95d0f9b03979d601f214b48cfcb0f3558f4b3f69b055d969f4cff68dfd",
+    "src/native_alloc.rs": "8c670ba6904f0b87c01312c41cead6839feef2f7641237a9ed6eb720012fbefc",
+    "src/native_public.rs": "5d591bc401438dd38261df01c909b07fbbe4f4bd20d9c5f848ae90009f4ddb4f",
+    "src/output.rs": "539710164da311e935b5d99eaee038059a1e60406058b93f82f3f193f2f06cda",
+    "src/plan.rs": "e7a8794c15e1f7e645e51ca07998f171de71dbfd8487c66ff219583e0cf19cfb",
+    "src/public.rs": "3fbffa81290ffeea41b4465ba134bfb81dcfa0ec08234abd2ea07222e8cac2fe",
+    "src/public_events.rs": "4283b6e1fe5ab111d62a024cb5c80389a084e0a018e182dccc46f24490a234aa",
+    "src/public_image.rs": "e7ab26687c5316824623613c8c175cca7d6b25badcad4755c4d382ab18cfc541",
+    "src/public_object.rs": "60e3eb3a4ae75d04e518cf29eff0cf478606210901d10e5b4df750383f63b35f",
+    "src/reference.rs": "e91c42aabdb3524d2d215c9335afededfbf3fc66e4de410ee3ec821dfb8d1da0",
+    "src/voice.rs": "3b7314cacc7c77a7a3add6bc6870394438be56ca51d5e6c36da83837a19e801f",
+    "tests/compiler_determinism.py": "682cf74168d39a5165816ff4b990125aab7a1f13c061a84538626882583337e8",
+    "tests/compiler_relocation.py": "795c4d886f31de61072bab5c87664949d7451b772f072066a1f8fb3ae8111367",
+    "tests/conformance.rs": "4f6770ababad284dd3a27a49369a42c3f4e178414c23ee401c7d745042373d81",
+    "tests/frontend_compatibility.rs": "ce06faa1356d308255408eebf19c76403f107987022a8ab8cc6b75ca7d64bb93",
+    "tests/llvm_interval_divisions.rs": "33a10229392e7b8188d58fe8d3c18eb80768defde16c3efda57a4947fe58fff1",
+    "tests/public_events.rs": "5a15372703fa6fcbd47ff62b82ab2f75b5d9315a0ffca4cc0168a7567e29e5dc",
+    "tests/public_modules.rs": "f6b4086150639b4b023f90b0038d5cc3943f20a729e98d7fd44272d1be71832e",
+    "tests/typed_state.rs": "bfd5b3b7a91be822b70f5d2f43bf2f9122f6c881260b336cc815db4b715b033d"
+  },
+  "source_pin": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+  "tool_constraints": {
+    "MSVC": "14.44.35207",
+    "SDK": "10.0.26100.0",
+    "audio_llvm": "22.1.8",
+    "cargo": "1.90.0",
+    "host": "x86_64-pc-windows-msvc",
+    "rust": "1.90.0"
+  }
+}

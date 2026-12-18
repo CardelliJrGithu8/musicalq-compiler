@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "status": "COPIED_AND_HASH_CHECKED_BEFORE_C005_BUILD",
+  "date": "2026-10-02",
+  "files": {
+    "target/release/audioc.exe": {
+      "archived_path": "artifacts/development-C005/historical-executables/audioc.exe",
+      "sha256": "e8c7b42d2a72889d375396ac3e4f780b8bd2d41e0238ee2d2e7305e8c6d66d06"
+    },
+    "target/release/examples/block_benchmark.exe": {
+      "archived_path": "artifacts/development-C005/historical-executables/block_benchmark.exe",
+      "sha256": "a887994e958283f4db48ec1b5edeb24d749f58450ead6c68e0106bd80da22de2"
+    },
+    "target/release/examples/batch_benchmark.exe": {
+      "archived_path": "artifacts/development-C005/historical-executables/batch_benchmark.exe",
+      "sha256": "7309e02b4fa275a07b2cffe3afbc34bbc14f8708b6d0e7861113e3841d7f0311"
+    }
+  }
+}

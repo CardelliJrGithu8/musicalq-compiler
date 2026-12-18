@@ -1,0 +1,3 @@
+decay native 4096 frames Ã— 16 callbacks: 65536 outputs/state horizon verified; CPU None
+recurrence native 4096 frames Ã— 16 callbacks: 65536 outputs/state horizon verified; CPU None
+Saved raw batch timing: C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\artifacts\development-C004\native-order-ambient\results.json; wall 3.905 s; thread affinity restored/unchanged

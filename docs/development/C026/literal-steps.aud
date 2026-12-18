@@ -1,0 +1,14 @@
+processor RelocatedSteps {
+    state index: i32 = 0;
+    output y: f32;
+    process {
+        y = select(index == 0, -0.5,
+            select(index == 1, -0.375,
+            select(index == 2, -0.25,
+            select(index == 3, -0.125,
+            select(index == 4, 0.125,
+            select(index == 5, 0.25,
+            select(index == 6, 0.375, 0.5)))))));
+        index <- select(index == 7, 0, index + 1);
+    }
+}

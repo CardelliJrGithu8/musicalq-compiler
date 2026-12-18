@@ -1,0 +1,17 @@
+table response: f32[3] = [-0.0, 0.625, -0.25];
+
+processor SidechainTables {
+    input main_left: sample;
+    input main_right: sample;
+    input key: sample;
+    param amount: f32 = 0.5;
+    state index: i32 = -1;
+    output left: sample;
+    output right: sample;
+
+    process {
+        left = main_left + key * amount * table_read_wrap(response, index);
+        right = main_right - key * 0.5 * table_read_wrap(response, index + 1);
+        index <- index + 1;
+    }
+}

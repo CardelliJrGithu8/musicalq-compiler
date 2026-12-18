@@ -1,0 +1,11 @@
+table single: f32[1] = [-2.0];
+table wide: f32[3] = [-1.0, 0.0, 1.0];
+
+processor BoundaryTables {
+    state index: i32 = 2147483647;
+    output y: sample;
+    process {
+        y = table_read_wrap(wide, index) * table_read_wrap(single, index);
+        index <- index + 1;
+    }
+}

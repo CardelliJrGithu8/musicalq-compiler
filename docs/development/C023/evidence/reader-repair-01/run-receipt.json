@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "decision": "C023",
+  "status": "C023_READ_ONLY_READER_AMENDMENT_PASS",
+  "freeze_sha256": "c8c81226988f39a279985ebf1bc7e457eb51bea9835e876b2afd6e920c7c2eae",
+  "original_reader_sha256": "aca97fc9396bd5f88b904ebebc541bb8a6d373e101d329a505ec42f300e98fea",
+  "executed_wrapper_sha256": "abdaf72c3525484347fd21101fdc3eb8be2bced1f16721c67b2f7626e6817aaf",
+  "validation_sha256": "24b803529498252457d1acf494c0f9004be264635d7609d58b77e48e50f8d8aa",
+  "independent_review_sha256": "79bab297c1e41d3a718d66daf549ec3ad9d59dc30efc17135d947abb4a9df64c",
+  "path_controls": {
+    "status": "C023_EXTENDED_PATH_CONTROLS_PASS",
+    "controls": 12
+  },
+  "scope": "local-drive extended-path view only; unchanged confinement, raw-byte identities, numerical and timing gates",
+  "no_native_or_producing_rerun": true
+}

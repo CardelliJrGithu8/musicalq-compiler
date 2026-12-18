@@ -1,0 +1,118 @@
+* text=auto eol=lf
+docs/planning/full-regression-c915-20261121-01/** -text -whitespace
+docs/planning/current-instrument-native-20261121-01/** -text -whitespace
+docs/planning/current-instrument-root-integration-20261121-01/** -text -whitespace
+docs/planning/current-instrument-reflection-20261121-01/** -text -whitespace
+docs/planning/current-instrument-publication-runtime-20261121-01/** -text -whitespace
+docs/planning/current-instrument-validator-wide-20261121-01/** -text -whitespace
+docs/planning/current-instrument-loaded-20261121-01/** -text -whitespace
+docs/planning/current-instrument-host-slice-plan-20261121-01/** -text -whitespace
+docs/planning/current-instrument-resource-controls-20261121-01/** -text -whitespace
+docs/planning/current-instrument-host-slicing-20261121-01/** -text -whitespace
+docs/planning/current-instrument-lifecycle-20261121-01/** -text -whitespace
+docs/planning/current-instrument-tuning-20261121-01/** -text -whitespace
+docs/planning/current-diagnostic-json-20261121-01/** -text -whitespace
+docs/planning/current-rt-drain-20261121-01/** -text -whitespace
+tests/fixtures/vp004_current_instrument/build/ORIGIN*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.audsession -text
+*.audcsession -text
+*.audpassage -text
+*.audinterpolation binary
+*.audicheckpoint binary
+*.audimigration text eol=lf
+docs/planning/adoption-20261022/ADOPTION_SOURCE.txt -text
+docs/planning/vp004-b/SOURCE_AUDIT.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tools/audio_asset_decoder/CMakeLists.txt whitespace=-blank-at-eof
+tools/editor/vscode/native-pins.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/planning/vp004-b-seams/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/planning/ad003-compatibility/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/planning/vp004-b-implementation/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/planning/vp004-b-implementation/source-before/** -whitespace
+
+docs/planning/vp004-b-stage1-source/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/planning/vp004-b-stage1-source/predecessors/** -whitespace
+docs/planning/vp004-b-stage1-source/control-fix-review/SOURCE_DIFF.patch -whitespace
+docs/planning/vp003-profiled-recall03/** -text -whitespace
+docs/planning/vp004-b-stage2-owner-source/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/planning/vp003-native-lifecycle-controls/** -text -whitespace
+docs/planning/vp003-native-launch-qualification/** -text -whitespace
+docs/planning/vp004-b-model-source/** -text -whitespace
+docs/planning/vp004-b-stage1-runner-successor/** -text -whitespace
+docs/planning/vp004-b-model-implementation/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/planning/vp004-b-factory-source/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/planning/vp003-state-parent-stop/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/planning/vp004-b-source-checkpoints-01/** -text -whitespace
+docs/planning/vp003-intake-closure-stop/** -text -whitespace
+docs/planning/vp003-input-closure-controls-01/** -text -whitespace
+docs/planning/vp003-input-preview10-01/** -text -whitespace
+docs/planning/vp004-b-probe-publisher-source-02/** -text -whitespace
+docs/planning/vp003-d05-baseline-01/** -text -whitespace
+docs/planning/vp003-d05-stop-01/** -text -whitespace
+docs/planning/vp003-reported-path-controls-01/** -text -whitespace
+
+docs/planning/vp003-retained-capture-replay-01/** -text -whitespace
+docs/planning/vp003-replay-helper-controls-01/** -text -whitespace
+docs/planning/vp003-process-free115-01/** -text -whitespace
+docs/planning/vp003-recovery-root-02/** -text -whitespace
+
+docs/planning/vp003-freeze06-preallocation-stop-01/** -text -whitespace
+docs/planning/vp004-b-fault-source-03/** -text -whitespace
+docs/planning/vp004-b-progress-root-03/** -text -whitespace
+docs/planning/vp002-wide256-c21/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c22/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c23/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c24/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c25/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c26/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c27/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c28/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c29/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c30/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c31/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c32/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c33/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c34/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c35/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c36/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c37/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c38/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c39/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c40/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c41/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c42/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c42-verification/** -text -whitespace
+docs/planning/vp002-wide256-c43/blobs/** -text -whitespace
+docs/planning/vp002-wide256-c43-corpus-qualification/blobs/** -text -whitespace
+docs/planning/vp002-window-gate-successor-20261029/*.raw -text -whitespace
+
+docs/planning/vp002-wide256-c44/blobs/** -text -whitespace
+docs/planning/vp002-window-startup-v12-20261029/*.raw -text -whitespace
+
+docs/planning/vp002-wide256-c45/blobs/** -text -whitespace
+docs/planning/vp002-window-coverage-shared-20261029/*.raw -text -whitespace
+
+docs/planning/vp002-wide256-c46/blobs/** -text -whitespace
+
+docs/planning/vp002-wide256-c47/blobs/** -text -whitespace
+
+docs/planning/vp002-wide256-c47/** -text -whitespace
+
+docs/planning/vp002-wide256-c47-control/*.raw -text -whitespace
+
+docs/planning/vp002-wide256-c48/** -text -whitespace
+
+docs/planning/vp002-wide256-c48-control/*.raw -text -whitespace
+
+docs/planning/vp002-wide256-c49/** -text -whitespace
+
+docs/planning/vp002-wide256-c49-control/*.raw -text -whitespace
+
+docs/planning/vp002-wide256-c50/** -text -whitespace
+
+docs/development/RF003/** -text -whitespace
+docs/development/RF004/** -text -whitespace
+docs/planning/ci001-additional-coverage-20261120-01/** -text -whitespace
+docs/planning/ci002-test-prerequisites-20261120-01/** -text -whitespace
+docs/planning/ci001-regression-closure-20261121-01/** -text -whitespace
+docs/planning/j012-module-score-20261127/** -text -whitespace
+docs/planning/vp004-module-score-preflight-20261127/** -text -whitespace

@@ -1,0 +1,16 @@
+table single: f32[1] = [-0.0];
+table steps: f32[3] = [-0.0, 1.0, -2.0];
+table duplicate: f32[3] = [-0.0, 1.0, -2.0];
+table folded: f32[2] = [8.0, 16.0];
+processor NativeTables {
+    input x: sample;
+    param pick: f32 = 1.0;
+    state index: i32 = -2;
+    output y: sample;
+    process {
+        let route = pick > 0.0 && x == x && sample_rate > 0.0;
+        let duplicate_read = table_read(duplicate, index);
+        y = select(route, table_read(steps, index), table_read(single, index));
+        index <- index + 1;
+    }
+}

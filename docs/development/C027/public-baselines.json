@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "status": "C027_PUBLIC_BASELINES_PREDECLARED",
+  "processor": "CooperationEffect",
+  "source": {
+    "path": "examples/cooperation_effect.aud",
+    "sha256": "a95c284968d50b55f907db2effdda24e6bdcc9e798a4e7465e4e6a54b5bb1e93"
+  },
+  "anchor": {
+    "path": "docs/development/C016/evidence/validation.json",
+    "sha256": "56718b885d274bb3fdf5824234b263ba456562a5cc647c3da8bfc12403fb505c",
+    "map": "artifact_hashes"
+  },
+  "context_anchor": {
+    "path": "docs/development/C023/evidence/validation.json",
+    "sha256": "24b803529498252457d1acf494c0f9004be264635d7609d58b77e48e50f8d8aa"
+  },
+  "variants": [
+    {
+      "cell": "public-effect-ordinary-llvm-O0",
+      "event_extension": false,
+      "optimization": 0,
+      "processor": "CooperationEffect",
+      "options": {
+        "backend": "llvm",
+        "llvm_storage": "legacy",
+        "llvm_literals": "legacy",
+        "llvm_interval_divisions": "legacy",
+        "recompute_input_output_pointers": false
+      },
+      "base": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm",
+      "artifacts": {
+        "descriptor.bin": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.descriptor.bin",
+          "sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d"
+        },
+        "dll": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.dll",
+          "sha256": "7efd33e18f47f78557f286b64d7e07ffc4cebab0df072915cf73747c94bcfd99"
+        },
+        "ll": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.ll",
+          "sha256": "88bfca8d370590c5624649de2835a88b3bc20fcf83acb3ac0a7be0a15baf1741"
+        },
+        "obj": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.obj",
+          "sha256": "d529eb5ff50955f21764b0adc2a3f3b4b1abf299baf9ec550a02f706cb41523d"
+        },
+        "plan": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.plan",
+          "sha256": "e7fa326384461b83a74214d163659c0af2e7539c8a041b7ea6c29ef9e5705fdb"
+        },
+        "program.txt": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O0/public-llvm.program.txt",
+          "sha256": "83beed574ff93544dfd778c1183df571de2eb11776b51f326833255c6d9ea910"
+        }
+      },
+      "object_header": {
+        "machine": 34404,
+        "timestamp": 1791323773,
+        "bytes": 3255
+      },
+      "metadata": {
+        "schema": 1,
+        "abi": "aud-v1-six-exports",
+        "language_revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+        "public_state_bytes": 24,
+        "layout_fingerprint": 6623332,
+        "event_extension": false,
+        "fallback": false,
+        "numerical_policy": "strict-f32-ftz-daz-full-mxcsr-restore"
+      }
+    },
+    {
+      "cell": "public-effect-ordinary-llvm-O3",
+      "event_extension": false,
+      "optimization": 3,
+      "processor": "CooperationEffect",
+      "options": {
+        "backend": "llvm",
+        "llvm_storage": "legacy",
+        "llvm_literals": "legacy",
+        "llvm_interval_divisions": "legacy",
+        "recompute_input_output_pointers": false
+      },
+      "base": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm",
+      "artifacts": {
+        "descriptor.bin": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.descriptor.bin",
+          "sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d"
+        },
+        "dll": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.dll",
+          "sha256": "68c473c92e42d70f49cd3e8b0a77f523a1759253562e46bcbd6abd69a3d3767f"
+        },
+        "ll": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.ll",
+          "sha256": "88bfca8d370590c5624649de2835a88b3bc20fcf83acb3ac0a7be0a15baf1741"
+        },
+        "obj": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.obj",
+          "sha256": "55373f942e4458b5aad3e75760accd419a8c7461e5aaf0b2cce1d2b3da8f50f5"
+        },
+        "plan": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.plan",
+          "sha256": "e7fa326384461b83a74214d163659c0af2e7539c8a041b7ea6c29ef9e5705fdb"
+        },
+        "program.txt": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-modules/effect/llvm-O3/public-llvm.program.txt",
+          "sha256": "83beed574ff93544dfd778c1183df571de2eb11776b51f326833255c6d9ea910"
+        }
+      },
+      "object_header": {
+        "machine": 34404,
+        "timestamp": 1791323773,
+        "bytes": 2694
+      },
+      "metadata": {
+        "schema": 1,
+        "abi": "aud-v1-six-exports",
+        "language_revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+        "public_state_bytes": 24,
+        "layout_fingerprint": 6623332,
+        "event_extension": false,
+        "fallback": false,
+        "numerical_policy": "strict-f32-ftz-daz-full-mxcsr-restore"
+      }
+    },
+    {
+      "cell": "public-effect-events-llvm-O0",
+      "event_extension": true,
+      "optimization": 0,
+      "processor": "CooperationEffect",
+      "options": {
+        "backend": "llvm",
+        "llvm_storage": "legacy",
+        "llvm_literals": "legacy",
+        "llvm_interval_divisions": "legacy",
+        "recompute_input_output_pointers": false
+      },
+      "base": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm",
+      "artifacts": {
+        "descriptor.bin": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.descriptor.bin",
+          "sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d"
+        },
+        "dll": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.dll",
+          "sha256": "5c57983ac03c8e5b00fc5326f68b5e4bb5964fa48e447322e2744e6ca4698eb6"
+        },
+        "ll": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.ll",
+          "sha256": "b8decfccacc29901075f8b402e9056693bd297d7255ae551ce0c5b7033a0385d"
+        },
+        "obj": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.obj",
+          "sha256": "393ee3557b96f7aee4d277ec5551dd63e5c36d112b7d2549df8bb1a5a369a573"
+        },
+        "plan": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.plan",
+          "sha256": "e7fa326384461b83a74214d163659c0af2e7539c8a041b7ea6c29ef9e5705fdb"
+        },
+        "program.txt": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O0/public-llvm.program.txt",
+          "sha256": "83beed574ff93544dfd778c1183df571de2eb11776b51f326833255c6d9ea910"
+        }
+      },
+      "object_header": {
+        "machine": 34404,
+        "timestamp": 1791323761,
+        "bytes": 5401
+      },
+      "metadata": {
+        "schema": 1,
+        "abi": "aud-v1-eight-exports",
+        "language_revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+        "public_state_bytes": 24,
+        "layout_fingerprint": 6623332,
+        "event_extension": true,
+        "fallback": false,
+        "numerical_policy": "strict-f32-ftz-daz-full-mxcsr-restore"
+      }
+    },
+    {
+      "cell": "public-effect-events-llvm-O3",
+      "event_extension": true,
+      "optimization": 3,
+      "processor": "CooperationEffect",
+      "options": {
+        "backend": "llvm",
+        "llvm_storage": "legacy",
+        "llvm_literals": "legacy",
+        "llvm_interval_divisions": "legacy",
+        "recompute_input_output_pointers": false
+      },
+      "base": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm",
+      "artifacts": {
+        "descriptor.bin": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.descriptor.bin",
+          "sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d"
+        },
+        "dll": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.dll",
+          "sha256": "075768c728ea023408ccd9828a907d88443ee98e6726f50cd3eaeccb8031a5b7"
+        },
+        "ll": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.ll",
+          "sha256": "b8decfccacc29901075f8b402e9056693bd297d7255ae551ce0c5b7033a0385d"
+        },
+        "obj": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.obj",
+          "sha256": "21ac0467c91b03db4c7af83e97da5ab226ece05a6eb15889912a60fe8c9ac17d"
+        },
+        "plan": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.plan",
+          "sha256": "e7fa326384461b83a74214d163659c0af2e7539c8a041b7ea6c29ef9e5705fdb"
+        },
+        "program.txt": {
+          "path": "artifacts/development-C016/attempt-01/regression/public-events/effect/llvm-O3/public-llvm.program.txt",
+          "sha256": "83beed574ff93544dfd778c1183df571de2eb11776b51f326833255c6d9ea910"
+        }
+      },
+      "object_header": {
+        "machine": 34404,
+        "timestamp": 1791323762,
+        "bytes": 4187
+      },
+      "metadata": {
+        "schema": 1,
+        "abi": "aud-v1-eight-exports",
+        "language_revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+        "public_state_bytes": 24,
+        "layout_fingerprint": 6623332,
+        "event_extension": true,
+        "fallback": false,
+        "numerical_policy": "strict-f32-ftz-daz-full-mxcsr-restore"
+      }
+    }
+  ],
+  "artifact_bindings": 24,
+  "comparison_policy": {
+    "exact_artifacts": [
+      "descriptor.bin",
+      "dll",
+      "ll",
+      "plan",
+      "program.txt"
+    ],
+    "object": "Complete bytes equal except COFF timestamp bytes4..7; new object timestamp must be0. Retain both complete raw SHA256 identities.",
+    "fresh_fixed_compilers": "Complete raw object equality including header is required across all three fresh fixed compiler sets."
+  },
+  "limits": [
+    "The C016 ledger is the direct authority for these24 historical file identities.",
+    "No public Gain historical artifact was found; this source-matched CooperationEffect fixture is used instead.",
+    "Public SSA has separate existing source qualification; this bounded timestamp experiment uses only legacy storage."
+  ]
+}

@@ -1,0 +1,14 @@
+table anchor: f32[1] = [-0.0];
+table longest: f32[3] = [-32768.0, 0.0, 32767.0];
+
+processor NativeEventBoundary {
+    input phase: sample;
+    param gain: f32 = 1.0;
+    state index: i32 = 2147483647;
+    output y: sample;
+    process {
+        y = (table_read(anchor, index) + table_read_wrap(longest, index)
+            + table_lerp_wrap(longest, index, phase) + table_cycle(longest, phase)) * gain;
+        index <- index + 1;
+    }
+}

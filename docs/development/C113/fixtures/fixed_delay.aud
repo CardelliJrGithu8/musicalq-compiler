@@ -1,0 +1,1 @@
+processor FixedDelay { input x: f32; delay history: f32[8]; output y: f32; process { y = tap(history, 1); history <- x; } }

@@ -1,0 +1,550 @@
+{
+  "schema": "musicalqcompiler.supported-audio-workload",
+  "version": 1,
+  "status": "C102_SOURCE_PACKAGE_PROPOSED",
+  "id": "math-voice-four-voice-v1",
+  "source": {
+    "path": "examples/math_voice.aud",
+    "sha256": "a1a77b9665672885d09b80c7988eeab53909bb58e4e8845809c7443b9d74d448",
+    "bytes": 692
+  },
+  "entry": "MathVoice",
+  "language_revision": "55551872c837bba9b8aef4390ea86ed459f607aa",
+  "source_provenance": {
+    "kind": "existing unchanged repository example",
+    "external_audio_included": false,
+    "new_license_grant_asserted": false,
+    "third_party_pcm_license_asserted": false
+  },
+  "audio": {
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "frames_per_role": 16384,
+    "duration_seconds_rational": {
+      "numerator": 16384,
+      "denominator": 48000
+    },
+    "input_port": false,
+    "input_buffer": "empty slice",
+    "output_format": "future raw binary32 words; no output waveform included",
+    "recording_corpus": false
+  },
+  "expected_plan": {
+    "parameters": 17,
+    "parameter_types": [
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32",
+      "f32"
+    ],
+    "persistent_words": 16,
+    "persistent_types": [
+      "f32",
+      "i32",
+      "f32",
+      "bool",
+      "f32",
+      "i32",
+      "f32",
+      "bool",
+      "f32",
+      "i32",
+      "f32",
+      "bool",
+      "f32",
+      "i32",
+      "f32",
+      "bool"
+    ],
+    "has_input": false,
+    "tables": 0,
+    "delays": 0,
+    "completion": null,
+    "voice_group": "MathVoice.v",
+    "voices": 4,
+    "parameter_slot_names_require_fresh_frontend_verification": true,
+    "fresh_plan_constructed": false
+  },
+  "parameter_layout": [
+    {
+      "index": 0,
+      "name": "MathVoice.v[0].on",
+      "type": "f32",
+      "source_default_bits": "0x3f800000",
+      "meaning": "rest-comparison token; not a MIDI event",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 1,
+      "name": "MathVoice.v[0].off",
+      "type": "f32",
+      "source_default_bits": "0x00000000",
+      "meaning": "rest-comparison token; not a MIDI event",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 2,
+      "name": "MathVoice.v[0].pitch",
+      "type": "f32",
+      "source_default_bits": "0x463b8000",
+      "meaning": "phase cycles-per-second parameter",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 3,
+      "name": "MathVoice.v[0].velocity",
+      "type": "f32",
+      "source_default_bits": "0x3e000000",
+      "meaning": "unitless amplitude multiplier",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 4,
+      "name": "MathVoice.v[1].on",
+      "type": "f32",
+      "source_default_bits": "0x3f800000",
+      "meaning": "rest-comparison token; not a MIDI event",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 5,
+      "name": "MathVoice.v[1].off",
+      "type": "f32",
+      "source_default_bits": "0x00000000",
+      "meaning": "rest-comparison token; not a MIDI event",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 6,
+      "name": "MathVoice.v[1].pitch",
+      "type": "f32",
+      "source_default_bits": "0x463b8000",
+      "meaning": "phase cycles-per-second parameter",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 7,
+      "name": "MathVoice.v[1].velocity",
+      "type": "f32",
+      "source_default_bits": "0x3e000000",
+      "meaning": "unitless amplitude multiplier",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 8,
+      "name": "MathVoice.v[2].on",
+      "type": "f32",
+      "source_default_bits": "0x3f800000",
+      "meaning": "rest-comparison token; not a MIDI event",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 9,
+      "name": "MathVoice.v[2].off",
+      "type": "f32",
+      "source_default_bits": "0x00000000",
+      "meaning": "rest-comparison token; not a MIDI event",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 10,
+      "name": "MathVoice.v[2].pitch",
+      "type": "f32",
+      "source_default_bits": "0x463b8000",
+      "meaning": "phase cycles-per-second parameter",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 11,
+      "name": "MathVoice.v[2].velocity",
+      "type": "f32",
+      "source_default_bits": "0x3e000000",
+      "meaning": "unitless amplitude multiplier",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 12,
+      "name": "MathVoice.v[3].on",
+      "type": "f32",
+      "source_default_bits": "0x3f800000",
+      "meaning": "rest-comparison token; not a MIDI event",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 13,
+      "name": "MathVoice.v[3].off",
+      "type": "f32",
+      "source_default_bits": "0x00000000",
+      "meaning": "rest-comparison token; not a MIDI event",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 14,
+      "name": "MathVoice.v[3].pitch",
+      "type": "f32",
+      "source_default_bits": "0x463b8000",
+      "meaning": "phase cycles-per-second parameter",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 15,
+      "name": "MathVoice.v[3].velocity",
+      "type": "f32",
+      "source_default_bits": "0x3e000000",
+      "meaning": "unitless amplitude multiplier",
+      "scope": "per-voice note slot"
+    },
+    {
+      "index": 16,
+      "name": "MathVoice.v.gain",
+      "type": "f32",
+      "source_default_bits": "0x3f800000",
+      "meaning": "unitless amplitude multiplier",
+      "scope": "shared by all four voices"
+    }
+  ],
+  "persistent_layout": [
+    {
+      "index": 0,
+      "name": "MathVoice.v[0].phase",
+      "type": "f32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 1,
+      "name": "MathVoice.v[0].count",
+      "type": "i32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 2,
+      "name": "MathVoice.v[0].seen",
+      "type": "f32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 3,
+      "name": "MathVoice.v[0].gate",
+      "type": "bool",
+      "source_default_bits": "0x00000001"
+    },
+    {
+      "index": 4,
+      "name": "MathVoice.v[1].phase",
+      "type": "f32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 5,
+      "name": "MathVoice.v[1].count",
+      "type": "i32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 6,
+      "name": "MathVoice.v[1].seen",
+      "type": "f32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 7,
+      "name": "MathVoice.v[1].gate",
+      "type": "bool",
+      "source_default_bits": "0x00000001"
+    },
+    {
+      "index": 8,
+      "name": "MathVoice.v[2].phase",
+      "type": "f32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 9,
+      "name": "MathVoice.v[2].count",
+      "type": "i32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 10,
+      "name": "MathVoice.v[2].seen",
+      "type": "f32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 11,
+      "name": "MathVoice.v[2].gate",
+      "type": "bool",
+      "source_default_bits": "0x00000001"
+    },
+    {
+      "index": 12,
+      "name": "MathVoice.v[3].phase",
+      "type": "f32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 13,
+      "name": "MathVoice.v[3].count",
+      "type": "i32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 14,
+      "name": "MathVoice.v[3].seen",
+      "type": "f32",
+      "source_default_bits": "0x00000000"
+    },
+    {
+      "index": 15,
+      "name": "MathVoice.v[3].gate",
+      "type": "bool",
+      "source_default_bits": "0x00000001"
+    }
+  ],
+  "source_default_parameter_words": [
+    "0x3f800000",
+    "0x00000000",
+    "0x463b8000",
+    "0x3e000000",
+    "0x3f800000",
+    "0x00000000",
+    "0x463b8000",
+    "0x3e000000",
+    "0x3f800000",
+    "0x00000000",
+    "0x463b8000",
+    "0x3e000000",
+    "0x3f800000",
+    "0x00000000",
+    "0x463b8000",
+    "0x3e000000",
+    "0x3f800000"
+  ],
+  "source_default_persistent_words": [
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000001",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000001",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000001",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000001"
+  ],
+  "automations": {
+    "development": {
+      "path": "docs/development/C102/AUTOMATION_DEV_01.json",
+      "sha256": "9ba64fb3d46f620468bda3646c3a26a660d139115b96cde133c196797d6915f6",
+      "bytes": 7954
+    },
+    "predeclared_evaluation": {
+      "path": "docs/development/C102/AUTOMATION_HOLDOUT_01.json",
+      "sha256": "d3efc2a0009e29a853a87e8f63ff541a68f3cf198a58f3e6dbacb278f1852641",
+      "bytes": 7938
+    }
+  },
+  "initialization": {
+    "persistent_words_must_equal_source_defaults": true,
+    "parameter_overrides_only_via_existing_parameters_mut": true,
+    "restore_all_parameters_between_roles_and_partition_runs": true,
+    "state_carries_within_run": true,
+    "parameters_carry_within_run": true,
+    "reset_alone_restores_parameters": false,
+    "rest_resets_phase": false
+  },
+  "partition_plans": [
+    {
+      "id": "block-64",
+      "frames_per_call": 64,
+      "calls_per_role": 256,
+      "window_rule": "[call_index*frames_per_call,(call_index+1)*frames_per_call)",
+      "coverage_frames": 16384,
+      "separate_initialized_run": true,
+      "buffers": "disjoint-output-windows; empty input slice"
+    },
+    {
+      "id": "block-256",
+      "frames_per_call": 256,
+      "calls_per_role": 64,
+      "window_rule": "[call_index*frames_per_call,(call_index+1)*frames_per_call)",
+      "coverage_frames": 16384,
+      "separate_initialized_run": true,
+      "buffers": "disjoint-output-windows; empty input slice"
+    },
+    {
+      "id": "block-4096",
+      "frames_per_call": 4096,
+      "calls_per_role": 4,
+      "window_rule": "[call_index*frames_per_call,(call_index+1)*frames_per_call)",
+      "coverage_frames": 16384,
+      "separate_initialized_run": true,
+      "buffers": "disjoint-output-windows; empty input slice"
+    }
+  ],
+  "partition_event_rule": {
+    "membership": "start<=absolute_frame<end",
+    "local_offset": "absolute_frame-start",
+    "stable_equal_frame_order": "preserve sequence",
+    "event_at_end": "next window; reject frame>=16384",
+    "zero_length_calls": "not part of this successful workload matrix; separate correctness control if later admitted"
+  },
+  "future_correctness_matrix": {
+    "roles": 2,
+    "partition_plans_per_role": 3,
+    "calls_per_role_per_artifact": 324,
+    "calls_per_artifact": 648,
+    "source_frames_per_artifact": 98304,
+    "planned_counts_only": true
+  },
+  "existing_internal_host_bounds": {
+    "max_frames_per_call": 4096,
+    "max_events_per_call": 1024,
+    "parameter_index_range_inclusive": [
+      0,
+      16
+    ],
+    "event_offset_rule": "0<=offset<actual frames",
+    "nondecreasing_offsets": true,
+    "duplicate_offsets_allowed": true,
+    "public_completion_event_bounds_not_substituted": true
+  },
+  "numerical_contract": {
+    "schema": "musicalqcompiler.numerical-policy",
+    "schema_version": 1,
+    "policy_id": "musicalq.scalar.windows-x64-sse2",
+    "policy_version": 1,
+    "target": "x86_64-pc-windows-msvc",
+    "baseline_isa": "sse2",
+    "processing_mxcsr_bits": "0x00009fc0",
+    "caller_mode_restoration": "complete caller word on normal return",
+    "equivalence": "exact finite non-NaN output/state words and exact typed transport; no new approximation",
+    "policy_report_is_artifact_certificate": false
+  },
+  "initial_future_build_reference": {
+    "backend": "llvm",
+    "optimization": 3,
+    "abi": "internal",
+    "kernel": "block",
+    "literals": "legacy",
+    "interval_divisions": "legacy",
+    "new_optimization_adopted": false,
+    "artifact_produced": false
+  },
+  "selected_source_bindings": [
+    {
+      "path": "Cargo.toml",
+      "sha256": "4237a237c21ab8f358ef335def90ab868e41a297212a7c272002c6fccc0dcb87",
+      "bytes": 390
+    },
+    {
+      "path": "src/lib.rs",
+      "sha256": "0a34eacefa468491980d3e1950cdd4fa135f5d51dc2d5c8751bb5804a7c30201",
+      "bytes": 3817
+    },
+    {
+      "path": "src/plan.rs",
+      "sha256": "9390620a08690707f4ee6a4ea7724fff7cce3920062dbff084e073519b72d689",
+      "bytes": 15725
+    },
+    {
+      "path": "src/host.rs",
+      "sha256": "13f56de7f567126e479665c78f6d1471776713f6bece90f5969357d1908ffb0d",
+      "bytes": 9820
+    },
+    {
+      "path": "src/module.rs",
+      "sha256": "b693167240fabb858ea09ea160763df0d00b205636a5211f7d375c3f1d5b6f0d",
+      "bytes": 6123
+    },
+    {
+      "path": "src/reference.rs",
+      "sha256": "60b5c5b3965ff7e391c1503052c3de816353afb1d04356518910d0b25c427fd3",
+      "bytes": 6550
+    },
+    {
+      "path": "src/artifact.rs",
+      "sha256": "1c725b8830fcde052b097d07a55b17aeb7a3c3d02a7183030627b9d0d47ffd0f",
+      "bytes": 20667
+    },
+    {
+      "path": "src/numerics.rs",
+      "sha256": "43860788930ddf0a549a9d9166f9e565806e79be37552c2adbd038333a09beb0",
+      "bytes": 3001
+    },
+    {
+      "path": "docs/NUMERICAL_POLICY.md",
+      "sha256": "6a9c4b1d3277f8d2aef5d2af1f9a3a3f9d448af431b8cae95f0cfd0686c4183a",
+      "bytes": 4895
+    },
+    {
+      "path": "tests/frontend_compatibility.rs",
+      "sha256": "ce06faa1356d308255408eebf19c76403f107987022a8ab8cc6b75ca7d64bb93",
+      "bytes": 39216
+    },
+    {
+      "path": "examples/interval_benchmark.rs",
+      "sha256": "60e46ed52804be756656e2c7f648056e9cfd97a137e87a3df2562af14930d2fa",
+      "bytes": 35779
+    },
+    {
+      "path": "docs/development/C023/EXPERIMENT.md",
+      "sha256": "48d9c7d21c4532606e564a29aab254aca291feda336cd5f39fd84230e228a5ac",
+      "bytes": 10947
+    }
+  ],
+  "package_documents": {
+    "proposal": {
+      "path": "docs/development/C102/PROPOSAL_01.md",
+      "sha256": "364aaefaa7f9b4c9164d3887c7ba1b63ea7a66b3f05612a28cd1e9f1a9572144",
+      "bytes": 6065
+    },
+    "matched_protocol": {
+      "path": "docs/development/C102/MATCHED_PROTOCOL_01.md",
+      "sha256": "fca39e6291dfdd44d7f6292c6a7e168cd7350e794f5b8437a35beefad4ce031f",
+      "bytes": 9570
+    }
+  },
+  "hash_graph": "this manifest binds dependencies; automations bind source and workload ID only; no self-hash or reverse digest dependency",
+  "unavailable_or_separate_baselines": {
+    "optimized_cpp": "not supplied or qualified",
+    "faust": "not supplied or claimed available",
+    "cmajor": "not supplied or claimed available",
+    "licensed_pcm": "not included",
+    "earthquake_reproduction": "not established",
+    "reference_evaluator_as_speed_baseline": false
+  },
+  "qualification": {
+    "independent_intake_passed": false,
+    "source_plan_admitted": false,
+    "reference_evaluated": false,
+    "emitted_artifact_admitted": false,
+    "machine_admitted": false,
+    "image_admitted": false,
+    "generated_dsp_executions": 0,
+    "host_runtime_qualified": false,
+    "performance_measured": false,
+    "callback_tails_established": false,
+    "full_corpus_representativeness_established": false,
+    "legacy18_cells_added": 0
+  }
+}

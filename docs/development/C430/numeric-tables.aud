@@ -1,0 +1,25 @@
+table steps: f32[3] = [-0.0, 0.5, -2.0];
+table orbit: f32[5] = [0.25, -0.5, 1.0, -1.5, 0.75];
+
+processor NumericTables {
+    input x: sample;
+    state step: i32 = -7;
+    output y: sample;
+
+    process {
+        let integer = to_i32(x);
+        let shift = step & 31;
+        let magnitude = abs(integer);
+        let lower = (integer << shift) ^ !step;
+        let upper = step | (integer >>> shift);
+        let index = min(max(lower, -(magnitude + 1)), upper);
+        let other = (integer >> shift) ^ step;
+        let fraction = min(1.0, max(0.0, sqrt(abs(x)) * 0.125));
+        let clipped = table_read(steps, index);
+        let wrapped = table_read_wrap(steps, other);
+        let blend = table_lerp_wrap(orbit, index, fraction);
+        let periodic = table_cycle(orbit, fraction);
+        y = clipped + wrapped * 0.25 + blend * 0.125 + periodic * 0.0625;
+        step <- step + 1;
+    }
+}

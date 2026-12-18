@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "frontend_revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+  "upstream_tree": "588297c4c8a021832e92efc1ecd4d108316b4e1f",
+  "upstream_repository": "C:/Users/profe/OneDrive/Desktop/Claude Projects/MusicalQLang/Repository",
+  "upstream_blob_sha256": {
+    "src/frontend.rs": "042c3998d10e3648bd55288f3d753093cad318e2ef145feda970b3cdfb73d6af",
+    "src/syntax.rs": "0ebe733b33a5da4812a40f4bea31e70da319b06e705f0e853c3f00db626383b4",
+    "src/ir.rs": "6043ca78817af5d6467d6cb57b7196547512dd02b43f0672bbde27542e11ec8e",
+    "src/math.aud": "4111a2d362a3689d20fa8946a91130745ba342c7dee40f5a789d9343358dbb51",
+    "src/lib.rs": "6970ca3cbae4a7b6277b6dc5ccb4626cacc69ec41db87d90e04a882da7e2ddc0",
+    "src/host.rs": "66c7d0106208e032ffbc9c42f25d911288dd16d7a8b61e423da1565e23994da1",
+    "src/backend.rs": "5bf2525cdb4a7d6112235df4c0a08d636aca17de87b881c2f5dfc4712f852711"
+  },
+  "caller_mxcsr_words": [
+    "0x1f80",
+    "0x9fc0",
+    "0x3f80",
+    "0x5f80",
+    "0x7f80",
+    "0x9fe5"
+  ],
+  "decision": "C011",
+  "base_commit": "f5da0543fbbe96c905ba950a63b8b33a6b74441a",
+  "release_test_group_counts": [
+    10,
+    8,
+    13,
+    8,
+    8,
+    4,
+    1,
+    8,
+    9,
+    8
+  ],
+  "legacy_generated_byte_comparisons": 715,
+  "legacy_bin_count": 436,
+  "legacy_dll_count": 279,
+  "held_out_source_sha256": "5f3974bafca2e5748828cc604ce531fc9fec617fe591bbd6971d9b5d1d0f291d",
+  "held_out_oracle_sha256": "b2097e6cf1cfe43c2613f42e994fcb210b7a5ad2c7cb8550538f0fbc89462f18",
+  "unchanged_production_sha256": {
+    "src/artifact.rs": "39cbca3d5b03c992f1c5e40189dc695fe9af202512334416e72a1c5534448303",
+    "src/host.rs": "ead833d053504ad741a00ea308905d630ccdba010d1a8c3f3c40efa9dacbf712",
+    "src/llvm.rs": "f038f35583e5711bd3b78f086125ae3f9a0ef0583ae19364f8d9484fe5e67b52",
+    "src/module.rs": "79c95657b235e36c7fa56932794efcb57e1ca5ecbff9d55ab88a1b429651b5a9",
+    "src/native_alloc.rs": "8c670ba6904f0b87c01312c41cead6839feef2f7641237a9ed6eb720012fbefc",
+    "src/plan.rs": "e7a8794c15e1f7e645e51ca07998f171de71dbfd8487c66ff219583e0cf19cfb",
+    "src/reference.rs": "e91c42aabdb3524d2d215c9335afededfbf3fc66e4de410ee3ec821dfb8d1da0",
+    "src/voice.rs": "3b7314cacc7c77a7a3add6bc6870394438be56ca51d5e6c36da83837a19e801f",
+    "Cargo.toml": "320be9af8d9eef3e0a56f0c10f8201896c3fb26162d5b5a2d783672c1f673f73",
+    "Cargo.lock": "af233c6a7b20ee77effd96ae5234519272be25b8f60fde73612a5ceb9db0938e",
+    "rust-toolchain.toml": "c8ca4d59d91d1a0cdff09a489b9c892be97597af7cf6853bfc937293b08456d8"
+  },
+  "compiler_public_builds": 9,
+  "cli_public_builds": 1,
+  "public_exports": [
+    "aud_query",
+    "aud_prepare",
+    "aud_reset",
+    "aud_release",
+    "aud_set_param",
+    "aud_process"
+  ],
+  "public_llvm_opts": [
+    0,
+    3
+  ],
+  "public_stack_limit_exclusive": 4096,
+  "public_native_maximum_frame": 4088,
+  "event_extension": false,
+  "fallback": false,
+  "performance_measured": false,
+  "production_changed": true,
+  "public_exports_implemented": true,
+  "initial_held_out_source_sha256": "4ec6ee7a6f33ef89c2b17caf953c4f2a67dc919065b92f0b6c2484441df36f7b",
+  "initial_held_out_oracle_sha256": "f74711fae4990e248344d2011fa34997938cd99217fd72aae639c64e559f1621",
+  "held_out_source_path": "docs/development/C011/held-out-v2.aud",
+  "held_out_oracle_path": "docs/development/C011/held-out-v2.json",
+  "witness_revision": 2,
+  "witness_repair": "Local declaration let token only; all frozen numerical and timeline tables unchanged"
+}

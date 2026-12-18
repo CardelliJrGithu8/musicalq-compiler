@@ -1,0 +1,12 @@
+processor MonoEffectCompletion {
+  state held:sample=0.0;
+  param on_id:f32=1.0;
+  param off_id:f32=2.0;
+  input x:sample;
+  output y:sample;
+  process {
+    y=x+held;
+    held <- x;
+    completion x>0.5,on_id,off_id using on_id,off_id;
+  }
+}

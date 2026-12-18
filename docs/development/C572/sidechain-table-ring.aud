@@ -1,0 +1,37 @@
+table Steps: f32[4] = [-0.0, 0.5, -0.25, 0.75];
+table Tail: f32[3] = [-0.0, 0.25, -0.5];
+processor TableCompletion {
+    input x0: sample;
+    input x1: sample;
+    input x2: sample;
+    output y0: sample;
+    output y1: sample;
+    state cursor: i32 = -3;
+    state gate: bool = true;
+    state held: f32 = 0.0;
+param phase: f32 = 0.125;
+    param on_id: f32 = 1.0;
+    param off_id: f32 = 2.0;
+    delay history: f32[7];
+    delay feedback: f32[4];
+    param distance: f32 = 3.5;
+    process {
+        let mixed = x0 + x1 + x2;
+        let clamped = table_read(Tail, cursor);
+let wrapped = table_read_wrap(Steps, cursor);
+let blend = table_lerp_wrap(Steps, cursor, phase);
+let cycle = table_cycle(Tail, phase);
+let observed = (wrapped + blend) + (clamped + cycle);
+        let back = tap(history, distance);
+        let old_feedback = tap(feedback, 4);
+        let composed = (observed + back) - old_feedback;
+        y0 = ((mixed + composed) + held) + 0.00;
+        y1 = ((mixed + composed) + held) + 0.25;
+        history <- clamped;
+        feedback <- back;
+        cursor <- cursor + 1;
+        gate <- !gate;
+        held <- clamped;
+completion composed > 0.5 && gate, on_id, off_id using on_id, off_id;
+    }
+}

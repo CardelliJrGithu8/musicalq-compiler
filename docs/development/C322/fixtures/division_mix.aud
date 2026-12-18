@@ -1,0 +1,17 @@
+import "parts/fixed_scale.aud" as Parts;
+
+processor DivisionMix {
+    input x: sample;
+    param step: f32 = 12000.0;
+    state accumulated: f32 = 0.0;
+    node scale: Parts.FixedScale;
+    output y: sample;
+
+    process {
+        let step_per_frame = step / sample_rate;
+        let input_per_frame = x / sample_rate;
+        let factor = scale();
+        y = (accumulated + input_per_frame) * factor;
+        accumulated <- accumulated + step_per_frame;
+    }
+}

@@ -1,0 +1,16 @@
+processor FrozenRing {
+    input distance: sample;
+    state count: i32 = 0;
+    delay frozen: sample[3];
+    delay live: sample[5];
+    output y: sample;
+
+    process {
+        let held = tap(frozen, distance);
+        let previous = tap(live, count - 3);
+        y = held + previous * 0.125;
+        frozen <- 0.0;
+        live <- to_f32(count) * 0.125 + held * 0.25;
+        count <- count + 1;
+    }
+}

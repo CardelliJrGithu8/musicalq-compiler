@@ -1,0 +1,18 @@
+processor DelayCompletion {
+    input x: sample;
+    output y: sample;
+    state gate: bool = true;
+    delay near: f32[1];
+    delay history: f32[4];
+    param on_id: f32 = 1.0;
+    param off_id: f32 = 2.0;
+    process {
+        let recent = tap(near, 1);
+        let oldest = tap(history, 2 + 2);
+        y = (x + oldest) + recent;
+        near <- x;
+        history <- recent;
+        gate <- !gate;
+        completion oldest > 0.5 && gate, on_id, off_id using on_id, off_id;
+    }
+}

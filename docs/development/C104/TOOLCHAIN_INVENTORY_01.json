@@ -1,0 +1,346 @@
+{
+  "ci": {
+    "configuration_validity": "not_checked",
+    "execution": "not_checked",
+    "fixed_paths": [
+      {
+        "bytes": null,
+        "error": "not_found",
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\.gitlab-ci.yml",
+        "sha256": null,
+        "status": "missing"
+      },
+      {
+        "bytes": null,
+        "error": "not_found",
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\azure-pipelines.yml",
+        "sha256": null,
+        "status": "missing"
+      },
+      {
+        "bytes": null,
+        "error": "not_found",
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\Jenkinsfile",
+        "sha256": null,
+        "status": "missing"
+      },
+      {
+        "bytes": null,
+        "error": "not_found",
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\.circleci\\config.yml",
+        "sha256": null,
+        "status": "missing"
+      },
+      {
+        "bytes": null,
+        "error": "not_found",
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\.buildkite\\pipeline.yml",
+        "sha256": null,
+        "status": "missing"
+      }
+    ],
+    "presence_establishes_service_or_job_success": false,
+    "repository_configuration_present": false,
+    "service_access": "not_checked",
+    "workflow_directory": {
+      "entries_observed": 0,
+      "error": "not_found",
+      "flat_entry_limit": 64,
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\.github\\workflows",
+      "status": "missing"
+    },
+    "workflows": []
+  },
+  "commands_executed": 0,
+  "commands_executed_scope": "child commands launched by this collector; the caller Python invocation is separate",
+  "execution_admission": false,
+  "host": {
+    "collector_pointer_bits": 64,
+    "cpu_model_or_features": "not_checked",
+    "native_architecture": "not_checked",
+    "python_os": "nt",
+    "python_platform": "win32",
+    "usable_CPU_OS_features": "not_checked"
+  },
+  "layers": [
+    {
+      "components": [
+        "rustc",
+        "cargo",
+        "MSVC linker",
+        "Windows SDK",
+        "pinned frontend source/cache"
+      ],
+      "functionality": "not_checked",
+      "name": "compiler_build"
+    },
+    {
+      "components": [
+        "clang",
+        "lld-link",
+        "llvm-objdump",
+        "llvm-readobj"
+      ],
+      "functionality": "not_checked",
+      "name": "emitted_artifact_construction"
+    },
+    {
+      "components": [
+        "Windows loader/kernel32",
+        "supported target ABI and CPU/OS baseline"
+      ],
+      "functionality": "not_checked",
+      "name": "generated_runtime"
+    }
+  ],
+  "limitations": [
+    "Presence/hash equality means only reference byte identity, not executable format or usability.",
+    "Absent repository CI configuration does not establish hosted-service unavailability.",
+    "Existing local paths or retained evidence do not qualify a fresh machine or a new target."
+  ],
+  "limits": {
+    "flat_workflow_entries": 64,
+    "frozen_LIB_directories": 16,
+    "input_file_bytes": 262144,
+    "report_bytes": 1048576,
+    "streamed_tool_bytes_each": 1073741824,
+    "tool_count": 16
+  },
+  "not_checked": [
+    "tool functionality/version or feature probes",
+    "SDK link compatibility",
+    "host CPU/OS feature support",
+    "CI service access or jobs",
+    "fresh-machine installation/build",
+    "sanitizer features/runtime coverage",
+    "generated machine/image/runtime qualification"
+  ],
+  "project": {
+    "declared_targets": [
+      "x86_64-pc-windows-msvc"
+    ],
+    "dependency_source_kind": "local_file_git",
+    "env_script_executed": false,
+    "files": {
+      "Cargo.lock": {
+        "bytes": 441,
+        "error": null,
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\Cargo.lock",
+        "sha256": "20c8e42bf86a00d2ef06d5d4da9015f151fe9d9a66c4badd47022bc97af15ec2",
+        "status": "present"
+      },
+      "Cargo.toml": {
+        "bytes": 390,
+        "error": null,
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\Cargo.toml",
+        "sha256": "4237a237c21ab8f358ef335def90ab868e41a297212a7c272002c6fccc0dcb87",
+        "status": "present"
+      },
+      "rust-toolchain.toml": {
+        "bytes": 88,
+        "error": null,
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\rust-toolchain.toml",
+        "sha256": "c8ca4d59d91d1a0cdff09a489b9c892be97597af7cf6853bfc937293b08456d8",
+        "status": "present"
+      },
+      "scripts/env.ps1": {
+        "bytes": 306,
+        "error": null,
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\env.ps1",
+        "sha256": "b5b79eed4dc0c4836cd02cce26d2ef19272629a2a9db522373b24e486cad6044",
+        "status": "present"
+      },
+      "scripts/provision_frontend.py": {
+        "bytes": 17009,
+        "error": null,
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\provision_frontend.py",
+        "sha256": "031c240695d71990280b16f009a395827dd0364cfe730b546d54f2d281bd909d",
+        "status": "present"
+      },
+      "src/artifact.rs": {
+        "bytes": 20667,
+        "error": null,
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\artifact.rs",
+        "sha256": "1c725b8830fcde052b097d07a55b17aeb7a3c3d02a7183030627b9d0d47ffd0f",
+        "status": "present"
+      },
+      "src/host.rs": {
+        "bytes": 9820,
+        "error": null,
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\host.rs",
+        "sha256": "13f56de7f567126e479665c78f6d1471776713f6bece90f5969357d1908ffb0d",
+        "status": "present"
+      }
+    },
+    "frontend_lock_matches": true,
+    "frontend_revision": "55551872c837bba9b8aef4390ea86ed459f607aa",
+    "lock_frontend_revision": "55551872c837bba9b8aef4390ea86ed459f607aa",
+    "lock_source_comparison": "exact dependency Git URL, rev query and revision fragment",
+    "parse_errors": {
+      "Cargo.lock": null,
+      "Cargo.toml": null,
+      "rust-toolchain.toml": null,
+      "scripts/provision_frontend.py": null
+    },
+    "portable_source_or_tool_provisioning": "not_checked",
+    "provision_frontend_pin": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+    "provision_pin_matches_current": false,
+    "provisioning_helper_executed": false,
+    "rust_channel": "1.90.0"
+  },
+  "reference": {
+    "actual_sha256": "88b74f0c26574fa996a410773b09d300235d11457b7804258a29e8e24e430aad",
+    "expected_sha256": "88b74f0c26574fa996a410773b09d300235d11457b7804258a29e8e24e430aad",
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\SOURCE_FREEZE_01.json",
+    "scope": "supplied source/tool reference identity, not independent qualification",
+    "status": "identity_matches_reference"
+  },
+  "root": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler",
+  "sanitizers": {
+    "feature_support": "not_checked",
+    "instrumentation_coverage": "not_checked",
+    "runtime_presence": "not_checked",
+    "status": "not_probed"
+  },
+  "schema": "musicalq.toolchain-inventory.v1",
+  "sdk": {
+    "LIB_directories": [
+      {
+        "error": null,
+        "kind": "msvc",
+        "path": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\lib\\x64",
+        "status": "present"
+      },
+      {
+        "error": null,
+        "kind": "windows_sdk",
+        "path": "C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\ucrt\\x64",
+        "status": "present"
+      },
+      {
+        "error": null,
+        "kind": "windows_sdk",
+        "path": "C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\um\\x64",
+        "status": "present"
+      }
+    ],
+    "automatic_readiness": false,
+    "functionality": "not_checked",
+    "library_contents_or_link_compatibility": "not_checked",
+    "source": "reference.environment.LIB",
+    "status": "declared"
+  },
+  "source_hooks": {
+    "files": {
+      "src/artifact.rs": {
+        "bytes": 20667,
+        "error": null,
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\artifact.rs",
+        "sha256": "1c725b8830fcde052b097d07a55b17aeb7a3c3d02a7183030627b9d0d47ffd0f",
+        "status": "present"
+      },
+      "src/host.rs": {
+        "bytes": 9820,
+        "error": null,
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\host.rs",
+        "sha256": "13f56de7f567126e479665c78f6d1471776713f6bece90f5969357d1908ffb0d",
+        "status": "present"
+      }
+    },
+    "generated_DLL_no_imports": "builder requirement, not an inspected image",
+    "native_build_still_uses_four_LLVM_tools": true,
+    "observation_scope": "bounded current-source literal anchors only; not semantic parsing or execution qualification",
+    "runtime_toolchain_dependency_inferred": false
+  },
+  "target": {
+    "built_and_run_or_cross_compiled": "not_checked",
+    "declared_targets": [
+      "x86_64-pc-windows-msvc"
+    ],
+    "first_declared_supported_target": "x86_64-pc-windows-msvc",
+    "other_targets": "unsupported_or_unverified"
+  },
+  "tools": [
+    {
+      "actual_sha256": "ca11e6c45debd34bf652dfe984c5360a531a005ed78bf72852330c9c2590cf0d",
+      "bytes": 3252576,
+      "error": null,
+      "expected_sha256": "ca11e6c45debd34bf652dfe984c5360a531a005ed78bf72852330c9c2590cf0d",
+      "functionality": "not_checked",
+      "path": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\link.exe",
+      "status": "identity_matches_reference"
+    },
+    {
+      "actual_sha256": "fec691d80fccc35fcc309fbc9f720536c1d795b8a562ec169f28c9923da9600f",
+      "bytes": 46464,
+      "error": null,
+      "expected_sha256": "fec691d80fccc35fcc309fbc9f720536c1d795b8a562ec169f28c9923da9600f",
+      "functionality": "not_checked",
+      "path": "C:\\Program Files\\Git\\cmd\\git.exe",
+      "status": "identity_matches_reference"
+    },
+    {
+      "actual_sha256": "986af49c2d1eefeac324f724ff54597753d1053927fa5d58a37a457f578e1cf8",
+      "bytes": 104745472,
+      "error": null,
+      "expected_sha256": "986af49c2d1eefeac324f724ff54597753d1053927fa5d58a37a457f578e1cf8",
+      "functionality": "not_checked",
+      "path": "C:\\Program Files\\LLVM\\bin\\clang.exe",
+      "status": "identity_matches_reference"
+    },
+    {
+      "actual_sha256": "72de1900946337aba56616b14713a2efa293ecdf54b945a9d7d0f6676c3b9ecd",
+      "bytes": 71456768,
+      "error": null,
+      "expected_sha256": "72de1900946337aba56616b14713a2efa293ecdf54b945a9d7d0f6676c3b9ecd",
+      "functionality": "not_checked",
+      "path": "C:\\Program Files\\LLVM\\bin\\lld-link.exe",
+      "status": "identity_matches_reference"
+    },
+    {
+      "actual_sha256": "bfdc5de7c990d201a1393dea95a9dae6dac2dd42f50f5f367b215ec73ae1f5aa",
+      "bytes": 21094400,
+      "error": null,
+      "expected_sha256": "bfdc5de7c990d201a1393dea95a9dae6dac2dd42f50f5f367b215ec73ae1f5aa",
+      "functionality": "not_checked",
+      "path": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+      "status": "identity_matches_reference"
+    },
+    {
+      "actual_sha256": "0d4c7679f1fca788f765623116e77cef96571d8ff12e3b6dbe36693e472af571",
+      "bytes": 7301120,
+      "error": null,
+      "expected_sha256": "0d4c7679f1fca788f765623116e77cef96571d8ff12e3b6dbe36693e472af571",
+      "functionality": "not_checked",
+      "path": "C:\\Program Files\\LLVM\\bin\\llvm-readobj.exe",
+      "status": "identity_matches_reference"
+    },
+    {
+      "actual_sha256": "7d96a4ed35d6e596cd9dd8933feafc66349cc21f75be3b15c89fd336e50140c1",
+      "bytes": 105840,
+      "error": null,
+      "expected_sha256": "7d96a4ed35d6e596cd9dd8933feafc66349cc21f75be3b15c89fd336e50140c1",
+      "functionality": "not_checked",
+      "path": "C:\\Python313\\python.exe",
+      "status": "identity_matches_reference"
+    },
+    {
+      "actual_sha256": "5615085f39570e13b4abd6f23e3302521a0ec570b2dd5182e39a98a87e5e9584",
+      "bytes": 30042624,
+      "error": null,
+      "expected_sha256": "5615085f39570e13b4abd6f23e3302521a0ec570b2dd5182e39a98a87e5e9584",
+      "functionality": "not_checked",
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\cargo.exe",
+      "status": "identity_matches_reference"
+    },
+    {
+      "actual_sha256": "1a9f8c489a90009ce5db828d0a7436a1354789c42590d73ff5cc8b4e53695612",
+      "bytes": 110592,
+      "error": null,
+      "expected_sha256": "1a9f8c489a90009ce5db828d0a7436a1354789c42590d73ff5cc8b4e53695612",
+      "functionality": "not_checked",
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\rustc.exe",
+      "status": "identity_matches_reference"
+    }
+  ]
+}

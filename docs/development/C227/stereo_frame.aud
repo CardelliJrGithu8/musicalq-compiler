@@ -1,0 +1,18 @@
+table forward: f32[3] = [-0.0, 0.5, -2.0];
+table backward: f32[2] = [0.25, 1.0];
+
+processor StereoTableFrame {
+    input left_in: sample;
+    input right_in: sample;
+    state index: i32 = -1;
+    state previous: sample = 0.25;
+    output left_out: sample;
+    output right_out: sample;
+
+    process {
+        left_out = left_in * table_read_wrap(forward, index) + previous;
+        right_out = right_in + table_read_wrap(backward, 0 - index) - previous;
+        index <- index + 1;
+        previous <- left_in - right_in;
+    }
+}

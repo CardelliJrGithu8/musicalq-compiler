@@ -1,0 +1,11 @@
+processor Accumulator {
+    input x: f32;
+    param gain: f32 = 0.5;
+    state sum: f32 = 0.0;
+    output y: f32;
+    process {
+        let next = sum + x * gain;
+        sum <- next;
+        y = next;
+    }
+}

@@ -1,0 +1,289 @@
+
+running 10 tests
+test native::allocated::tests::allocated_encoder_matches_clang_and_volatile_register_contract ... ok
+test native::allocated::tests::allocation_preserves_old_output_repeated_operands_and_pressure_terminal_uses ... ok
+test native::allocated::tests::allocator_accepts_maximum_plan_with_linear_request_bounds_and_rejects_invalid_plans ... ok
+test native::allocated::tests::integer_state_allocated_encoder_matches_clang_with_typed_spills_and_pinned_operands ... ok
+test native::allocated::tests::typed_allocated_encoder_matches_clang_and_pins_three_select_dependencies ... ok
+test native::tests::block_encoder_matches_clang_for_new_forms_and_fixups ... ok
+test native::tests::branch_fixups_are_checked_and_signed ... ok
+test native::tests::coff_preserves_baseline_and_multiple_function_symbols ... ok
+test native::tests::integer_state_scratch_encoder_matches_clang_and_signed_conversion_forms ... ok
+test native::tests::typed_scratch_encoder_matches_clang_for_comparison_boolean_and_select_forms ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.13s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 8 tests
+test allocated_events_obey_an_integer_timeline_and_same_frame_order ... ok
+test allocated_lifecycle_invalid_events_and_processing_are_allocation_free ... ok
+test arithmetic_pressure_matches_nan_class_and_exact_non_nan_bits ... ok
+test declared_workloads_match_shared_plan_differential_and_reduce_static_accesses ... ok
+test deterministic_plan_pressure_preserves_fanout_old_outputs_and_rate ... ok
+test eight_state_dyadic_witness_executes_real_spills ... ok
+test independently_frozen_held_out_stream_matches_every_word_and_state ... ok
+test literal_negation_and_input_bits_survive_spills_and_caller_modes ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 44.13s
+
+
+running 1 test
+test compact_public_context_matches_clang_text_and_both_resolved_unwind_records ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.07s
+
+
+running 13 tests
+test analytical_simultaneous_state_and_fault_control ... ok
+test block_and_tick_recurrence_and_simultaneous_state_match ... ok
+test exact_event_timeline_matches_integer_oracle_under_partitioning ... ok
+test exceptional_values_and_caller_mode_are_preserved ... ok
+test identity_negation_and_sample_rate_abi ... ok
+test in_place_preparation_reset_and_lifetime_obey_contract ... ok
+test invalid_plans_and_unsupported_source_fail_honestly ... ok
+test late_event_errors_are_atomic_and_callback_does_not_allocate ... ok
+test native_llvm_reference_match_and_state_survives_partitions ... ok
+test original_encoder_matches_trusted_assembler_bytes ... ok
+test parameters_at_exact_split_reset_and_instance_isolation ... ok
+test processing_and_invalid_input_do_not_allocate_or_mutate_on_error ... ok
+test ssa_arithmetic_obeys_daz_and_rounding_with_constant_operands ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 57.85s
+
+
+running 8 tests
+test builtin_and_voice_type_boundaries_and_metadata_are_verified ... ok
+test builtin_constant_calls_are_isolated_from_global_names_and_keep_defined_rounding ... ok
+test four_five_and_eight_voice_groups_keep_ordered_fold_rest_and_exact_transport ... ok
+test independent_math_oracle_has_analytical_lattice_special_values_and_fault_witnesses ... ok
+test independently_frozen_voice_stream_matches_all_words_states_events_and_partitions ... ok
+test math_voice_events_rest_mixed_state_and_partitions_match_independent_tick_trace ... ok
+test math_voice_lifecycle_rejects_invalid_events_and_preserves_parameters_on_reset ... ok
+test six_source_defined_builtins_match_bounded_edge_and_deterministic_words_in_real_modules ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 43.19s
+
+
+running 8 tests
+test checked_hosts_preflight_late_events_and_buffers_without_partial_writes ... ok
+test f32_effect_matches_an_independent_integer_dyadic_event_timeline ... ok
+test frozen_root_effect_and_typed_rest_voices_match_every_event_and_partition ... ok
+test genuine_eventless_export_fixture_splits_and_half_extension_is_rejected ... ok
+test rate_endpoints_layout_and_exact_mq_admission_remain_distinct_contracts ... ok
+test raw_public_overlap_alignment_and_late_event_rejections_preserve_canaries ... ok
+test raw_public_statuses_query_prepare_release_and_reactivation_are_explicit ... ok
+test reset_retains_parameters_and_reprepare_restores_defaults_atomically ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 26.79s
+
+
+running 4 tests
+test bit_keys_preserve_ordered_ir_and_exact_literal_transport_ftz_and_rounding ... ok
+test literal_cli_matches_api_and_unsupported_requests_emit_no_files ... ok
+test poly_literal_admission_and_plan_differential_are_retained_per_optimization ... ok
+test reduced_frozen_typed_witness_matches_all_internal_routes_and_modes ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.73s
+
+
+running 3 tests
+test finite_typed_and_raw_select_words_execute_exact_tick_block_routes_with_identical_images ... ok
+test llvm_tick_attribute_scope_defaults_and_backend_preflight_are_exact ... ok
+test tick_policy_cli_build_render_and_unsupported_requests_follow_explicit_scope ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.75s
+
+
+running 4 tests
+test block_v1_layout_matches_both_machine_backends ... ok
+test genuine_modules_expose_exact_descriptors_and_reject_same_shape_wrong_plans ... ok
+test native_query_instruction_bytes_match_clang_assembler ... ok
+test raw_zero_frame_blocks_do_not_touch_null_storage_or_caller_mode ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.92s
+
+
+running 1 test
+test original_public_encoder_matches_clang_text_and_resolved_unwind_records ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.97s
+
+
+running 5 tests
+test compact_cli_equals_api_and_unsupported_or_overbound_requests_emit_no_files ... ok
+test compact_public_lifecycle_and_late_invalid_event_preflight_are_atomic ... ok
+test eight_voice_poly_is_admitted_and_matches_selected_plan_differential_timelines ... ok
+test frozen_typed_cascade_survives_compaction_deferred_commits_events_and_all_partitions ... ok
+test independent_closed_interval_certificate_admits_poly_and_rejects_malformed_or_stale_maps ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.97s
+
+
+running 1 test
+test optional_public_events_match_clang_text_and_both_resolved_unwind_records ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.74s
+
+
+running 6 tests
+test event_placement_alias_rules_and_exceptional_value_transport_preserve_full_caller_word ... ok
+test event_query_lifecycle_and_raw_status_precedence_are_atomic ... ok
+test fresh_frozen_oracle_and_capacity_endpoints_match_native_events_and_host_splitter ... ok
+test generated_native_events_match_dyadic_effect_splitter_and_real_host_in_place ... ok
+test generated_native_events_match_frozen_typed_voices_and_no_input_rate_oracles ... ok
+test opt_in_event_cli_matches_api_and_unsupported_or_overbound_requests_emit_nothing ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.80s
+
+
+running 4 tests
+test independent_typed_short_witness_matches_public_interned_routes_and_frozen_words ... ok
+test poly_public_interning_admission_and_reference_differential_are_retained ... ok
+test public_literal_cli_equals_api_and_unsupported_combinations_emit_nothing ... ok
+test public_raw_word_payload_keys_transport_and_finite_rounding_are_independent ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.26s
+
+
+running 5 tests
+test frozen_short_typed_witness_preserves_all_public_routes_rates_modes_and_partitions ... ok
+test physical_context_and_ir_conservation_are_independent_of_semantic_scratch ... ok
+test poly_o3_admission_and_o0_actual_helper_diagnostics_preserve_plan_differential_timelines ... ok
+test ssa_cli_equals_api_and_unsupported_or_overbound_requests_create_no_outputs ... ok
+test ssa_public_guard_event_precedence_and_lifecycle_are_atomic ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.78s
+
+
+running 8 tests
+test absent_event_extension_and_explicit_splitter_have_atomic_preflight ... ok
+test frozen_no_input_processor_handles_rate_endpoints_simultaneous_commits_and_full_capacity ... ok
+test generated_public_effect_matches_independent_dyadic_events_in_place_and_disjoint ... ok
+test generated_public_typed_rest_voices_match_frozen_outputs_states_and_parameters ... ok
+test layout_checks_exact_plan_and_rejects_unsupported_strategies_and_stack_before_emission ... ok
+test raw_partial_overlap_and_alignment_are_rejected_before_writing_or_changing_mxcsr ... ok
+test raw_query_prepare_release_and_status_precedence_preserve_canaries ... ok
+test reset_preserves_parameters_and_reprepare_restores_defaults_without_failed_writes ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.26s
+
+
+running 7 tests
+test independent_coff_frames_and_external_calls_have_distinct_evidence ... ok
+test indirect_and_unresolved_calls_preserve_the_existing_textual_gate ... ok
+test malformed_object_diagnostics_are_unavailable_without_changing_call_gate ... ok
+test probe_classification_requires_each_raw_coff_fact ... ok
+test report_json_escapes_symbol_names_and_control_characters ... ok
+test retained_rejected_objects_distinguish_stack_probes_from_lifecycle_memset ... ok
+test unwind_forms_report_allocation_and_pushes_without_new_admission_policy ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+
+running 3 tests
+test full_ir_options_cli_and_unsupported_requests_preserve_public_contract ... ok
+test independent_typed_and_raw_words_survive_recomputed_public_copyout ... ok
+test original_poly_o0_o3_admission_matches_frozen_historical_word_timelines ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.97s
+
+
+running 9 tests
+test boolean_truth_nested_aliases_and_parameter_select_transport_are_exact ... ok
+test conditional_pressure_uses_old_state_and_commits_selected_words_simultaneously ... ok
+test exact_typed_descriptor_rejects_same_shape_semantic_mutations ... ok
+test frontend_conditional_gate_matches_integer_events_and_partition_oracle ... ok
+test independently_frozen_typed_stream_matches_all_words_states_events_and_partitions ... ok
+test integer_word_oracle_has_daz_zero_nan_and_negative_order_witnesses ... ok
+test selected_literal_words_and_repeated_float_arms_survive_real_spills ... ok
+test six_comparisons_match_integer_oracle_for_the_complete_word_matrix ... ok
+test verification_rejects_mixed_types_non_f32_outputs_and_invalid_sources ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.27s
+
+
+running 8 tests
+test bounded_integer_matrix_matches_raw_wrapping_bool_and_conversion_words ... ok
+test frontend_integer_pulse_matches_dyadic_events_and_partitioned_waveform ... ok
+test frozen_mixed_state_stream_matches_every_raw_word_event_and_partition ... ok
+test mixed_persistent_pressure_preserves_old_output_and_simultaneous_raw_commits ... ok
+test schema_three_exact_identity_rejects_valid_state_kind_and_integer_semantic_changes ... ok
+test typed_state_reset_reprepare_in_place_and_late_invalid_calls_are_atomic ... ok
+test typed_storage_and_integer_operations_reject_invalid_kinds_and_noncanonical_bools ... ok
+test widened_integer_oracles_cover_overflow_signed_order_and_nearest_even_ties ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.85s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling musicalqcompiler v0.1.0 (C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler)
+warning: constant `SOURCE_SHA256` is never used
+ --> tests\fixtures\cooperation_held_out_data.rs:2:11
+  |
+2 | pub const SOURCE_SHA256: &str = "517b84777dad922f83f085a0c6218153a48d3dc64a390ccdf14d4d6a6216a8c3";
+  |           ^^^^^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` on by default
+
+warning: constant `MANIFEST_SHA256` is never used
+ --> tests\fixtures\cooperation_held_out_data.rs:3:11
+  |
+3 | pub const MANIFEST_SHA256: &str = "9089d5d3e97833f39f49673fc1ca3db78be7c95a9a064fe1f183189aad349867";
+  |           ^^^^^^^^^^^^^^^
+
+warning: `musicalqcompiler` (test "host_cooperation") generated 2 warnings
+    Finished `release` profile [optimized] target(s) in 53.20s
+     Running unittests src\lib.rs (target\release\deps\musicalqcompiler-a40fc76eec4dfaff.exe)
+     Running unittests src\main.rs (target\release\deps\audioc-5ee22916c0037d84.exe)
+     Running tests\allocation.rs (target\release\deps\allocation-aa8a3591efaaf45e.exe)
+     Running tests\compact_encoding.rs (target\release\deps\compact_encoding-d4927ea13fe3e63d.exe)
+     Running tests\conformance.rs (target\release\deps\conformance-1fc0a86a28d82136.exe)
+     Running tests\frontend_compatibility.rs (target\release\deps\frontend_compatibility-15068d9b184804ec.exe)
+     Running tests\host_cooperation.rs (target\release\deps\host_cooperation-7337f55b085f4fe6.exe)
+     Running tests\llvm_literals.rs (target\release\deps\llvm_literals-a819aeb01872c27b.exe)
+     Running tests\llvm_tick_policy.rs (target\release\deps\llvm_tick_policy-505db3710e3ef7b1.exe)
+     Running tests\module_boundary.rs (target\release\deps\module_boundary-e93fce5fcf81ced5.exe)
+     Running tests\native_public_encoding.rs (target\release\deps\native_public_encoding-9db31e31968f81c1.exe)
+     Running tests\public_compact.rs (target\release\deps\public_compact-9ebd2de7730052e1.exe)
+     Running tests\public_event_encoding.rs (target\release\deps\public_event_encoding-8a26953bc65bbe24.exe)
+     Running tests\public_events.rs (target\release\deps\public_events-1b3fad8f970d19ac.exe)
+     Running tests\public_llvm_literals.rs (target\release\deps\public_llvm_literals-7134b96bdbfb8c6a.exe)
+     Running tests\public_llvm_ssa.rs (target\release\deps\public_llvm_ssa-4d40677a298c2fa9.exe)
+     Running tests\public_modules.rs (target\release\deps\public_modules-09569b3f0aeb3908.exe)
+     Running tests\public_object_diagnostics.rs (target\release\deps\public_object_diagnostics-81c455f2fd95e85e.exe)
+     Running tests\public_pointer_lifetimes.rs (target\release\deps\public_pointer_lifetimes-ec50a05fe7d214b5.exe)
+     Running tests\typed_scalar.rs (target\release\deps\typed_scalar-14d350cef4b7113d.exe)
+     Running tests\typed_state.rs (target\release\deps\typed_state-008089efd5206418.exe)
+     Running unittests examples\allocation_benchmark.rs (target\release\examples\allocation_benchmark-22648232dffaeae0.exe)
+     Running unittests examples\batch_benchmark.rs (target\release\examples\batch_benchmark-dfa7217cfbfbbb57.exe)
+     Running unittests examples\block_benchmark.rs (target\release\examples\block_benchmark-bda3aee0f330b1f1.exe)
+     Running unittests examples\inspect_public_object.rs (target\release\examples\inspect_public_object-d4e54ce78ad0b4f6.exe)
+     Running unittests examples\tick_compile_inputs.rs (target\release\examples\tick_compile_inputs-adc832ae7a03dadf.exe)

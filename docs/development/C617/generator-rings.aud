@@ -1,0 +1,19 @@
+processor RingGenerator {
+    output y: sample;
+    state pulse: f32 = -0.25;
+    param distance: f32 = 3.5;
+    param on_id: f32 = 1.0;
+    param off_id: f32 = 2.0;
+    delay recent: f32[3];
+    delay history: f32[7];
+
+    process {
+        let prior = tap(recent, 1);
+        let delayed = tap(history, distance);
+        y = (pulse + delayed) + prior;
+        recent <- pulse;
+        history <- prior;
+        pulse <- -pulse;
+        completion delayed > 0.0, on_id, off_id using on_id, off_id;
+    }
+}

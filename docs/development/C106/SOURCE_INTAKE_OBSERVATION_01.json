@@ -1,0 +1,15 @@
+{
+  "schema": "C106-source-intake-observation-v1",
+  "scope": "Root data-only source hash and optional peer-review inclusion check before any project admission or producing attempt",
+  "observed_at": "2026-10-24 17:48:22 UTC",
+  "first_freeze_sha256": "0bd68826cb332a247cf8d9ad1b3d361b4c10a9e6e5ac6808b4b8fd0b4fb9d78c",
+  "first_freeze_small_hashes_verified": 31,
+  "failed_check": "Expected the independently arriving C105 closure review in additional_sources; it was not yet included",
+  "actual_exception": "AssertionError",
+  "required_existing_C105_closure_and_actual_data_review_bindings_missing": false,
+  "disposition": "Writer preserved the exact first freeze and appended the actual closure review plus predecessor-freeze binding before final operational review",
+  "successor_freeze_sha256": "2f9897d7d185da1e75f36c6911779c9ec5f4b9cd237e12097d7e3b085ddf833f",
+  "producing_attempts": 0,
+  "project_module_function_calls": 0,
+  "compiler_host_reference_or_DSP_execution": false
+}

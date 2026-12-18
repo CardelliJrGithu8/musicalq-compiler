@@ -1,0 +1,21 @@
+# C104 independent launcher and metadata producer source review
+
+Status: C104_RUNNER_SOURCE_ACCEPTED
+
+c104_validate.py SHA256: 375814214402519e151e058d33564c08237f4f22b39632ba5bf4a848c1dd5ef4
+
+prepare_freeze_01.py SHA256: ff3a21b32b706a807738091fd3382d8dc49356811b8c1aa88619914f33961afb
+
+Root independently reviewed the complete Machine-authored launcher and its two preserved correction deltas, the complete 7,490-byte producer and 10,455-byte contract fcdda833f24b7bbb9ac406c428a734209c1d43352c398e69eeba428289b76076. Final launcher size is 35,759 bytes. No project definition was imported, producer invoked or C104 compiler/emitter/artifact command run for this review. No actionable source finding remains in these exact definitions. The separately Root-accepted Link-authored harness remains c5c5097e75a980a11721debacdd6d920a8c6e00579fb17bed5f34e0b2705e2bb.
+
+Normal authenticated C103 admission and source guards retain the accepted compiler/frontend libraries, nine tools, source namespaces, configuration and historical aliases/closures. The actual C103 inclusive four-root map adds its exact marker locally and checks 74 files / 1,852,783 bytes. Old definitions and globals are unchanged. Compact new bindings cover current consumed roles and the include dependency without copying the inherited 1,188-entry map. The explicit environment and command arrays are frozen and compared before work.
+
+The producer authenticates this exact acceptance and both literal definition hashes before import. It checks source/closed-parent integrity, ordinary paths, exclusive inputs/freeze and its bounded metadata output. An actual resource snapshot with execution-eligibility errors may be retained in SOURCE_FROZEN_NOT_EXECUTED metadata with execution_authorized false. This is source planning, with no producing authority. No reserve credit, physical-cap change or contingency reduction is adopted. Each future producing phase independently retains all old holds, adds the 96 MiB C104 pools and requires fresh ordinary permission/reset/time, source and complete resource eligibility. Required C remains 103,355,619,261 bytes and D remains 4 GiB; no account percentage floor exists.
+
+Exactly one held-library Rust build, one no-argument emission and seven explicit pinned LLVM jobs are permitted by the planned phase inventory. The unchanged qualified helper supplies suspended Job assignment, fixed executable hashes, bounded combined captures, deadlines, memory/process limits and verified descendant cleanup. Raw records precede action verdicts. Fresh distinct contexts follow clean predecessor postchecks, and finally paths retain full source/resource/usage checks on failure and success. No nested artifact::build invocation, hidden tool capture or unchanged producing retry is present.
+
+Strict bounded JSON checks source/defaults, actual vectors/types/count coherence, explicit counters and false authority. The descriptor re-encoding compares metadata transport from the actual typed Plan dump; it is not another numerical interpreter. Query bytes and descriptor extent are exact. Two copied-byte controls retain their sole changes and require exact typed causes without additional SUT calls. Source/Plan observations do not establish audio semantics or a historical node-count oracle.
+
+Root's recorded provenance finding was corrected before execution. Every job consumes hashes from its accepted predecessor, with a whole-map equality check before the job, immutable existing outputs and only its declared additions afterward. Read-only version/listing jobs cannot add optional files; mandatory files are nonempty at each edge. Accepted emission links the exact build receipt/postcheck, and the artifact phase checks those bindings. Actual output maps and streams are retained before verdicts. The original 6db3 and 51ae launcher candidates, producer predecessor and contracts remain preserved.
+
+This accepts only the source components and permits metadata preparation after exact identity rechecks. Root must independently inspect actual INPUTS/freeze and issue exact-freeze acceptance before any producing phase. Current known disk ineligibility is not waived by this review or by creation of metadata. Machine/image/artifact/runtime admission remain false; no reference, host, generated DSP, audio, timing, production or Legacy18 result follows.

@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "tests": 84,
+  "source_files": 105,
+  "generated_and_preserved_files": 3904,
+  "prior_evidence_files": 193,
+  "legacy_equal": 743,
+  "compiler_event_images": 13,
+  "compiler_ordinary_public_images": 10,
+  "native_event_encoder_cases": 4,
+  "native_ordinary_encoder_cases": 4,
+  "external_public_builds": 12,
+  "performance_measured": false,
+  "event_extension": true,
+  "historical": true,
+  "current_sources_and_evidence_match_git_head": null,
+  "current_source_drift": [
+    {
+      "path": "scripts/evidence_integrity.py",
+      "recorded_sha256": "c9153566ce46fe90b0c8ad40797393316afd90b28621f3fcb2ce4d13a0f629da",
+      "current_sha256": "c4a1857c1074ec2cefd3528bd2d2b241f90d44475a66b5c4b2187a73f616b269"
+    },
+    {
+      "path": "src/lib.rs",
+      "recorded_sha256": "1696e2aa961537535f0b45f6807b62af6dfc3da75287f708e171b4debd06d8b4",
+      "current_sha256": "0c5683003d7aa3ba0677b573ac6c597c7d7ab53bd393d9c79d9a5069ea9118b5"
+    },
+    {
+      "path": "src/main.rs",
+      "recorded_sha256": "da12647157bb02b9e6c6e73f27505d2b9b2e29e2e425b0aba4a48ebfc1caf3f7",
+      "current_sha256": "d60fc1f037e99bad7b78317b24bb457ec6bcb0ce207ea141da42c26b421031ed"
+    },
+    {
+      "path": "src/native.rs",
+      "recorded_sha256": "1a403bac431127d7a1c81c8f9655d04c596f5de8eec0eafdd8148055ab304d29",
+      "current_sha256": "417f8a95d0f9b03979d601f214b48cfcb0f3558f4b3f69b055d969f4cff68dfd"
+    },
+    {
+      "path": "src/native_public.rs",
+      "recorded_sha256": "874c7bd1eeedf21478afb439bd0a6652763a6e2495aabfd20715cfc90ca69c42",
+      "current_sha256": "025f36549af54424f3111a52e3caa8693249b00a7d3d4ec0a84831a208b6665d"
+    },
+    {
+      "path": "src/public.rs",
+      "recorded_sha256": "e2a8aa6b9ff5981f091a78d98fcecf4f7f4f4538b752bf2e1ff801554aa4389b",
+      "current_sha256": "06f610fe5f55785904c2b16147e43c0d7c9e7d850e82216a6682070e9bb6dacc"
+    }
+  ],
+  "current_executable_drift": [
+    {
+      "path": "target/release/audioc.exe",
+      "recorded_sha256": "f79757be360eccbcc66cc0f98527a583899869448ed603b0bd2a4377b7f321e4",
+      "current_sha256": "1f1a97d1e7ef36c85b85f0120e1d0bac12a3d1f48b00880925d56b0dd9cd17d2"
+    }
+  ],
+  "verified_archived_executables": [
+    "artifacts/development-C012/attempt-01/compiler/audioc.exe"
+  ],
+  "verified_historical_source_commit": "4d78d907c08d27e33e1d811b18dd29efd0247f9b",
+  "scope": "Retained byte/log and independent PE/COFF/hash/Git bindings; no new compiler execution or timing"
+}

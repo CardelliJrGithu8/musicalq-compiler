@@ -1,0 +1,15 @@
+processor LiteralHistory {
+    input x: sample;
+    param feedback: f32 = 0.5;
+    state count: i32 = 0;
+    delay history: sample[1025];
+    output y: sample;
+
+    process {
+        let recent = tap(history, 1);
+        let oldest = tap(history, 1025);
+        y = oldest + recent * 0.25;
+        history <- x + recent * feedback;
+        count <- count + 1;
+    }
+}

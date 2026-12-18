@@ -1,0 +1,20 @@
+{
+  "artifact_bytes": 357444930,
+  "artifact_files": 7994,
+  "cases_passed": 154,
+  "compiled_executables": 33,
+  "declaration_sha256": "92798473b7cdc19a14e0e51b0b750c6a4a631b787ede9c1f5a2564cae44a3de9",
+  "literal_wavs": 5,
+  "native_outputs": 24,
+  "object_pairs": 6,
+  "populated_suites": 25,
+  "producing_attempts": 2,
+  "recorded_commands": 49,
+  "root_custody_sha256": "0ac79361b27fe039be6192220d96523f76a29e638e73162fe86dd9a663f56c75",
+  "source_commit": "baff9e309472106e32ee5f8c8dbef5792c55a6a1",
+  "source_files": 113,
+  "source_review_sha256": "6d4e43964ec50870a54a9def265de1e8e17ddd8932689db1e3925a46c2bf5f94",
+  "status": "ROOT_RETAINED_BYTES_RECHECKED",
+  "unchanged_reruns": 0,
+  "validation_sha256": "63b55af473a1bd67ea7f3a72615a63164683d1ba6fbd2688f7172431a94df4ee"
+}

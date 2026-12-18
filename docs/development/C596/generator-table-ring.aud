@@ -1,0 +1,17 @@
+
+table Wave: f32[3] = [-0.0, 0.25, -0.5];
+processor Generator {
+    output y: sample;
+    state index: i32 = -2;
+    param on_id: f32 = 1.0;
+    param off_id: f32 = 2.0;
+    delay tail: f32[5];
+    process {
+        let cell = table_read_wrap(Wave, index);
+        let history = tap(tail, 3);
+        y = cell + history;
+        tail <- cell;
+        index <- index + 1;
+        completion history > 0.0, on_id, off_id using on_id, off_id;
+    }
+}

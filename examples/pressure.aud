@@ -1,0 +1,32 @@
+processor Pressure {
+    input x: f32;
+    param gain: f32 = 0.5;
+    state s0: f32 = 0.0;
+    state s1: f32 = 0.125;
+    state s2: f32 = 0.25;
+    state s3: f32 = 0.375;
+    state s4: f32 = 0.5;
+    state s5: f32 = 0.625;
+    state s6: f32 = 0.75;
+    state s7: f32 = 0.875;
+    output y: f32;
+    process {
+        let n0 = s0 * gain + x;
+        let n1 = s1 * gain + x;
+        let n2 = s2 * gain + x;
+        let n3 = s3 * gain + x;
+        let n4 = s4 * gain + x;
+        let n5 = s5 * gain + x;
+        let n6 = s6 * gain + x;
+        let n7 = s7 * gain + x;
+        y = n0 + n1 + n2 + n3 + n4 + n5 + n6 + n7;
+        s0 <- n0;
+        s1 <- n1;
+        s2 <- n2;
+        s3 <- n3;
+        s4 <- n4;
+        s5 <- n5;
+        s6 <- n6;
+        s7 <- n7;
+    }
+}

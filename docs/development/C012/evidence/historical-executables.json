@@ -1,0 +1,11 @@
+{
+  "status": "COPIED_AND_HASH_CHECKED_BEFORE_C012_BUILD",
+  "files": {
+    "target/release/audioc.exe": {
+      "archived_path": "artifacts/development-C012/historical-executables/audioc.exe",
+      "sha256": "8afb8bd808d7a8c98c6380da03796bb3b3453821259f90f3f9b422186a0f3774"
+    }
+  },
+  "base_delivery_commit": "fb9e6a3",
+  "schema": 1
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "source_files_bound_to_execution": 21,
+  "current_artifacts": 935,
+  "release_and_encoder_files": 32,
+  "tests": 20,
+  "timed_callbacks": 110592,
+  "tested_sources_match_git_head": true,
+  "scope": "Current byte/log integrity only; no new test/benchmark execution or broad correctness claim."
+}

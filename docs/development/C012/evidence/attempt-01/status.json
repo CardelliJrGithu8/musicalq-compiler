@@ -1,0 +1,124 @@
+{
+  "status": "SELECTED_COMPILER_PUBLIC_EVENTS_PASS",
+  "commands": [
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "--offline",
+        "--locked",
+        "--bin",
+        "audioc"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/cargo-build-release-cli.log",
+      "log_sha256": "f6feaa84dbcb45d65b9393fb1c742804436d3e5a2b9da5c74c51cf445d7f8713"
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--release",
+        "--offline",
+        "--locked",
+        "--all-targets",
+        "--",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/cargo-test-release.log",
+      "log_sha256": "dd617d173b62083adcdeff98838a6f19565e4933a83aff17b19659794f3f9f38"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_development.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/historical-C003.log",
+      "log_sha256": "c12bb05168d397253085c3b9289b901d140b26f9e79f460e5e07c3ff03adc7ae"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_batch_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/historical-C004.log",
+      "log_sha256": "7f5415ad381820c5da2df20d6e9f1475cbdbfd721651fdcdd46e9af322cabf00"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_allocation_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/historical-C005.log",
+      "log_sha256": "cd7bee7213d99354c0fca4c8e9b7958f3a20abc7843e5868b03febaf74f60cb2"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_allocation_benchmark.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/historical-C006.log",
+      "log_sha256": "63a8c8242d357163e945b7aab6cc52474b099693aec16b188771cd2276ebfb5c"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_typed_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/historical-C007.log",
+      "log_sha256": "dfb2b4745bb8b512bca5b85b7009032fb1c3c18f21226397107cbe20856c898c"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_typed_state_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/historical-C008.log",
+      "log_sha256": "9a1700fc090951139765dd48f4e3aa4b589cdfc11c270ffd03de21fcc0a95fc2"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_frontend_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/historical-C009.log",
+      "log_sha256": "d6ce4d711ae15f515cba60882d11c43e8e723f5afa9c0aad683de761af2286c0"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_cooperation_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/historical-C010.log",
+      "log_sha256": "60166f4b7b084a33a6cba8bcfa1fe265ed69c663ad8f414c5d9185e1a9bfe19f"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_c011.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C012/evidence/attempt-01/historical-C011.log",
+      "log_sha256": "a77da68b7f83cd870d2532860ea715b3a75e7da78825865c51c7745cb49882dc"
+    }
+  ]
+}

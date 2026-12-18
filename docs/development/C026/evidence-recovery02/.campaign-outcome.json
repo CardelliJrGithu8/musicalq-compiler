@@ -1,0 +1,8 @@
+{
+  "error": "COFF x64/timestamp/header differs",
+  "error_type": "RelocationError",
+  "receipt_present": false,
+  "reservation_sha256": "8526f4d2e40ba5f58a1b65cee6c728e93eba8134897bcdf5eb73f5f03ea748a7",
+  "schema": 1,
+  "status": "FAILED"
+}

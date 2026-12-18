@@ -1,0 +1,32 @@
+processor ScalarInteger {
+    input x: sample;
+    param rhs: f32 = 3.0;
+    state magnitude: i32 = 0;
+    state inverse: i32 = 0;
+    state smaller: i32 = 0;
+    state larger: i32 = 0;
+    state both: i32 = 0;
+    state either: i32 = 0;
+    state different: i32 = 0;
+    state left_shift: i32 = 0;
+    state arithmetic_shift: i32 = 0;
+    state logical_shift: i32 = 0;
+    output y: sample;
+
+    process {
+        let a = to_i32(x);
+        let b = to_i32(rhs);
+        let shifted = a << b;
+        magnitude <- abs(a);
+        inverse <- !a;
+        smaller <- min(a, b);
+        larger <- max(a, b);
+        both <- a & b;
+        either <- a | b;
+        different <- a ^ b;
+        left_shift <- shifted;
+        arithmetic_shift <- a >> b;
+        logical_shift <- a >>> b;
+        y = to_f32(shifted);
+    }
+}

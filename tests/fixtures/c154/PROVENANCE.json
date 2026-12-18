@@ -1,0 +1,31 @@
+{
+  "scope": "Exact C154 current-pin LLVM22.1.8 O0 public SSA table construction, offline data fixtures only; never load altered copies",
+  "construction_manifest_sha256": "a5cb64c5da4f5f9b8b89e6a4d7ddcf2d3b29975505858d1bf1ed48d11160ba50",
+  "source_root": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C154\\review-01\\profile-01",
+  "files": [
+    {
+      "file": "clamp.aud",
+      "source": "source.aud",
+      "bytes": 182,
+      "sha256": "d2c980f5b0085cc5fd45da609289cf7b1792269c0d097167df6204165f94b38c"
+    },
+    {
+      "file": "clamp.coff",
+      "source": "factory/public-llvm.obj",
+      "bytes": 3026,
+      "sha256": "498d35d044fc663ff5a5e05d4124eab2b5ed5654ad5f0a6eb0f20fd359aaf053"
+    },
+    {
+      "file": "clamp.pe",
+      "source": "map-link/public-llvm.dll",
+      "bytes": 4096,
+      "sha256": "70c67596c6e4247d12f2d7868b28bc93afc2af87bd40094b106767d648e13201"
+    },
+    {
+      "file": "clamp.map",
+      "source": "map-link/public-llvm.map",
+      "bytes": 1256,
+      "sha256": "c86ba2537d02bb257e42f59ec1c423c3075d67098988f60c642741cc46ea3729"
+    }
+  ]
+}

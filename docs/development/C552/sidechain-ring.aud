@@ -1,0 +1,24 @@
+processor PlanarCompletion {
+    input x0: sample;
+    input x1: sample;
+    input x2: sample;
+    output y0: sample;
+    output y1: sample;
+    state gate: bool = true;
+    param distance: f32 = 3.5;
+    param on_id: f32 = 1.0;
+    param off_id: f32 = 2.0;
+    delay recent: f32[3];
+    delay history: f32[7];
+    process {
+        let mixed = x0 + x1 + x2;
+        let prior = tap(recent, 1);
+        let older = tap(history, distance);
+        y0 = ((mixed + older) - prior) + 0.00;
+        y1 = ((mixed + older) - prior) + 0.25;
+        gate <- !gate;
+        recent <- mixed;
+        history <- prior;
+        completion older > 0.5 && gate, on_id, off_id using on_id, off_id;
+    }
+}

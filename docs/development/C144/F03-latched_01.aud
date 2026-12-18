@@ -1,0 +1,17 @@
+processor Latched {
+    param on_id: f32 = 0.0 id 900;
+    param off_id: f32 = 0.0 id 901;
+    param confirm: f32 = 0.0 id 902;
+    state seen_on: f32 = 0.0;
+    state seen_off: f32 = 0.0;
+    output y: sample;
+    process {
+        let confirmed_on = select(confirm > 0.0, on_id, seen_on);
+        let confirmed_off = select(confirm > 0.0 && off_id == confirmed_on, off_id, seen_off);
+        let finished = confirmed_on != 0.0 && confirmed_on == confirmed_off;
+        seen_on <- confirmed_on;
+        seen_off <- confirmed_off;
+        y = 0.0;
+        completion finished, confirmed_on, confirmed_off using on_id, off_id;
+    }
+}

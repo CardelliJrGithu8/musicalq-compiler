@@ -1,0 +1,1517 @@
+{
+  "canonical_sources": [
+    {
+      "profile": "incoming",
+      "source": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C035\\fixtures\\incoming.aud",
+        "sha256": "722a952b144955e03674f86b0619d26c5fe32eb0f294a98c7fc682982e5ce980"
+      }
+    },
+    {
+      "profile": "computed",
+      "source": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C035\\fixtures\\computed.aud",
+        "sha256": "ef61ecb3e742c0295dd36765c75ff0bc675f232cc6fbecbd941ca432ff3efde9"
+      }
+    },
+    {
+      "profile": "latched",
+      "source": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C035\\fixtures\\latched.aud",
+        "sha256": "d52c6dc166a1e21411d39b0b9dfdb1b22155059cd570e74d34aee712fdd5b411"
+      }
+    }
+  ],
+  "closed_trees": {
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C094-01": {
+      "directories": [
+        "dsp",
+        "metadata",
+        "parser"
+      ],
+      "exists": true,
+      "files": {
+        "NATIVE_CHILD_RECEIPT_02.json": {
+          "bytes": 8036,
+          "sha256": "aae0d4f3a0bd1e438feebe32452a47f7a7951482f67683e7303f24f2b96738b3"
+        },
+        "RECEIPT_03.json": {
+          "bytes": 18147,
+          "sha256": "f01eda01f5770f87507d75210e4e7db7e02e4f22e1e36a2d25c9a7a3c6325b3b"
+        },
+        "dsp/computed-O0.process.json": {
+          "bytes": 2423,
+          "sha256": "b3682ce20a88502a9d0eac9b349185ccea00aa27e397753d8aa1c9f5396ec784"
+        },
+        "dsp/computed-O0.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "dsp/computed-O0.stdout.bin": {
+          "bytes": 1402656,
+          "sha256": "302da755aae6686bde158dd05b05c7460851814be3b1b0467e73e96780ae4318"
+        },
+        "dsp/computed-O3.process.json": {
+          "bytes": 2424,
+          "sha256": "f701fb1f2956afe3417655d0244cfe846369dd3c82d88b8e7ba0538b9c654410"
+        },
+        "dsp/computed-O3.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "dsp/computed-O3.stdout.bin": {
+          "bytes": 1402656,
+          "sha256": "302da755aae6686bde158dd05b05c7460851814be3b1b0467e73e96780ae4318"
+        },
+        "dsp/incoming-O0.process.json": {
+          "bytes": 2424,
+          "sha256": "afc5fb5f4449bf8507655c1223903d0bbbcbb3b90576dc2ae7194ad131676cfa"
+        },
+        "dsp/incoming-O0.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "dsp/incoming-O0.stdout.bin": {
+          "bytes": 1402656,
+          "sha256": "d09399db69caa1904153610989173c6a85250e339383fda020f7a8eaf039d75b"
+        },
+        "dsp/incoming-O3.process.json": {
+          "bytes": 2424,
+          "sha256": "5ad8921e64b61f86b37b926f24b2c2eeb8d850a70442f3cc2ebebc576d1c1ab4"
+        },
+        "dsp/incoming-O3.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "dsp/incoming-O3.stdout.bin": {
+          "bytes": 1402656,
+          "sha256": "d09399db69caa1904153610989173c6a85250e339383fda020f7a8eaf039d75b"
+        },
+        "dsp/latched-O0.process.json": {
+          "bytes": 2419,
+          "sha256": "f12bcac7d0846462620a452cecb7927c807d510c931ffd8ba4df339665fe1322"
+        },
+        "dsp/latched-O0.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "dsp/latched-O0.stdout.bin": {
+          "bytes": 1402656,
+          "sha256": "a733556d3092ab7164efdd1ed0517cb1f66cee3b26f01d13468ecdfe6a7f39fd"
+        },
+        "dsp/latched-O3.process.json": {
+          "bytes": 2419,
+          "sha256": "8c02765bade76ec8634d0143f6192e49c0751eb85d1633b9408b76850e718ee6"
+        },
+        "dsp/latched-O3.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "dsp/latched-O3.stdout.bin": {
+          "bytes": 1402656,
+          "sha256": "a733556d3092ab7164efdd1ed0517cb1f66cee3b26f01d13468ecdfe6a7f39fd"
+        },
+        "metadata/FAILED_01.json": {
+          "bytes": 1691,
+          "sha256": "0306431d3c9dc01224d275ef35ab7737c5cbd4fcce97539fddd5b449e4317f14"
+        },
+        "metadata/OUTCOME_01.json": {
+          "bytes": 5718,
+          "sha256": "2a4e4fa891e0fa437bc42632756af047c88686a20c91f6addf3618fc521396ce"
+        },
+        "metadata/after-check-computed.json": {
+          "bytes": 374,
+          "sha256": "89257c329aa961a1e214b6ae03c79ef59f1ad7d5e31f9130c06d4d895d711be0"
+        },
+        "metadata/after-check-extra-eof.json": {
+          "bytes": 376,
+          "sha256": "4d83bceb1241a6f9ea8d2d66280d7b4d27a0f473f3d49e60266d5efe24152638"
+        },
+        "metadata/after-check-incoming.json": {
+          "bytes": 374,
+          "sha256": "4e325ee28426034480602e82b53176dd8a48eddb5b813743973c2277781783e8"
+        },
+        "metadata/after-check-latched.json": {
+          "bytes": 372,
+          "sha256": "b5bd44a8c1ecd58b8a2f433010ec49e49ae779e3cbae3537069a02c7ed6668db"
+        },
+        "metadata/after-check-late-reserved0.json": {
+          "bytes": 386,
+          "sha256": "4ab8323375fe28f6cb1b0af56510b35ed4a07facad27c3ba5a31804bcabfb814"
+        },
+        "metadata/after-computed-O0.json": {
+          "bytes": 368,
+          "sha256": "2949d6bfadfa325e85fe541f863d073c26c59c060d2c6ad7c2921b5d9ccf90a7"
+        },
+        "metadata/after-computed-O3.json": {
+          "bytes": 368,
+          "sha256": "fe7b3e6af215caa7b36788d77a28ac2dba612c7306d33f7ebd28c49cd8661806"
+        },
+        "metadata/after-incoming-O0.json": {
+          "bytes": 368,
+          "sha256": "45af86350cbb9c802e6997e07d58f74024249f95662a603f019a072cf03c4891"
+        },
+        "metadata/after-incoming-O3.json": {
+          "bytes": 368,
+          "sha256": "46ca7401c8f4d5fc667a6fe287d4ddeb1f693f2fe74f99a766dafd76496d8bff"
+        },
+        "metadata/after-latched-O0.json": {
+          "bytes": 366,
+          "sha256": "05b11d4e504fc58f73c75787b05fcdd9616bc6d1406f0a638331dd54f3cf44ed"
+        },
+        "metadata/after-latched-O3.json": {
+          "bytes": 366,
+          "sha256": "e05c792df30b3a6341f7c4e36c7c09710c34eaeb9f22d0c5e95784be1a4c6877"
+        },
+        "metadata/before-check-computed.json": {
+          "bytes": 376,
+          "sha256": "0c4dd5ebf0b00b22db2dad56fe14e45e083736e8b230a3d24bcd00fef66079d9"
+        },
+        "metadata/before-check-extra-eof.json": {
+          "bytes": 378,
+          "sha256": "ef8ee74c5802a1f02ce4416478d07f1d3406ffc4778694e055e7b5ca20f3cc62"
+        },
+        "metadata/before-check-incoming.json": {
+          "bytes": 376,
+          "sha256": "bd1c2b76db50e44e400849cdd7991e6702577f3b44202268fc163fe6b27745ab"
+        },
+        "metadata/before-check-latched.json": {
+          "bytes": 374,
+          "sha256": "5b3f4f05d9bb6268ea5fe0687e95a5ab6efa1d323ae5c0214febfe6aaaaaf52c"
+        },
+        "metadata/before-check-late-reserved0.json": {
+          "bytes": 388,
+          "sha256": "6378abb769296f53bc8fb812902e297e759e9cd310717362e2890df96bebd72e"
+        },
+        "metadata/before-computed-O0.json": {
+          "bytes": 370,
+          "sha256": "aa308bc48e439040e4266c4549d9a1f2cf46940d8c08e3fd4ed52f5531fcd250"
+        },
+        "metadata/before-computed-O3.json": {
+          "bytes": 370,
+          "sha256": "9a199487337db39f3783dc6b98d813d89dd07bed4b594333c51c9ce763f76517"
+        },
+        "metadata/before-incoming-O0.json": {
+          "bytes": 370,
+          "sha256": "4c1bbe50f58a030dde96689a3bb7cd4da8348c10c4f3b33c795722afcc217ca1"
+        },
+        "metadata/before-incoming-O3.json": {
+          "bytes": 370,
+          "sha256": "c8864ad6e5e9688f38145a5028c9227e7e9265f67be643c896f3534219884321"
+        },
+        "metadata/before-latched-O0.json": {
+          "bytes": 368,
+          "sha256": "71ee83aa9697aa72454815097c9d9a3da45c0a1ad396eea41820e3e46aad6884"
+        },
+        "metadata/before-latched-O3.json": {
+          "bytes": 368,
+          "sha256": "216cd474e6fced6d5092166c7a17354135f1dc9fb67c7b37fc412bd4e20f4fb6"
+        },
+        "metadata/final-full-guard.json": {
+          "bytes": 365,
+          "sha256": "48947e4ba8b6a3f4337689fd572f8d678de4be891452dd34356dac869f94cc93"
+        },
+        "metadata/initial-full-guard.json": {
+          "bytes": 369,
+          "sha256": "571a03c1eff4786e83503b69c7bde8dd965d144494d2bebc7a749082dff8f3d4"
+        },
+        "metadata/inspection-check-computed.json": {
+          "bytes": 2048,
+          "sha256": "72b761c3add10940e8d350507873d1b467aeb319b61fa991f585dafab278000a"
+        },
+        "metadata/inspection-check-extra-eof.json": {
+          "bytes": 1625,
+          "sha256": "b3ecd3027fe55b63a39042ec4492982ca9f816a84d0d3b601fb29adf36e0a4a6"
+        },
+        "metadata/inspection-check-incoming.json": {
+          "bytes": 2048,
+          "sha256": "eae2363c76c8e7f7e0db442afac22a6c0e1291634a52ed0f8b7bbe26b57a10ea"
+        },
+        "metadata/inspection-check-latched.json": {
+          "bytes": 2042,
+          "sha256": "e350e58da0d5eb4b97a5172208e3307701444522e1ab1ac9a5f3881aa9fe2c9f"
+        },
+        "metadata/inspection-check-late-reserved0.json": {
+          "bytes": 1660,
+          "sha256": "ff6a1e3af3c2c28032ab7a57559116255f4ff9690e42c01883d14a961226be32"
+        },
+        "metadata/inspection-computed-O0.json": {
+          "bytes": 2512,
+          "sha256": "a38628443c14f1e5ef1cbf20a5ff4bca536d355eca03dfe28f13b94930e8a8ab"
+        },
+        "metadata/inspection-computed-O3.json": {
+          "bytes": 2512,
+          "sha256": "84f5289e243073f0ae26a8488faabe4c67972ab2358f5671c3ac6f80b029060b"
+        },
+        "metadata/inspection-incoming-O0.json": {
+          "bytes": 2512,
+          "sha256": "813e63d989119be1e2f8de69449500451803cf0a3874ef2fb94ab7912013ea84"
+        },
+        "metadata/inspection-incoming-O3.json": {
+          "bytes": 2512,
+          "sha256": "a9a854f7e62149eac473929504487f22a6957e967dbf73b0592267a7c205c28c"
+        },
+        "metadata/inspection-latched-O0.json": {
+          "bytes": 2506,
+          "sha256": "54fc7f7326702aa933f48e9e53c62b4d439a909624a3941c2a4103ef1f434669"
+        },
+        "metadata/inspection-latched-O3.json": {
+          "bytes": 2506,
+          "sha256": "dc39cdd1dbf87b78c16c63354b3eedfbad63cdf038bed937e3a8f3c96c7350ac"
+        },
+        "metadata/invoke-check-computed.json": {
+          "bytes": 1806,
+          "sha256": "49180e0072e771b93cf6e24ac639bc124f24cf346b1e356d84fff39c8ac0c7cd"
+        },
+        "metadata/invoke-check-extra-eof.json": {
+          "bytes": 1831,
+          "sha256": "bb545fc98e6828c129b72b8790b1464c8ef13fc185272e40406a952ffb67ead9"
+        },
+        "metadata/invoke-check-incoming.json": {
+          "bytes": 1806,
+          "sha256": "ca593f7ae8ef6113709a9661161765fb0fabf8c122c108bc5771d0255c6dde4f"
+        },
+        "metadata/invoke-check-latched.json": {
+          "bytes": 1803,
+          "sha256": "fad7f03e49f2cd7f91f14045650797ac6147e44fd34c79969dda664fd06b996e"
+        },
+        "metadata/invoke-check-late-reserved0.json": {
+          "bytes": 1846,
+          "sha256": "8474d514c02db273aaf0b43278d67d5051e1585271586b41c3ceab3b980a26e5"
+        },
+        "metadata/invoke-computed-O0.json": {
+          "bytes": 2578,
+          "sha256": "3e0f61d68fa9c06b03ea4d7ede72fdfdb2c4863d72c5e13f8f07a52bf7db9a58"
+        },
+        "metadata/invoke-computed-O3.json": {
+          "bytes": 2578,
+          "sha256": "f13fd63461c1dbe263bc414d5d82465a5761b2c404871b38d029bb216b4bb59f"
+        },
+        "metadata/invoke-incoming-O0.json": {
+          "bytes": 2578,
+          "sha256": "d46a6f2b1924413094830a07604cac58db99fcf45b96f4226e144bb5d3f1708a"
+        },
+        "metadata/invoke-incoming-O3.json": {
+          "bytes": 2578,
+          "sha256": "42fd652a4521b138d136124001b26b233068af24d1b25959d3b68eb2204201ff"
+        },
+        "metadata/invoke-latched-O0.json": {
+          "bytes": 2572,
+          "sha256": "33a381ff58a45864fda28f4c83db524f37b4fcaff1c2d9112a5301bd357bddd4"
+        },
+        "metadata/invoke-latched-O3.json": {
+          "bytes": 2572,
+          "sha256": "721abbb538db0e325b42be3242fabf82397b1e5fcceef66c20ad0ceaa23d65eb"
+        },
+        "metadata/outer-input-locks.json": {
+          "bytes": 4909,
+          "sha256": "a60044057403a734c4966195f34827f8439293fec413230d68e78a146436e18c"
+        },
+        "native-command-03.invocation.json": {
+          "bytes": 49031,
+          "sha256": "7dd4b2ac8504d2f9ff7235ea7c69da1a7c1c90e85a49731a27a2ac031c9fd9ac"
+        },
+        "native-command-03.result.json": {
+          "bytes": 38045,
+          "sha256": "1ea03d714f8e0668c8f5b62ee726b66745cc9e2414a18f257058ae015cb6415e"
+        },
+        "native-command-03.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "native-command-03.stdout": {
+          "bytes": 80,
+          "sha256": "ddac26bc0e189ee58d50c5954aad054bf00bc3e39d571e7ec31d4a2fde3186a5"
+        },
+        "native-command.invocation.json": {
+          "bytes": 43567,
+          "sha256": "e4e509be6690c46db1d1cf46384a648a4dc06700599c815f4900880b4778c2ff"
+        },
+        "native-command.result.json": {
+          "bytes": 34635,
+          "sha256": "dfc62126d71d2bd05accec5cc19735ddbd0669a0151f3e705a3589d76f65f449"
+        },
+        "native-command.stderr": {
+          "bytes": 718,
+          "sha256": "1bd77dfcf7257b9d213a70fff7b4a32818678c3dee6879950069b6d759c8a967"
+        },
+        "native-command.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "parser/check-computed.process.json": {
+          "bytes": 2300,
+          "sha256": "af97170b2b57ae357f0a0381a4c5f519a6a97f0c1edf9453df4443e4deaf7e32"
+        },
+        "parser/check-computed.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "parser/check-computed.stdout.bin": {
+          "bytes": 48,
+          "sha256": "7d16db8731b26a7831050a077fd12c61b6a68a3833b2667cd2260544ee2436f8"
+        },
+        "parser/check-extra-eof.process.json": {
+          "bytes": 2313,
+          "sha256": "1f375f6022ab77716ab9cc94de586b6416b3c483b72934949bc45198912e0b57"
+        },
+        "parser/check-extra-eof.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "parser/check-extra-eof.stdout.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "parser/check-incoming.process.json": {
+          "bytes": 2299,
+          "sha256": "e960cb4440957fce9aa1de2c8d58c89e99ce205727363b94a3a2d9b86d5ce10f"
+        },
+        "parser/check-incoming.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "parser/check-incoming.stdout.bin": {
+          "bytes": 48,
+          "sha256": "7d16db8731b26a7831050a077fd12c61b6a68a3833b2667cd2260544ee2436f8"
+        },
+        "parser/check-latched.process.json": {
+          "bytes": 2297,
+          "sha256": "b4c1b3d9ef893e9769fb746d1fdc7fe23c88da6598d0640038262763bd1f7627"
+        },
+        "parser/check-latched.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "parser/check-latched.stdout.bin": {
+          "bytes": 48,
+          "sha256": "7d16db8731b26a7831050a077fd12c61b6a68a3833b2667cd2260544ee2436f8"
+        },
+        "parser/check-late-reserved0.process.json": {
+          "bytes": 2334,
+          "sha256": "3b88202a6570fb1a333732e13b6c4604ee9630814764ba14369848bdbccaad3c"
+        },
+        "parser/check-late-reserved0.stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "parser/check-late-reserved0.stdout.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C094": {
+      "directories": [
+        "controls",
+        "recovery-02",
+        "recovery-03",
+        "source-history"
+      ],
+      "exists": true,
+      "files": {
+        "CHECKPOINT_01.json": {
+          "bytes": 2116,
+          "sha256": "7a03bbe9ebe5b8875788279d558aabe75824ec837a6d62deed10caf50dc2739a"
+        },
+        "CHECKPOINT_FINAL_GATE_01.json": {
+          "bytes": 48320,
+          "sha256": "d1d0b9fcda4314080185f5f3481a8422b2dfcbc771d86a9a7b40180558c0225e"
+        },
+        "CHECKPOINT_POSTCOMMIT_01.json": {
+          "bytes": 50400,
+          "sha256": "bcd244c1cd122038f9c08d8c290461ef2e65e7362acea1792c7c93fb22b46ccc"
+        },
+        "CHECKPOINT_PRECOMMIT_01.json": {
+          "bytes": 50398,
+          "sha256": "f615c3c92ad9ba9fa4b4487c6c1fbdcd053fd2464746ce5d4f9eb83ba04487b0"
+        },
+        "CLOSED_01.json": {
+          "bytes": 35411,
+          "sha256": "790272cc64a49567fdfcb55af6af96ebb598fbabae7c0b1f2e39700c8f155c75"
+        },
+        "CONTROLS_SOURCE_REVIEW_01.md": {
+          "bytes": 4193,
+          "sha256": "88a0982ac15a93cfeed3e1f87ecd50658ab6b6ffd3799b514fd66dce3bbac66a"
+        },
+        "CONTROLS_SOURCE_REVIEW_02.md": {
+          "bytes": 1639,
+          "sha256": "19ab240673f07a47ad53616bd5b792e3adc6e2621fe6100bc674dab617a42b49"
+        },
+        "HELD_PLAN_RECHECK_01.json": {
+          "bytes": 1416,
+          "sha256": "62fe2383eb8ea6ecc910748b882d92c0d38cc21a173d10acbb842c3a0b2bca89"
+        },
+        "INPUTS_01.json": {
+          "bytes": 60968,
+          "sha256": "f485b688c981e41b6d5f64ea69bddde0600564df92d04944bd7cff274c4b44ae"
+        },
+        "LAUNCHER_SOURCE_REVIEW_01.md": {
+          "bytes": 6150,
+          "sha256": "e7eb0b9281478722253b85c4626dc6b810def9e575c3bc1d657721db5df184b3"
+        },
+        "LAUNCHER_SOURCE_REVIEW_02.md": {
+          "bytes": 2636,
+          "sha256": "db34bb8fe6cb3a5f546eb23fe4229eb0ede1d96bf704ff94ff4f18c7631e0ce5"
+        },
+        "NATIVE_CHILD_FAILED_01.json": {
+          "bytes": 2884,
+          "sha256": "bd7c43f59d37c21211ea350549dafeaa4c833ca6a055a0e5d6a94beddf6c0e90"
+        },
+        "NATIVE_CHILD_POSTCHECK_01.json": {
+          "bytes": 46836,
+          "sha256": "893a6a9635e48e473c0083964478a3b94f0e5e49de92a1c23877062942c95e12"
+        },
+        "ROOT_ACTUAL_BYTES_01.json": {
+          "bytes": 2916,
+          "sha256": "17f63f17646ae026974b3b4cbdd5c60c6283bf902d2a4c4ce1f5d5f1a106c7ad"
+        },
+        "ROOT_EXECUTION_01.json": {
+          "bytes": 820,
+          "sha256": "ca1d4bd0d1150654c5919738c73455fe9fed05160cc0d40cb743d0b744a21055"
+        },
+        "ROOT_EXIT_01.json": {
+          "bytes": 439,
+          "sha256": "26f901b8480db419ea25c3f75c2d82135a9a81683d69383b805885e4e564733b"
+        },
+        "RUNNER_SOURCE_REVIEW_01.md": {
+          "bytes": 5995,
+          "sha256": "6209d24726ed30e4bb36175c1bfb69680f2c79d930e58056c48fcbc77cefb443"
+        },
+        "RUNNER_SOURCE_REVIEW_02.md": {
+          "bytes": 2256,
+          "sha256": "814fb27f094a9a8338c5046674a3a9b4b7addce9e73cb795d21a5c0af2334543"
+        },
+        "USAGE_CHECKPOINT_01.json": {
+          "bytes": 2288,
+          "sha256": "13a8731b84273b0eae9a59fa023b050d675f6bec98641bc75ad8c1a692f73012"
+        },
+        "USAGE_CHECKPOINT_02.json": {
+          "bytes": 2288,
+          "sha256": "407917fa35dc2fc529812b3b1288a60e27e96d98052f8d9816f73b1c172c66fe"
+        },
+        "USAGE_CONTEXT_01.json": {
+          "bytes": 2250,
+          "sha256": "239c94d3999b3c2cf6113ee8c7db0ab7f2567cd998a054e844edb4ef2073e65d"
+        },
+        "VALIDATE_ATTEMPT_01.json": {
+          "bytes": 1711,
+          "sha256": "dab4848c4da78458c38ab484c6611201238eca439d276ca22d810f0cee8c43ce"
+        },
+        "VALIDATE_FAILED_01.json": {
+          "bytes": 1774,
+          "sha256": "54725c11b48ed912e1a10fd8ff88b09c3a02837239c6f13a3c261d2cc4831e80"
+        },
+        "VALIDATE_POSTCHECK_01.json": {
+          "bytes": 45726,
+          "sha256": "537d3b79306e0b8a36fee988e2253c6dd6cc5e9167d9ad873f2ce2d29a15f2c1"
+        },
+        "checkpoint_git_01.py": {
+          "bytes": 2930,
+          "sha256": "a7c9ae2d5337209e7b4f6d8e951fc6db29ce31c7932eca9f8d365cee4ff706b2"
+        },
+        "checkpoint_metadata_01.py": {
+          "bytes": 3042,
+          "sha256": "6c84a769463903e215727e628ef121a3ccc1cbbbc1d793ab8458c0caff7c70f5"
+        },
+        "controls-command-before.resources.json": {
+          "bytes": 31342,
+          "sha256": "09a56cecc78b168789f065d0545d03552a33d96a4b06fed2c8cccc215ee13547"
+        },
+        "controls-command.invocation.json": {
+          "bytes": 43254,
+          "sha256": "9fd774886194660c56301000df09c7f19afd4bf44ab2afe2f31b2ae2fb201c3f"
+        },
+        "controls-command.result.json": {
+          "bytes": 34581,
+          "sha256": "45900710242018bbeca72f9c645847dd1f915580e8bb136b5274e0e8633b2fc5"
+        },
+        "controls-command.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "controls-command.stdout": {
+          "bytes": 77,
+          "sha256": "aa7cfa8d4d565a55644fd8d38520bd92e0b8b85aa5fd5d52b7ae52b7536ec35c"
+        },
+        "controls/RECEIPT_01.json": {
+          "bytes": 4748,
+          "sha256": "1d65811954bb4bcf2f39103e03eb0e621a86fbe69bce43cbe86747ce102b674b"
+        },
+        "native-command-before.resources.json": {
+          "bytes": 31387,
+          "sha256": "9ca4ed91112d31a6220f3373eccc3b71e296d495e9d5f5b35e2e04ee104644f0"
+        },
+        "postflight.resources.json": {
+          "bytes": 31391,
+          "sha256": "203155e0ba29dec0fbab5b26f9ab5e471c192a1d4cc33e36ae62113c2ce10eba"
+        },
+        "preflight.resources.json": {
+          "bytes": 31299,
+          "sha256": "5f4497a4b4100f0462ce00ecfa667e83f2d8ad53445ce6e384b51b27225125c8"
+        },
+        "prepare_freeze_01.py": {
+          "bytes": 5443,
+          "sha256": "7b68b2a859e9420f961c265b50e3261cd8634ee2515b75ee4583af3e619d3128"
+        },
+        "prepare_inputs_01.py": {
+          "bytes": 5630,
+          "sha256": "3c8fd26922525470add3e4243fe27da077be35890951a71b7fa8343ab6c84500"
+        },
+        "prepare_recovery_02.py": {
+          "bytes": 2153,
+          "sha256": "5a234b5f918dab26091378e5b55a4e8de036ea820f0661104e74d603c883a352"
+        },
+        "recovery-02/NATIVE_CHILD_POSTCHECK_02.json": {
+          "bytes": 47152,
+          "sha256": "2e1689c1724430d49d06c364772b06c2c7de535300f76094fc81aab19cc4333e"
+        },
+        "recovery-02/ROOT_EXIT_02.json": {
+          "bytes": 424,
+          "sha256": "7608503418097bd950187ccad997b99208b42f2d582ea55c9a843c4b8ac0a853"
+        },
+        "recovery-02/USAGE_CONTEXT_02.json": {
+          "bytes": 2244,
+          "sha256": "d9d9088246e187fcc598f55d034e69a0ad8a9c47f1d52517b184aa9f90eba186"
+        },
+        "recovery-02/USAGE_CONTEXT_03.json": {
+          "bytes": 2244,
+          "sha256": "ad937d277bdd05c3ee5e8d0e161a8c9ab39e4d206bc0710778e3d69ce5a22882"
+        },
+        "recovery-02/VALIDATE_ATTEMPT_02.json": {
+          "bytes": 1565,
+          "sha256": "42501b880e764d2b41ad9a9bba0fa8050619f03abc7e1a273e41f64e73610071"
+        },
+        "recovery-02/VALIDATE_FAILED_02.json": {
+          "bytes": 2018,
+          "sha256": "e3ccec2e85e991d7752ba3d7e33479bea01dcf33109b7baaf665ce8661d4d0cb"
+        },
+        "recovery-02/VALIDATE_POSTCHECK_02.json": {
+          "bytes": 48309,
+          "sha256": "298e1e3ec7a0ae37be70a534319e628d3cf277503eecf73a12c23d88b5895eff"
+        },
+        "recovery-02/full-final-full-guard.json": {
+          "bytes": 45636,
+          "sha256": "e66ebe84cafec3cb0c35d7567f6f9f39e42341f1c4151535b73631a4c1ec44cc"
+        },
+        "recovery-02/full-initial-full-guard.json": {
+          "bytes": 45631,
+          "sha256": "baf4dce5976342b4b4ed92902513dceb1e73bab1d38a9154670881a623381b48"
+        },
+        "recovery-02/gate-after-check-computed.json": {
+          "bytes": 36389,
+          "sha256": "efbe7951b46aebfb51effcaa256301a2721d3cfaae2b48bb3c4dfc6389c3359d"
+        },
+        "recovery-02/gate-after-check-extra-eof.json": {
+          "bytes": 36390,
+          "sha256": "df87bec97c5a4833cc21f79bf9693d9f434a6d090791c49fa39ae38fe26a508c"
+        },
+        "recovery-02/gate-after-check-incoming.json": {
+          "bytes": 36389,
+          "sha256": "6b8004883599e20be1f9cf53d88a32970d72e24a8b081460a95d8c895357b77c"
+        },
+        "recovery-02/gate-after-check-latched.json": {
+          "bytes": 36389,
+          "sha256": "13331487d9a7820ac14f2a8460214ee30a44375ab80eacd9320da9aa0a8d5c2d"
+        },
+        "recovery-02/gate-after-check-late-reserved0.json": {
+          "bytes": 36390,
+          "sha256": "edb9c82150418e4d68f25e50616343929dd5429a648327c60a7d070f72eaf56d"
+        },
+        "recovery-02/gate-after-computed-O0.json": {
+          "bytes": 36391,
+          "sha256": "6875e3dce4298c73a3300a520de11e896c3d5bf14b2f59103ae572d8451e5464"
+        },
+        "recovery-02/gate-after-computed-O3.json": {
+          "bytes": 36391,
+          "sha256": "c003db14ea3ec4afb8901f9889c87e59627ffaa8880fc2fe959ecd11ed5fae36"
+        },
+        "recovery-02/gate-after-incoming-O0.json": {
+          "bytes": 36391,
+          "sha256": "f012fa7487b128b920195b65fb68462de16311beaa495f6d3f327bb227a2bd7d"
+        },
+        "recovery-02/gate-after-incoming-O3.json": {
+          "bytes": 36391,
+          "sha256": "5aa28eb1487e34db76489b2d8782d66b672de214e7e7581202a1f1d92039cafc"
+        },
+        "recovery-02/gate-after-latched-O0.json": {
+          "bytes": 36391,
+          "sha256": "9b3b5fcdf22d0b132ff6558325224cf046007b6170729c83bf2469958a6f8f57"
+        },
+        "recovery-02/gate-after-latched-O3.json": {
+          "bytes": 36393,
+          "sha256": "4c3fe0809a8108194f09c03596a1f6406cd4124ca3ba978be2fc1ff097eeaade"
+        },
+        "recovery-02/gate-before-check-computed.json": {
+          "bytes": 36389,
+          "sha256": "795aef2f1ac39e2fa19082e997bdf5dee56dec56c5caba08edfda6d6ab6c4ccc"
+        },
+        "recovery-02/gate-before-check-extra-eof.json": {
+          "bytes": 36390,
+          "sha256": "180e52d5572346d4aab698b6c41d9e43cf9800f08157c3e857a7a376272420f2"
+        },
+        "recovery-02/gate-before-check-incoming.json": {
+          "bytes": 36389,
+          "sha256": "9f2951cce05371ff57ecb7ce2f7978dab9ed920280bc733a1a5236292c128de8"
+        },
+        "recovery-02/gate-before-check-latched.json": {
+          "bytes": 36389,
+          "sha256": "4cff303eb2795fcc9c0c23b2cbfeb23bf987297886dd65df3f19700e171d62a8"
+        },
+        "recovery-02/gate-before-check-late-reserved0.json": {
+          "bytes": 36390,
+          "sha256": "3d30c817e5bb2f5b09156bb92e06c40cb9dac20dbe5df1c91694c52015d9dc23"
+        },
+        "recovery-02/gate-before-computed-O0.json": {
+          "bytes": 36391,
+          "sha256": "8029d12745a3a1874cd0f46d8fbcc68554d2c75997e8934c45bfc316473d6c05"
+        },
+        "recovery-02/gate-before-computed-O3.json": {
+          "bytes": 36391,
+          "sha256": "899e0d5ec0cfcbbf0fb1cff9a8ca550ecd84ac990e45c4d50e12706572bd1e83"
+        },
+        "recovery-02/gate-before-incoming-O0.json": {
+          "bytes": 36390,
+          "sha256": "9d2cb129bfeed06a36f9415556705f5ee04e13d62b5e8bbd8fb814dfd0c1af51"
+        },
+        "recovery-02/gate-before-incoming-O3.json": {
+          "bytes": 36391,
+          "sha256": "3415e65bd062b7cd8093a63dca4bb6dec1d08eaee5fb423c1e5d9e25cde211c2"
+        },
+        "recovery-02/gate-before-latched-O0.json": {
+          "bytes": 36391,
+          "sha256": "ce729d72c1365ab5850534af0887ecca356cfa8a0ffdf47d9c51164ec128833d"
+        },
+        "recovery-02/gate-before-latched-O3.json": {
+          "bytes": 36391,
+          "sha256": "54764df2ac09e1f47f96195e29dde3daf80e813251e76e31403c3b1f974aa731"
+        },
+        "recovery-02/postflight-02.resources.json": {
+          "bytes": 33467,
+          "sha256": "ccbb094e154a48c9d2f2d2e8474b0e6988fbf9f4eb42a0c605d31238d6edcac4"
+        },
+        "recovery-02/prepare_freeze_02.py": {
+          "bytes": 5313,
+          "sha256": "a31d5f10f68fde9a73c34def84a447154926b03b89d05f45db219b036322a492"
+        },
+        "recovery-03/ROOT_EXIT_03.json": {
+          "bytes": 539,
+          "sha256": "c7af22c00022e02ab891ac8706aeb7be066b11d456929ecc504f241d0ee73ca0"
+        },
+        "recovery-03/USAGE_CONTEXT_01.json": {
+          "bytes": 2288,
+          "sha256": "ed61c49317865bb7daec32e19a6c77d29d488b61a3bc87deddd5bc93d170b413"
+        },
+        "recovery-03/VALIDATE_ATTEMPT_03.json": {
+          "bytes": 1574,
+          "sha256": "37bcf27970756edc762a33f82f5bf040ec8d134c25971862754d0d62eef686f8"
+        },
+        "recovery-03/VALIDATE_POSTCHECK_03.json": {
+          "bytes": 49738,
+          "sha256": "d7c58c1535bf31688838542011ee0d19978aff5a938d48f667cf8ea8b4cbdcc8"
+        },
+        "recovery-03/native-command-03-before.resources.json": {
+          "bytes": 35340,
+          "sha256": "05c48784469469dc06c42613803e768193e9a4bb98e12b1f0968cbc7d52fc91c"
+        },
+        "recovery-03/postflight-03.resources.json": {
+          "bytes": 35348,
+          "sha256": "a5848734fd811b09813aaa4e4e6ae19b71195917546b0f77ca220e963da9a425"
+        },
+        "recovery-03/preflight-03.resources.json": {
+          "bytes": 35340,
+          "sha256": "e91a443d2b832d30e916a8a07d0901b3db3461a98b4e8ec7d871c152ac05fe1d"
+        },
+        "recovery-03/prepare_freeze_03.py": {
+          "bytes": 3188,
+          "sha256": "cd3ab1819082a6526f21bd801011940e492bd5b0d5deb1b128560cd504e48544"
+        },
+        "source-history/CONTROL_CONTRACT-before-float-durations.md": {
+          "bytes": 4935,
+          "sha256": "9e97d8e9035dee323f463a64f0d4ea465ad3a5a9665a62aa7a2ef8d2e84f3d02"
+        },
+        "source-history/LAUNCHER_CONTRACT-before-creation-counter-names.md": {
+          "bytes": 10299,
+          "sha256": "176c3fc7c8d95111583eae5503b2a70338131abdb7693ca36cb6a6802d7f5789"
+        },
+        "source-history/LAUNCHER_CONTRACT-before-provenance-01.md": {
+          "bytes": 9463,
+          "sha256": "e877cf16aa9040af15a1ea3f315502619c588993563812e41f2d291f8eae8a8c"
+        },
+        "source-history/c094_launcher_controls-before-float-durations.py": {
+          "bytes": 9674,
+          "sha256": "d041dfeceb0160e759534a3579b80b7016556b272f1a3ede814cd61e19bb9d01"
+        },
+        "source-history/c094_native_launcher-before-creation-counter-names.py": {
+          "bytes": 20012,
+          "sha256": "e05c739b01a0a070b0238af9a05c2a1d6a7fb430de94bf80a6b727a53965415c"
+        },
+        "source-history/c094_native_launcher-before-duration-type-correction.py": {
+          "bytes": 19994,
+          "sha256": "0eccc9024786a8ca40395a5e0c14e88fe67d8552add7cfafb798f49b877b4434"
+        },
+        "source-history/c094_native_launcher-before-provenance-01.py": {
+          "bytes": 19145,
+          "sha256": "c58c869f8fbec10659d53f3a146f27bbaf9e31c14dcee801738d473a7613d543"
+        },
+        "source-history/c094_validate-before-control-receipt-joins.py": {
+          "bytes": 27356,
+          "sha256": "e0508f18cb693d9837b31031d80242cc99ad2bf6a9ac21264c965ab1aa98ae5a"
+        },
+        "source-history/c094_validate-before-creation-counter-names.py": {
+          "bytes": 28176,
+          "sha256": "86765562b0d27d4f1bd7158d30013fb1810a46320a0a7c6d1d4e85725631eb66"
+        },
+        "source-history/c094_validate-before-derived-counts-and-partial-report.py": {
+          "bytes": 21149,
+          "sha256": "2f3b56a4f63152382d1989ea4a522cd7c0eff917c20e40e9772b6fd5be2f1905"
+        }
+      }
+    },
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C094-01": {
+      "directories": [],
+      "exists": true,
+      "files": {}
+    },
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C094": {
+      "directories": [
+        "recovery-02",
+        "recovery-03"
+      ],
+      "exists": true,
+      "files": {
+        "ACTUAL_PROCESS_REVIEW_01.md": {
+          "bytes": 13212,
+          "sha256": "7b673179d385015bc39211de728a668c75f5f2ef076661167540dc14957b6c1d"
+        },
+        "ACTUAL_WORD_REVIEW_01.md": {
+          "bytes": 10120,
+          "sha256": "878a74168ba0a66755f2cda3f5d939682a180d80ea6c72519fe651942cdb2e01"
+        },
+        "CONTROL_CONTRACT_01.md": {
+          "bytes": 5076,
+          "sha256": "81e1f20e4730867ab3ba9b85d47437ae15cc86c72a9c74f800c4c2338bc0b3c4"
+        },
+        "FAILURE_REVIEW_01.md": {
+          "bytes": 9754,
+          "sha256": "f73e45352ff47b7848270813a8b073489d0017a3f9e053a788c381e403ef9022"
+        },
+        "INPUTS_01.json": {
+          "bytes": 60968,
+          "sha256": "f485b688c981e41b6d5f64ea69bddde0600564df92d04944bd7cff274c4b44ae"
+        },
+        "LAUNCHER_CONTRACT_01.md": {
+          "bytes": 10708,
+          "sha256": "12b60b2320e87ddc21f2c9335d7242a6413934ec62f70ec40eacd2f772703321"
+        },
+        "RESULTS_01.md": {
+          "bytes": 9193,
+          "sha256": "40017f09bfb40580a89c3b8e324583f8b3d8aa1a3ac9a7a1c899e1c83ea2313e"
+        },
+        "SCOPE_01.md": {
+          "bytes": 6984,
+          "sha256": "d129c9b36ecfe85b8e53d9f5289441b27fa768763658d90ee0ad78ece45a12f2"
+        },
+        "SOURCE_FREEZE_01.json": {
+          "bytes": 155385,
+          "sha256": "2ae94f1a50cc918e128949d588795853a25d4d78c32b7aa86af861499f51ae58"
+        },
+        "SOURCE_REVIEW_01.md": {
+          "bytes": 8508,
+          "sha256": "d833deeb78e05fd8c6fccd4e212e28b25c740b9407215564b2ea024c1acbcdad"
+        },
+        "recovery-02/CONTRACT_02.md": {
+          "bytes": 4293,
+          "sha256": "418d5dc601747817bf5fd0cf8d0275c37328b7dc311569bf49ea0f898ab6b79d"
+        },
+        "recovery-02/INTAKE_FAILURE_REVIEW_02.md": {
+          "bytes": 5954,
+          "sha256": "700b9bc3f09c4650982e3d157333b4c0c7962a873dbc815c83bf578e0f69cb86"
+        },
+        "recovery-02/LAUNCHER_SOURCE_REVIEW_02.md": {
+          "bytes": 4283,
+          "sha256": "ca09b8b1ba045bb19e4c21d2e9cf9cf20d9755d324a4303cf7bece9a5070193d"
+        },
+        "recovery-02/RUNNER_SOURCE_REVIEW_02.md": {
+          "bytes": 8649,
+          "sha256": "e3c00ef0927c42e2a8db4060cdca983546d7a0f9ee831f853031f7b1efdf6675"
+        },
+        "recovery-02/SOURCE_FREEZE_02.json": {
+          "bytes": 174306,
+          "sha256": "3829e8307c52c6f6d24baf4c86444f903b11499cbb591d2c824a90899c725cdc"
+        },
+        "recovery-02/SOURCE_REVIEW_02.md": {
+          "bytes": 7940,
+          "sha256": "3661b40fa7e6c5505b8e1f7c61a345465a1f0b831cd4082391412e1c55386143"
+        },
+        "recovery-03/CONTRACT_03.md": {
+          "bytes": 2972,
+          "sha256": "8cb85d1d40de8d2822d1359eabd13a95d3b58659e3aa7529a49e33839118ff38"
+        },
+        "recovery-03/RUNNER_SOURCE_REVIEW_03.md": {
+          "bytes": 5689,
+          "sha256": "89f88f03b2c9d90f785d8d89536a410aa40afca3c3630a71d01750460b61748b"
+        },
+        "recovery-03/SOURCE_FREEZE_03.json": {
+          "bytes": 166770,
+          "sha256": "eff0bbe52abc634ace68a1ae03bfb587cd64c17f528e76599e679031078546f2"
+        },
+        "recovery-03/SOURCE_REVIEW_03.md": {
+          "bytes": 6267,
+          "sha256": "e0ef2946bc72a608775d09c4e78865ad85a4b5b05ee61bd0fe5d50143d8f13b8"
+        }
+      }
+    }
+  },
+  "event_objects": [
+    {
+      "compile_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-0-events\\compile.result.json",
+        "sha256": "3066f5189b2c4eba6966cd1467e12ea353198c01a6106f445583f3f3c4ebd05c"
+      },
+      "details": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-0-events\\details.stdout.bin",
+        "sha256": "e7a83911547e0553a0551f2e357bbde218cc2a89684fde15e0552fbfa3a07d3d"
+      },
+      "details_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-0-events\\details.result.json",
+        "sha256": "0db1dc5d646d3dc12653abf3e02971c5807a5522294a1f61b461801f9d89cc41"
+      },
+      "disassembly_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-0-events\\disassembly.result.json",
+        "sha256": "894589340fc1ea3e72bda84d677e80ea6b939fa5d7f024c08b5408b19e41cfa6"
+      },
+      "ir": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-0-events\\wrapper.ll",
+        "sha256": "1582b83f54f155b011955bb27134176768e8cc628da195f6a38183d9a701c26b"
+      },
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-0-events\\disassembly.stdout.bin",
+        "sha256": "a1c5f744d98bfbcca11a70b9977c33d70d5f80ee6ed9228a7c6e2cd205adc1c6"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-0-events\\wrapper.obj",
+        "sha256": "de928dda24f7c835c0639ca1650c984e49d85cc9d7a9f0ef80084eff82a4dfdb"
+      },
+      "optimization": 0,
+      "profile": "incoming"
+    },
+    {
+      "compile_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-3-events\\compile.result.json",
+        "sha256": "3066f5189b2c4eba6966cd1467e12ea353198c01a6106f445583f3f3c4ebd05c"
+      },
+      "details": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-3-events\\details.stdout.bin",
+        "sha256": "6fe9d8e74f8f29128ba85ce62ba68c47d6bf29a8a23591bed43a2db3985f0132"
+      },
+      "details_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-3-events\\details.result.json",
+        "sha256": "44216a9934226647d616642e077227c159b1be7a297ba7878c49a37723b1e603"
+      },
+      "disassembly_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-3-events\\disassembly.result.json",
+        "sha256": "734c3c1a95d97b7fafa4c1abe7605371a9eb26153e5c762ba83a5444b6c235ae"
+      },
+      "ir": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-3-events\\wrapper.ll",
+        "sha256": "1582b83f54f155b011955bb27134176768e8cc628da195f6a38183d9a701c26b"
+      },
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-3-events\\disassembly.stdout.bin",
+        "sha256": "efcce3ffae5cbbf64767564d6bc709e5e57d07532336ef021f7f314db3223e37"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\incoming-3-events\\wrapper.obj",
+        "sha256": "ffe13bac63f13ee14f33abb96e50c168210d5f94e528189a87ca453a92f31459"
+      },
+      "optimization": 3,
+      "profile": "incoming"
+    },
+    {
+      "compile_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-0-events\\compile.result.json",
+        "sha256": "3066f5189b2c4eba6966cd1467e12ea353198c01a6106f445583f3f3c4ebd05c"
+      },
+      "details": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-0-events\\details.stdout.bin",
+        "sha256": "9f3bbf89bd5fc79bd23910448ab77b1ffd7ece3b08f96cf3cdba7adfbc2f19d7"
+      },
+      "details_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-0-events\\details.result.json",
+        "sha256": "0db1dc5d646d3dc12653abf3e02971c5807a5522294a1f61b461801f9d89cc41"
+      },
+      "disassembly_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-0-events\\disassembly.result.json",
+        "sha256": "9b8792f7fa7c9504b07425413ed940cf122c69812b58b7d40c5628cd1aefe492"
+      },
+      "ir": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-0-events\\wrapper.ll",
+        "sha256": "417ad276fd65dee8bffd57e9f49c92f5c6f34705897a98b95f47f88a4a2cf901"
+      },
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-0-events\\disassembly.stdout.bin",
+        "sha256": "c80b772f96ffa677fc097d235a88ca01f2df19704b02b53b83999a273dceeac1"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-0-events\\wrapper.obj",
+        "sha256": "8f233c789152d6d9a3246a114b6e17b544120105cc313e73859aee6903c5b569"
+      },
+      "optimization": 0,
+      "profile": "computed"
+    },
+    {
+      "compile_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-3-events\\compile.result.json",
+        "sha256": "3066f5189b2c4eba6966cd1467e12ea353198c01a6106f445583f3f3c4ebd05c"
+      },
+      "details": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-3-events\\details.stdout.bin",
+        "sha256": "16fc0ec6b805da96fe8f19fecf487c0e4233e5e586e2afbd8cb8db4ce99a6ab8"
+      },
+      "details_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-3-events\\details.result.json",
+        "sha256": "3d7b0b8f5a4433ab334026f22ed950919541b265c21613ab5ff75607bbd8eae1"
+      },
+      "disassembly_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-3-events\\disassembly.result.json",
+        "sha256": "81cad1c2a474644c4fd109f885b2c6e17b668c2ecbbe6d5d2ddd5c9256501c76"
+      },
+      "ir": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-3-events\\wrapper.ll",
+        "sha256": "417ad276fd65dee8bffd57e9f49c92f5c6f34705897a98b95f47f88a4a2cf901"
+      },
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-3-events\\disassembly.stdout.bin",
+        "sha256": "ec95508855abd4554f2ed3963f5e33a6ae5e1c37e4e89709d1142abdc5aae187"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\computed-3-events\\wrapper.obj",
+        "sha256": "244a7da61bfe14c1ce1d310aeea0ff74819ecbb9ed357d381b9977858922f982"
+      },
+      "optimization": 3,
+      "profile": "computed"
+    },
+    {
+      "compile_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-0-events\\compile.result.json",
+        "sha256": "3066f5189b2c4eba6966cd1467e12ea353198c01a6106f445583f3f3c4ebd05c"
+      },
+      "details": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-0-events\\details.stdout.bin",
+        "sha256": "dfa6ec8fcb887072d4b4a501c5aefb505d1e6360cdc20fbbd35ca38f4009d767"
+      },
+      "details_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-0-events\\details.result.json",
+        "sha256": "0db1dc5d646d3dc12653abf3e02971c5807a5522294a1f61b461801f9d89cc41"
+      },
+      "disassembly_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-0-events\\disassembly.result.json",
+        "sha256": "2957b9935bd846534885515ce13340b8ec3407fc716aa8bcbd05504ab0c71c80"
+      },
+      "ir": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-0-events\\wrapper.ll",
+        "sha256": "6d84ae84ab998ff2900f38cb8cd5219c46b84a6efba4c198a9e140f1f65b7764"
+      },
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-0-events\\disassembly.stdout.bin",
+        "sha256": "9b68fc1908b67c5279d404cb485bdc3ceec3494a0df57a76573473dea82b354c"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-0-events\\wrapper.obj",
+        "sha256": "51a89195fd60a617f939c4e3d7d5888a7efddc3737dd3363045d2b66cf9d0b2b"
+      },
+      "optimization": 0,
+      "profile": "latched"
+    },
+    {
+      "compile_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-3-events\\compile.result.json",
+        "sha256": "3066f5189b2c4eba6966cd1467e12ea353198c01a6106f445583f3f3c4ebd05c"
+      },
+      "details": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-3-events\\details.stdout.bin",
+        "sha256": "f8e318ca1c3029180cf4768b4645bf96a6019421970e910252fdad06204390a0"
+      },
+      "details_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-3-events\\details.result.json",
+        "sha256": "548797e0447e023c381c1e0dcb10610425a5119f1be52f2cfbfd05b3eea20a7d"
+      },
+      "disassembly_result": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-3-events\\disassembly.result.json",
+        "sha256": "6804c50092b07eeda8353439bafeb298a677909c702af5330970812901d7faa8"
+      },
+      "ir": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-3-events\\wrapper.ll",
+        "sha256": "6d84ae84ab998ff2900f38cb8cd5219c46b84a6efba4c198a9e140f1f65b7764"
+      },
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-3-events\\disassembly.stdout.bin",
+        "sha256": "f5df5fde826ac587b68b0303db7825ec7edbcfcecf58feed0407a217260d70db"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01\\tests\\c083-objects\\latched-3-events\\wrapper.obj",
+        "sha256": "c4336c551fd9ad95960deb0963f5ed88b1e870023d79d8fb820876c0321178a6"
+      },
+      "optimization": 3,
+      "profile": "latched"
+    }
+  ],
+  "expected_baseline_calls": 24,
+  "expected_baseline_successful_frames": 762,
+  "expected_control_probe_calls": 12,
+  "expected_profiles": 6,
+  "expected_total_calls": 36,
+  "generated_DSP_execution_authorized": false,
+  "old_campaign_replay_authorized": false,
+  "output_cap_bytes": 33554432,
+  "parent_commit": "552fe2af9a0ca9c5f0cb97ea2dad853572bb5e55",
+  "remaining_percentage_floor": null,
+  "required_free_c_bytes": 97749931965,
+  "required_free_d_bytes": 4294967296,
+  "retained_controls": [
+    {
+      "case_id": "event-64",
+      "discriminator_kind": "first-completion-root",
+      "label": "incoming-first-root",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O0-incoming-first-root.listing.txt",
+        "sha256": "8223831b09396cf1177b491a71795e383d356f63e61e8374210712390890bcb2"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O0-incoming-first-root.obj",
+        "sha256": "ac24022421c89d33150c7165e5a73e06986bb2066874b4f2a44df99ac9d5db00"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O0-incoming-first-root.json",
+        "sha256": "852e240ed02a35cb902cacd7a7fce63daa26cafa55e4257bf5588b5e9c30f301"
+      },
+      "optimization": 0,
+      "patch": {
+        "new_hex": "4183ca03",
+        "old_hex": "4183ca01",
+        "pc": 4151
+      },
+      "profile": "incoming",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O0-incoming-first-root-structural.json",
+        "sha256": "aab7a9635e43d14edf4894a31d534dc54a500c17007c99042fa9d34b1a4feec6"
+      }
+    },
+    {
+      "case_id": "late-index-64",
+      "discriminator_kind": "late-invalid-transaction",
+      "label": "late-invalid-index",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O0-late-invalid-index.listing.txt",
+        "sha256": "ba40ac9e23a7ffb5bd414eef89758038fef6257330362ba18da8dbe0c3219ef2"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O0-late-invalid-index.obj",
+        "sha256": "a863b378bd9331ff06210ba139180b18716b14a7ba2f846c527c31b3a5de0ee6"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O0-late-invalid-index.json",
+        "sha256": "a58a09cc11fbbef3b852aeb408e04e161be8f3b7e163ed230239f96d761892e6"
+      },
+      "optimization": 0,
+      "patch": {
+        "new_hex": "83f903",
+        "old_hex": "83f902",
+        "pc": 3333
+      },
+      "profile": "incoming",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O0-late-invalid-index-structural.json",
+        "sha256": "b803134ecb0e19780e4d707fce2234c5d1edb47ed7a3d9509659edac2025abb9"
+      }
+    },
+    {
+      "case_id": "event-64",
+      "discriminator_kind": "first-completion-root",
+      "label": "incoming-first-root",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O3-incoming-first-root.listing.txt",
+        "sha256": "8ec0f18e7b6d751867d88f4daed4a46d7da3dbf66f5dc7fdbfc5215d2d02a99e"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O3-incoming-first-root.obj",
+        "sha256": "4b25fcaa590c694829dce9ce498de0c36e580e72af6814a3f6e19d41b6da82ce"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O3-incoming-first-root.json",
+        "sha256": "971738661aa9523cf487bded4307076cce90a9949b28b02e2e824195cf355c2f"
+      },
+      "optimization": 3,
+      "patch": {
+        "new_hex": "438d6c3603",
+        "old_hex": "438d6c3601",
+        "pc": 2085
+      },
+      "profile": "incoming",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O3-incoming-first-root-structural.json",
+        "sha256": "60ed7ee4ce869a04f5547af6b18e74e8a6e8eb00e45720fa5cd2f2fec2c05b26"
+      }
+    },
+    {
+      "case_id": "late-index-64",
+      "discriminator_kind": "late-invalid-transaction",
+      "label": "late-invalid-index",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O3-late-invalid-index.listing.txt",
+        "sha256": "f8e1fe8881d34c4d4e134320af1ae651cf44f50d6d8f661c99cf2d8150f7c09f"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O3-late-invalid-index.obj",
+        "sha256": "3091bb157fb9e699d44167de56da5da896e55044d9e27e7fe8c8e1c894b83689"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O3-late-invalid-index.json",
+        "sha256": "08fde66346d8ccd984071b73a57f11c6414d887c6faa6020f92303191dd65c66"
+      },
+      "optimization": 3,
+      "patch": {
+        "new_hex": "4183fc02",
+        "old_hex": "4183fc01",
+        "pc": 1750
+      },
+      "profile": "incoming",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\incoming-O3-late-invalid-index-structural.json",
+        "sha256": "bef73f45469dd8d8d1759e40fed8acbb737a318f38ddf5bb81af4f8afae75cff"
+      }
+    },
+    {
+      "case_id": "event-64",
+      "discriminator_kind": "first-completion-root",
+      "label": "computed-first-root",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O0-computed-first-root.listing.txt",
+        "sha256": "a82791152a273e26300a8aa6815c893e0e93a6988b21dfc420ffb41630d5081c"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O0-computed-first-root.obj",
+        "sha256": "d4089aae80bb69269d28d9253015e835cff05c46c95b96e2d8bb5dd3f03b1e78"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O0-computed-first-root.json",
+        "sha256": "c2a0c3e5bdfc4589c22e7081f39d64e741e6f961b661f9e65c23b23188f2c9b4"
+      },
+      "optimization": 0,
+      "patch": {
+        "new_hex": "c784241001000001000000",
+        "old_hex": "c784241001000003000000",
+        "pc": 4110
+      },
+      "profile": "computed",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O0-computed-first-root-structural.json",
+        "sha256": "f08e1fffc3f9ae0724fa6a44b434c8b9d298603b7ce838f10d6880abf7b1d022"
+      }
+    },
+    {
+      "case_id": "late-index-64",
+      "discriminator_kind": "late-invalid-transaction",
+      "label": "late-invalid-index",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O0-late-invalid-index.listing.txt",
+        "sha256": "6c33f9fa26bde03e9010a406c0fd1195935a65650a5fd4891db4ec68f4f8f9d0"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O0-late-invalid-index.obj",
+        "sha256": "5466a18c14f6652cfea132391af1db9a413885541883f1a4c1037d912787880b"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O0-late-invalid-index.json",
+        "sha256": "1ff29677a74ff8183c2cb820107c039203031a82e6bcc24f2aef02d3a8f3fd5d"
+      },
+      "optimization": 0,
+      "patch": {
+        "new_hex": "83f903",
+        "old_hex": "83f902",
+        "pc": 3301
+      },
+      "profile": "computed",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O0-late-invalid-index-structural.json",
+        "sha256": "38b19207c2de7b9b019c019875eef03c002ceeb9e77963be931d423bf9841366"
+      }
+    },
+    {
+      "case_id": "event-64",
+      "discriminator_kind": "first-completion-root",
+      "label": "computed-first-root",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O3-computed-first-root.listing.txt",
+        "sha256": "c8c4aad1bae9c5b1ea0491eb8b752104b0d16657e805bf7f62073809e03ac991"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O3-computed-first-root.obj",
+        "sha256": "cee9ec00beb4d473919b144f84059fb00813e7c0fc3353e99b35dc3f443bf576"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O3-computed-first-root.json",
+        "sha256": "c832c742f76cda60bb9ba420ae1aca37211d17ffe61366d10f8c01422eb8bc18"
+      },
+      "optimization": 3,
+      "patch": {
+        "new_hex": "c744242001000000",
+        "old_hex": "c744242003000000",
+        "pc": 2035
+      },
+      "profile": "computed",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O3-computed-first-root-structural.json",
+        "sha256": "e2c09ecc910a622d53ecda1a494d045cd116e46d5730bb39398ab2c304e639a2"
+      }
+    },
+    {
+      "case_id": "late-index-64",
+      "discriminator_kind": "late-invalid-transaction",
+      "label": "late-invalid-index",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O3-late-invalid-index.listing.txt",
+        "sha256": "d5bb6d5ec8ebea4fed2faf0910590380984c828f32fb6a21ddeab604c3d0c895"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O3-late-invalid-index.obj",
+        "sha256": "68a81899b20dfd166c69eb06acd8485b2d92dcbcd6a87e0c2ab00d64d2896ae2"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O3-late-invalid-index.json",
+        "sha256": "9ef319c9fdb79964c8633a68414e0f0659e24d314e197f65864c4040a94cb0eb"
+      },
+      "optimization": 3,
+      "patch": {
+        "new_hex": "4183fc02",
+        "old_hex": "4183fc01",
+        "pc": 1862
+      },
+      "profile": "computed",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\computed-O3-late-invalid-index-structural.json",
+        "sha256": "b01895dc73c976eef6027f23dd62e4471db11971b3cdcdd4c6fcbc9892773c3e"
+      }
+    },
+    {
+      "case_id": "event-64",
+      "discriminator_kind": "previous-acknowledgement",
+      "label": "latched-previous-ack",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O0-latched-previous-ack.listing.txt",
+        "sha256": "a8c9e456e8dd3a0aa29e4d46753dd2a388a8e88822948e69d630bbd558c5685b"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O0-latched-previous-ack.obj",
+        "sha256": "8de4783aeacaa73f31263b9c89207d7bd4cdf8121a11354ce979d7febd6d65fe"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O0-latched-previous-ack.json",
+        "sha256": "ef7aa4b78b0ec6d1c918830277ff10e000b9eb50c0b94ac6a697103783676383"
+      },
+      "optimization": 0,
+      "patch": {
+        "new_hex": "66410f7ed1",
+        "old_hex": "66410f7ee1",
+        "pc": 4276
+      },
+      "profile": "latched",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O0-latched-previous-ack-structural.json",
+        "sha256": "c102f733e640f403e71e05c2f6561ee399ecb8208b5da8d7bb596b6459f9d2ce"
+      }
+    },
+    {
+      "case_id": "late-index-64",
+      "discriminator_kind": "late-invalid-transaction",
+      "label": "late-invalid-index",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O0-late-invalid-index.listing.txt",
+        "sha256": "1cfd08b2386f38fa1a5b1fe51e1df6039c84c2e4dd63121391fa77d4ed202686"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O0-late-invalid-index.obj",
+        "sha256": "e29c170f59fc3821b9ccb1f2f8e6e75f4dc5232e90ec277c934691ba13fe9238"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O0-late-invalid-index.json",
+        "sha256": "b9eaa229720e41b61dffbbcfd48d88134bfac302c11b366b642a86b790331b4d"
+      },
+      "optimization": 0,
+      "patch": {
+        "new_hex": "83f903",
+        "old_hex": "83f902",
+        "pc": 3413
+      },
+      "profile": "latched",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O0-late-invalid-index-structural.json",
+        "sha256": "d6d474867d3c0de85251a96b85b6e3f665fa8032ce67e99b21d68b1bd81745d1"
+      }
+    },
+    {
+      "case_id": "event-64",
+      "discriminator_kind": "previous-acknowledgement",
+      "label": "latched-previous-ack",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O3-latched-previous-ack.listing.txt",
+        "sha256": "7e626bbf24c27ea6b29035b79e8e1543066720ae0d811c35e7d2f580698f5755"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O3-latched-previous-ack.obj",
+        "sha256": "7f65c174d4f899c0011e67394330f2011bfdf67e8c799122e7b993ed7a64a20b"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O3-latched-previous-ack.json",
+        "sha256": "b71d2b6d4fc61dda0569fe8e01811d301fe5d59977546e8d1ae63f0273560b5e"
+      },
+      "optimization": 3,
+      "patch": {
+        "new_hex": "f30f115c242c",
+        "old_hex": "f30f114c242c",
+        "pc": 2109
+      },
+      "profile": "latched",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O3-latched-previous-ack-structural.json",
+        "sha256": "b54e544a18193387cb110ad92075ce7cd09e4b1acc4a09d5097ddef6ce30233c"
+      }
+    },
+    {
+      "case_id": "late-index-64",
+      "discriminator_kind": "late-invalid-transaction",
+      "label": "late-invalid-index",
+      "listing": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O3-late-invalid-index.listing.txt",
+        "sha256": "9d9d114d81e0ebf1f84c088f708daa5356b9e2b73113d091c7b4088db36dd3b0"
+      },
+      "object": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O3-late-invalid-index.obj",
+        "sha256": "e4569bb235b7047b85131d891035ea0930226b28c882c3ec0540751ad251d3e6"
+      },
+      "old_diagnostic": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O3-late-invalid-index.json",
+        "sha256": "52817b888edab3153be6c35e55fa57c1b566f14db52cdc9649cdc5b8a0ba4823"
+      },
+      "optimization": 3,
+      "patch": {
+        "new_hex": "4183fc02",
+        "old_hex": "4183fc01",
+        "pc": 1750
+      },
+      "profile": "latched",
+      "structural_report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\latched-O3-late-invalid-index-structural.json",
+        "sha256": "70f0a93251ef8d16c7343dfecc867327998afe7c5dc1cb135f1956c7cf139d40"
+      }
+    }
+  ],
+  "roles": {
+    "c090_engine": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c090_event_semantics.py",
+      "sha256": "d03827bcd118f720b3a53b688840c61bb36e704840b1c8fef2dd9c2da0b114fe"
+    },
+    "c090_facts": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C090\\PHYSICAL_CONTEXT_FACTS_01.json",
+      "sha256": "891c1c10acaf0efc527b5f18ca95c5235687986959baf910c743abaac5694084"
+    },
+    "c090_inputs": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C090\\INPUTS_01.json",
+      "sha256": "2699859259453505c00acea86532f5b4ca3a9c52503de4557eb8181db7483de1"
+    },
+    "c090_receipt": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01\\semantics\\RECEIPT_01.json",
+      "sha256": "140c24016b17f6db603ea33a4d1ba8b187a19f35993d353cb89b9b3007223581"
+    },
+    "c094_actual_process": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C094\\ACTUAL_PROCESS_REVIEW_01.md",
+      "sha256": "7b673179d385015bc39211de728a668c75f5f2ef076661167540dc14957b6c1d"
+    },
+    "c094_actual_words": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C094\\ACTUAL_WORD_REVIEW_01.md",
+      "sha256": "878a74168ba0a66755f2cda3f5d939682a180d80ea6c72519fe651942cdb2e01"
+    },
+    "c094_checkpoint": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C094\\CHECKPOINT_01.json",
+      "sha256": "7a03bbe9ebe5b8875788279d558aabe75824ec837a6d62deed10caf50dc2739a"
+    },
+    "c094_checkpoint_postcheck": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C094\\CHECKPOINT_POSTCOMMIT_01.json",
+      "sha256": "bcd244c1cd122038f9c08d8c290461ef2e65e7362acea1792c7c93fb22b46ccc"
+    },
+    "c094_closed_record": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C094\\CLOSED_01.json",
+      "sha256": "790272cc64a49567fdfcb55af6af96ebb598fbabae7c0b1f2e39700c8f155c75"
+    },
+    "c094_runner": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c094_validate_03.py",
+      "sha256": "1c4e1fb3eecf36218c23fc4745f817a7c2d5de79aac00e9eed768a963b009b21"
+    },
+    "c094_source_freeze": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C094\\recovery-03\\SOURCE_FREEZE_03.json",
+      "sha256": "eff0bbe52abc634ace68a1ae03bfb587cd64c17f528e76599e679031078546f2"
+    },
+    "c094_source_review": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C094\\recovery-03\\SOURCE_REVIEW_03.md",
+      "sha256": "e0ef2946bc72a608775d09c4e78865ad85a4b5b05ee61bd0fe5d50143d8f13b8"
+    }
+  },
+  "runtime_DSP_evidence": false,
+  "schema": "C095-inputs-v1",
+  "selected_exports": [
+    "aud_process_events"
+  ],
+  "status": "C095_64_FRAME_SEMANTIC_INPUTS_READY",
+  "structural_reports": [
+    {
+      "optimization": 0,
+      "profile": "computed",
+      "report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C088-01\\audit\\computed-O0-positive.json",
+        "sha256": "d0071f42ee6dc73087626d98e4aea19d37f8baa8e55054f05e49ae28c8e576f4"
+      }
+    },
+    {
+      "optimization": 3,
+      "profile": "computed",
+      "report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C088-01\\audit\\computed-O3-positive.json",
+        "sha256": "b00a14056b7df533795b176fb52f0de85d0f5f1609ddb9c2df05218a886a0d39"
+      }
+    },
+    {
+      "optimization": 0,
+      "profile": "incoming",
+      "report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C088-01\\audit\\incoming-O0-positive.json",
+        "sha256": "0d2067fe3296313eb2a94f9c83f462cf217b58e7942ee3da34e117b1f6be08c0"
+      }
+    },
+    {
+      "optimization": 3,
+      "profile": "incoming",
+      "report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C088-01\\audit\\incoming-O3-positive.json",
+        "sha256": "7cd02cbd3000adef79cf99a8461a46c38e450973d36e76392258225e1ebd64d8"
+      }
+    },
+    {
+      "optimization": 0,
+      "profile": "latched",
+      "report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C088-01\\audit\\latched-O0-positive.json",
+        "sha256": "2f450e7e0fdbc707fada1f56850c0f2b5a9b63fbd36bf6a578bac132b40add5e"
+      }
+    },
+    {
+      "optimization": 3,
+      "profile": "latched",
+      "report": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C089-01\\audit\\latched-O3-positive.json",
+        "sha256": "f8f2f103bad8f6506b8f41b047c3d4dc9b5e96e89ff8144630f568d63de6a1b7"
+      }
+    }
+  ],
+  "temporary_cap_bytes": 1048576
+}

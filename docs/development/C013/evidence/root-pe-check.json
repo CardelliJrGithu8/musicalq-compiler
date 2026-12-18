@@ -1,0 +1,425 @@
+{
+  "schema": 1,
+  "decision": "C013",
+  "status": "RETAINED_COMPACT_PUBLIC_PE_INSTRUCTION_UNWIND_CHECK_PASS",
+  "execution_record_sha256": "c1f2ff5b4870cae4ba0593da07eabf2e3a9e47b2b4c63d0e9080e41b40796176",
+  "audit_source_sha256": "77e468744bc9ef247d84dbee761e74eac5654f230e46f9d1b1c5267fca6b497d",
+  "dlls": 7,
+  "processing_functions": 11,
+  "maximum_actual_processing_frame": 712,
+  "entries": [
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/cli-fresh/public-native.dll",
+      "dll_sha256": "d352d36076fa1f3ce9d268b873057b811a06b48f9b2edba1d9802087e06d6c09",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 5129,
+        "aud_process_events": 29340,
+        "aud_query": 4096,
+        "aud_query_events": 29209,
+        "aud_release": 4753,
+        "aud_reset": 4536,
+        "aud_set_param": 4930
+      },
+      "imports_absent": true,
+      "process_name": "aud_process",
+      "process_begin": 5129,
+      "process_end": 29209,
+      "actual_prolog_hex": "4881ec98000000",
+      "actual_epilog_hex": "4881c498000000c3",
+      "actual_stack_bytes": 152,
+      "actual_operations": [
+        [
+          7,
+          "alloc",
+          152
+        ]
+      ],
+      "unwind_operations": [
+        [
+          7,
+          "alloc",
+          152
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    },
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/cli-fresh/public-native.dll",
+      "dll_sha256": "d352d36076fa1f3ce9d268b873057b811a06b48f9b2edba1d9802087e06d6c09",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 5129,
+        "aud_process_events": 29340,
+        "aud_query": 4096,
+        "aud_query_events": 29209,
+        "aud_release": 4753,
+        "aud_reset": 4536,
+        "aud_set_param": 4930
+      },
+      "imports_absent": true,
+      "process_name": "aud_process_events",
+      "process_begin": 29340,
+      "process_end": 53907,
+      "actual_prolog_hex": "4881ecb8000000",
+      "actual_epilog_hex": "4881c4b8000000c3",
+      "actual_stack_bytes": 184,
+      "actual_operations": [
+        [
+          7,
+          "alloc",
+          184
+        ]
+      ],
+      "unwind_operations": [
+        [
+          7,
+          "alloc",
+          184
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    },
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/effect/native-events-O3/public-native.dll",
+      "dll_sha256": "752b6a8da709fc6d625eee22822a260f02d61ff3c6f3f08e4fee2db6db0d639a",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 5039,
+        "aud_process_events": 6024,
+        "aud_query": 4096,
+        "aud_query_events": 5893,
+        "aud_release": 4663,
+        "aud_reset": 4486,
+        "aud_set_param": 4840
+      },
+      "imports_absent": true,
+      "process_name": "aud_process",
+      "process_begin": 5039,
+      "process_end": 5893,
+      "actual_prolog_hex": "4883ec68",
+      "actual_epilog_hex": "4883c468c3",
+      "actual_stack_bytes": 104,
+      "actual_operations": [
+        [
+          4,
+          "alloc",
+          104
+        ]
+      ],
+      "unwind_operations": [
+        [
+          4,
+          "alloc",
+          104
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    },
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/effect/native-events-O3/public-native.dll",
+      "dll_sha256": "752b6a8da709fc6d625eee22822a260f02d61ff3c6f3f08e4fee2db6db0d639a",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 5039,
+        "aud_process_events": 6024,
+        "aud_query": 4096,
+        "aud_query_events": 5893,
+        "aud_release": 4663,
+        "aud_reset": 4486,
+        "aud_set_param": 4840
+      },
+      "imports_absent": true,
+      "process_name": "aud_process_events",
+      "process_begin": 6024,
+      "process_end": 7371,
+      "actual_prolog_hex": "4881ec88000000",
+      "actual_epilog_hex": "4881c488000000c3",
+      "actual_stack_bytes": 136,
+      "actual_operations": [
+        [
+          7,
+          "alloc",
+          136
+        ]
+      ],
+      "unwind_operations": [
+        [
+          7,
+          "alloc",
+          136
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    },
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/effect/native-O3/public-native.dll",
+      "dll_sha256": "2bcde34d7ee99d6557a239c29729e9c78f99d760fc92ef61c436d00c98bf827b",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 5039,
+        "aud_query": 4096,
+        "aud_release": 4663,
+        "aud_reset": 4486,
+        "aud_set_param": 4840
+      },
+      "imports_absent": true,
+      "process_name": "aud_process",
+      "process_begin": 5039,
+      "process_end": 5893,
+      "actual_prolog_hex": "4883ec68",
+      "actual_epilog_hex": "4883c468c3",
+      "actual_stack_bytes": 104,
+      "actual_operations": [
+        [
+          4,
+          "alloc",
+          104
+        ]
+      ],
+      "unwind_operations": [
+        [
+          4,
+          "alloc",
+          104
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    },
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/fresh/native-events-O3/public-native.dll",
+      "dll_sha256": "d352d36076fa1f3ce9d268b873057b811a06b48f9b2edba1d9802087e06d6c09",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 5129,
+        "aud_process_events": 29340,
+        "aud_query": 4096,
+        "aud_query_events": 29209,
+        "aud_release": 4753,
+        "aud_reset": 4536,
+        "aud_set_param": 4930
+      },
+      "imports_absent": true,
+      "process_name": "aud_process",
+      "process_begin": 5129,
+      "process_end": 29209,
+      "actual_prolog_hex": "4881ec98000000",
+      "actual_epilog_hex": "4881c498000000c3",
+      "actual_stack_bytes": 152,
+      "actual_operations": [
+        [
+          7,
+          "alloc",
+          152
+        ]
+      ],
+      "unwind_operations": [
+        [
+          7,
+          "alloc",
+          152
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    },
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/fresh/native-events-O3/public-native.dll",
+      "dll_sha256": "d352d36076fa1f3ce9d268b873057b811a06b48f9b2edba1d9802087e06d6c09",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 5129,
+        "aud_process_events": 29340,
+        "aud_query": 4096,
+        "aud_query_events": 29209,
+        "aud_release": 4753,
+        "aud_reset": 4536,
+        "aud_set_param": 4930
+      },
+      "imports_absent": true,
+      "process_name": "aud_process_events",
+      "process_begin": 29340,
+      "process_end": 53907,
+      "actual_prolog_hex": "4881ecb8000000",
+      "actual_epilog_hex": "4881c4b8000000c3",
+      "actual_stack_bytes": 184,
+      "actual_operations": [
+        [
+          7,
+          "alloc",
+          184
+        ]
+      ],
+      "unwind_operations": [
+        [
+          7,
+          "alloc",
+          184
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    },
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/fresh/native-O3/public-native.dll",
+      "dll_sha256": "e212ae1ffb8cf235bee1c1e51e64b0bd043154d4b841e3c1cd7de37c9c13fed1",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 5129,
+        "aud_query": 4096,
+        "aud_release": 4753,
+        "aud_reset": 4536,
+        "aud_set_param": 4930
+      },
+      "imports_absent": true,
+      "process_name": "aud_process",
+      "process_begin": 5129,
+      "process_end": 29209,
+      "actual_prolog_hex": "4881ec98000000",
+      "actual_epilog_hex": "4881c498000000c3",
+      "actual_stack_bytes": 152,
+      "actual_operations": [
+        [
+          7,
+          "alloc",
+          152
+        ]
+      ],
+      "unwind_operations": [
+        [
+          7,
+          "alloc",
+          152
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    },
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/poly/native-events-O3/public-native.dll",
+      "dll_sha256": "92395f5913768fe541395314f2a518feed7c1b145e36a86acf5bca373b808c99",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 6662,
+        "aud_process_events": 53384,
+        "aud_query": 4096,
+        "aud_query_events": 53253,
+        "aud_release": 6286,
+        "aud_reset": 5479,
+        "aud_set_param": 6463
+      },
+      "imports_absent": true,
+      "process_name": "aud_process",
+      "process_begin": 6662,
+      "process_end": 53253,
+      "actual_prolog_hex": "4881eca8020000",
+      "actual_epilog_hex": "4881c4a8020000c3",
+      "actual_stack_bytes": 680,
+      "actual_operations": [
+        [
+          7,
+          "alloc",
+          680
+        ]
+      ],
+      "unwind_operations": [
+        [
+          7,
+          "alloc",
+          680
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    },
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/poly/native-events-O3/public-native.dll",
+      "dll_sha256": "92395f5913768fe541395314f2a518feed7c1b145e36a86acf5bca373b808c99",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 6662,
+        "aud_process_events": 53384,
+        "aud_query": 4096,
+        "aud_query_events": 53253,
+        "aud_release": 6286,
+        "aud_reset": 5479,
+        "aud_set_param": 6463
+      },
+      "imports_absent": true,
+      "process_name": "aud_process_events",
+      "process_begin": 53384,
+      "process_end": 100454,
+      "actual_prolog_hex": "4881ecc8020000",
+      "actual_epilog_hex": "4881c4c8020000c3",
+      "actual_stack_bytes": 712,
+      "actual_operations": [
+        [
+          7,
+          "alloc",
+          712
+        ]
+      ],
+      "unwind_operations": [
+        [
+          7,
+          "alloc",
+          712
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    },
+    {
+      "dll": "artifacts/development-C013/attempt-02/regression/public-compact/poly/native-O3/public-native.dll",
+      "dll_sha256": "2bce5afbdeff3a191c1d749532bef04452806804c15340285eae31d87a6d67ef",
+      "exports": {
+        "aud_prepare": 4297,
+        "aud_process": 6662,
+        "aud_query": 4096,
+        "aud_release": 6286,
+        "aud_reset": 5479,
+        "aud_set_param": 6463
+      },
+      "imports_absent": true,
+      "process_name": "aud_process",
+      "process_begin": 6662,
+      "process_end": 53253,
+      "actual_prolog_hex": "4881eca8020000",
+      "actual_epilog_hex": "4881c4a8020000c3",
+      "actual_stack_bytes": 680,
+      "actual_operations": [
+        [
+          7,
+          "alloc",
+          680
+        ]
+      ],
+      "unwind_operations": [
+        [
+          7,
+          "alloc",
+          680
+        ]
+      ],
+      "xmm_save_restore_slots": [],
+      "unwind_matches_actual_instructions": true,
+      "object_disassembly_has_no_calls": true
+    }
+  ],
+  "scope": "Independent raw retained six/eight-export PE/prolog/epilog/unwind audit of all11 processing functions; call absence uses retained object disassembly. No compiler or generated-code execution."
+}

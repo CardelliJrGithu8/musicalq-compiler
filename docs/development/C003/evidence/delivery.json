@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "decision": "C003",
+  "date": "2026-10-01",
+  "base_commit": null,
+  "code_commit": "3a6202509434ebd6a2230f1b6d47083429f7a4f2",
+  "branch": "codex/prepared-block",
+  "source_checkpoint": "first local Git snapshot; no earlier Git baseline",
+  "independent_review": "docs/development/C003/CONTRACT_REVIEW.md; separate Codex contract reviewer did not author production code",
+  "execution_record": "docs/development/C003/evidence/validation.json",
+  "current_byte_and_head_verification": "python scripts/validate_development.py --check-git-head: PASS; 21 tested source files match HEAD; 935 artifact hashes and 32 supplemental release/encoder hashes match",
+  "release_tests_passed": 20,
+  "cli_native_llvm0_llvm3_tick_block_wav_equality": true,
+  "publication": "local commits only; no remote configured, no push or external delivery",
+  "raw_data_policy": "Imported raw responses, original ZIP, generated binaries/audio and bulk timing samples remain local ignored artifacts; source, dossiers, logs and fingerprints are tracked",
+  "next_step": "Resolve timer granularity/order effects before using timings to select the bounded native liveness/register-allocation prototype",
+  "scope": "Committed tested compiler/runtime source; subsequent delivery documentation only. Selected scalar conformance and conditional timing observations, not full aud_* compatibility, DAW/KEEL, independent frontend proof or production realtime validation."
+}

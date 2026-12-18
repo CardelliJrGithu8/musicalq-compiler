@@ -1,0 +1,12 @@
+processor Decisions {
+    param p: f32 = 220.0;
+    output y: f32;
+    process {
+        let n = p + 2.0;
+        let direct = p / sample_rate;
+        let through_sum = n / sample_rate;
+        let other_denominator = p / 2.0;
+        let neither = n / 2.0;
+        y = direct + through_sum + other_denominator + neither;
+    }
+}

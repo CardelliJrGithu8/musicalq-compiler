@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "decision": "C016",
+  "date": "2026-10-06",
+  "base_commit": "94f9d80de3fab4e07c33382232a930543372a98d",
+  "code_commit": "7e42781e3fef6f53c8d3b42d37833dafddbee105",
+  "incoming_handoff_checkpoint": "1c01acfed3ec20026c24143cf1110f860c4cf40e",
+  "branch": "codex/prepared-block",
+  "delivery": "COMMITTED LOCALLY / no remote push or upstream merge",
+  "accepted_attempt": "attempt-01",
+  "execution_status": "SELECTED_PUBLIC_LLVM_SSA_LITERAL_INTERNING_PASS",
+  "independent_review_status": "C016_INDEPENDENT_RETAINED_DATA_REVIEW_PASS",
+  "release_tests": 103,
+  "complete_inherited_binary_pairs": 866,
+  "inherited_file_counts": {
+    ".bin": 536,
+    ".dll": 330
+  },
+  "whole_literal_ir_pairs": 6,
+  "ssa_control_ir_pairs": 6,
+  "ssa_control_block_proofs": 8,
+  "frozen_source_files": 129,
+  "generated_and_preserved_artifacts": 4656,
+  "historical_evidence_files": 323,
+  "linked_candidate_dlls": 11,
+  "reviewed_processing_functions": 17,
+  "reviewed_objects": 13,
+  "frontend_revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+  "public_storage": "ssa",
+  "llvm_literals": "interned",
+  "default_llvm_literals": "legacy",
+  "poly_public_state_bytes": 420,
+  "poly_semantic_context_words": 2115,
+  "poly_private_context_words": 66,
+  "poly_literal_occurrences": 361,
+  "poly_literal_representatives": 4,
+  "poly_o3_ordinary_total_stack": 792,
+  "poly_o3_event_total_stack": 824,
+  "poly_o0_rejected_ordinary_total_stack": 4904,
+  "poly_o0_rejected_event_total_stack": 5000,
+  "maximum_accepted_processing_frame": 1240,
+  "performance_measured": false,
+  "fallback": false,
+  "retained_compiler_executable": {
+    "path": "artifacts/development-C016/attempt-01/compiler/audioc.exe",
+    "sha256": "00ad2774c28486570c4446a0aa00e2be9c9fcd51b8a1f9f7dbc134a5745669db"
+  },
+  "execution_record": {
+    "path": "docs/development/C016/evidence/validation.json",
+    "sha256": "56718b885d274bb3fdf5824234b263ba456562a5cc647c3da8bfc12403fb505c"
+  },
+  "root_machine_report": {
+    "path": "docs/development/C016/evidence/root-machine-check.json",
+    "sha256": "df4950bcfb9acfb00f5d97ae0b2138b11ce414cf6e844fd6f68a791905b8f41c"
+  },
+  "independent_review": {
+    "path": "docs/development/C016/INDEPENDENT_REVIEW.md",
+    "sha256": "65ee7e21a12ad53d4548752366b78809390610b114887d8617941dcd56797100"
+  },
+  "independent_machine_data": {
+    "path": "docs/development/C016/evidence/independent-machine.json",
+    "sha256": "3e99547b4139433303e31210e62e7c71d4517ef87886005c7592b84c530d4e9d"
+  },
+  "independent_retained_data": {
+    "path": "docs/development/C016/evidence/independent-retained-data.json",
+    "sha256": "34966842cc337ac8e06d2287eb74a4b7d8f06839422611f56073da65514336a4"
+  },
+  "independent_reader_receipt": {
+    "path": "docs/development/C016/evidence/independent-reader-source-receipt.json",
+    "sha256": "bfdbb6b7f52ac8e63da90006fa396425f8012faa1f788eb8533ba4887e3bfdbb"
+  },
+  "independent_reader_sources": [
+    {
+      "path": "docs/development/C016/evidence/independent_machine_reader.py",
+      "sha256": "829781b9fa84345e83cdf20f1e93c76bdfa39a688bf939d312b018fbe28ac7a9"
+    },
+    {
+      "path": "docs/development/C016/evidence/independent_data_reader.py",
+      "sha256": "682edb9e7ab58935e6456c35b88e61ad67d7d66851bbd4de33b0f86fe7334d70"
+    }
+  ],
+  "code_git_head_validation": {
+    "path": "artifacts/development-C016/delivery/code-git-head-validation.log",
+    "sha256": "95e8a89191e1f2168a238e9aa5d9d9155077568629806e817832cd5917ca91df"
+  },
+  "production_files": [
+    "src/llvm.rs",
+    "src/public.rs",
+    "src/main.rs"
+  ],
+  "documentation_only_follow_up": true,
+  "rollback": "Use the archived C015 CLI or restore only the three production files from 94f9d80; preserve all handoff and evidence.",
+  "limits": "Selected finite Windows x64 numerical/IR/machine evidence. Both Poly O0 variants remain rejected. No speed, deadlines, broad parity, DAW/KEEL, listening, concurrency or cross-platform claim.",
+  "retained_campaign_failures": [],
+  "diagnostic_rejections": [
+    {
+      "case": "poly",
+      "optimization": 0,
+      "events": false,
+      "dll_linked_or_loaded": false,
+      "object": {
+        "path": "artifacts/development-C016/attempt-01/regression/public-literals/poly/interned-O0-ordinary/public-llvm.obj",
+        "sha256": "923cfce99ba018764c1aea096138ac48047c141e222d83daf4df2481282f72c8"
+      },
+      "error": "public module contains a helper call or stack probe; emission rejected"
+    },
+    {
+      "case": "poly",
+      "optimization": 0,
+      "events": true,
+      "dll_linked_or_loaded": false,
+      "object": {
+        "path": "artifacts/development-C016/attempt-01/regression/public-literals/poly/interned-O0-events/public-llvm.obj",
+        "sha256": "adcd81d287656c2547c0d3a80e8608b2ac19654d32d5f0dbd5185e86b78b6158"
+      },
+      "error": "public module contains a helper call or stack probe; emission rejected"
+    }
+  ]
+}

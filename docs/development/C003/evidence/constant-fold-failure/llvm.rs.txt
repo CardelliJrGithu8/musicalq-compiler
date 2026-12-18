@@ -1,0 +1,109 @@
+use crate::plan::{Arithmetic, Instruction, Plan, FP_MODE};
+use crate::Result;
+use std::fmt::Write;
+
+pub fn emit(plan: &Plan) -> Result<String> {
+    plan.verify()?;
+    let mut s = String::from("target triple = \"x86_64-pc-windows-msvc\"\n\n@_fltused = constant i32 0\n\n");
+    for op in ["fadd", "fsub", "fmul", "fdiv"] {
+        writeln!(s, "declare float @llvm.experimental.constrained.{op}.f32(float, float, metadata, metadata) strictfp").unwrap();
+    }
+    s.push_str("define float @mq_tick_v1(ptr %context, ptr %parameters, float %input, float %sample_rate) strictfp nounwind uwtable \"denormal-fp-math\"=\"dynamic,dynamic\" {\nentry:\n");
+    writeln!(s, "  %fpsaved = getelementptr i8, ptr %context, i64 {}", plan.saved_mode_offset()).unwrap();
+    writeln!(s, "  %fpmode = getelementptr i8, ptr %context, i64 {}", plan.mode_offset()).unwrap();
+    s.push_str("  call void asm sideeffect \"stmxcsr $0\", \"=*m,~{memory}\"(ptr elementtype(i32) %fpsaved) strictfp\n");
+    writeln!(s, "  store volatile i32 {FP_MODE}, ptr %fpmode, align 4").unwrap();
+    s.push_str("  call void asm sideeffect \"ldmxcsr $0\", \"*m,~{memory}\"(ptr elementtype(i32) %fpmode) strictfp\n");
+    for (i, value) in plan.values.iter().enumerate() {
+        writeln!(s, "  %out{i} = getelementptr i8, ptr %context, i64 {}", plan.scratch_offset(i)).unwrap();
+        match value.instruction {
+            Instruction::Constant(bits) => {
+                writeln!(s, "  %literal{i} = bitcast i32 {bits} to float\n  %v{i} = call float asm sideeffect \"\", \"=x,0,~{{memory}}\"(float %literal{i}) strictfp").unwrap();
+            }
+            Instruction::Input | Instruction::SampleRate => {
+                let arg = if matches!(value.instruction, Instruction::Input) { "%input" } else { "%sample_rate" };
+                writeln!(s, "  %v{i} = call float asm sideeffect \"\", \"=x,0,~{{memory}}\"(float {arg}) strictfp").unwrap();
+            }
+            Instruction::Parameter(slot) | Instruction::State(slot) => {
+                let base = if matches!(value.instruction, Instruction::Parameter(_)) { "%parameters" } else { "%context" };
+                writeln!(s, "  %ptr{i} = getelementptr i8, ptr {base}, i64 {}\n  %v{i} = load volatile float, ptr %ptr{i}, align 4", slot * 4).unwrap();
+            }
+            Instruction::Neg(a) => {
+                load(&mut s, plan, i, "a", a);
+                writeln!(s, "  %bits{i} = bitcast float %a{i} to i32\n  %neg{i} = xor i32 %bits{i}, -2147483648\n  %v{i} = bitcast i32 %neg{i} to float").unwrap();
+            }
+            Instruction::Binary(op, a, b) => {
+                load(&mut s, plan, i, "a", a);
+                load(&mut s, plan, i, "b", b);
+                let op = match op { Arithmetic::Add => "fadd", Arithmetic::Sub => "fsub", Arithmetic::Mul => "fmul", Arithmetic::Div => "fdiv" };
+                writeln!(s, "  %v{i} = call float @llvm.experimental.constrained.{op}.f32(float %a{i}, float %b{i}, metadata !\"round.dynamic\", metadata !\"fpexcept.strict\") strictfp").unwrap();
+            }
+        }
+        writeln!(s, "  store volatile float %v{i}, ptr %out{i}, align 4").unwrap();
+    }
+    for (slot, value) in &plan.writes {
+        writeln!(s, "  %commit_src{slot} = getelementptr i8, ptr %context, i64 {}\n  %commit{slot} = load volatile float, ptr %commit_src{slot}, align 4\n  %commit_dst{slot} = getelementptr i8, ptr %context, i64 {}\n  store volatile float %commit{slot}, ptr %commit_dst{slot}, align 4", plan.scratch_offset(*value), slot * 4).unwrap();
+    }
+    writeln!(s, "  %result_ptr = getelementptr i8, ptr %context, i64 {}\n  %result = load volatile float, ptr %result_ptr, align 4", plan.scratch_offset(plan.output)).unwrap();
+    s.push_str("  call void asm sideeffect \"ldmxcsr $0\", \"*m,~{memory}\"(ptr elementtype(i32) %fpsaved) strictfp\n  ret float %result\n}\n");
+    emit_block(&mut s, plan);
+    Ok(s)
+}
+
+fn emit_block(s: &mut String, plan: &Plan) {
+    s.push_str("\ndefine void @mq_process_v1(ptr %context, ptr %parameters, ptr %block) strictfp nounwind uwtable \"denormal-fp-math\"=\"dynamic,dynamic\" {\nentry:\n");
+    s.push_str("  %frames_ptr = getelementptr i8, ptr %block, i64 16\n  %frames32 = load i32, ptr %frames_ptr, align 4\n  %empty = icmp eq i32 %frames32, 0\n  br i1 %empty, label %done, label %setup\nsetup:\n  %frames = zext i32 %frames32 to i64\n");
+    if plan.has_input {
+        s.push_str("  %input_ptr = load ptr, ptr %block, align 8\n");
+    }
+    s.push_str("  %output_field = getelementptr i8, ptr %block, i64 8\n  %output_ptr = load ptr, ptr %output_field, align 8\n  %rate_ptr = getelementptr i8, ptr %block, i64 20\n  %rate = load float, ptr %rate_ptr, align 4\n");
+    writeln!(s, "  %fpsaved = getelementptr i8, ptr %context, i64 {}", plan.saved_mode_offset()).unwrap();
+    writeln!(s, "  %fpmode = getelementptr i8, ptr %context, i64 {}", plan.mode_offset()).unwrap();
+    s.push_str("  call void asm sideeffect \"stmxcsr $0\", \"=*m,~{memory}\"(ptr elementtype(i32) %fpsaved) strictfp\n");
+    writeln!(s, "  store volatile i32 {FP_MODE}, ptr %fpmode, align 4").unwrap();
+    s.push_str("  call void asm sideeffect \"ldmxcsr $0\", \"*m,~{memory}\"(ptr elementtype(i32) %fpmode) strictfp\n  br label %loop\nloop:\n  %frame = phi i64 [ 0, %setup ], [ %next, %loop ]\n");
+    if plan.has_input {
+        s.push_str("  %sample_ptr = getelementptr float, ptr %input_ptr, i64 %frame\n  %sample = load volatile float, ptr %sample_ptr, align 4\n");
+    }
+    for (i, value) in plan.values.iter().enumerate() {
+        match value.instruction {
+            Instruction::Constant(bits) => {
+                writeln!(s, "  %v{i} = bitcast i32 {bits} to float").unwrap();
+            }
+            Instruction::Input | Instruction::SampleRate => {}
+            Instruction::Parameter(slot) | Instruction::State(slot) => {
+                let base = if matches!(value.instruction, Instruction::Parameter(_)) { "%parameters" } else { "%context" };
+                writeln!(s, "  %ptr{i} = getelementptr i8, ptr {base}, i64 {}\n  %v{i} = load volatile float, ptr %ptr{i}, align 4", slot * 4).unwrap();
+            }
+            Instruction::Neg(a) => {
+                let a = block_value(plan, a);
+                writeln!(s, "  %bits{i} = bitcast float {a} to i32\n  %neg{i} = xor i32 %bits{i}, -2147483648\n  %v{i} = bitcast i32 %neg{i} to float").unwrap();
+            }
+            Instruction::Binary(op, a, b) => {
+                let a = block_value(plan, a);
+                let b = block_value(plan, b);
+                let op = match op { Arithmetic::Add => "fadd", Arithmetic::Sub => "fsub", Arithmetic::Mul => "fmul", Arithmetic::Div => "fdiv" };
+                writeln!(s, "  %v{i} = call float @llvm.experimental.constrained.{op}.f32(float {a}, float {b}, metadata !\"round.dynamic\", metadata !\"fpexcept.strict\") strictfp").unwrap();
+            }
+        }
+    }
+    for (slot, value) in &plan.writes {
+        let value = block_value(plan, *value);
+        writeln!(s, "  %commit_dst{slot} = getelementptr i8, ptr %context, i64 {}\n  store volatile float {value}, ptr %commit_dst{slot}, align 4", slot * 4).unwrap();
+    }
+    let output = block_value(plan, plan.output);
+    writeln!(s, "  %destination = getelementptr float, ptr %output_ptr, i64 %frame\n  store volatile float {output}, ptr %destination, align 4").unwrap();
+    s.push_str("  %next = add nuw i64 %frame, 1\n  %more = icmp ult i64 %next, %frames\n  br i1 %more, label %loop, label %restore\nrestore:\n  call void asm sideeffect \"ldmxcsr $0\", \"*m,~{memory}\"(ptr elementtype(i32) %fpsaved) strictfp\n  br label %done\ndone:\n  ret void\n}\n");
+}
+
+fn block_value(plan: &Plan, value: usize) -> String {
+    match plan.values[value].instruction {
+        Instruction::Input => "%sample".into(),
+        Instruction::SampleRate => "%rate".into(),
+        _ => format!("%v{value}"),
+    }
+}
+
+fn load(s: &mut String, plan: &Plan, i: usize, operand: &str, value: usize) {
+    writeln!(s, "  %{operand}_ptr{i} = getelementptr i8, ptr %context, i64 {}\n  %{operand}{i} = load volatile float, ptr %{operand}_ptr{i}, align 4", plan.scratch_offset(value)).unwrap();
+}

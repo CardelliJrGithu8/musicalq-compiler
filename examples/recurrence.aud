@@ -1,0 +1,15 @@
+fn bend(x: f32) -> f32 {
+    return x / (1.0 + x * x);
+}
+
+processor Memory {
+    input x: sample;
+    param amount: f32 = 0.125;
+    state z: sample = 0.0;
+    output y: sample;
+    process {
+        let next = z + amount * (bend(x) - z);
+        y = next;
+        z <- next;
+    }
+}

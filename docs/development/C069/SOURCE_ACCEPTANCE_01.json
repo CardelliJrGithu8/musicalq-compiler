@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "status": "C069_OFFLINE_SOURCE_ACCEPTED",
+  "freeze_sha256": "395d668ce045b051fad61151798e30fde767480500137da8181ce4be701d30d8",
+  "source_count": 1065,
+  "parent_source_count": 1034,
+  "preserved_earlier_source_counts": {
+    "C068_01": 958,
+    "C067": 861
+  },
+  "parent_freeze_sha256": "41ad10c17c89be75d36956868b285f8673dd5d2d80fb2e49659f3a90ffd774a6",
+  "review_sha256": {
+    "CONTEXT_SOURCE_REVIEW_01.md": "1e2a298324365c4f7dd33b2cda72198d93584deba8829ff0093967b610490731",
+    "PRODUCER_SOURCE_REVIEW_01.md": "c55aaaede3b414d672c807c702123a6921bc6be6cb4d7f66147c8883e411545f",
+    "MACHINE_SOURCE_REVIEW_01.md": "0e3fdc525766cabaafbd60b453b7adeb5584823a32f5955d9617f102034179f7",
+    "WITNESS_SOURCE_REVIEW_01.md": "9b13fa30ec182a80664b83b80e6d7a2893d35afb935cde2ef4265097c432eb70",
+    "VERIFIER_SOURCE_REVIEW_01.md": "ee71cd8ba5c999e747c86cab6f408272b80050f7dccaefee10533c3108dde6ae",
+    "ROOT_PRODUCER_REVIEW_01.md": "db435c2a30c29de08def41dbd8980dd8a67bd6c23d4cfb912ee1afb2ee384a03"
+  },
+  "roles": {
+    "auditor": {
+      "sha256": "fa99f870d92b91a00af358d0154b1c7812491a81abe96bb9a02bc8710635ac7f",
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C069\\source-snapshot\\c069_computed_event_audit.py"
+    },
+    "witness": {
+      "sha256": "8c4f3341bc6a46df4b8e3b2feabcdfd5e2db745cd716a5d010b0cca06e88877e",
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C069\\source-snapshot\\c069_computed_event_witness.py"
+    },
+    "contract": {
+      "sha256": "70b12881952f8bef3eb43c52d20295f1e208536b201ea1e1f11b775400e760dd",
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C069\\ORACLE_CONTRACT_01.md"
+    },
+    "canonical": {
+      "sha256": "ef61ecb3e742c0295dd36765c75ff0bc675f232cc6fbecbd941ca432ff3efde9",
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C035\\fixtures\\computed.aud"
+    },
+    "original_object": {
+      "sha256": "ecbf141df5c4cac93d0f790b2f4b681de0c6c0c444fe41b0056d5c6c068627c5",
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C068-02\\tests\\c068-object\\wrapper.obj"
+    },
+    "original_listing": {
+      "sha256": "a8a354b5138aca738e0e51ff0f36b31bf8556662207042722b5ff648bee46c0f",
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C068-02\\tests\\c068-object\\wrapper.disassembly.txt"
+    },
+    "python": {
+      "sha256": "7d96a4ed35d6e596cd9dd8933feafc66349cc21f75be3b15c89fd336e50140c1",
+      "path": "C:\\Python313\\python.exe"
+    },
+    "objdump": {
+      "sha256": "bfdc5de7c990d201a1393dea95a9dae6dac2dd42f50f5f367b215ec73ae1f5aa",
+      "path": "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe"
+    },
+    "usage_policy": {
+      "sha256": "07a446151f8cd26362a591a197fef7512461725d62d7a480c7499f175fbe5616",
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c062_usage_policy.py"
+    }
+  },
+  "helper_snapshot_pairs": {
+    "c069_context_01.py": {
+      "snapshot_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C069\\source-snapshot\\c069_context_01.py",
+      "snapshot_sha256": "37d9676c9d4b2e109678b7497ce0090f66cc122591db0dd3d1419cf6156113d5",
+      "sha256": "37d9676c9d4b2e109678b7497ce0090f66cc122591db0dd3d1419cf6156113d5"
+    },
+    "c069_qualify_01.py": {
+      "snapshot_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C069\\source-snapshot\\c069_qualify_01.py",
+      "snapshot_sha256": "b1b73848f20e6abbafeeb17d237d150c3ff661632cf052ff75e16f3cf4258c1e",
+      "sha256": "b1b73848f20e6abbafeeb17d237d150c3ff661632cf052ff75e16f3cf4258c1e"
+    },
+    "c069_finish_01.py": {
+      "snapshot_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C069\\source-snapshot\\c069_finish_01.py",
+      "snapshot_sha256": "587a481662baf93cf770568fa260ec722d620058b27d422893950b59ac049c92",
+      "sha256": "587a481662baf93cf770568fa260ec722d620058b27d422893950b59ac049c92"
+    }
+  },
+  "checks": {
+    "all_1065_physical_pins_match": true,
+    "seven_reusable_mechanism_sources_present": true,
+    "raw_word_obligations": 20,
+    "all_958_and_861_earlier_bindings_unchanged": true,
+    "source_literal_maps_equal_frozen_maps": true,
+    "python_runtime_pin_count": 109,
+    "structure_controls": 6,
+    "all_1034_parent_bindings_unchanged": true,
+    "three_current_helper_snapshot_pairs_equal": true,
+    "trace_obligations": 9,
+    "local_prefreeze_drafts_preserved_and_pinned": true,
+    "semantic_controls": 29,
+    "artifact_build_temp_source_native_roots_absent": true,
+    "control_count": 35
+  },
+  "review_method": "Independent source/file/JSON/raw-byte/hash inspection only; no project imports, helper/model/auditor/test/tool/host/native replay.",
+  "scope": "Exact finite Computed whole-COFF source/input/control closure accepted for one separately fresh-gated offline campaign; no produced machine or coverage result yet.",
+  "remaining_percentage_floor": null,
+  "offline_campaign_requires_fresh_usage_and_resources": true,
+  "machine_admission_claimed": false,
+  "instruction_coverage_verified": false,
+  "runtime_definition_imports_only_recorded": true,
+  "generated_dsp_links": 0,
+  "generated_dsp_execution_authorized": false,
+  "native_execution_authorized": false,
+  "runtime_evidence": false,
+  "full_legacy18_cell_authority": false
+}

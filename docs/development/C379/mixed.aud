@@ -1,0 +1,16 @@
+table curve: f32[3] = [-0.0, 0.5, -2.0];
+table weight: f32[5] = [1.0, -1.0, 0.25, 2.0, -0.125];
+
+processor AllocatedTable {
+    input x: sample;
+    param gain: f32 = 0.5;
+    state cursor: i32 = 2147483647;
+    output y: sample;
+
+    process {
+        let a = table_read(curve, cursor);
+        let b = table_read_wrap(weight, cursor);
+        y = ((a + x) + b * gain) + sample_rate / 65536.0;
+        cursor <- cursor + 1;
+    }
+}

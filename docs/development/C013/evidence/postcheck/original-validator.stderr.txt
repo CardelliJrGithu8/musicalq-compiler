@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\scripts\validate_c013.py", line 262, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\scripts\validate_c013.py", line 221, in main
+    root_pe_binding = verify_root_pe_binding(record, require=args.check_git_head)
+  File "C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\scripts\validate_c013.py", line 83, in verify_root_pe_binding
+    key = (item["dll"], item["process_name"]); assert key in expected and key not in seen; seen.add(key)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

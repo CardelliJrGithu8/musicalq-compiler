@@ -1,0 +1,61 @@
+{
+  "status": "HISTORICAL_EVIDENCE_PASS",
+  "runs": 3,
+  "source_files": 23,
+  "generated_and_raw_files": 113,
+  "same_pinned_processor": 4,
+  "measured_batch_intervals": 32256,
+  "clock_admitted_cases": 28,
+  "current_sources_and_evidence_match_git_head": null,
+  "current_source_and_executable_bytes_match": false,
+  "current_source_drift": [
+    {
+      "path": "src/artifact.rs",
+      "recorded_sha256": "c574024f672bc10d1323ef05678b9609e3aeac6db96bbfdb96c408645065ff61",
+      "current_sha256": "39cbca3d5b03c992f1c5e40189dc695fe9af202512334416e72a1c5534448303"
+    },
+    {
+      "path": "src/llvm.rs",
+      "recorded_sha256": "4dd48b1687ef40da9898b52f7ee71ed80d828074d0dfdd3cbe8aaca68176b3db",
+      "current_sha256": "8db7cf065f54872c06a727102d4c60a96e405fca677dba3a4e2277ee740a827e"
+    },
+    {
+      "path": "src/main.rs",
+      "recorded_sha256": "f642dc711aa6981c92bf88e7b8e4c8a5d53ea3a2242b226c6f0ffb9e558350b9",
+      "current_sha256": "3cf6ec62c94e5cb09b97fa99515588f4b422e0286a6abedbce6827fcdf054571"
+    },
+    {
+      "path": "src/module.rs",
+      "recorded_sha256": "877cd8b72af390ee5d2300bee363ac4e3c68e1c0590d99b61f6714d2b1c53747",
+      "current_sha256": "02a9a767a7a010dbd088cb42d380b5d0431ea9ae4454d5f1add1474945473718"
+    },
+    {
+      "path": "src/native.rs",
+      "recorded_sha256": "aae94226d8671457c179e7c69ed5d6cd68cc4427ef88115d0d5a3d2f5fec40b6",
+      "current_sha256": "e73dc722e34acdf698c4f35e3c20cc7d6b5f352f496d1bd5e93f348af70140e7"
+    },
+    {
+      "path": "src/plan.rs",
+      "recorded_sha256": "5dde64fd64cb2120338ccd3570cc26411f2cf69eb9938a4389acaacea2591a09",
+      "current_sha256": "a4957d854700ef71e231dd6dd9bbf545bca77375cd4e0e000b10aec26865ad5a"
+    },
+    {
+      "path": "src/reference.rs",
+      "recorded_sha256": "9bde1430397086a5d62bda2ba8f20a3102870e8d234a86c500df1cd372e487df",
+      "current_sha256": "018e1312b9795fcd7b16a913da6bef713cbd879f82df7cf09afa299407ebd746"
+    },
+    {
+      "path": "tests/conformance.rs",
+      "recorded_sha256": "c2f7ffc0d32ff94ae238e8167032a94627db95f51ae0cf35a3f5df170fe70299",
+      "current_sha256": "8d3dd7bb00843af5b86dd28d69b37c63bf1612d165c44a194dbd3bacbe2463bb"
+    },
+    {
+      "path": "tests/module_boundary.rs",
+      "recorded_sha256": "fb4c620dbf2188c8beb9b525e63fee4f20e0cdf406c0fa29f0ff4998ff12e6d4",
+      "current_sha256": "64a83c9f1249cca4b0a1f692f59a37196862ea432ea87256c12101ed340a5718"
+    }
+  ],
+  "current_executable_drift": [],
+  "verified_archived_executables": [],
+  "scope": "Preserved byte/log integrity and deterministic independent reanalysis of frozen raw pairs only; historical mode reports current drift. No new measurement or compiler test execution."
+}

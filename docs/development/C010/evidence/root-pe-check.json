@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "decision": "C010",
+  "status": "RETAINED_MQ_PE_QUERY_EXPORT_IMPORT_CHECK_PASS",
+  "dlls": 12,
+  "entries": [
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/effect/mq/llvm-O0/llvm.dll",
+      "dll_sha256": "b7157e759b3ec48a6b311dd0e766283288f343e9ae3bdea0bfd4989cac097f83",
+      "exports": {
+        "mq_process_v1": 4272,
+        "mq_query_v1": 4512,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d",
+      "identity_schema": 1,
+      "query_descriptor_rva": 8200,
+      "imports_absent": true,
+      "context_words": 11,
+      "state_words": 1,
+      "parameter_words": 1
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/effect/mq/llvm-O3/llvm.dll",
+      "dll_sha256": "afc0c667f25c8677580cd9a6c176c450c9155238807e9fe102cbdbce52af9b29",
+      "exports": {
+        "mq_process_v1": 4240,
+        "mq_query_v1": 4480,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d",
+      "identity_schema": 1,
+      "query_descriptor_rva": 8200,
+      "imports_absent": true,
+      "context_words": 11,
+      "state_words": 1,
+      "parameter_words": 1
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/effect/mq/native-allocated-O3/native-allocated.dll",
+      "dll_sha256": "bd8571974966cd6612b8de098b29f534b716954cba41b604d7ee16cfdc0bc02b",
+      "exports": {
+        "mq_process_v1": 4197,
+        "mq_query_v1": 4368,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d",
+      "identity_schema": 1,
+      "query_descriptor_rva": 4376,
+      "imports_absent": true,
+      "context_words": 11,
+      "state_words": 1,
+      "parameter_words": 1
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/effect/mq/native-O3/native.dll",
+      "dll_sha256": "495ac634c0d44319efdaa547e5d4b2a13854e010e290c14a42684061b2a99bb3",
+      "exports": {
+        "mq_process_v1": 4314,
+        "mq_query_v1": 4608,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "fd7dcc91d0be2df69e9ca994e2ac04acac49127fe48ce64453b6e9ad32b8a90d",
+      "identity_schema": 1,
+      "query_descriptor_rva": 4616,
+      "imports_absent": true,
+      "context_words": 11,
+      "state_words": 1,
+      "parameter_words": 1
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/held-out/mq/llvm-O0/llvm.dll",
+      "dll_sha256": "36f6607d1ee3bf9424274011c322c275b8fdb4d87e05e95f4285a47e28fec3fd",
+      "exports": {
+        "mq_process_v1": 6448,
+        "mq_query_v1": 8304,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "4b5d45c6e535aa57b40ba484c6db269c4d5313a1eaa63c38f668752fafcfbc26",
+      "identity_schema": 3,
+      "query_descriptor_rva": 12296,
+      "imports_absent": true,
+      "context_words": 102,
+      "state_words": 7,
+      "parameter_words": 5
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/held-out/mq/llvm-O3/llvm.dll",
+      "dll_sha256": "1a33f8d1e0d2e526059fdb4ff356f8ae3777c640d43b7f1fdb2f489c4fa4da5a",
+      "exports": {
+        "mq_process_v1": 5968,
+        "mq_query_v1": 6864,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "4b5d45c6e535aa57b40ba484c6db269c4d5313a1eaa63c38f668752fafcfbc26",
+      "identity_schema": 3,
+      "query_descriptor_rva": 8200,
+      "imports_absent": true,
+      "context_words": 102,
+      "state_words": 7,
+      "parameter_words": 5
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/held-out/mq/native-allocated-O3/native-allocated.dll",
+      "dll_sha256": "1d593529902387efbaa8f42a5fcf98123aacc799f623025c8835eacc4fb6cb7f",
+      "exports": {
+        "mq_process_v1": 5696,
+        "mq_query_v1": 7376,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "4b5d45c6e535aa57b40ba484c6db269c4d5313a1eaa63c38f668752fafcfbc26",
+      "identity_schema": 3,
+      "query_descriptor_rva": 7384,
+      "imports_absent": true,
+      "context_words": 102,
+      "state_words": 7,
+      "parameter_words": 5
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/held-out/mq/native-O3/native.dll",
+      "dll_sha256": "cc42d973fd563ee11b6209651bc8e52ef89769d2b2f9bf3276003616d9eeac72",
+      "exports": {
+        "mq_process_v1": 6134,
+        "mq_query_v1": 8256,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "4b5d45c6e535aa57b40ba484c6db269c4d5313a1eaa63c38f668752fafcfbc26",
+      "identity_schema": 3,
+      "query_descriptor_rva": 8264,
+      "imports_absent": true,
+      "context_words": 102,
+      "state_words": 7,
+      "parameter_words": 5
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/rate/mq/llvm-O0/llvm.dll",
+      "dll_sha256": "58b80bbf8ac9e3c7c496fef0c1446a86806bc785466e0dd8cfaa3c0e7d794dc7",
+      "exports": {
+        "mq_process_v1": 4240,
+        "mq_query_v1": 4480,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "87280181d16198a48de287468e0e80f7eac344242fdb0c129ff9b0898729724f",
+      "identity_schema": 1,
+      "query_descriptor_rva": 8200,
+      "imports_absent": true,
+      "context_words": 9,
+      "state_words": 0,
+      "parameter_words": 0
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/rate/mq/llvm-O3/llvm.dll",
+      "dll_sha256": "c3ed4b005aef0257266409549ddc15a9679139623f3347a4127eb177e7e4c8c4",
+      "exports": {
+        "mq_process_v1": 4208,
+        "mq_query_v1": 4400,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "87280181d16198a48de287468e0e80f7eac344242fdb0c129ff9b0898729724f",
+      "identity_schema": 1,
+      "query_descriptor_rva": 8200,
+      "imports_absent": true,
+      "context_words": 9,
+      "state_words": 0,
+      "parameter_words": 0
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/rate/mq/native-allocated-O3/native-allocated.dll",
+      "dll_sha256": "21cf742a255274c2b096d79079dd11c15d29b401e236d2cd46a784f8ae1ccbd8",
+      "exports": {
+        "mq_process_v1": 4174,
+        "mq_query_v1": 4320,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "87280181d16198a48de287468e0e80f7eac344242fdb0c129ff9b0898729724f",
+      "identity_schema": 1,
+      "query_descriptor_rva": 4328,
+      "imports_absent": true,
+      "context_words": 9,
+      "state_words": 0,
+      "parameter_words": 0
+    },
+    {
+      "dll": "artifacts/development-C010/attempt-02/regression/host-cooperation/rate/mq/native-O3/native.dll",
+      "dll_sha256": "26cf0c20c2f484d99e7cdda3d3dee780e8b472f74aac08a62780f0d90e986cf1",
+      "exports": {
+        "mq_process_v1": 4256,
+        "mq_query_v1": 4496,
+        "mq_tick_v1": 4096
+      },
+      "query_descriptor_sha256": "87280181d16198a48de287468e0e80f7eac344242fdb0c129ff9b0898729724f",
+      "identity_schema": 1,
+      "query_descriptor_rva": 4504,
+      "imports_absent": true,
+      "context_words": 9,
+      "state_words": 0,
+      "parameter_words": 0
+    }
+  ],
+  "scope": "Read-only inspection of retained mq DLL bytes and RIP-relative query descriptors; no new generated-code execution"
+}

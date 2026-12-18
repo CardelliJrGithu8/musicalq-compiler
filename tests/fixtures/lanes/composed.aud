@@ -1,0 +1,21 @@
+processor Memory {
+    input x: sample;
+    state z: sample = 0.0;
+    output y: sample;
+    process {
+        y = z;
+        z <- x + z * 0.5;
+    }
+}
+
+processor Chain {
+    input x: sample;
+    node left: Memory;
+    node right: Memory;
+    output y: sample;
+    process {
+        let a = left(x);
+        let b = right(a);
+        y = a - b * 0.5;
+    }
+}

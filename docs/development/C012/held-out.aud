@@ -1,0 +1,23 @@
+processor PublicEventFoldWitness {
+    input x: f32;
+    param drive: f32 = 0.5;
+    param bias: f32 = -0.0;
+    state a: f32 = 0.25;
+    state b: f32 = -0.5;
+    state count: i32 = -2;
+    state choose: bool = false;
+    output y: f32;
+    process {
+        let next_a = b + drive;
+        let next_b = a - bias;
+        let stepped = to_f32(count) * 0.125;
+        let scaled = x * drive;
+        let mixed = scaled + stepped;
+        let selected = select(choose, a, b);
+        y = selected + mixed;
+        a <- next_a;
+        b <- next_b;
+        count <- count + 1;
+        choose <- !choose;
+    }
+}

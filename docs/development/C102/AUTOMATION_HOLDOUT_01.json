@@ -1,0 +1,297 @@
+{
+  "schema": "musicalqcompiler.audio-automation",
+  "version": 1,
+  "status": "C102_SOURCE_DATA_PROPOSED",
+  "workload_id": "math-voice-four-voice-v1",
+  "role": "predeclared-evaluation",
+  "evaluation_blinded": false,
+  "role_policy": "development may inform candidate selection; predeclared evaluation assessed after candidate and acceptance criteria freeze",
+  "source": {
+    "path": "examples/math_voice.aud",
+    "sha256": "a1a77b9665672885d09b80c7988eeab53909bb58e4e8845809c7443b9d74d448",
+    "bytes": 692
+  },
+  "entry": "MathVoice",
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "frames": 16384,
+  "parameter_word_encoding": "raw IEEE754 binary32; hexadecimal u32; future bytes little-endian",
+  "initial_parameter_words": [
+    "0x3f800000",
+    "0x00000000",
+    "0x43250000",
+    "0x3d800000",
+    "0x00000000",
+    "0x00000000",
+    "0x43778000",
+    "0x3e000000",
+    "0x3f800000",
+    "0x00000000",
+    "0x43b90000",
+    "0x3d800000",
+    "0x00000000",
+    "0x00000000",
+    "0x43f78000",
+    "0x3e000000",
+    "0x3f000000"
+  ],
+  "initial_persistent_words": [
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000001",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000001",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000001",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000001"
+  ],
+  "persistent_initialization": "source defaults via existing preparation/repreparation only; no state_mut or injected nondefault state",
+  "parameter_initialization": "install the complete parameter vector with parameters_mut() after preparation and before processing",
+  "event_semantics": "apply in sequence before processing the addressed absolute frame; instantaneous step; no interpolation",
+  "equal_frame_order": "ascending sequence, never deduplicate or sort by parameter",
+  "rest_semantics": "on==off excludes the voice contribution and holds persistent state; reactivation continues held state; no physical instruction-skipping, lazy-execution or processing-cost guarantee",
+  "events": [
+    {
+      "sequence": 0,
+      "frame": 63,
+      "parameter_name": "MathVoice.v[1].on",
+      "parameter_index": 4,
+      "type": "f32",
+      "value_bits": "0x3f800000",
+      "value_decimal": "1",
+      "label": "voice1-join"
+    },
+    {
+      "sequence": 1,
+      "frame": 513,
+      "parameter_name": "MathVoice.v[3].on",
+      "parameter_index": 12,
+      "type": "f32",
+      "value_bits": "0x3f800000",
+      "value_decimal": "1",
+      "label": "voice3-join"
+    },
+    {
+      "sequence": 2,
+      "frame": 1537,
+      "parameter_name": "MathVoice.v[0].pitch",
+      "parameter_index": 2,
+      "type": "f32",
+      "value_bits": "0x43390000",
+      "value_decimal": "185",
+      "label": "voice0-rise"
+    },
+    {
+      "sequence": 3,
+      "frame": 3073,
+      "parameter_name": "MathVoice.v[2].on",
+      "parameter_index": 8,
+      "type": "f32",
+      "value_bits": "0x00000000",
+      "value_decimal": "0",
+      "label": "voice2-rest"
+    },
+    {
+      "sequence": 4,
+      "frame": 4097,
+      "parameter_name": "MathVoice.v[1].velocity",
+      "parameter_index": 7,
+      "type": "f32",
+      "value_bits": "0x3e400000",
+      "value_decimal": "0.1875",
+      "label": "voice1-stronger"
+    },
+    {
+      "sequence": 5,
+      "frame": 5001,
+      "parameter_name": "MathVoice.v[3].pitch",
+      "parameter_index": 14,
+      "type": "f32",
+      "value_bits": "0x44098000",
+      "value_decimal": "550",
+      "label": "voice3-rise"
+    },
+    {
+      "sequence": 6,
+      "frame": 6145,
+      "parameter_name": "MathVoice.v[0].on",
+      "parameter_index": 0,
+      "type": "f32",
+      "value_bits": "0x00000000",
+      "value_decimal": "0",
+      "label": "voice0-rest"
+    },
+    {
+      "sequence": 7,
+      "frame": 7167,
+      "parameter_name": "MathVoice.v[2].pitch",
+      "parameter_index": 10,
+      "type": "f32",
+      "value_bits": "0x43dc0000",
+      "value_decimal": "440",
+      "label": "resting-voice2-retune"
+    },
+    {
+      "sequence": 8,
+      "frame": 7167,
+      "parameter_name": "MathVoice.v[2].on",
+      "parameter_index": 8,
+      "type": "f32",
+      "value_bits": "0x3f800000",
+      "value_decimal": "1",
+      "label": "voice2-reactivate"
+    },
+    {
+      "sequence": 9,
+      "frame": 8193,
+      "parameter_name": "MathVoice.v.gain",
+      "parameter_index": 16,
+      "type": "f32",
+      "value_bits": "0x3ec00000",
+      "value_decimal": "0.375",
+      "label": "shared-gain-down"
+    },
+    {
+      "sequence": 10,
+      "frame": 9215,
+      "parameter_name": "MathVoice.v[1].pitch",
+      "parameter_index": 6,
+      "type": "f32",
+      "value_bits": "0x43a50000",
+      "value_decimal": "330",
+      "label": "duplicate-intermediate"
+    },
+    {
+      "sequence": 11,
+      "frame": 9215,
+      "parameter_name": "MathVoice.v[1].pitch",
+      "parameter_index": 6,
+      "type": "f32",
+      "value_bits": "0x435c0000",
+      "value_decimal": "220",
+      "label": "duplicate-final"
+    },
+    {
+      "sequence": 12,
+      "frame": 10241,
+      "parameter_name": "MathVoice.v[0].pitch",
+      "parameter_index": 2,
+      "type": "f32",
+      "value_bits": "0x43778000",
+      "value_decimal": "247.5",
+      "label": "resting-voice0-retune"
+    },
+    {
+      "sequence": 13,
+      "frame": 10241,
+      "parameter_name": "MathVoice.v[0].on",
+      "parameter_index": 0,
+      "type": "f32",
+      "value_bits": "0x3f800000",
+      "value_decimal": "1",
+      "label": "voice0-reactivate"
+    },
+    {
+      "sequence": 14,
+      "frame": 11263,
+      "parameter_name": "MathVoice.v[3].on",
+      "parameter_index": 12,
+      "type": "f32",
+      "value_bits": "0x00000000",
+      "value_decimal": "0",
+      "label": "voice3-rest"
+    },
+    {
+      "sequence": 15,
+      "frame": 12289,
+      "parameter_name": "MathVoice.v[1].velocity",
+      "parameter_index": 7,
+      "type": "f32",
+      "value_bits": "0x3d800000",
+      "value_decimal": "0.0625",
+      "label": "voice1-softer"
+    },
+    {
+      "sequence": 16,
+      "frame": 13311,
+      "parameter_name": "MathVoice.v[3].pitch",
+      "parameter_index": 14,
+      "type": "f32",
+      "value_bits": "0x44250000",
+      "value_decimal": "660",
+      "label": "resting-voice3-retune"
+    },
+    {
+      "sequence": 17,
+      "frame": 14337,
+      "parameter_name": "MathVoice.v[3].on",
+      "parameter_index": 12,
+      "type": "f32",
+      "value_bits": "0x3f800000",
+      "value_decimal": "1",
+      "label": "voice3-reactivate"
+    },
+    {
+      "sequence": 18,
+      "frame": 15359,
+      "parameter_name": "MathVoice.v[2].pitch",
+      "parameter_index": 10,
+      "type": "f32",
+      "value_bits": "0x43b90000",
+      "value_decimal": "370",
+      "label": "voice2-return"
+    },
+    {
+      "sequence": 19,
+      "frame": 16001,
+      "parameter_name": "MathVoice.v.gain",
+      "parameter_index": 16,
+      "type": "f32",
+      "value_bits": "0x3e800000",
+      "value_decimal": "0.25",
+      "label": "shared-gain-final"
+    },
+    {
+      "sequence": 20,
+      "frame": 16319,
+      "parameter_name": "MathVoice.v[0].on",
+      "parameter_index": 0,
+      "type": "f32",
+      "value_bits": "0x00000000",
+      "value_decimal": "0",
+      "label": "voice0-final-rest"
+    }
+  ],
+  "summary": {
+    "events": 21,
+    "first_event_frame": 63,
+    "last_event_frame": 16319,
+    "max_events_per_call_by_block_frames": {
+      "64": 2,
+      "256": 2,
+      "4096": 6
+    },
+    "ordered_same_frame_same_parameter_duplicates": 1
+  },
+  "provenance": {
+    "kind": "repository-authored synthetic automation",
+    "external_pcm_included": false,
+    "third_party_pcm_license_asserted": false,
+    "blind_or_secret_holdout_claim": false
+  },
+  "qualification": {
+    "source_intake_passed": false,
+    "compiled": false,
+    "numerical_oracle_generated": false,
+    "dsp_executed": false,
+    "benchmark_measured": false
+  }
+}

@@ -1,0 +1,11 @@
+processor LeakyIntegrator {
+    input x: sample;
+    param mix: f32 = 0.1;
+    state z: sample = 0.0;
+    output y: sample;
+    process {
+        let next = z + mix * (x - z);
+        y = next;
+        z <- next;
+    }
+}

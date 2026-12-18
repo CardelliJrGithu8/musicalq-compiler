@@ -1,0 +1,790 @@
+{
+  "active_C104_capacity_bytes": 100663296,
+  "basis": [
+    {
+      "path": "C:\\Users\\profe\\.codex\\worktrees\\c35\\MusicalQCompiler\\scripts\\c054_resources.py",
+      "sha256": "3e3d8dd3859d0a4ba47507896f98f92879705c47cdb3efd287f617b20cd75146"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C053\\CLOSURE_02.json",
+      "sha256": "4adbedefc1a7363994e9cb34992bf1e8fc0f4df865254e19e3351ab05dd28769"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C053\\FAILED_01.json",
+      "sha256": "441733d3103936f763b4439f0f11511fe9a0b61a4adc3c5f3e943e4f9a0674f1"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C053\\FINAL_CHECK_02.json",
+      "sha256": "998d915718ffbc89ec925d71fa45e3a861dd3c37f47768114de1b4b0be828274"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C053\\RESOURCE_INTAKE_01.json",
+      "sha256": "16edf1cfaf7d5efed9d5c00888333aa0a3c99d20e29b735aeb63a2907bb05827"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C053\\qualify.py",
+      "sha256": "3a9629e5a44aaf9dacfb39034d19b1c8002ee680f1cf666c4bf23bcc0155f704"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C053\\qualify_02.py",
+      "sha256": "b9043709358b76ff73032f74a2049a39a3b50d6c7f3a2c90894176424d12b568"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C055\\FINAL_CHECK_01.json",
+      "sha256": "d550f51ee304d73374dcd5a3be5f5e980ede71a79a6c71784f81772ff7454643"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C055\\qualify_01.py",
+      "sha256": "3c28a30b1e51109398d013ebe6003d2a7e111f3911b2fa6f3d3652fc5528e2d5"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C057\\CHECKOUT_01.json",
+      "sha256": "7906e8215e7e2249e8ed5ac0f18d1b419a3297fecb6c91bfa65f0f0976a74d0f"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C057\\FINAL_CHECK_01.json",
+      "sha256": "eda5e590a36bdb698893fc91c8efb1e18f4f7e54ca20f3acb20ad7e1dd11d581"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C057\\bootstrap_02.py",
+      "sha256": "35161e6763a17c8aeee910cde2008a81a7c64b9d0323b115249b47532ecf68b9"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C057\\qualify_01.py",
+      "sha256": "5aa8b8a10b5062b490d4c7a59702653d832848c3cbf8357673cf2095bb9bc6dc"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C060\\CHECKOUT_01.json",
+      "sha256": "459e7665bfcd4c246352f8b90d698550bd399d47b074b721e18ec2b61c12429a"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C060\\CHECKOUT_02.json",
+      "sha256": "0ff83c81261af857002c8a03a51c500cee3ab11a62b1319ed34eec5dbdec3ecc"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C060\\FINAL_CHECK_02.json",
+      "sha256": "fc3002b666d95a5d340a38503431ae643ffd4011ce59dfcae48c66f068f72e25"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C060\\c060_context_01.py",
+      "sha256": "6613081750445e09586fde4711d42c80e8f9275b3510f0cf88ca950f4e150c40"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C060\\c060_context_02.py",
+      "sha256": "9883929b8f56aa6fd14e19c45a30b7d6080a55e9aa4c2c5b3791c2ef8c75d793"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C064\\CHECKOUT_01.json",
+      "sha256": "0dd399cd8869ff20b2cf7cfbdc11a39110f0a3ab3ace0be35243d1b9d51834cd"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C064\\CHECKOUT_02.json",
+      "sha256": "bbb1b907b20d03aebbd1c3a9e525a978d7e915855adc3a80af7fe8af78ef70a5"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C064\\FAILED_BASELINE_02.json",
+      "sha256": "76ab4488fb5a0927e557f9f1a5d80725b650a7c5d51758ab4db23835609e3f3e"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C064\\FINAL_CHECK_03.json",
+      "sha256": "e5d4b16937b8d84aaa0e8f0f966860dff902c26a56db4dbe7ef5a18521fb232a"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C064\\c064_context_01.py",
+      "sha256": "d577dac85b7da0ac39c1cd08117d45214d9abb52972a0c5f6381e47c59c2eb45"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C064\\c064_context_02.py",
+      "sha256": "303ee16b4bb3082459fbdedd64a657bdbf2f720ab8f94599d9215011f9be4990"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C074\\recovery-02\\FLAT_BASELINE_02.json",
+      "sha256": "ea894d45db7e6996e19631ed266f35796eeb52befd5caf35770a70927a7e100e"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C084\\RETAINED_C083_01.json",
+      "sha256": "ecc400d8e9f504e5b04c39a079cbf4e38e64df04c68c8fed665fdc14370ee6b4"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C085\\REUSE_INPUTS_01.json",
+      "sha256": "8d40398b804b51e0163fc589f56baefd557d20fd59d23516194eebe004d5928f"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C086\\INPUTS_01.json",
+      "sha256": "450b4a84bfadf60111a1d731ba92a96bafeae1563962a49404d8ed86c9988de6"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C087\\INPUTS_01.json",
+      "sha256": "340492e7e36811443ae2b8703f04cee8f6b0c39bb805bb700843b7adf25029d8"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C088\\INPUTS_01.json",
+      "sha256": "0728d3acc31743adc4888485e2392edf511839a34b0e3745fb1bfd6944df8a80"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C089\\INPUTS_01.json",
+      "sha256": "c30fe1a9256abece3a3ec80f7c965b7d961e1bf9ff74b99bb919eef9dfad2e62"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C090\\INPUTS_01.json",
+      "sha256": "2699859259453505c00acea86532f5b4ca3a9c52503de4557eb8181db7483de1"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C091\\INPUTS_01.json",
+      "sha256": "fecc1779416eacba629f160f351c78ff3fea5a4597ecaea41ca8d087500b8080"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C092\\INPUTS_01.json",
+      "sha256": "058d33cd3fa7c84662ee456511c45c9b9e045fc807f8e8577b2e62456735b5a3"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C093\\INPUTS_01.json",
+      "sha256": "6278bc960ea9663c6720e3bcc927556c226493f2a81949a9cadc7e2932cc100c"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C094\\INPUTS_01.json",
+      "sha256": "f485b688c981e41b6d5f64ea69bddde0600564df92d04944bd7cff274c4b44ae"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C095\\CLOSED_01.json",
+      "sha256": "026ba2f2debc12fb22b48d8172ae16b425de02086b4691ec877ae47dd3e538be"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C095\\INPUTS_01.json",
+      "sha256": "722703699a466579981922b6aa41c78383bd870bf2489d6471ecc9099fec7025"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C096\\CLOSED_01.json",
+      "sha256": "263b6b757d422c205551ad55339e80010aff17cad515fd16f76802a91bd5f077"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C097\\CLOSED_01.json",
+      "sha256": "19639f6abe734f3cde33e1f33ce3817dbbdf133d14a65c45044eed77e6bd0ff3"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C098\\CLOSED_01.json",
+      "sha256": "05a1ff79ce93d53b7490874aa75cb5316dcdbe04bc5c14ff2160fa050f2db012"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C099\\CLOSED_01.json",
+      "sha256": "ebc28058a05d18b870ff31e4689732f5783007a998381c8995e15b92c052e20a"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\CLOSED_01.json",
+      "sha256": "3932d895d5a648557daab6de29db7d545634821ebc882c1924c12ac2baf449f1"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C101\\CLOSED_01.json",
+      "sha256": "aedaa1002b394944fb2246ccfccb479c8a23668ca4008539b75e038a4637a96a"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C103\\CLOSED_01.json",
+      "sha256": "b642cfdfb81da578007d04d16805b6a3fcc629e6d9abcb8dfacae88b81ef1e0c"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_SEAL_DATA_REVIEW_03.md",
+      "sha256": "c8aedc9e33a63011e59e1facb421aef09023e5cf3346105fbb45f01e9d8108a5"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\RESOURCE_ACCOUNTING_REVIEW_02.md",
+      "sha256": "76888aea0631d83d4e1e62109e04523405143df538382f14cc55e5f3b1968876"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\RESOURCE_ACCOUNTING_REVIEW_03.md",
+      "sha256": "6c77a314b23e1ea68d86ea341a5fe4b4b27316078f96f6c22cf782db6ba15444"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\RESOURCE_MODEL_REVIEW_01.md",
+      "sha256": "f08e4d07009377a23cc8ecfed3bcef5be655d37ddc1a306504ba3576f9c5de4b"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\RESOURCE_OBLIGATION_MODEL_03.md",
+      "sha256": "375af7a059390d11658605e49b8ca35991dab2563ded643c4dfe8bc6b4f8d9ae"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\RESOURCE_WALK_SOURCE_FINDING_03.json",
+      "sha256": "2cf8b18a2cc9eed64f8eb1ebc0ebb58299cd256f8d4e8c6994f23a69311afd50"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\SEAL_SOURCE_FINDINGS_03.json",
+      "sha256": "dff28f478119c176b6718145718884fdcf40a4326a16b2d0a0c88b01acca14b6"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\checkout-capacity-03\\FAILED_03.json",
+      "sha256": "63aa1f90ced75e26ab456f23f269cf8f908dfca6431a6b056e8a9a93a4d5423c"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\seal_checkout_capacity_03.py",
+      "sha256": "1fb96ca62a34dbbd842890705de1ef2e64a825868b85bbe2dea9cc7d4f2283a9"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C074\\recovery-02\\RESERVE_POLICY_08.json",
+      "sha256": "06f76bec8dfcd16bae45520e10c1d495a7088ee002ff0c487d812f061d862ca2"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c083_validate.py",
+      "sha256": "5847c59f9d9755cc4f7771f64e2dc0d3634c07652a6a6d428cf58f1f3e8fbba5"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c085_validate.py",
+      "sha256": "3ebba418ba452745efb946c3fb32eb56e4f8b85356d4f0d41af1f37a773921d2"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c086_validate.py",
+      "sha256": "59a8b0bcf7fd9f139116389cd23979a452e9ff3dd6408b3ed828499fb45ba067"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c087_validate.py",
+      "sha256": "6bea902b9e0deddf5090c6de6b7da93775e1e7ca119cf0197d2bcda318c1bbf7"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c088_validate.py",
+      "sha256": "b6ca579f8174022c39a60aa3e302a9f255c3d2bbad58f10b8854bd75ec57d18c"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c089_validate.py",
+      "sha256": "deb4401f295fb6996901758be0bf062804b904dd645485ed20291d663fcc84cc"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c090_validate.py",
+      "sha256": "456555140de8a55402a444cee4216c52d910ab16ea6935336c506d2a2bccec9d"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c091_validate.py",
+      "sha256": "e21ed74468890bd3aa19cb525802ea7b58071cd6322d6413ecd473a22e73e444"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c092_validate.py",
+      "sha256": "b4551a41905e9795e19e0b32d58624c6691e30c827a9b833bc35add0ba3e1434"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c093_validate.py",
+      "sha256": "7d1e952222421155f4b2f1b83ac394c4e8504f088192ea386cbb292756b15cbe"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c094_validate.py",
+      "sha256": "fefb5e8ead8b5edab57cdadf8574950842e77a307c0cd4ae3870aa4cc00b0dec"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c095_validate.py",
+      "sha256": "dead62add6bfd51cd8d51e306d603114b75d7c222b262751137a9c70927a898e"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c096_validate.py",
+      "sha256": "d5ec313b0a2cbc4dbd020b7e58858835bb2859ed4a376319feb942bdd1fcd381"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c097_validate.py",
+      "sha256": "ac06e42436691376bbb1deee867ee6428e4375e273ac9c5e36c59d2bcba64946"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c098_validate.py",
+      "sha256": "76b3283b64d4dcf1e196d1c7d7d2a51d02a05c8b89f8b716dea6bd233840dbff"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c099_validate.py",
+      "sha256": "c8cd72d3f9a0896abf3a3cc32af035ffbbb2e043105fe4cb4bdf9b83145e8b6a"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c100_validate.py",
+      "sha256": "896a237f8ed4fb2ec3e17b74d09ed4a04caeb0af407ce54b563c4c4b1a3b4a17"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c101_validate.py",
+      "sha256": "20443b7548d5fba2d976b2524af6d09766eefa394c99949ad4bb30dba7db9bf5"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c103_validate.py",
+      "sha256": "4afa507d67bd9d15778f333bc934d198505ea1a3c6603eda2d48a69c9d2cc55a"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c104_validate.py",
+      "sha256": "375814214402519e151e058d33564c08237f4f22b39632ba5bf4a848c1dd5ef4"
+    }
+  ],
+  "contingency_bytes": 68719476736,
+  "credit_bytes": 21770676256,
+  "era_predicates": [
+    {
+      "credit_bytes": 17999775627,
+      "era": "C083",
+      "error": "free disk below unchanged inherited holds plus C083 additions",
+      "original_required_c_bytes": 96288217021,
+      "required_c_bytes": 78288441394
+    },
+    {
+      "credit_bytes": 18173244811,
+      "era": "C085",
+      "error": "C085 actual free disk below inherited holds plus new three pools",
+      "original_required_c_bytes": 96623761341,
+      "required_c_bytes": 78450516530
+    },
+    {
+      "credit_bytes": 18240353675,
+      "era": "C086",
+      "error": "C086 actual free disk below inherited holds plus output and temporary pools",
+      "original_required_c_bytes": 96757979069,
+      "required_c_bytes": 78517625394
+    },
+    {
+      "credit_bytes": 18307462539,
+      "era": "C087",
+      "error": "C087 actual free disk below inherited holds plus output and temporary pools",
+      "original_required_c_bytes": 96892196797,
+      "required_c_bytes": 78584734258
+    },
+    {
+      "credit_bytes": 18374571403,
+      "era": "C088",
+      "error": "C088 actual free disk below inherited holds plus output and temporary pools",
+      "original_required_c_bytes": 97026414525,
+      "required_c_bytes": 78651843122
+    },
+    {
+      "credit_bytes": 18441680267,
+      "era": "C089",
+      "error": "C089 actual free disk below inherited holds plus output and temporary pools",
+      "original_required_c_bytes": 97160632253,
+      "required_c_bytes": 78718951986
+    },
+    {
+      "credit_bytes": 18508789131,
+      "era": "C090",
+      "error": "C090 actual free disk below inherited holds plus output and temporary pools",
+      "original_required_c_bytes": 97294849981,
+      "required_c_bytes": 78786060850
+    },
+    {
+      "credit_bytes": 18575897995,
+      "era": "C091",
+      "error": "C091 actual free disk below inherited holds plus output and temporary pools",
+      "original_required_c_bytes": 97429067709,
+      "required_c_bytes": 78853169714
+    },
+    {
+      "credit_bytes": 18643006859,
+      "era": "C092",
+      "error": "C092 actual free disk below inherited holds plus output and temporary pools",
+      "original_required_c_bytes": 97563285437,
+      "required_c_bytes": 78920278578
+    },
+    {
+      "credit_bytes": 18710115723,
+      "era": "C093",
+      "error": "C093 actual free disk below inherited holds plus output and temporary pools",
+      "original_required_c_bytes": 97697503165,
+      "required_c_bytes": 78987387442
+    },
+    {
+      "credit_bytes": 18711164299,
+      "era": "C094",
+      "error": "C094 free disk below inherited holds plus new capture/temp capacity",
+      "original_required_c_bytes": 97715328957,
+      "required_c_bytes": 79004164658
+    },
+    {
+      "credit_bytes": 18712212875,
+      "era": "C095",
+      "error": "C095 free disk below inherited holds plus32MiB output/1MiB temp",
+      "original_required_c_bytes": 97749931965,
+      "required_c_bytes": 79037719090
+    },
+    {
+      "credit_bytes": 18713261451,
+      "era": "C096",
+      "error": "C096 free disk below inherited holds plus32MiB output/1MiB temp",
+      "original_required_c_bytes": 97784534973,
+      "required_c_bytes": 79071273522
+    },
+    {
+      "credit_bytes": 19997474115,
+      "era": "C097",
+      "error": "C097 free disk below all old holds plus2GiB build/64MiB output/64MiB temp",
+      "original_required_c_bytes": 100066236349,
+      "required_c_bytes": 80068762234
+    },
+    {
+      "credit_bytes": 21191096488,
+      "era": "C098",
+      "error": "C098 free disk below all old holds plus2GiB build/64MiB output/64MiB temp",
+      "original_required_c_bytes": 102347937725,
+      "required_c_bytes": 81156841237
+    },
+    {
+      "credit_bytes": 21489841320,
+      "era": "C099",
+      "error": "C099 free disk below all old holds plus256MiB build/64MiB output/64MiB temp",
+      "original_required_c_bytes": 102750590909,
+      "required_c_bytes": 81260749589
+    },
+    {
+      "credit_bytes": 21635024552,
+      "era": "C100",
+      "error": "C100 free disk below inherited holds plus128MiB build/32MiB output/32MiB temp",
+      "original_required_c_bytes": 102951917501,
+      "required_c_bytes": 81316892949
+    },
+    {
+      "credit_bytes": 21709123104,
+      "era": "C101",
+      "error": "C101 free disk below retained holds plus128MiB build/32MiB output/32MiB temp",
+      "original_required_c_bytes": 103153244093,
+      "required_c_bytes": 81444120989
+    },
+    {
+      "credit_bytes": 21770676256,
+      "era": "C103",
+      "error": "retained holds plus C102 metadata and C10364/16/16MiB",
+      "original_required_c_bytes": 103254955965,
+      "required_c_bytes": 81484279709
+    },
+    {
+      "credit_bytes": 21770676256,
+      "era": "C104",
+      "error": "retained holds plus C104 additional96MiB",
+      "original_required_c_bytes": 103355619261,
+      "required_c_bytes": 81584943005
+    }
+  ],
+  "execution_authorized": false,
+  "existing_caps_changed": false,
+  "inherited_policy": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\RESOURCE_POLICY_02.json",
+    "sha256": "12034cdf3e81f19f8a1f90ee296fad7bbce47f91fceedb39733437354039155d"
+  },
+  "old_results_relabelled": false,
+  "original_required_c_bytes": 103355619261,
+  "physical_deletion_authorized": false,
+  "previous_build_credit_reapplied": false,
+  "remaining_percentage_floor": null,
+  "required_c_bytes": 81584943005,
+  "required_d_bytes": 4294967296,
+  "retention_seals": [
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_CURRENT_SEAL_03.json",
+      "sha256": "74925003f682a0e7c27e44b961e3d2a88951440232b7fa98de673351da886263"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json",
+      "sha256": "11e706c6c9e1b340b8d0dd619ba6a3b0ee49ee38df468ae1377f5c74eb4558b3"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\checkout-capacity-04\\INDEX_04.json",
+      "sha256": "fff395b261fe86d86b571d0aa4ce5356709e3f7f9183eaa7af07c1331d928830"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\checkout-capacity-04\\C057_CURRENT_04.json",
+      "sha256": "27a9c089401464a87fc585d88052de2b56a71496e63d2aa34547dea61877c17f"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\checkout-capacity-04\\C060_CURRENT_04.json",
+      "sha256": "15525bbde454715f78265a6be9bdf54b5437053cdad7bc69915c4ebfaecf9c43"
+    },
+    {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\checkout-capacity-04\\C064_CURRENT_04.json",
+      "sha256": "6107d2af12b3a566e0746947a7b892ed20fe29aea26cd6dd52b9568f99a3cfea"
+    }
+  ],
+  "retired_roots_future_writes_authorized": false,
+  "retirement_groups": [
+    {
+      "capacity_bytes": 5368709120,
+      "credit_bytes": 5368709120,
+      "id": "C053-failed-attempt01-build-and-temp",
+      "introduced_era": 53,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\RESOURCE_POLICY_02.json"
+    },
+    {
+      "capacity_bytes": 1073741824,
+      "credit_bytes": 1073741824,
+      "id": "C055-temp",
+      "introduced_era": 55,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\RESOURCE_POLICY_02.json"
+    },
+    {
+      "capacity_bytes": 1073741824,
+      "credit_bytes": 1073741824,
+      "id": "C057-temp",
+      "introduced_era": 57,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\RESOURCE_POLICY_02.json"
+    },
+    {
+      "capacity_bytes": 1073741824,
+      "credit_bytes": 1073741824,
+      "id": "C060-shared-temp",
+      "introduced_era": 60,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\RESOURCE_POLICY_02.json"
+    },
+    {
+      "capacity_bytes": 1073741824,
+      "credit_bytes": 1073741824,
+      "id": "C064-shared-temp",
+      "introduced_era": 64,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\RESOURCE_POLICY_02.json"
+    },
+    {
+      "capacity_bytes": 5368709120,
+      "credit_bytes": 5294234406,
+      "id": "C053-success02-build",
+      "introduced_era": 53,
+      "retained_bytes": 74474714,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 2147483648,
+      "credit_bytes": 1242436175,
+      "id": "C083-build",
+      "introduced_era": 83,
+      "retained_bytes": 905047473,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 39251456,
+      "id": "C085-build",
+      "introduced_era": 85,
+      "retained_bytes": 27857408,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 2147483648,
+      "credit_bytes": 1217103800,
+      "id": "C097-build",
+      "introduced_era": 97,
+      "retained_bytes": 930379848,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 2147483648,
+      "credit_bytes": 1126513509,
+      "id": "C098-build",
+      "introduced_era": 98,
+      "retained_bytes": 1020970139,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 268435456,
+      "credit_bytes": 231635968,
+      "id": "C099-build",
+      "introduced_era": 99,
+      "retained_bytes": 36799488,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 134217728,
+      "credit_bytes": 111628800,
+      "id": "C100-build",
+      "introduced_era": 100,
+      "retained_bytes": 22588928,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 134217728,
+      "credit_bytes": 40544120,
+      "id": "C101-build",
+      "introduced_era": 101,
+      "retained_bytes": 93673608,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 44775936,
+      "id": "C103-build",
+      "introduced_era": 103,
+      "retained_bytes": 22332928,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\BUILD_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C083-temporary",
+      "introduced_era": 83,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C084-temporary",
+      "introduced_era": 84,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C085-temporary",
+      "introduced_era": 85,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C086-temporary",
+      "introduced_era": 86,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C087-temporary",
+      "introduced_era": 87,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C088-temporary",
+      "introduced_era": 88,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C089-temporary",
+      "introduced_era": 89,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C090-temporary",
+      "introduced_era": 90,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C091-temporary",
+      "introduced_era": 91,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C092-temporary",
+      "introduced_era": 92,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C093-temporary",
+      "introduced_era": 93,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 1048576,
+      "credit_bytes": 1048576,
+      "id": "C094-temporary",
+      "introduced_era": 94,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 1048576,
+      "credit_bytes": 1048576,
+      "id": "C095-temporary",
+      "introduced_era": 95,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 1048576,
+      "credit_bytes": 1048576,
+      "id": "C096-temporary",
+      "introduced_era": 96,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C097-temporary",
+      "introduced_era": 97,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C098-temporary",
+      "introduced_era": 98,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 67108864,
+      "credit_bytes": 67108864,
+      "id": "C099-temporary",
+      "introduced_era": 99,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 33554432,
+      "credit_bytes": 33554432,
+      "id": "C100-temporary",
+      "introduced_era": 100,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 33554432,
+      "credit_bytes": 33554432,
+      "id": "C101-temporary",
+      "introduced_era": 101,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 16777216,
+      "credit_bytes": 16777216,
+      "id": "C103-temporary",
+      "introduced_era": 103,
+      "retained_bytes": 0,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\TEMPORARY_CAPACITY_CURRENT_SEAL_03.json"
+    },
+    {
+      "capacity_bytes": 1073741824,
+      "credit_bytes": 777994067,
+      "id": "C057-checkout",
+      "introduced_era": 57,
+      "retained_bytes": 295747757,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\checkout-capacity-04\\C057_CURRENT_04.json"
+    },
+    {
+      "capacity_bytes": 1073741824,
+      "credit_bytes": 480221124,
+      "id": "C060-checkout",
+      "introduced_era": 60,
+      "retained_bytes": 593520700,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\checkout-capacity-04\\C060_CURRENT_04.json"
+    },
+    {
+      "capacity_bytes": 1073741824,
+      "credit_bytes": 474104575,
+      "id": "C064-checkout",
+      "introduced_era": 64,
+      "retained_bytes": 599637249,
+      "seal_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\checkout-capacity-04\\C064_CURRENT_04.json"
+    }
+  ],
+  "schema": "C104-prospective-resource-policy-v3",
+  "scope": "Prospective unused capacity only; all actual retained bytes, prior failures, current physical caps, active writers and full contingency remain charged. No output-pool credit. Reopening any retired domain needs new funded authority.",
+  "status": "PROSPECTIVE_UNUSED_CAPACITY_RETIREMENT"
+}

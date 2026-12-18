@@ -1,0 +1,11 @@
+table preserved: f32[2] = [1.0, -2.0];
+
+processor Passthrough {
+    input i: sample;
+    output a: sample;
+    output b: sample;
+    process {
+        a = i;
+        b = i;
+    }
+}

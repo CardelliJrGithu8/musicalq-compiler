@@ -1,0 +1,45 @@
+{
+  "status": "HISTORICAL_EVIDENCE_PASS",
+  "source_files_bound_to_execution": 21,
+  "current_artifacts": 935,
+  "release_and_encoder_files": 32,
+  "tests": 20,
+  "timed_callbacks": 110592,
+  "tested_sources_match_git_head": null,
+  "current_source_and_release_bytes_match": false,
+  "current_source_drift": [
+    {
+      "path": "src/artifact.rs",
+      "recorded_sha256": "c574024f672bc10d1323ef05678b9609e3aeac6db96bbfdb96c408645065ff61",
+      "current_sha256": "39cbca3d5b03c992f1c5e40189dc695fe9af202512334416e72a1c5534448303"
+    },
+    {
+      "path": "src/main.rs",
+      "recorded_sha256": "f642dc711aa6981c92bf88e7b8e4c8a5d53ea3a2242b226c6f0ffb9e558350b9",
+      "current_sha256": "3cf6ec62c94e5cb09b97fa99515588f4b422e0286a6abedbce6827fcdf054571"
+    },
+    {
+      "path": "src/native.rs",
+      "recorded_sha256": "aae94226d8671457c179e7c69ed5d6cd68cc4427ef88115d0d5a3d2f5fec40b6",
+      "current_sha256": "b644e5408d3fcf07a0559e863e509d1038619cbcd511e76194312d7b0b27c0a6"
+    },
+    {
+      "path": "tests/conformance.rs",
+      "recorded_sha256": "c2f7ffc0d32ff94ae238e8167032a94627db95f51ae0cf35a3f5df170fe70299",
+      "current_sha256": "30d133d765b4e8af63e9fbb69305c8a44ef9c66599f8b488a6e1bc243ba0a70a"
+    },
+    {
+      "path": "tests/module_boundary.rs",
+      "recorded_sha256": "fb4c620dbf2188c8beb9b525e63fee4f20e0cdf406c0fa29f0ff4998ff12e6d4",
+      "current_sha256": "64a83c9f1249cca4b0a1f692f59a37196862ea432ea87256c12101ed340a5718"
+    },
+    {
+      "path": "scripts/record_development_validation.py",
+      "recorded_sha256": "5205d6e285ad541c98a9a4340aeea4212a7d2e6b40ec8f6ef0f275a1fe68df18",
+      "current_sha256": "3b2f648a73804c19b579ae30e564102f7796ade16343d30e0b2ed8eb986fe6c4"
+    }
+  ],
+  "current_release_drift": [],
+  "verified_archived_executables": [],
+  "scope": "Preserved byte/log integrity only; historical mode reports current drift explicitly. No new test/benchmark execution or broad correctness claim."
+}

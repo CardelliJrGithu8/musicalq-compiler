@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "started_utc": "2026-10-06T04:03:18.901535+00:00",
+  "bindings": {
+    "artifacts\\development-C013\\historical-executables\\audioc.exe": "f79757be360eccbcc66cc0f98527a583899869448ed603b0bd2a4377b7f321e4",
+    "docs\\development\\C013\\poly.aud": "422726ca09af2640ca4f1cecfb6930ceacf1d75d654ea90ea3708555fc2c6796",
+    "docs\\development\\C013\\BASELINE_PROTOCOL.md": "35a61d6bdb151abba829a36b00be8cdf995ada14a06cccea521000111c0715a7",
+    "docs\\development\\C013\\INDEPENDENT_REVIEW.md": "209d43745a497db32c692789bde88c8c84897a3dadf4ee2a245933cfccf5c96f"
+  },
+  "commands": [
+    {
+      "name": "inspect",
+      "argv": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C013\\historical-executables\\audioc.exe",
+        "inspect",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C013\\poly.aud"
+      ],
+      "exit_code": 0,
+      "requested_output_absent": true,
+      "stdout_sha256": "67aad9301bce558e8750100a5f03a3e6cbb821501c8b0b64a4ee9913805032f8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "native",
+      "argv": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C013\\historical-executables\\audioc.exe",
+        "build",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C013\\poly.aud",
+        "--abi",
+        "public",
+        "--backend",
+        "native",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C013\\baseline\\rejected-native"
+      ],
+      "exit_code": 1,
+      "requested_output_absent": true,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "299ba765077dbecc3bf77605713eb82f7a25c01e5aa6a3769ff53b62b231c216"
+    },
+    {
+      "name": "llvm",
+      "argv": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C013\\historical-executables\\audioc.exe",
+        "build",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C013\\poly.aud",
+        "--abi",
+        "public",
+        "--backend",
+        "llvm",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C013\\baseline\\rejected-llvm"
+      ],
+      "exit_code": 1,
+      "requested_output_absent": true,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "299ba765077dbecc3bf77605713eb82f7a25c01e5aa6a3769ff53b62b231c216"
+    }
+  ],
+  "status": "ACCEPTED_OLD_COMPILER_ADMISSION_OBSERVATION",
+  "values": 2049,
+  "states": 64,
+  "parameters": 37,
+  "context_words": 2115,
+  "legacy_native_frame": 8536,
+  "finished_utc": "2026-10-06T04:03:19.631970+00:00"
+}

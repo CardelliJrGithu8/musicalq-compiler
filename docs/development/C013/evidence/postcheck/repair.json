@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "status": "READ_ONLY_PATH_BINDING_REPAIR_DECLARED",
+  "date": "2026-10-05",
+  "bindings": {
+    "scripts/validate_c013_delivery.py": "107b7787dc05d112057be318228ab5375f2fb8650a5bf38a5f7df75c369fc754",
+    "scripts/validate_c013.py": "89fb1a2014835cd59825c06757bf0bafa054b41071900d6740e25d3705fd2130",
+    "docs/development/C013/evidence/validation.json": "c1f2ff5b4870cae4ba0593da07eabf2e3a9e47b2b4c63d0e9080e41b40796176",
+    "docs/development/C013/evidence/root-pe-check.json": "a82eabf765b708f5af0bfe6849018822df72d69bcd73681e69fdb8f512ab7b5c",
+    "docs/development/C013/evidence/postcheck/PATH_BINDING_REPAIR.md": "3ed7416de6629e4175bc3a2accb391c34c045ec60118c0a7d1b8f9e369a496b0",
+    "docs/development/C013/evidence/postcheck/rejection.json": "c74897b394d509d5944b8750cc573926f78397f9c01d6d12b13d04b5a573e0fe",
+    "docs/development/C013/evidence/postcheck/original-validator.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/development/C013/evidence/postcheck/original-validator.stderr.txt": "633228b25481733d2c93052c5f63f1980915ae20dd9f8569ba0302a1da5a5688"
+  },
+  "scope": "Independent acceptance required before first use; relative/absolute path normalization only; all frozen compiler/test/evidence artifacts retained."
+}

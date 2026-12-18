@@ -1,0 +1,33 @@
+scalar-tick-v3 FixedDelay input=true context_words=42 fp_mode=0x9fc0
+state_types [F32, F32, F32, F32, F32, F32, F32, F32, F32, F32]
+v0 = Input @ 10..20
+v1 = Parameter(0) @ 51..55
+v2 = State(0) @ 78..82
+v3 = IntConstant(1) @ 200..201
+v4 = IntConstant(1) @ 204..205
+v5 = IntBinary(Add, 3, 4) @ 202..203
+v6 = IntConstant(6) @ 242..243
+v7 = IntBinary(Sub, 6, 5) @ 244..245
+v8 = IntBinary(Mul, 5, 7) @ 239..240
+v9 = IntConstant(65536) @ 275..280
+v10 = IntConstant(65536) @ 283..288
+v11 = IntBinary(Mul, 9, 10) @ 281..282
+v12 = IntConstant(1) @ 291..292
+v13 = IntBinary(Add, 11, 12) @ 289..290
+v14 = IntNeg(13) @ 273..274
+v15 = IntNeg(14) @ 271..272
+v16 = State(9) @ 314..317
+v17 = State(1) @ 354..357
+v18 = State(2) @ 372..375
+v19 = Binary(Add, 17, 18) @ 370..371
+v20 = Binary(Add, 19, 16) @ 390..391
+v21 = Binary(Mul, 16, 1) @ 466..467
+v22 = Binary(Add, 2, 21) @ 460..461
+v23 = State(2) @ 131..138
+v24 = State(3) @ 131..138
+v25 = State(4) @ 131..138
+v26 = State(5) @ 131..138
+v27 = State(6) @ 131..138
+v28 = State(7) @ 131..138
+v29 = State(8) @ 131..138
+output v20; commits [(0, 0), (1, 0), (2, 22), (3, 23), (4, 24), (5, 25), (6, 26), (7, 27), (8, 28), (9, 29)]

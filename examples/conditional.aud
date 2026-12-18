@@ -1,0 +1,16 @@
+processor ConditionalGate {
+    input x: sample;
+    param threshold: f32 = 0.25;
+    state held: sample = 0.0;
+    output y: sample;
+    process {
+        let positive = x >= threshold;
+        let negative = x <= -threshold;
+        let audible = positive || negative;
+        let moving = audible && !(x == held);
+        let update = select(moving, true, false);
+        let next = select(update, x, held);
+        y = select(audible, next, 0.0);
+        held <- next;
+    }
+}

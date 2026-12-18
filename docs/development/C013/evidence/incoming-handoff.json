@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "status": "OWNER_FOREIGN_APPEND_PRESERVED_BEFORE_C013",
+  "path": "CODEX HANDOFF.md",
+  "archived_path": "artifacts/development-C013/initial-language-handoff.md",
+  "sha256": "8d1ebeae321d6c186e3e8a303bb846ab00830ce6f253d4019453ceba0461cebd",
+  "working_tree_change": "332 inserted Claude lines; no existing entry altered"
+}

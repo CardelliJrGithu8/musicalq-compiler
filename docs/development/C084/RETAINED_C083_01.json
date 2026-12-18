@@ -1,0 +1,2035 @@
+{
+  "audioc": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C083-01\\debug\\audioc.exe",
+    "sha256": "edfcee352678829ee526e480bc88f893389ae1ee6817782450951eb8304e8c6b"
+  },
+  "cargo_invocation": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C083-01\\cargo.invocation.json",
+    "sha256": "6941d8d23c828edfe3440254ca6e257722b0d9d2a01c00f9e4a3216acf217f8a"
+  },
+  "cargo_result": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C083-01\\cargo.result.json",
+    "sha256": "536324608e97669822b5cee4203262f10d9426a8dc542eea24bd2b6cffa7d963"
+  },
+  "cargo_stderr": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C083-01\\cargo.stderr",
+    "sha256": "7ac3615643c901e04b2997dd264b14ab5c22c7f5bbb1de4756058d0e581d6936"
+  },
+  "cargo_stdout": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C083-01\\cargo.stdout",
+    "sha256": "44380ffbc7ccaf97ddd18ef7b2dcd93667ad9092d0a992a77167259eebdb270e"
+  },
+  "closed_trees": {
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C083-01": {
+      "directories": [
+        "debug",
+        "debug/.fingerprint",
+        "debug/.fingerprint/musicalqcompiler-082eb86b2741960e",
+        "debug/.fingerprint/musicalqcompiler-0ccbbe36350bcb92",
+        "debug/.fingerprint/musicalqcompiler-10955479498284f5",
+        "debug/.fingerprint/musicalqcompiler-1319d04ea78897a5",
+        "debug/.fingerprint/musicalqcompiler-1552a0e6ec294899",
+        "debug/.fingerprint/musicalqcompiler-1b0c88e93c9f7449",
+        "debug/.fingerprint/musicalqcompiler-212a5e9e4c232d95",
+        "debug/.fingerprint/musicalqcompiler-24d8105573855c3c",
+        "debug/.fingerprint/musicalqcompiler-252d29dce0504f43",
+        "debug/.fingerprint/musicalqcompiler-3909724037aec75d",
+        "debug/.fingerprint/musicalqcompiler-394094b720ce2946",
+        "debug/.fingerprint/musicalqcompiler-39d303b22f0eea4d",
+        "debug/.fingerprint/musicalqcompiler-4967ffa683efc7fe",
+        "debug/.fingerprint/musicalqcompiler-54ca1439ea5182b3",
+        "debug/.fingerprint/musicalqcompiler-5a70c2a4e51d18a3",
+        "debug/.fingerprint/musicalqcompiler-6364ffd58aee01a9",
+        "debug/.fingerprint/musicalqcompiler-649fa29f3aea8d6c",
+        "debug/.fingerprint/musicalqcompiler-6fe30b3bc62123b4",
+        "debug/.fingerprint/musicalqcompiler-72e681c197f44945",
+        "debug/.fingerprint/musicalqcompiler-83fda6170899a6df",
+        "debug/.fingerprint/musicalqcompiler-86d33caa07d1044b",
+        "debug/.fingerprint/musicalqcompiler-88365a4e0ce0ebe0",
+        "debug/.fingerprint/musicalqcompiler-8de6e6e05f4fc8a3",
+        "debug/.fingerprint/musicalqcompiler-8f16692f2e364f55",
+        "debug/.fingerprint/musicalqcompiler-910f7ffe972371ef",
+        "debug/.fingerprint/musicalqcompiler-950cf0417d1205be",
+        "debug/.fingerprint/musicalqcompiler-98d6b972b74961d4",
+        "debug/.fingerprint/musicalqcompiler-99a6e6fd6908a717",
+        "debug/.fingerprint/musicalqcompiler-aa702a94303a3087",
+        "debug/.fingerprint/musicalqcompiler-ae0330131c4e9413",
+        "debug/.fingerprint/musicalqcompiler-af2c610c346e30fd",
+        "debug/.fingerprint/musicalqcompiler-b1d067f2ce30a709",
+        "debug/.fingerprint/musicalqcompiler-be89109a7b131d53",
+        "debug/.fingerprint/musicalqcompiler-c415c3d27e375a85",
+        "debug/.fingerprint/musicalqcompiler-df2631368e04d361",
+        "debug/.fingerprint/musicalqcompiler-e3b05e88edc11210",
+        "debug/.fingerprint/musicalqcompiler-f2f27e8bc8f79b4d",
+        "debug/.fingerprint/musicalqcompiler-fcb89289cb0a7219",
+        "debug/.fingerprint/musicalqlang-4eba6a1e5f4b51ff",
+        "debug/.fingerprint/musicalqlang-5e97850df4775a51",
+        "debug/.fingerprint/musicalqlang-b53266c6f805b0fb",
+        "debug/build",
+        "debug/build/musicalqlang-4eba6a1e5f4b51ff",
+        "debug/build/musicalqlang-4eba6a1e5f4b51ff/out",
+        "debug/build/musicalqlang-b53266c6f805b0fb",
+        "debug/deps",
+        "debug/examples",
+        "debug/incremental",
+        "tmp"
+      ],
+      "exists": true,
+      "files": {
+        ".rustc_info.json": {
+          "bytes": 1164,
+          "sha256": "e8b083fc88ab46e9b9faf4c1fd2f85844fb76fbe31e055ff43d383c157eaf0cb"
+        },
+        "debug/.cargo-lock": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "debug/.fingerprint/musicalqcompiler-082eb86b2741960e/dep-test-integration-test-frontend_compatibility": {
+          "bytes": 166,
+          "sha256": "6280721ec4b39050729738049b747ccbbd08e3481d72b1e49844a78da5cdabdc"
+        },
+        "debug/.fingerprint/musicalqcompiler-082eb86b2741960e/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-082eb86b2741960e/test-integration-test-frontend_compatibility": {
+          "bytes": 16,
+          "sha256": "dda7609a7b947964b2cd2cc1a694c288c29ae0d70f65f077928b7ef3cf215b6d"
+        },
+        "debug/.fingerprint/musicalqcompiler-082eb86b2741960e/test-integration-test-frontend_compatibility.json": {
+          "bytes": 596,
+          "sha256": "a5a24a7f21f6ed8597accced78016aca9c0b2e51d8fb9ca71b584df3a01614cd"
+        },
+        "debug/.fingerprint/musicalqcompiler-0ccbbe36350bcb92/dep-test-integration-test-artifact_reuse": {
+          "bytes": 79,
+          "sha256": "5da058c4a943dbf210de57e34aeb023a3aad5717568eda1a84bfb8a60c6646c4"
+        },
+        "debug/.fingerprint/musicalqcompiler-0ccbbe36350bcb92/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-0ccbbe36350bcb92/test-integration-test-artifact_reuse": {
+          "bytes": 16,
+          "sha256": "4355ca92ff42b5adf5feff16f72ac90b0436a49fdc4b98e9da8144edc03b4005"
+        },
+        "debug/.fingerprint/musicalqcompiler-0ccbbe36350bcb92/test-integration-test-artifact_reuse.json": {
+          "bytes": 588,
+          "sha256": "1337d6a2316f9a1390b6a29bb980e5ad90f658b7cec043c3f56bdd1ec8176d7a"
+        },
+        "debug/.fingerprint/musicalqcompiler-10955479498284f5/dep-test-integration-test-v001_foundation": {
+          "bytes": 597,
+          "sha256": "b581bd18aecadb6c480972bb9b1f2dfe5b3ddae0a49d28dee1310100233a71b2"
+        },
+        "debug/.fingerprint/musicalqcompiler-10955479498284f5/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-10955479498284f5/output-test-integration-test-v001_foundation": {
+          "bytes": 1914,
+          "sha256": "5684a2cc2cd451d049ae7d8aaa1744bc5f04a99e3ba4aac387007cb3c01e86da"
+        },
+        "debug/.fingerprint/musicalqcompiler-10955479498284f5/test-integration-test-v001_foundation": {
+          "bytes": 16,
+          "sha256": "9a3a866b0f3e31c75696d09a6834b339a35f23e5138db8ddb85f204d7da697c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-10955479498284f5/test-integration-test-v001_foundation.json": {
+          "bytes": 590,
+          "sha256": "687d7e35db12fa8d6b2de1cb1aefd9227eb65f13d527d0134119d0b6bd51c485"
+        },
+        "debug/.fingerprint/musicalqcompiler-1319d04ea78897a5/dep-test-integration-test-llvm_interval_divisions": {
+          "bytes": 88,
+          "sha256": "9ba8ec25b89e447d036f99957f80672d3161ae0c40796f7f871057701531dc39"
+        },
+        "debug/.fingerprint/musicalqcompiler-1319d04ea78897a5/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-1319d04ea78897a5/test-integration-test-llvm_interval_divisions": {
+          "bytes": 16,
+          "sha256": "ab24c990e22f2dbc1cc59e6182686e5dece597d04194825858b38359bc980478"
+        },
+        "debug/.fingerprint/musicalqcompiler-1319d04ea78897a5/test-integration-test-llvm_interval_divisions.json": {
+          "bytes": 596,
+          "sha256": "66c6baa5159aa3b88476e48b796e10968d7d52f7bc8d531598765b5d2574f69a"
+        },
+        "debug/.fingerprint/musicalqcompiler-1552a0e6ec294899/dep-test-integration-test-public_llvm_ssa": {
+          "bytes": 249,
+          "sha256": "ebb254566ee06bb63ea3d0592eddebdac9279dc67d39acce4906d7dc13532712"
+        },
+        "debug/.fingerprint/musicalqcompiler-1552a0e6ec294899/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-1552a0e6ec294899/test-integration-test-public_llvm_ssa": {
+          "bytes": 16,
+          "sha256": "4374fadfd3081d35c0a567934b8ddf3381c92e512ba838a6a9088b8f453c0da0"
+        },
+        "debug/.fingerprint/musicalqcompiler-1552a0e6ec294899/test-integration-test-public_llvm_ssa.json": {
+          "bytes": 589,
+          "sha256": "2ed492c182b10edbaf8d4bb9cd70f3991ce3160011905cab01a1863384f6f24b"
+        },
+        "debug/.fingerprint/musicalqcompiler-1b0c88e93c9f7449/dep-test-integration-test-v001_queries": {
+          "bytes": 89,
+          "sha256": "f6932a1fe5211611b2de3e7d2373901666a19e40395d26af0bc0d0e641a6a883"
+        },
+        "debug/.fingerprint/musicalqcompiler-1b0c88e93c9f7449/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-1b0c88e93c9f7449/test-integration-test-v001_queries": {
+          "bytes": 16,
+          "sha256": "57afe20271e01097651d56d968145e99f94221507845352be42293fd025c2e15"
+        },
+        "debug/.fingerprint/musicalqcompiler-1b0c88e93c9f7449/test-integration-test-v001_queries.json": {
+          "bytes": 585,
+          "sha256": "29f67e06e749fd6a9f8f220bca523b071cd46d3dad9f23352fb5206da385942e"
+        },
+        "debug/.fingerprint/musicalqcompiler-212a5e9e4c232d95/dep-test-integration-test-typed_state": {
+          "bytes": 161,
+          "sha256": "6a281526bacc4465d7d3745b6ee623d326264233c6a1400720c33d717933bc20"
+        },
+        "debug/.fingerprint/musicalqcompiler-212a5e9e4c232d95/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-212a5e9e4c232d95/test-integration-test-typed_state": {
+          "bytes": 16,
+          "sha256": "95a8702b76d8e7d1768ee3e8ddd7e0201eee45880830eb1fbe803b0acc53fb01"
+        },
+        "debug/.fingerprint/musicalqcompiler-212a5e9e4c232d95/test-integration-test-typed_state.json": {
+          "bytes": 585,
+          "sha256": "97664e9fdccdd871be7ff07557627978a977ab5f9b2c89618f946e1974aaa71f"
+        },
+        "debug/.fingerprint/musicalqcompiler-24d8105573855c3c/dep-test-bin-audioc": {
+          "bytes": 31,
+          "sha256": "5cd29682e7570db47c083c007e6a1a149b660a6efc6688dc848ad602020ae30a"
+        },
+        "debug/.fingerprint/musicalqcompiler-24d8105573855c3c/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-24d8105573855c3c/test-bin-audioc": {
+          "bytes": 16,
+          "sha256": "005ac39f102c0d7f195da4653c86139ebbdb948481c29862ecfbdae01940293f"
+        },
+        "debug/.fingerprint/musicalqcompiler-24d8105573855c3c/test-bin-audioc.json": {
+          "bytes": 566,
+          "sha256": "4eb685d4bc3393e3521aa796d8dc53138a6918b8838afc6d33fbfd31103289ab"
+        },
+        "debug/.fingerprint/musicalqcompiler-252d29dce0504f43/dep-test-integration-test-c083_llvm_completion": {
+          "bytes": 365,
+          "sha256": "35bf27cc73f6ae993c74d7a18fbb864d161ac6727e36af52e390166a0e680ba9"
+        },
+        "debug/.fingerprint/musicalqcompiler-252d29dce0504f43/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-252d29dce0504f43/test-integration-test-c083_llvm_completion": {
+          "bytes": 16,
+          "sha256": "54584807effec1f3e201cb880be5fe72588f9550e2cf340828008aabf4f6c2bf"
+        },
+        "debug/.fingerprint/musicalqcompiler-252d29dce0504f43/test-integration-test-c083_llvm_completion.json": {
+          "bytes": 594,
+          "sha256": "8e7826968cbfffdbfd2cc45fa5d9c980e100e25db3e6e24b0eb21ab6b5e75503"
+        },
+        "debug/.fingerprint/musicalqcompiler-3909724037aec75d/dep-test-integration-test-module_boundary": {
+          "bytes": 44,
+          "sha256": "b6b793762fced98543d48e45239e5dd6c9e6bea43acbd7e54b49706854930f08"
+        },
+        "debug/.fingerprint/musicalqcompiler-3909724037aec75d/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-3909724037aec75d/test-integration-test-module_boundary": {
+          "bytes": 16,
+          "sha256": "feb8a410732031abb1a3b55280323b9dec2e4d8fc3398068bfb7fd2e726dad86"
+        },
+        "debug/.fingerprint/musicalqcompiler-3909724037aec75d/test-integration-test-module_boundary.json": {
+          "bytes": 589,
+          "sha256": "0401351e5c02bdb1b48f58ab4c526049a42e2e529aa72237a5b406db453a8db5"
+        },
+        "debug/.fingerprint/musicalqcompiler-394094b720ce2946/dep-test-example-allocation_benchmark": {
+          "bytes": 195,
+          "sha256": "80b86b7191a470ecc0f67b7b67dfd4a07143041e4ecfcc4c7f9b1815312631a0"
+        },
+        "debug/.fingerprint/musicalqcompiler-394094b720ce2946/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-394094b720ce2946/test-example-allocation_benchmark": {
+          "bytes": 16,
+          "sha256": "e90a80d70cbff608a2e9a7446c9cb54b07feb2b7c96a66cfaa397d2308b9e4b3"
+        },
+        "debug/.fingerprint/musicalqcompiler-394094b720ce2946/test-example-allocation_benchmark.json": {
+          "bytes": 585,
+          "sha256": "a9942dd49e1aec5358de71d36f892ce713b8cb3c9fa11cd9166ea8f0edd461f0"
+        },
+        "debug/.fingerprint/musicalqcompiler-39d303b22f0eea4d/dep-test-integration-test-public_events": {
+          "bytes": 346,
+          "sha256": "04b52b0a2695757f2a5022b84e74dec1f73017880320486768b333ef5601f716"
+        },
+        "debug/.fingerprint/musicalqcompiler-39d303b22f0eea4d/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-39d303b22f0eea4d/test-integration-test-public_events": {
+          "bytes": 16,
+          "sha256": "a81116eb96588ef3fbd16b93c15baa3547414236a8b96b454e72d792bcd38836"
+        },
+        "debug/.fingerprint/musicalqcompiler-39d303b22f0eea4d/test-integration-test-public_events.json": {
+          "bytes": 587,
+          "sha256": "4e3f28f860d2b93549ff5a2934caeacf29e9f29335bfc587605dba1caf588ad7"
+        },
+        "debug/.fingerprint/musicalqcompiler-4967ffa683efc7fe/dep-test-integration-test-host_cooperation": {
+          "bytes": 205,
+          "sha256": "3684c5d70e7d981452ed736a6c12d0f319cdac7d37c099ad678198aa1b2da06d"
+        },
+        "debug/.fingerprint/musicalqcompiler-4967ffa683efc7fe/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-4967ffa683efc7fe/output-test-integration-test-host_cooperation": {
+          "bytes": 3283,
+          "sha256": "5dad29f7e4ed788103ad2327bb1307b6cb8f165822a5054d66c7241250076954"
+        },
+        "debug/.fingerprint/musicalqcompiler-4967ffa683efc7fe/test-integration-test-host_cooperation": {
+          "bytes": 16,
+          "sha256": "022e5415d7067e98b62d0dc0334ef68fdc54931adc39d56853dc5a64f9d28df3"
+        },
+        "debug/.fingerprint/musicalqcompiler-4967ffa683efc7fe/test-integration-test-host_cooperation.json": {
+          "bytes": 591,
+          "sha256": "965ccf7af13ff73cbe0ac8a57217d0ce98668f5fe8a7d9ba2bb7af5f2fb4a629"
+        },
+        "debug/.fingerprint/musicalqcompiler-54ca1439ea5182b3/dep-test-integration-test-public_pointer_lifetimes": {
+          "bytes": 311,
+          "sha256": "3f0189874f7126d49611211ae08bbba45612949802a70646d526a10558dd9752"
+        },
+        "debug/.fingerprint/musicalqcompiler-54ca1439ea5182b3/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-54ca1439ea5182b3/test-integration-test-public_pointer_lifetimes": {
+          "bytes": 16,
+          "sha256": "b50fbf224ce8f7607b673002a9286230669f8367133b81f3a4cb82839095aecc"
+        },
+        "debug/.fingerprint/musicalqcompiler-54ca1439ea5182b3/test-integration-test-public_pointer_lifetimes.json": {
+          "bytes": 598,
+          "sha256": "7b0f4493617b2a60aa50847d17b324982c894a0b957a2a265cfecfe44201b4f2"
+        },
+        "debug/.fingerprint/musicalqcompiler-5a70c2a4e51d18a3/dep-test-integration-test-llvm_tick_policy": {
+          "bytes": 177,
+          "sha256": "5de91e5d86ef32cd27314ad3e0729c7acfc3ad067300431d44d4b98d412a8b66"
+        },
+        "debug/.fingerprint/musicalqcompiler-5a70c2a4e51d18a3/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-5a70c2a4e51d18a3/test-integration-test-llvm_tick_policy": {
+          "bytes": 16,
+          "sha256": "189ef906b02a9d5c520d42d745327cd7194a00037211801e8fae3e4cc279c134"
+        },
+        "debug/.fingerprint/musicalqcompiler-5a70c2a4e51d18a3/test-integration-test-llvm_tick_policy.json": {
+          "bytes": 590,
+          "sha256": "f960c41a7b488572c3d19ac6c4fc85008b926576e49062e035ff4d3dc28853da"
+        },
+        "debug/.fingerprint/musicalqcompiler-6364ffd58aee01a9/dep-test-integration-test-allocation": {
+          "bytes": 249,
+          "sha256": "af39fd1b8a7002ccd32ac979d17e6f3287e0bbf9d4c6509f5f0aad54e3f12ace"
+        },
+        "debug/.fingerprint/musicalqcompiler-6364ffd58aee01a9/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-6364ffd58aee01a9/test-integration-test-allocation": {
+          "bytes": 16,
+          "sha256": "fd6d9dddbaeecf79c91f85d2fec432e1dda3937105018daaea69b67bd057a127"
+        },
+        "debug/.fingerprint/musicalqcompiler-6364ffd58aee01a9/test-integration-test-allocation.json": {
+          "bytes": 583,
+          "sha256": "699896290a924943ff01593fa35221624213bde28e88b68abb67cefef2719d84"
+        },
+        "debug/.fingerprint/musicalqcompiler-649fa29f3aea8d6c/bin-audioc": {
+          "bytes": 16,
+          "sha256": "38419d16d410aa9403c5bab74d7bf7ba7f01ec2d6555878448946c533675eb1c"
+        },
+        "debug/.fingerprint/musicalqcompiler-649fa29f3aea8d6c/bin-audioc.json": {
+          "bytes": 562,
+          "sha256": "abffd0c5cf3bac75d6c6598861508935043d3015e0a716250997c1476d332fec"
+        },
+        "debug/.fingerprint/musicalqcompiler-649fa29f3aea8d6c/dep-bin-audioc": {
+          "bytes": 31,
+          "sha256": "5cd29682e7570db47c083c007e6a1a149b660a6efc6688dc848ad602020ae30a"
+        },
+        "debug/.fingerprint/musicalqcompiler-649fa29f3aea8d6c/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-6fe30b3bc62123b4/dep-test-integration-test-public_compact": {
+          "bytes": 208,
+          "sha256": "0cd4a510ce5e763261f8312bd27c74a31789936ed848bac5cb7d73a0284f8e93"
+        },
+        "debug/.fingerprint/musicalqcompiler-6fe30b3bc62123b4/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-6fe30b3bc62123b4/test-integration-test-public_compact": {
+          "bytes": 16,
+          "sha256": "3a9341f138d3a55312d7bb5777b3331f75d674be9fabb70d43d7e45f6954f8d4"
+        },
+        "debug/.fingerprint/musicalqcompiler-6fe30b3bc62123b4/test-integration-test-public_compact.json": {
+          "bytes": 589,
+          "sha256": "b446a59c39d56df48ba646554440a6dc538216dc434403b6d3cfc4fc8cfab41f"
+        },
+        "debug/.fingerprint/musicalqcompiler-72e681c197f44945/dep-test-lib-musicalqcompiler": {
+          "bytes": 1502,
+          "sha256": "6aef81788307fb290d6c0bce3150f6d593ad0a0cde49e5278df4e4864a095d8f"
+        },
+        "debug/.fingerprint/musicalqcompiler-72e681c197f44945/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-72e681c197f44945/output-test-lib-musicalqcompiler": {
+          "bytes": 2639,
+          "sha256": "2f1dd2fa3001eeabf95bf1e35f262322ad18b7c6add636fcfd584e3381d80079"
+        },
+        "debug/.fingerprint/musicalqcompiler-72e681c197f44945/test-lib-musicalqcompiler": {
+          "bytes": 16,
+          "sha256": "21cad31fb46f4d1545ba88e4008d52d944e6ff18983156eb01371655bcf8f85e"
+        },
+        "debug/.fingerprint/musicalqcompiler-72e681c197f44945/test-lib-musicalqcompiler.json": {
+          "bytes": 509,
+          "sha256": "c20ca0f436435dc22fec66420192a925c069c0672dd4fc1a9b8645232166c354"
+        },
+        "debug/.fingerprint/musicalqcompiler-83fda6170899a6df/dep-test-integration-test-typed_scalar": {
+          "bytes": 154,
+          "sha256": "9b79ede0b06e86b684350d6e8bc1df6ca04f25171bb92d264f5b12c6dbdd6f9e"
+        },
+        "debug/.fingerprint/musicalqcompiler-83fda6170899a6df/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-83fda6170899a6df/test-integration-test-typed_scalar": {
+          "bytes": 16,
+          "sha256": "420a8ef0ce27770fc07ff5339b5d08fd71e8b2d861d340934e7cfe9c4f366a86"
+        },
+        "debug/.fingerprint/musicalqcompiler-83fda6170899a6df/test-integration-test-typed_scalar.json": {
+          "bytes": 587,
+          "sha256": "1e535beecfbbe6c652063151e423b658bae1a22f57712f749e584ebfc43fc8d8"
+        },
+        "debug/.fingerprint/musicalqcompiler-86d33caa07d1044b/dep-lib-musicalqcompiler": {
+          "bytes": 662,
+          "sha256": "c5ee7f45c868ae07aeb116c3b8d0e370c943f15ff331c266cd0661366676b84e"
+        },
+        "debug/.fingerprint/musicalqcompiler-86d33caa07d1044b/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-86d33caa07d1044b/lib-musicalqcompiler": {
+          "bytes": 16,
+          "sha256": "3e6e98ff0343d2218f94da439c837a5f92badfb7c09aee4af171084c4e3f618b"
+        },
+        "debug/.fingerprint/musicalqcompiler-86d33caa07d1044b/lib-musicalqcompiler.json": {
+          "bytes": 505,
+          "sha256": "a79b8ae2636fab7a60f2c0607c7790de08c00b515e00c018925823329654f350"
+        },
+        "debug/.fingerprint/musicalqcompiler-86d33caa07d1044b/output-lib-musicalqcompiler": {
+          "bytes": 32642,
+          "sha256": "f6904fbd6c68efb414d28250aca9089b597dd7461fb7dd23a252f3ae775d8315"
+        },
+        "debug/.fingerprint/musicalqcompiler-88365a4e0ce0ebe0/dep-test-example-inspect_public_object": {
+          "bytes": 53,
+          "sha256": "96882580de0f5c38a90310948988d5d17fcba8d66101712f7511cb03d427a8f3"
+        },
+        "debug/.fingerprint/musicalqcompiler-88365a4e0ce0ebe0/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-88365a4e0ce0ebe0/test-example-inspect_public_object": {
+          "bytes": 16,
+          "sha256": "86a8d870068d9581ef79267d8cdc57e789ce9c89a4bebcf8426ac09240b0c9de"
+        },
+        "debug/.fingerprint/musicalqcompiler-88365a4e0ce0ebe0/test-example-inspect_public_object.json": {
+          "bytes": 587,
+          "sha256": "094698ccb12de72056e46bb1ba0f5dfbe993e2c1fdb2ed49a0c4099173b68d40"
+        },
+        "debug/.fingerprint/musicalqcompiler-8de6e6e05f4fc8a3/dep-test-integration-test-public_object_diagnostics": {
+          "bytes": 54,
+          "sha256": "6b97cbbe581eced417f979287480a32540eede12149e30c7fbb2848a7597229b"
+        },
+        "debug/.fingerprint/musicalqcompiler-8de6e6e05f4fc8a3/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-8de6e6e05f4fc8a3/test-integration-test-public_object_diagnostics": {
+          "bytes": 16,
+          "sha256": "30dc2e98b5b6b4db17b78bcc86ed538271aa55e029dfac81637d800150898d2e"
+        },
+        "debug/.fingerprint/musicalqcompiler-8de6e6e05f4fc8a3/test-integration-test-public_object_diagnostics.json": {
+          "bytes": 599,
+          "sha256": "2bf870916402259aad6452acaeac029b51a5473c05690641e821a9cb2df5fac7"
+        },
+        "debug/.fingerprint/musicalqcompiler-8f16692f2e364f55/dep-test-integration-test-conformance": {
+          "bytes": 146,
+          "sha256": "ee456ae8d195e2d7bfe189da1bd26072fb3363712ff3cdc0f714eb851a1292a3"
+        },
+        "debug/.fingerprint/musicalqcompiler-8f16692f2e364f55/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-8f16692f2e364f55/test-integration-test-conformance": {
+          "bytes": 16,
+          "sha256": "152b1db9848e339782ba1f2317f9553960961943ab618e3cfe6de4de50edb1c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-8f16692f2e364f55/test-integration-test-conformance.json": {
+          "bytes": 584,
+          "sha256": "87012289a597edf24384072e1ea5e0248fb563f469f4b9c4d08b1ff959e555fb"
+        },
+        "debug/.fingerprint/musicalqcompiler-910f7ffe972371ef/dep-test-integration-test-compact_encoding": {
+          "bytes": 158,
+          "sha256": "78a014c2da161962538b2ed10b66cf5477fc987c29fa4030514a69f7279e6eec"
+        },
+        "debug/.fingerprint/musicalqcompiler-910f7ffe972371ef/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-910f7ffe972371ef/test-integration-test-compact_encoding": {
+          "bytes": 16,
+          "sha256": "6d2fe989d301f73a0e118ee5a61c5544935de649137f4ed6479eb81eb35d1441"
+        },
+        "debug/.fingerprint/musicalqcompiler-910f7ffe972371ef/test-integration-test-compact_encoding.json": {
+          "bytes": 589,
+          "sha256": "d95cf2274c82dcdc2299b78abc9487f12d562235c15cef468da5baf04d46ea9e"
+        },
+        "debug/.fingerprint/musicalqcompiler-950cf0417d1205be/dep-test-example-batch_benchmark": {
+          "bytes": 123,
+          "sha256": "ebf4056519c9c0bdbfa8c89673775144eafb22719fe677b92907a59bc1392bd6"
+        },
+        "debug/.fingerprint/musicalqcompiler-950cf0417d1205be/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-950cf0417d1205be/test-example-batch_benchmark": {
+          "bytes": 16,
+          "sha256": "50e0d0f208815ccc67e10af72b70aac3417dae4d35715e2ea93bd6fb3d5076de"
+        },
+        "debug/.fingerprint/musicalqcompiler-950cf0417d1205be/test-example-batch_benchmark.json": {
+          "bytes": 581,
+          "sha256": "bef7fae0ca492cadac10a59d955ac920593cf42fff0117d54a80d37a11314fd8"
+        },
+        "debug/.fingerprint/musicalqcompiler-98d6b972b74961d4/dep-test-integration-test-public_modules": {
+          "bytes": 256,
+          "sha256": "66b64a34e7d7c5a8d5524abf0c0a1794ccad75b41deca9c1ec56b6ea97404fbf"
+        },
+        "debug/.fingerprint/musicalqcompiler-98d6b972b74961d4/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-98d6b972b74961d4/test-integration-test-public_modules": {
+          "bytes": 16,
+          "sha256": "71ccbc9b6a9de14abf9bf77877598d517da985e36490885cc357598a6949a465"
+        },
+        "debug/.fingerprint/musicalqcompiler-98d6b972b74961d4/test-integration-test-public_modules.json": {
+          "bytes": 587,
+          "sha256": "d28ebe9aa77e9e1b515f145c654ce8a4fb320b50de55b42a2441f10ffcd82fda"
+        },
+        "debug/.fingerprint/musicalqcompiler-99a6e6fd6908a717/dep-test-integration-test-native_public_encoding": {
+          "bytes": 131,
+          "sha256": "1fa9a951bb2a2a4b0b0a9bcb275b6f55d8bf1c5630ef6201bf9b7aa449a18fbf"
+        },
+        "debug/.fingerprint/musicalqcompiler-99a6e6fd6908a717/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-99a6e6fd6908a717/test-integration-test-native_public_encoding": {
+          "bytes": 16,
+          "sha256": "709a1c06b0ab9714a1abae79e4fe79389c1ed28fa168aede8994624e02fee5fc"
+        },
+        "debug/.fingerprint/musicalqcompiler-99a6e6fd6908a717/test-integration-test-native_public_encoding.json": {
+          "bytes": 597,
+          "sha256": "ed0742a5254cffe606b8116bc07dc61dc913a4322abfeaf972ec13343ce97b15"
+        },
+        "debug/.fingerprint/musicalqcompiler-aa702a94303a3087/dep-test-integration-test-public_event_encoding": {
+          "bytes": 130,
+          "sha256": "3b9724a1cba3ecf0530090f3fb8c843022ed6ea913f7f8bf94b9f5b449030a92"
+        },
+        "debug/.fingerprint/musicalqcompiler-aa702a94303a3087/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-aa702a94303a3087/test-integration-test-public_event_encoding": {
+          "bytes": 16,
+          "sha256": "d3d9ad76bc41c4b3340c7f48c72630feddea32c49a9eb1091280ae432e73575a"
+        },
+        "debug/.fingerprint/musicalqcompiler-aa702a94303a3087/test-integration-test-public_event_encoding.json": {
+          "bytes": 593,
+          "sha256": "2f7e34e2ffaccdec53618a7e281af572e00639c6a2536e8c3758b266a88e7e11"
+        },
+        "debug/.fingerprint/musicalqcompiler-ae0330131c4e9413/dep-test-integration-test-llvm_literals": {
+          "bytes": 210,
+          "sha256": "1fa49036ffe2bc4629704f4db38c1853abec7b03fa0523a811e6bfe8eff693e5"
+        },
+        "debug/.fingerprint/musicalqcompiler-ae0330131c4e9413/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-ae0330131c4e9413/test-integration-test-llvm_literals": {
+          "bytes": 16,
+          "sha256": "a564d74bf544638d13f56067e2e12132566723910f32ffe0d2b08b38747d3f13"
+        },
+        "debug/.fingerprint/musicalqcompiler-ae0330131c4e9413/test-integration-test-llvm_literals.json": {
+          "bytes": 588,
+          "sha256": "ddc897995bbdd7eb2de589b4cfdae6de901b8053105f3f2e115d7b8b433a652b"
+        },
+        "debug/.fingerprint/musicalqcompiler-af2c610c346e30fd/dep-test-integration-test-table_read": {
+          "bytes": 295,
+          "sha256": "835277a2042259958127d13c38e90b33dd76f58a7e22c167ac872dbe3162b590"
+        },
+        "debug/.fingerprint/musicalqcompiler-af2c610c346e30fd/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-af2c610c346e30fd/test-integration-test-table_read": {
+          "bytes": 16,
+          "sha256": "8543873103dd05cea7bd623f240273ef9326e02045d9a86b9d7ba73421d2d630"
+        },
+        "debug/.fingerprint/musicalqcompiler-af2c610c346e30fd/test-integration-test-table_read.json": {
+          "bytes": 583,
+          "sha256": "39952750c73e7f16c4265e9b864eb4c07bfaa8cb2d1b2b89eb19a80442d04c39"
+        },
+        "debug/.fingerprint/musicalqcompiler-b1d067f2ce30a709/dep-test-example-tick_compile_inputs": {
+          "bytes": 127,
+          "sha256": "d072e83d0848b90a334f1c74e54d1438906a270ca48cdb11b3787709091df87c"
+        },
+        "debug/.fingerprint/musicalqcompiler-b1d067f2ce30a709/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-b1d067f2ce30a709/test-example-tick_compile_inputs": {
+          "bytes": 16,
+          "sha256": "d1778cd3ed73e7bd57d85771de42ad2cbf22e817efe9f42a652ff10ae30accc7"
+        },
+        "debug/.fingerprint/musicalqcompiler-b1d067f2ce30a709/test-example-tick_compile_inputs.json": {
+          "bytes": 584,
+          "sha256": "274d7f617c85c900704bd1d19e8096c7afc031138ed2f3372cbaddc5e0ef3732"
+        },
+        "debug/.fingerprint/musicalqcompiler-be89109a7b131d53/dep-test-integration-test-c075_completion_public": {
+          "bytes": 334,
+          "sha256": "31bbdd07a6ca3ad68afc5cf66f14828c8529b5f03626bfdb989bf6c18d20a972"
+        },
+        "debug/.fingerprint/musicalqcompiler-be89109a7b131d53/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-be89109a7b131d53/test-integration-test-c075_completion_public": {
+          "bytes": 16,
+          "sha256": "ff0d60593846cab16e267d600592fe1e2b650e7b9a3e921f5bb30ca1ea6a9914"
+        },
+        "debug/.fingerprint/musicalqcompiler-be89109a7b131d53/test-integration-test-c075_completion_public.json": {
+          "bytes": 595,
+          "sha256": "2bcc429d15d7a642029cf503bba17d26171f3fdc3e030c604424b364189de120"
+        },
+        "debug/.fingerprint/musicalqcompiler-c415c3d27e375a85/dep-test-integration-test-invariants": {
+          "bytes": 39,
+          "sha256": "075da096471b49d56ee29ebc060a5e09dd493d55f431bda39a085cc8c4057808"
+        },
+        "debug/.fingerprint/musicalqcompiler-c415c3d27e375a85/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-c415c3d27e375a85/test-integration-test-invariants": {
+          "bytes": 16,
+          "sha256": "25c8a9fb561bf7e27c1b8cc1e921575e0b3d6e8b0416ace2adffb45581a68e1f"
+        },
+        "debug/.fingerprint/musicalqcompiler-c415c3d27e375a85/test-integration-test-invariants.json": {
+          "bytes": 583,
+          "sha256": "8deb4c51339631bc934e1e2a11cd635294d0ee6da0e4e38371dfd990d4ce85ff"
+        },
+        "debug/.fingerprint/musicalqcompiler-df2631368e04d361/dep-test-integration-test-native_tables": {
+          "bytes": 183,
+          "sha256": "0687f40ed01bfa6025689d5dd9a422919c8cb1e1a6c1d0ad0a05d8721affdaa6"
+        },
+        "debug/.fingerprint/musicalqcompiler-df2631368e04d361/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-df2631368e04d361/test-integration-test-native_tables": {
+          "bytes": 16,
+          "sha256": "5c222799ebef0e2d968c6410f291cddcba4c8fd4b7437c656f94af58dd3ea706"
+        },
+        "debug/.fingerprint/musicalqcompiler-df2631368e04d361/test-integration-test-native_tables.json": {
+          "bytes": 586,
+          "sha256": "2af2eb91e337eda6dbc5fd4c84ebe67dac12263223ddb3028c9f90f5c102110c"
+        },
+        "debug/.fingerprint/musicalqcompiler-e3b05e88edc11210/dep-test-integration-test-public_llvm_literals": {
+          "bytes": 217,
+          "sha256": "8fd89f7a794da76949ddc1339317d4eedff87f12b98abecaeb9ad4cfad8f0eb6"
+        },
+        "debug/.fingerprint/musicalqcompiler-e3b05e88edc11210/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-e3b05e88edc11210/test-integration-test-public_llvm_literals": {
+          "bytes": 16,
+          "sha256": "d4b517e33de008e4c84d44b9638707ae23a0b62f0680b502d319355e2c65e7ed"
+        },
+        "debug/.fingerprint/musicalqcompiler-e3b05e88edc11210/test-integration-test-public_llvm_literals.json": {
+          "bytes": 593,
+          "sha256": "42caa5c96484109a286dc377eb255e10924f9eb29f191234ca95b2965fd8fb89"
+        },
+        "debug/.fingerprint/musicalqcompiler-f2f27e8bc8f79b4d/dep-test-example-block_benchmark": {
+          "bytes": 123,
+          "sha256": "3ca434898f420517c1542a75fb9055a64a96a5f9aa143fcb18a8ef583fa94d41"
+        },
+        "debug/.fingerprint/musicalqcompiler-f2f27e8bc8f79b4d/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-f2f27e8bc8f79b4d/test-example-block_benchmark": {
+          "bytes": 16,
+          "sha256": "2480f398b148cb60ffe7a0d85a1f269bb439d3a2d69b5b39422b43aef642de53"
+        },
+        "debug/.fingerprint/musicalqcompiler-f2f27e8bc8f79b4d/test-example-block_benchmark.json": {
+          "bytes": 581,
+          "sha256": "76951b9efa6e74dc84d9c9e511a2a1779ea52a6447a4c32343dc710b9f5c316e"
+        },
+        "debug/.fingerprint/musicalqcompiler-fcb89289cb0a7219/dep-test-example-interval_benchmark": {
+          "bytes": 109,
+          "sha256": "4c28037bdb1d354a2dbbcbe8c9eaf85c15cd93fede9af9e4a182de912fe7cc08"
+        },
+        "debug/.fingerprint/musicalqcompiler-fcb89289cb0a7219/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqcompiler-fcb89289cb0a7219/test-example-interval_benchmark": {
+          "bytes": 16,
+          "sha256": "edf47f11844707fc57ec97b217b9c0a9c47734113c053e81c14efbd16b647d68"
+        },
+        "debug/.fingerprint/musicalqcompiler-fcb89289cb0a7219/test-example-interval_benchmark.json": {
+          "bytes": 583,
+          "sha256": "78e936a817d13a70138bb8314cce0f0e4546eec32570d947073208b63fd12f2c"
+        },
+        "debug/.fingerprint/musicalqlang-4eba6a1e5f4b51ff/run-build-script-build-script-build": {
+          "bytes": 16,
+          "sha256": "cf5a4543ecd32b4c375edb1a12cbe2c7eadf75bdb3347ee02e7eacaaf31e58df"
+        },
+        "debug/.fingerprint/musicalqlang-4eba6a1e5f4b51ff/run-build-script-build-script-build.json": {
+          "bytes": 946,
+          "sha256": "4db53c98ac4abcf1147aedbe4047bf552f1e9e25e1b76d97024c86ea959720ab"
+        },
+        "debug/.fingerprint/musicalqlang-5e97850df4775a51/dep-lib-musicalqlang": {
+          "bytes": 14,
+          "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab"
+        },
+        "debug/.fingerprint/musicalqlang-5e97850df4775a51/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/.fingerprint/musicalqlang-5e97850df4775a51/lib-musicalqlang": {
+          "bytes": 16,
+          "sha256": "bb351c508ff00f1d2f031bbbe797c6bf67c8ec6792be592dfc8134a08529e718"
+        },
+        "debug/.fingerprint/musicalqlang-5e97850df4775a51/lib-musicalqlang.json": {
+          "bytes": 501,
+          "sha256": "d0e75f22123c905f05218399e3817c612fabc04f4ff6573221424f94b3e05a60"
+        },
+        "debug/.fingerprint/musicalqlang-b53266c6f805b0fb/build-script-build-script-build": {
+          "bytes": 16,
+          "sha256": "8b0929a297fa68f438a02794bd215ae9114ee2af54bc5ef4c28d2df4b204c807"
+        },
+        "debug/.fingerprint/musicalqlang-b53266c6f805b0fb/build-script-build-script-build.json": {
+          "bytes": 448,
+          "sha256": "ed1127828b907923b926b3b02f0ad19cf7bc86feea0e98cef1f6283cfe45602d"
+        },
+        "debug/.fingerprint/musicalqlang-b53266c6f805b0fb/dep-build-script-build-script-build": {
+          "bytes": 14,
+          "sha256": "93a4afc37518a1bf7830744017176e1d1946e5df993e47159069839f61fe49ab"
+        },
+        "debug/.fingerprint/musicalqlang-b53266c6f805b0fb/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/audioc.exe": {
+          "bytes": 2639360,
+          "sha256": "edfcee352678829ee526e480bc88f893389ae1ee6817782450951eb8304e8c6b"
+        },
+        "debug/audioc.pdb": {
+          "bytes": 21696512,
+          "sha256": "8279f043f58238f6bebf6c965ccd20476fa8601fe0d53d5b041783b30decdd71"
+        },
+        "debug/build/musicalqlang-4eba6a1e5f4b51ff/invoked.timestamp": {
+          "bytes": 48,
+          "sha256": "5a109e6643e8d3e88642e3f35e85d2a83e639d07523aa6e99166c48178e965c3"
+        },
+        "debug/build/musicalqlang-4eba6a1e5f4b51ff/output": {
+          "bytes": 712,
+          "sha256": "7aec6820af67bc9fbe5a17dfec886e76344c82b95e0041877b6a6fc78c758a1f"
+        },
+        "debug/build/musicalqlang-4eba6a1e5f4b51ff/root-output": {
+          "bytes": 133,
+          "sha256": "68672f98a30268c312df9e94ce748b7526c302dfdeed07bee0c1639773b13dc3"
+        },
+        "debug/build/musicalqlang-4eba6a1e5f4b51ff/stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "debug/build/musicalqlang-b53266c6f805b0fb/build-script-build.exe": {
+          "bytes": 328704,
+          "sha256": "150af4491edac5472d4ba64305144b2767312b9e1563beb1b4badae57e921d48"
+        },
+        "debug/build/musicalqlang-b53266c6f805b0fb/build_script_build-b53266c6f805b0fb.d": {
+          "bytes": 778,
+          "sha256": "152d7a308f7f056bdd0a76a4eca58748981211349038c7212cb89d63a499125d"
+        },
+        "debug/build/musicalqlang-b53266c6f805b0fb/build_script_build-b53266c6f805b0fb.exe": {
+          "bytes": 328704,
+          "sha256": "150af4491edac5472d4ba64305144b2767312b9e1563beb1b4badae57e921d48"
+        },
+        "debug/build/musicalqlang-b53266c6f805b0fb/build_script_build-b53266c6f805b0fb.pdb": {
+          "bytes": 1650688,
+          "sha256": "1711d9557c2e9a4cfaf06f700aa75fb8ca5f696d3bddfacf24863f76bead5073"
+        },
+        "debug/build/musicalqlang-b53266c6f805b0fb/build_script_build.pdb": {
+          "bytes": 1650688,
+          "sha256": "1711d9557c2e9a4cfaf06f700aa75fb8ca5f696d3bddfacf24863f76bead5073"
+        },
+        "debug/deps/allocation-6364ffd58aee01a9.d": {
+          "bytes": 1119,
+          "sha256": "88a2247975bbbeafff630fa2b118f614479200505afda702350095aef59dee73"
+        },
+        "debug/deps/allocation-6364ffd58aee01a9.exe": {
+          "bytes": 2728960,
+          "sha256": "141b525d7715206daefadad6ba74bb75aaee0ec5804a5b0b304755be8fd79828"
+        },
+        "debug/deps/allocation-6364ffd58aee01a9.pdb": {
+          "bytes": 22646784,
+          "sha256": "52cffed593c2644e7eddfff2d4bcd08f2c8734337c3e484d9389c4ffe9368c25"
+        },
+        "debug/deps/artifact_reuse-0ccbbe36350bcb92.d": {
+          "bytes": 712,
+          "sha256": "e64ed738292832f17c6f9b172521d1614e4181b4eb0db6d85f148bd917cba414"
+        },
+        "debug/deps/artifact_reuse-0ccbbe36350bcb92.exe": {
+          "bytes": 3151872,
+          "sha256": "302ab0c9b266f5499a16fe8828da37bfa66226987890293ed9c911dbd6345529"
+        },
+        "debug/deps/artifact_reuse-0ccbbe36350bcb92.pdb": {
+          "bytes": 24424448,
+          "sha256": "48af2e79c2c2d4fb8b1e33be72af30e7594c8d5394b5c921464443a15c389159"
+        },
+        "debug/deps/audioc-24d8105573855c3c.d": {
+          "bytes": 293,
+          "sha256": "a34feb72378255e143895537bc4d3ab5b36b4ec31de30f9675894194887687cf"
+        },
+        "debug/deps/audioc-24d8105573855c3c.exe": {
+          "bytes": 766464,
+          "sha256": "20235c35a2b7b69c10d20e259a98b7f9eca101d7eb3dae91c14bcc51c7ff994d"
+        },
+        "debug/deps/audioc-24d8105573855c3c.pdb": {
+          "bytes": 2969600,
+          "sha256": "9d2dead99e8dd67b020d8453b1050944e50331cdf9528b2b8f88834d24c55c9c"
+        },
+        "debug/deps/audioc.d": {
+          "bytes": 259,
+          "sha256": "64545504cc04e30408582e6dd4d00b57a41ae1d310db39f031bf572944f060ec"
+        },
+        "debug/deps/audioc.exe": {
+          "bytes": 2639360,
+          "sha256": "edfcee352678829ee526e480bc88f893389ae1ee6817782450951eb8304e8c6b"
+        },
+        "debug/deps/audioc.pdb": {
+          "bytes": 21696512,
+          "sha256": "8279f043f58238f6bebf6c965ccd20476fa8601fe0d53d5b041783b30decdd71"
+        },
+        "debug/deps/c075_completion_public-be89109a7b131d53.d": {
+          "bytes": 1459,
+          "sha256": "12e47436111b46e487bc19f8d6582850068e948952675e4c41a34179a87566b4"
+        },
+        "debug/deps/c075_completion_public-be89109a7b131d53.exe": {
+          "bytes": 3332096,
+          "sha256": "6e2b4fbdc6913decb37ebe3998dc130d4bf51e8c18489c32789884e01b686ad0"
+        },
+        "debug/deps/c075_completion_public-be89109a7b131d53.pdb": {
+          "bytes": 23908352,
+          "sha256": "d4f1eedf9b89725e25bca1a7a281e6787c9d32e9aaf7ff0a6269c41e9c45d36b"
+        },
+        "debug/deps/c083_llvm_completion-252d29dce0504f43.d": {
+          "bytes": 1561,
+          "sha256": "35c6f7a354d732c0a918fd9fb8bf71acac3bf0277d5528849f5fc392eca36d24"
+        },
+        "debug/deps/c083_llvm_completion-252d29dce0504f43.exe": {
+          "bytes": 3432960,
+          "sha256": "8ab2f6d4137663ae7894805fb09a65ee9a544fa45883481abf4661c48110633d"
+        },
+        "debug/deps/c083_llvm_completion-252d29dce0504f43.pdb": {
+          "bytes": 24375296,
+          "sha256": "2e0187ad34ff1a3fd9fc8ffd270360095baff5e7014183ffa69d7ad8ea87d205"
+        },
+        "debug/deps/compact_encoding-910f7ffe972371ef.d": {
+          "bytes": 833,
+          "sha256": "c95e1a48f5fc1ffc000a9c584069d3f7fc2096922b5b2e3b3bef0d139cd8108d"
+        },
+        "debug/deps/compact_encoding-910f7ffe972371ef.exe": {
+          "bytes": 2488320,
+          "sha256": "c38a23321e645bfe3d48efbecae1a9cbe8b9ce8cfde77d00716628412873d396"
+        },
+        "debug/deps/compact_encoding-910f7ffe972371ef.pdb": {
+          "bytes": 21532672,
+          "sha256": "1b11ce9e7bfe3df5014954f2c1e7db439b03b2f0b4c55468443933d2beee25fa"
+        },
+        "debug/deps/conformance-8f16692f2e364f55.d": {
+          "bytes": 800,
+          "sha256": "9ca3f4ffbf492bc45ded68b8e1b90432e136d4532fec2b25f8616d28edb639c2"
+        },
+        "debug/deps/conformance-8f16692f2e364f55.exe": {
+          "bytes": 2713088,
+          "sha256": "9afbb6c952ca601a4f0f2d85161c368389455ce599c61b83ad68124fec13725c"
+        },
+        "debug/deps/conformance-8f16692f2e364f55.pdb": {
+          "bytes": 22327296,
+          "sha256": "73781b16d87fdd5eee63518824d3600e15b134fd286fe3a5a396717f782f86d9"
+        },
+        "debug/deps/frontend_compatibility-082eb86b2741960e.d": {
+          "bytes": 842,
+          "sha256": "bc19c1f7a3c06136903aaa993a7ae010a1e15ca273a4a3d6f90c48786da56bfe"
+        },
+        "debug/deps/frontend_compatibility-082eb86b2741960e.exe": {
+          "bytes": 2853888,
+          "sha256": "a7d9a7e4076c4302143d98d4bab5ce336bc4fed48ac96c76cf7369a4c5c4098f"
+        },
+        "debug/deps/frontend_compatibility-082eb86b2741960e.pdb": {
+          "bytes": 23146496,
+          "sha256": "b224bbb9c7068d82d9615d0026c48b248e5ef429d5c26e5bd5ec2ec00f04febc"
+        },
+        "debug/deps/host_cooperation-4967ffa683efc7fe.d": {
+          "bytes": 933,
+          "sha256": "ce0df22f8cfc71a96e6084b3b4817c4c06307c65d7a015639b3222c6588ebfd1"
+        },
+        "debug/deps/host_cooperation-4967ffa683efc7fe.exe": {
+          "bytes": 3392000,
+          "sha256": "3e83bc550e0bdacfac401a2d488eb0e2b381d6473aa7b18c4065063816b6b534"
+        },
+        "debug/deps/host_cooperation-4967ffa683efc7fe.pdb": {
+          "bytes": 24276992,
+          "sha256": "7302e70a2dac7cee38f48a88271eaabae19a872db096f85c1207f01f999cefd6"
+        },
+        "debug/deps/invariants-c415c3d27e375a85.d": {
+          "bytes": 425,
+          "sha256": "f8784155e638d775aeee97232dc54e31d7248db76d858083db957d582cc9194b"
+        },
+        "debug/deps/invariants-c415c3d27e375a85.exe": {
+          "bytes": 2211840,
+          "sha256": "7c1a3904acd6ca43092332265be69be62caece9721508293b0278daed3acdf3d"
+        },
+        "debug/deps/invariants-c415c3d27e375a85.pdb": {
+          "bytes": 20918272,
+          "sha256": "1059d4b55a51b0ee9c02435a25e608e84b5a5db76aa574dd23f667fb56a80766"
+        },
+        "debug/deps/libmusicalqcompiler-86d33caa07d1044b.rlib": {
+          "bytes": 25462292,
+          "sha256": "269da18373c8ae8401816f9bc16d2028e53da562092b72c8ca092953a2dc5d93"
+        },
+        "debug/deps/libmusicalqcompiler-86d33caa07d1044b.rmeta": {
+          "bytes": 832996,
+          "sha256": "b4acd5909f16133acac04ca784765917772a59242c650e81650e338011c4ebe2"
+        },
+        "debug/deps/libmusicalqlang-5e97850df4775a51.rlib": {
+          "bytes": 40946510,
+          "sha256": "6f4172885d47e4313d91e05c01a4a61f17cec725ccb4378993c30236fa277d60"
+        },
+        "debug/deps/libmusicalqlang-5e97850df4775a51.rmeta": {
+          "bytes": 941843,
+          "sha256": "da532c16a4850c104ded62a11c09c87064a02cda5c8b178f06a080a09f68c1bc"
+        },
+        "debug/deps/llvm_interval_divisions-1319d04ea78897a5.d": {
+          "bytes": 611,
+          "sha256": "f2198722b376f75cffde878f715e122baffbb997b1efc0d8ff75eeb74dffd8bc"
+        },
+        "debug/deps/llvm_interval_divisions-1319d04ea78897a5.exe": {
+          "bytes": 2768896,
+          "sha256": "e743846a63c437bc46b7757dc387f743e4de9d7a8d54133803d6c63a154a0f31"
+        },
+        "debug/deps/llvm_interval_divisions-1319d04ea78897a5.pdb": {
+          "bytes": 22564864,
+          "sha256": "1bc070e6bb03175fe03a3c6dc3b1b1c5b37e12702b77809e466a78aedf31c0a8"
+        },
+        "debug/deps/llvm_literals-ae0330131c4e9413.d": {
+          "bytes": 1115,
+          "sha256": "f01f9f7e4d5c1f15e7c3931b74be7660289e9980ecb7bfc6f2e3ca8165958af8"
+        },
+        "debug/deps/llvm_literals-ae0330131c4e9413.exe": {
+          "bytes": 2780160,
+          "sha256": "18cbc72c07c6dea562e637b377975f99f01b5e8fe5c88ae05d4ea8f4d4d412c6"
+        },
+        "debug/deps/llvm_literals-ae0330131c4e9413.pdb": {
+          "bytes": 22581248,
+          "sha256": "6051f77840b07a69f9238c143489213428905b7cf2c240dd31d59da9d5e8614e"
+        },
+        "debug/deps/llvm_tick_policy-5a70c2a4e51d18a3.d": {
+          "bytes": 1009,
+          "sha256": "590d10f3d42a702c7551816855f8a17e92a2d2858f21216ca3b53102c6bbcc27"
+        },
+        "debug/deps/llvm_tick_policy-5a70c2a4e51d18a3.exe": {
+          "bytes": 2839040,
+          "sha256": "cc4bb7fba6c3a4c3ef34f75224280aacffed2e3c791ed50d31b0af9a268108d9"
+        },
+        "debug/deps/llvm_tick_policy-5a70c2a4e51d18a3.pdb": {
+          "bytes": 22523904,
+          "sha256": "407d5294573f77beb7fe93d0d94ce457efe906c01714618b88e5c0d8cd4897c5"
+        },
+        "debug/deps/module_boundary-3909724037aec75d.d": {
+          "bytes": 450,
+          "sha256": "92e41c79053af7dbfe87ffa740bcecdb41edbbcc7af8771144237ae13a15351e"
+        },
+        "debug/deps/module_boundary-3909724037aec75d.exe": {
+          "bytes": 2548224,
+          "sha256": "9710269ad8f22d7d6eb1fc48b060e7911fde24798874b918b260c9e82faad8f7"
+        },
+        "debug/deps/module_boundary-3909724037aec75d.pdb": {
+          "bytes": 21540864,
+          "sha256": "76ac15e51f442e1f14d063e990a6633265ecafd0223c49a95d467e3481640140"
+        },
+        "debug/deps/musicalqcompiler-72e681c197f44945.d": {
+          "bytes": 5055,
+          "sha256": "50bd155a5b9116c4a4584a31f02aab537b2458af8e5b05ed45c36da6a61177cc"
+        },
+        "debug/deps/musicalqcompiler-72e681c197f44945.exe": {
+          "bytes": 4922368,
+          "sha256": "54a04ef53eedbde20f6b876256ea7a7b1e8f2db66867c2330aa2ddd9a0c3dfcf"
+        },
+        "debug/deps/musicalqcompiler-72e681c197f44945.pdb": {
+          "bytes": 28758016,
+          "sha256": "77b2e3aca2e3b6612f48c28615dbcd1fdd17997f1498d0d12630e185555ba514"
+        },
+        "debug/deps/musicalqcompiler-86d33caa07d1044b.d": {
+          "bytes": 2503,
+          "sha256": "afdc1ab88afbde1ab64f43be93887425abd2f41c5d505baac6905825aae1b1fa"
+        },
+        "debug/deps/musicalqlang-5e97850df4775a51.d": {
+          "bytes": 8054,
+          "sha256": "369fe6e4f2a368e01fc7c4f3fb8b01b34305bbe5b5570bc90549dd12e51dba57"
+        },
+        "debug/deps/native_public_encoding-99a6e6fd6908a717.d": {
+          "bytes": 751,
+          "sha256": "939588bacb61a18b8b09caa9e48df2d0921393358fd39b63ecc57b02102378c1"
+        },
+        "debug/deps/native_public_encoding-99a6e6fd6908a717.exe": {
+          "bytes": 2432512,
+          "sha256": "6d4bda78c1dcc36ccb7f600e6b9bcb9e772e9d44b3f169329fc4932b3c948f7a"
+        },
+        "debug/deps/native_public_encoding-99a6e6fd6908a717.pdb": {
+          "bytes": 21442560,
+          "sha256": "cf935f0f8baa58144475316a5c9c27e4916842552f6452e134384221e0eb47a2"
+        },
+        "debug/deps/native_tables-df2631368e04d361.d": {
+          "bytes": 902,
+          "sha256": "7ea9ff8331467d8ad505e19984f977407c35ef440f94ee83314aa85ba906f067"
+        },
+        "debug/deps/native_tables-df2631368e04d361.exe": {
+          "bytes": 3315200,
+          "sha256": "6696a8315b6304bab94865b32414b10e78da634a99f9a07a24c9c6ae2c94ba6e"
+        },
+        "debug/deps/native_tables-df2631368e04d361.pdb": {
+          "bytes": 24342528,
+          "sha256": "51fb1b18a28418f574ea46b77156a25418201846e7c83558370bb027532a5071"
+        },
+        "debug/deps/public_compact-6fe30b3bc62123b4.d": {
+          "bytes": 1111,
+          "sha256": "ee3542df8991d38441b679a2d49f43c028106a751a84f4a26a297aec9bcb16d6"
+        },
+        "debug/deps/public_compact-6fe30b3bc62123b4.exe": {
+          "bytes": 3156992,
+          "sha256": "be538ea32d87b2395343e5cf6879503b65e19af630524a64232070f6c723b9cf"
+        },
+        "debug/deps/public_compact-6fe30b3bc62123b4.pdb": {
+          "bytes": 23400448,
+          "sha256": "e809802cbe8fae5a5b2d8b5880ed02f3d9f26eff7a6bc94d13e9d1f1a9dc33bc"
+        },
+        "debug/deps/public_event_encoding-aa702a94303a3087.d": {
+          "bytes": 746,
+          "sha256": "8edd06f49bb43db3332cead35c9cae9cfc5ecaf2c6977c83de8ab7df5a6fafb4"
+        },
+        "debug/deps/public_event_encoding-aa702a94303a3087.exe": {
+          "bytes": 2444800,
+          "sha256": "2b743506a2d1ef08228f30a0a8e16c5f6c97d48d1749ed45ab6791033f64bc0f"
+        },
+        "debug/deps/public_event_encoding-aa702a94303a3087.pdb": {
+          "bytes": 21483520,
+          "sha256": "e9e09d7e95deea1b3b6893441fe9a6233b26ea7caf1b5e7c4cd798e3ef799a45"
+        },
+        "debug/deps/public_events-39d303b22f0eea4d.d": {
+          "bytes": 1508,
+          "sha256": "3054c4441e6fadbb77b4354067c65f20e9f406ba2b7afab2dca2d4f47da36075"
+        },
+        "debug/deps/public_events-39d303b22f0eea4d.exe": {
+          "bytes": 3144192,
+          "sha256": "4ca9585f48b20c3196b3e8db476553d1b0e51fddccc5bb1ac2327d0941dfd684"
+        },
+        "debug/deps/public_events-39d303b22f0eea4d.pdb": {
+          "bytes": 23482368,
+          "sha256": "0bf175377f392a6d4a7f0bd70402d126c3f24e5d60caed8ef7ae9f951e6e0369"
+        },
+        "debug/deps/public_llvm_literals-e3b05e88edc11210.d": {
+          "bytes": 1150,
+          "sha256": "dcd673c69f6ef5c9756feac62e1022453c1284dd29a1323ea8b0efbf96c08e3b"
+        },
+        "debug/deps/public_llvm_literals-e3b05e88edc11210.exe": {
+          "bytes": 3208192,
+          "sha256": "495fef6f57e41f371b12ec7fed3d02236c82766199bc75294591a9e3a5a0d8e7"
+        },
+        "debug/deps/public_llvm_literals-e3b05e88edc11210.pdb": {
+          "bytes": 23777280,
+          "sha256": "623f7c82a65cdc486ab2aab7cac1d8aec6ab940c7e6b8dc365a4bd18e955a55a"
+        },
+        "debug/deps/public_llvm_ssa-1552a0e6ec294899.d": {
+          "bytes": 1249,
+          "sha256": "e25be5d28674aca41dc00189fc1f9242d1f9189a8f3ef3b27b3daf0a1177cb65"
+        },
+        "debug/deps/public_llvm_ssa-1552a0e6ec294899.exe": {
+          "bytes": 3196928,
+          "sha256": "d7af603cc8d7067f02f319e0f6d777d903176d8c5810e92bc1013d4e54c1746c"
+        },
+        "debug/deps/public_llvm_ssa-1552a0e6ec294899.pdb": {
+          "bytes": 23465984,
+          "sha256": "3eb4f0ca1940afe2ca9248d4f118d8e58d692f2722a7b60046e950944344624c"
+        },
+        "debug/deps/public_modules-98d6b972b74961d4.d": {
+          "bytes": 1241,
+          "sha256": "061ac327c85faaa63642538e25a0154ca88c13c82d0ee6f18bebc3cb277bcd87"
+        },
+        "debug/deps/public_modules-98d6b972b74961d4.exe": {
+          "bytes": 3123712,
+          "sha256": "2be7b8b51516ae7ff0ad39d7ad14b977ae36f083b894224fc79616b6f442e3d8"
+        },
+        "debug/deps/public_modules-98d6b972b74961d4.pdb": {
+          "bytes": 23285760,
+          "sha256": "c1a3ab58d56ba7c548d85a3a16e94f4d8b16cb58dc8a537c48ff75560c83d07c"
+        },
+        "debug/deps/public_object_diagnostics-8de6e6e05f4fc8a3.d": {
+          "bytes": 500,
+          "sha256": "6a33492ec615dee2525ee85ce6205d5549c5a73a4be7435631764ac761e3f62a"
+        },
+        "debug/deps/public_object_diagnostics-8de6e6e05f4fc8a3.exe": {
+          "bytes": 1098752,
+          "sha256": "d88c737973d4503321b81983f592f8795686d7310d1c6c792c57ef975a4c60d1"
+        },
+        "debug/deps/public_object_diagnostics-8de6e6e05f4fc8a3.pdb": {
+          "bytes": 17051648,
+          "sha256": "40f49c91e172a49e27c33086e962a9bda813d4f9f9d3d6746a70ea560e431a5c"
+        },
+        "debug/deps/public_pointer_lifetimes-54ca1439ea5182b3.d": {
+          "bytes": 1453,
+          "sha256": "5759341c34860eea54ea0ba148cc36db5ed29068d06d2993f315b5bc099320f6"
+        },
+        "debug/deps/public_pointer_lifetimes-54ca1439ea5182b3.exe": {
+          "bytes": 3281920,
+          "sha256": "e5cb967dc5d0b64e7a3f89874d87dad750f80347dec807e76a07ce74743f6d4b"
+        },
+        "debug/deps/public_pointer_lifetimes-54ca1439ea5182b3.pdb": {
+          "bytes": 23842816,
+          "sha256": "38f32f8781ae9c73e27017f520142444e223a162d015ae2736652a034a1c37b1"
+        },
+        "debug/deps/table_read-af2c610c346e30fd.d": {
+          "bytes": 1258,
+          "sha256": "a94ef753fcfba4e1d71403492dfe7d6037be40c6bf3d556003223ea07e27b802"
+        },
+        "debug/deps/table_read-af2c610c346e30fd.exe": {
+          "bytes": 3393024,
+          "sha256": "b773f65cff5115b3aa42d8393c6c66c926c0bac1d64b3560e2cd6b5428a66f0c"
+        },
+        "debug/deps/table_read-af2c610c346e30fd.pdb": {
+          "bytes": 24113152,
+          "sha256": "80487abb367087f8fbe50a49b2a64d0b057456ca9baa6a50d4f2155de72c3ddd"
+        },
+        "debug/deps/typed_scalar-83fda6170899a6df.d": {
+          "bytes": 786,
+          "sha256": "1c29d965aa0abf46496592587f8dcfcaea9e1c1f1c75edcc8238712773627324"
+        },
+        "debug/deps/typed_scalar-83fda6170899a6df.exe": {
+          "bytes": 2772480,
+          "sha256": "f23a97d81dba5972032fd83ac6a3430b1635f0f219c6e60c23d8a3517e19f328"
+        },
+        "debug/deps/typed_scalar-83fda6170899a6df.pdb": {
+          "bytes": 22908928,
+          "sha256": "f5dbeadf30531ed9beefb6736427ac5a2eee7ae5b3e7748d51b7db59c5344f5f"
+        },
+        "debug/deps/typed_state-212a5e9e4c232d95.d": {
+          "bytes": 805,
+          "sha256": "f2069dc017913c1ef1e72f102a22bfeb967e990c46041620b3619e2674c33b45"
+        },
+        "debug/deps/typed_state-212a5e9e4c232d95.exe": {
+          "bytes": 2765312,
+          "sha256": "c77770c7d7339757bdf7951e4af8476f8ed6f9421c75d4017adc824a3339492f"
+        },
+        "debug/deps/typed_state-212a5e9e4c232d95.pdb": {
+          "bytes": 22745088,
+          "sha256": "c98bcab68694d4e85d8fa9b3260b9c62779509f3e72c0226541d7177aa7559b6"
+        },
+        "debug/deps/v001_foundation-10955479498284f5.d": {
+          "bytes": 2139,
+          "sha256": "73a3b3e95bc4e63d08fa09c75244e25ff2a931efe542e8841d9755bfd4ef3085"
+        },
+        "debug/deps/v001_foundation-10955479498284f5.exe": {
+          "bytes": 3885568,
+          "sha256": "2296f2a0f22ed0fddd5bd45dfa979c4fd614d7eba6150f7085aa16b700b85da7"
+        },
+        "debug/deps/v001_foundation-10955479498284f5.pdb": {
+          "bytes": 25604096,
+          "sha256": "72446e824ce84ccd96985cc7471edb454d8600f7ac4c8abb34e2da6b44786235"
+        },
+        "debug/deps/v001_queries-1b0c88e93c9f7449.d": {
+          "bytes": 592,
+          "sha256": "01394ffd34307cbcc75b1e9713aebf1d47311c4934ded644ed57026742c8b19f"
+        },
+        "debug/deps/v001_queries-1b0c88e93c9f7449.exe": {
+          "bytes": 3568128,
+          "sha256": "38286d4c6f9b0f1d2ff2a3ac207c89c6fe79012107f3343ee699ab14668465c4"
+        },
+        "debug/deps/v001_queries-1b0c88e93c9f7449.pdb": {
+          "bytes": 24530944,
+          "sha256": "45b88c5277759b6d4a164351cbf07c551c8c621209d45e1ddff6263961183307"
+        },
+        "debug/examples/allocation_benchmark-394094b720ce2946.d": {
+          "bytes": 921,
+          "sha256": "caae32f22c89164c0ed55a5edf3a16b5ac9edd51d2b18b789e646dea293258f3"
+        },
+        "debug/examples/allocation_benchmark-394094b720ce2946.exe": {
+          "bytes": 766464,
+          "sha256": "523cdd44b7ea5d313d83663c81f70e0976a49cba02c43dfb97673e9beb459ac7"
+        },
+        "debug/examples/allocation_benchmark-394094b720ce2946.pdb": {
+          "bytes": 2969600,
+          "sha256": "08a9278dfa8737a59de48021c12af617e3700461c3e77d964a15c13004958113"
+        },
+        "debug/examples/batch_benchmark-950cf0417d1205be.d": {
+          "bytes": 687,
+          "sha256": "f7a4d169a3047266845a7b1e4f6d348601ab3395a1d2b3a155ddcd8d57d053a4"
+        },
+        "debug/examples/batch_benchmark-950cf0417d1205be.exe": {
+          "bytes": 766464,
+          "sha256": "70a42f10cd08b951d0e520b11a1c55de1d7a5472d4f46b1d8744b9020e1586e3"
+        },
+        "debug/examples/batch_benchmark-950cf0417d1205be.pdb": {
+          "bytes": 2969600,
+          "sha256": "e8fbb6781e8c9d320c554b23a1615ab03dbc0a9e0ad9b40fafdea6620947b6e6"
+        },
+        "debug/examples/block_benchmark-f2f27e8bc8f79b4d.d": {
+          "bytes": 687,
+          "sha256": "5af3e132bfcdbdb54fd04ee698c0debbcf58137069f4a6cf4c1a0593773c8725"
+        },
+        "debug/examples/block_benchmark-f2f27e8bc8f79b4d.exe": {
+          "bytes": 766464,
+          "sha256": "bc4edd1f2bbb2cd461cd1099142af214e4b88f62dbe01b82aef7b3ccc80b6b78"
+        },
+        "debug/examples/block_benchmark-f2f27e8bc8f79b4d.pdb": {
+          "bytes": 2969600,
+          "sha256": "2e44b0048ec3d30c5967c63ab3fd0ea50ba1284755572e2c7fa72121472dfef7"
+        },
+        "debug/examples/inspect_public_object-88365a4e0ce0ebe0.d": {
+          "bytes": 397,
+          "sha256": "6769232e0f43655e80c6e08f5938b4713292746558d432b14866033e136121ae"
+        },
+        "debug/examples/inspect_public_object-88365a4e0ce0ebe0.exe": {
+          "bytes": 766464,
+          "sha256": "2339435fc2553ff039475b791d936eaaa3c8f22f1584dc6eeea4a78fa5b24b23"
+        },
+        "debug/examples/inspect_public_object-88365a4e0ce0ebe0.pdb": {
+          "bytes": 2969600,
+          "sha256": "20d9056e6a80a7cda693753690f8f689c0383d2efdf52491964282f576a19aa2"
+        },
+        "debug/examples/interval_benchmark-fcb89289cb0a7219.d": {
+          "bytes": 667,
+          "sha256": "4177f884caf9eaff847f45f649e242ca626f70d46b8285d6ef3520eb50aca412"
+        },
+        "debug/examples/interval_benchmark-fcb89289cb0a7219.exe": {
+          "bytes": 766464,
+          "sha256": "36790980ec42bd784783af790cce5910e54eb7f31969759f4eb513add2e33d17"
+        },
+        "debug/examples/interval_benchmark-fcb89289cb0a7219.pdb": {
+          "bytes": 2969600,
+          "sha256": "092067dd08659f866801b760bcd45c4a5eaed774851959c66cb3b0b1a7d62ede"
+        },
+        "debug/examples/tick_compile_inputs-b1d067f2ce30a709.d": {
+          "bytes": 659,
+          "sha256": "b5d75ed163545d702fbfee201c965bba3f47c68b70092f52136b30d969aafc41"
+        },
+        "debug/examples/tick_compile_inputs-b1d067f2ce30a709.exe": {
+          "bytes": 766464,
+          "sha256": "5fdca355a24a010fa32b69d37f6249a662ccb73cda45e1e34528a33123643b8a"
+        },
+        "debug/examples/tick_compile_inputs-b1d067f2ce30a709.pdb": {
+          "bytes": 2969600,
+          "sha256": "302283c02347991a679dba72048c29ee613c2e992333c9d53cbdef4572892a1a"
+        }
+      }
+    },
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C083-01": {
+      "directories": [
+        "tests"
+      ],
+      "exists": true,
+      "files": {
+        "cargo.invocation.json": {
+          "bytes": 8575,
+          "sha256": "6941d8d23c828edfe3440254ca6e257722b0d9d2a01c00f9e4a3216acf217f8a"
+        },
+        "cargo.result.json": {
+          "bytes": 3898,
+          "sha256": "536324608e97669822b5cee4203262f10d9426a8dc542eea24bd2b6cffa7d963"
+        },
+        "cargo.stderr": {
+          "bytes": 357,
+          "sha256": "7ac3615643c901e04b2997dd264b14ab5c22c7f5bbb1de4756058d0e581d6936"
+        },
+        "cargo.stdout": {
+          "bytes": 79264,
+          "sha256": "44380ffbc7ccaf97ddd18ef7b2dcd93667ad9092d0a992a77167259eebdb270e"
+        }
+      }
+    },
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C083": {
+      "directories": [
+        "baselines",
+        "baselines/computed-0",
+        "baselines/computed-3",
+        "baselines/incoming-0",
+        "baselines/incoming-3",
+        "baselines/latched-0",
+        "baselines/latched-3",
+        "baselines/none-0-events",
+        "baselines/none-0-ordinary",
+        "baselines/none-3-events",
+        "baselines/none-3-ordinary",
+        "baselines/none-ssa",
+        "runner-smoke-01",
+        "runner-smoke-01/test_bounded_drain_and_nested_file_detector",
+        "runner-smoke-01/test_bounded_drain_and_nested_file_detector/owned-nested-stream",
+        "runner-smoke-01/test_deadline_terminates_waiting_child",
+        "runner-smoke-01/test_nonzero_exit_preserves_both_streams",
+        "runner-smoke-01/test_parent_exit_does_not_leave_descendant",
+        "runner-smoke-01/test_success_stdout_stderr_and_suspended_assignment",
+        "source-before",
+        "source-before/src",
+        "source-before/tests",
+        "source-before/tests/fixtures",
+        "source-before/tests/fixtures/v001_body",
+        "source-before/tests/fixtures/v001_queries",
+        "source-before/tests/native",
+        "source-before/tests/support",
+        "source-history"
+      ],
+      "exists": true,
+      "files": {
+        "ADDITIONAL_BASELINES_01.json": {
+          "bytes": 2092,
+          "sha256": "9caaea378ac1e48b3cb360af5008ae6a39d7d28edf6fde925e4bd8ebd049db3d"
+        },
+        "COMPILE_INPUT_PATHS_01.json": {
+          "bytes": 18460,
+          "sha256": "4a0701a18adbcefedac682cd34ce4273517afca229e0dec0c3d063fb09841614"
+        },
+        "FRONTEND_IDENTITY_01.json": {
+          "bytes": 2067,
+          "sha256": "55499608b6a25716e9b1632f024e817e0a9b5f5be9f789cd52d457b116c19a08"
+        },
+        "INTAKE_01.json": {
+          "bytes": 46391,
+          "sha256": "cfdad949a90a2581c597aba4342dbc45a73be420ecab5a43b70dad8f4b8ecc2e"
+        },
+        "ROOT_EXECUTION_01.json": {
+          "bytes": 609,
+          "sha256": "7ebceae027a8822293a2627017239a81587096236f27cfc34f65717ba6ae5bc9"
+        },
+        "ROOT_EXIT_01.json": {
+          "bytes": 52,
+          "sha256": "d24d9383c905bb6a8b2dcd208cd3ef26d9cd986b91bd7428580a14bc3fcf65e2"
+        },
+        "SMOKE_COMMAND_01.json": {
+          "bytes": 3481,
+          "sha256": "dd8c7fd0fac82e5c762baea9af00036d74fd04f964319fbbf39cc735e3ba35b1"
+        },
+        "SMOKE_RESULT_01.json": {
+          "bytes": 2911,
+          "sha256": "063bccaba1f0f9a5c0b56112623c7a15b41db40340b51fc2b191b46233d7de30"
+        },
+        "SMOKE_stderr_01.bin": {
+          "bytes": 696,
+          "sha256": "7f2e4009fe2b8f78800fdd14ef582eed39e3870f6fb020fb635e497f2523a41c"
+        },
+        "SMOKE_stdout_01.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "USAGE_CONTEXT_01.json": {
+          "bytes": 2250,
+          "sha256": "89e4a58356cba931fba9aeb2f12cfe6f3ff5ff9ed84181debf265cc6741fa9f4"
+        },
+        "VALIDATE_ATTEMPT_01.json": {
+          "bytes": 1037,
+          "sha256": "a0a99b1995a72a355b290bdee67b2ebcddfae91c2687c7d529ddda7c48f339e5"
+        },
+        "VALIDATE_FAILED_01.json": {
+          "bytes": 1190,
+          "sha256": "0f7a1e9b2871ce0988de8f4d72fe8b7b41ebe7095c412c6ecb289d6e8259d70c"
+        },
+        "VALIDATE_POSTCHECK_01.json": {
+          "bytes": 4215,
+          "sha256": "60b30ae045c811eaae8f074e9699484ab913f5f8a41e7baef2eb91a4b25d5e7e"
+        },
+        "baselines/computed-0/wrapper.ll": {
+          "bytes": 21154,
+          "sha256": "c8b42af2fb9b40b64a34ebdfb1e3b6862822754b9d22ac5733a1442d499c0879"
+        },
+        "baselines/computed-0/wrapper.obj": {
+          "bytes": 3767,
+          "sha256": "67e3854b5f99ffb14e39722e159dedc2cd26069af29d3e0cd125b15c28791c7a"
+        },
+        "baselines/computed-3/wrapper.ll": {
+          "bytes": 21154,
+          "sha256": "c8b42af2fb9b40b64a34ebdfb1e3b6862822754b9d22ac5733a1442d499c0879"
+        },
+        "baselines/computed-3/wrapper.obj": {
+          "bytes": 3152,
+          "sha256": "20154a23dabfea78e3e24b4fbf5d42f98e2af85b85a67e012156cac956ac2329"
+        },
+        "baselines/incoming-0/wrapper.ll": {
+          "bytes": 21153,
+          "sha256": "3f4b3938f1d0eef10dee11fe1180cb4d236a094fd4eea216814ece5f701d2fb2"
+        },
+        "baselines/incoming-0/wrapper.obj": {
+          "bytes": 3799,
+          "sha256": "cd560a87c88cf282f3c130420bfd2a22f31b001701f583dc93839464233f4766"
+        },
+        "baselines/incoming-3/wrapper.ll": {
+          "bytes": 21153,
+          "sha256": "3f4b3938f1d0eef10dee11fe1180cb4d236a094fd4eea216814ece5f701d2fb2"
+        },
+        "baselines/incoming-3/wrapper.obj": {
+          "bytes": 3040,
+          "sha256": "3296706b02543892e32808949026f4f6da5e140c29f2eb3fc26819a849f57893"
+        },
+        "baselines/latched-0/wrapper.ll": {
+          "bytes": 21661,
+          "sha256": "965740418e18f3f2eeda18aa6895657dea908618550f165689a12b3dc11437f3"
+        },
+        "baselines/latched-0/wrapper.obj": {
+          "bytes": 3879,
+          "sha256": "dfa347c19b1ef4f1c912297f54badec9e1bf2236088aeed4a264657bc2058082"
+        },
+        "baselines/latched-3/wrapper.ll": {
+          "bytes": 21661,
+          "sha256": "965740418e18f3f2eeda18aa6895657dea908618550f165689a12b3dc11437f3"
+        },
+        "baselines/latched-3/wrapper.obj": {
+          "bytes": 2881,
+          "sha256": "bfdd648514e38fb6213441b60b8fa7c548db121f01fd6b1d113b9729050bf5a1"
+        },
+        "baselines/none-0-events/public-llvm.ll": {
+          "bytes": 24947,
+          "sha256": "53699ef5b2c25287007fc3e14751bdfc9da2d8c7ca24307417e56fd1ab00c0ea"
+        },
+        "baselines/none-0-ordinary/public-llvm.ll": {
+          "bytes": 15032,
+          "sha256": "d481d853079e0974fd8e6031cc318b70bf48c1dfe4e68b49a0db78ffee0f814e"
+        },
+        "baselines/none-3-events/public-llvm.ll": {
+          "bytes": 24947,
+          "sha256": "53699ef5b2c25287007fc3e14751bdfc9da2d8c7ca24307417e56fd1ab00c0ea"
+        },
+        "baselines/none-3-ordinary/public-llvm.ll": {
+          "bytes": 15032,
+          "sha256": "d481d853079e0974fd8e6031cc318b70bf48c1dfe4e68b49a0db78ffee0f814e"
+        },
+        "baselines/none-ssa/interned-events.ll": {
+          "bytes": 33793,
+          "sha256": "a555e35f4f52cefd5019bf93a6305f76b2f9d4ed2f9305f8c6cb5fd5f6b30e9c"
+        },
+        "baselines/none-ssa/interned-ordinary.ll": {
+          "bytes": 21967,
+          "sha256": "71bb0f5aeb59ab0972b0b1fa95a5e5b7a2c3c1e1f7678370352e5c9a864de876"
+        },
+        "baselines/none-ssa/legacy-events.ll": {
+          "bytes": 35613,
+          "sha256": "ae99356b2e39dadba97737b0a6d266bca4123335163271f0bc718ad628563a16"
+        },
+        "baselines/none-ssa/legacy-ordinary.ll": {
+          "bytes": 23787,
+          "sha256": "15ecab9d4a12a2e9a2aaa56ffc79b829aaf8d1ca972535a19497f64f462fb250"
+        },
+        "cargo-before.resources.json": {
+          "bytes": 2156,
+          "sha256": "001bdba03e3fd5ba09c30abaf646156e53173e393190840ef72120d239484d0e"
+        },
+        "postflight.resources.json": {
+          "bytes": 2172,
+          "sha256": "c8f348c0181ae0456dbb6a1a278c3ef48df17c53856a95ccfdb1af7123c5adc5"
+        },
+        "preflight.resources.json": {
+          "bytes": 2025,
+          "sha256": "1b32baa2de96ab21edd22b863da5d1350543227fd313015330ffdfb544928a28"
+        },
+        "runner-smoke-01/declaration.json": {
+          "bytes": 539,
+          "sha256": "4be1379b34062d9c70d30998b64ffd37c1d84872d29c0ba28e3367a1ab7a10f9"
+        },
+        "runner-smoke-01/test_bounded_drain_and_nested_file_detector/invocation.json": {
+          "bytes": 837,
+          "sha256": "1d7d1db11af92105f3701064900dc8d35b573e9b131ea98f3dffa9f46d896eb9"
+        },
+        "runner-smoke-01/test_bounded_drain_and_nested_file_detector/nested-after-retained-rename.json": {
+          "bytes": 316,
+          "sha256": "062f8456309e058902578b943c52d85a00cf1529c860f961c06c61dcc8b41cab"
+        },
+        "runner-smoke-01/test_bounded_drain_and_nested_file_detector/nested-overflow-observation.json": {
+          "bytes": 581,
+          "sha256": "1ee5569383070be998c3fb250d4838e3981108b09dec7ad7693fd17b264cda40"
+        },
+        "runner-smoke-01/test_bounded_drain_and_nested_file_detector/result.json": {
+          "bytes": 1226,
+          "sha256": "0f38fbc4298b9ffc48c8647f7c4c6a6e6c09a34bb8d97abccd9adcfaea6b617e"
+        },
+        "runner-smoke-01/test_bounded_drain_and_nested_file_detector/retained-oversize-payload.bin": {
+          "bytes": 2097153,
+          "sha256": "e9a099c75ef837c28bc91683bee127e463fa0ee10c11fd816f8d2d428c0d610e"
+        },
+        "runner-smoke-01/test_bounded_drain_and_nested_file_detector/stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "runner-smoke-01/test_bounded_drain_and_nested_file_detector/stdout.bin": {
+          "bytes": 1024,
+          "sha256": "79df4082002a05ad915b81f695f4bef82003d44a56661ba01bcd237a23a3183c"
+        },
+        "runner-smoke-01/test_deadline_terminates_waiting_child/invocation.json": {
+          "bytes": 806,
+          "sha256": "b0abd8926e707b77c2c26fe14f1de9438f9553ac7d6410db19f55e0017e4ffa8"
+        },
+        "runner-smoke-01/test_deadline_terminates_waiting_child/result.json": {
+          "bytes": 1205,
+          "sha256": "0208b1ed4e7cea1e3d6edef47c2e462e0c3fa4c9141d0758e1aba43eb61cbc56"
+        },
+        "runner-smoke-01/test_deadline_terminates_waiting_child/stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "runner-smoke-01/test_deadline_terminates_waiting_child/stdout.bin": {
+          "bytes": 7,
+          "sha256": "80cfa3e7f28dde4df64436b652230aff28d7779116d1369c21ef2bbf37261d71"
+        },
+        "runner-smoke-01/test_nonzero_exit_preserves_both_streams/invocation.json": {
+          "bytes": 837,
+          "sha256": "c2c83a9dedb2eedd790c0e0800d08fe468809e48b4c947e0070cec6aa6d041b6"
+        },
+        "runner-smoke-01/test_nonzero_exit_preserves_both_streams/result.json": {
+          "bytes": 896,
+          "sha256": "d3d788c0d6c5ff912046161704048878ba6535b1d116b426c3bb85a0e638451d"
+        },
+        "runner-smoke-01/test_nonzero_exit_preserves_both_streams/stderr.bin": {
+          "bytes": 11,
+          "sha256": "abcfbd9efee710870aed693e67379e6d8d1a5f5852aeea341dfda0e29d73c1c4"
+        },
+        "runner-smoke-01/test_nonzero_exit_preserves_both_streams/stdout.bin": {
+          "bytes": 11,
+          "sha256": "43683693b697dd92392b016898a6a6d029ed34cc279e3b76d5ddb1a58e4a3a8d"
+        },
+        "runner-smoke-01/test_parent_exit_does_not_leave_descendant/invocation.json": {
+          "bytes": 983,
+          "sha256": "9314ef609d1e9df20d6151fedc7c9232e4a40e91c3163a4e11c25a0a9a7347fc"
+        },
+        "runner-smoke-01/test_parent_exit_does_not_leave_descendant/result.json": {
+          "bytes": 1383,
+          "sha256": "64419154c105ee36912e125f43b780fd9ec23c60f113783f25b81deb0e717caa"
+        },
+        "runner-smoke-01/test_parent_exit_does_not_leave_descendant/stderr.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "runner-smoke-01/test_parent_exit_does_not_leave_descendant/stdout.bin": {
+          "bytes": 26,
+          "sha256": "338160d63c01e03207765984f7dde36876060e9a3ee62139eac56f7835544497"
+        },
+        "runner-smoke-01/test_success_stdout_stderr_and_suspended_assignment/invocation.json": {
+          "bytes": 861,
+          "sha256": "76baef5922bff3353a494c2b058b73734db268d96c32c967e0a208f10d9541d9"
+        },
+        "runner-smoke-01/test_success_stdout_stderr_and_suspended_assignment/result.json": {
+          "bytes": 897,
+          "sha256": "288925d61cdedf2d429b2d71d48fa2b1e38b9d9dee1053a6692cf3d6ae280e8f"
+        },
+        "runner-smoke-01/test_success_stdout_stderr_and_suspended_assignment/stderr.bin": {
+          "bytes": 18,
+          "sha256": "0312eaa995c59ce83f7d7a4b661b066a539716968ce6d220c00f031481be69ff"
+        },
+        "runner-smoke-01/test_success_stdout_stderr_and_suspended_assignment/stdout.bin": {
+          "bytes": 18,
+          "sha256": "b96fd46beded4875500d1c94a3e3b9a890b721b0fc4d0058bf396cae3345d0d5"
+        },
+        "smoke-after.resources.json": {
+          "bytes": 2025,
+          "sha256": "c75ce88a6c8c9f49b2c7c1bafd53145b1d2c3f18129140ca47bb3d3d399904e3"
+        },
+        "smoke-before.resources.json": {
+          "bytes": 2025,
+          "sha256": "f03d2a67c2b7d5866dbb1f199b76c79bbac726078536a481f1adb0a92f6188de"
+        },
+        "source-before/Cargo.lock": {
+          "bytes": 441,
+          "sha256": "20c8e42bf86a00d2ef06d5d4da9015f151fe9d9a66c4badd47022bc97af15ec2"
+        },
+        "source-before/Cargo.toml": {
+          "bytes": 390,
+          "sha256": "4237a237c21ab8f358ef335def90ab868e41a297212a7c272002c6fccc0dcb87"
+        },
+        "source-before/MusicalQLang_Codex_Claude_Compiler_Master_Prompt.md": {
+          "bytes": 73923,
+          "sha256": "6bf8652b775447b56fe21b858dc7238df319571210a16866c6708b8876573fcf"
+        },
+        "source-before/ROADMAP.md": {
+          "bytes": 16099,
+          "sha256": "dc9726584f86e40fb7f10b0aaef43fe7d90cff06aa82bf02eb53c3ff7a88dee1"
+        },
+        "source-before/rust-toolchain.toml": {
+          "bytes": 88,
+          "sha256": "c8ca4d59d91d1a0cdff09a489b9c892be97597af7cf6853bfc937293b08456d8"
+        },
+        "source-before/src/artifact.rs": {
+          "bytes": 20667,
+          "sha256": "1c725b8830fcde052b097d07a55b17aeb7a3c3d02a7183030627b9d0d47ffd0f"
+        },
+        "source-before/src/compact.rs": {
+          "bytes": 4946,
+          "sha256": "b423654d4908ccd7108dc4c95d46e5a43f72c8d204db4dddf03b0cae6e323513"
+        },
+        "source-before/src/completion.rs": {
+          "bytes": 3240,
+          "sha256": "8a842d7d3a8659be059e7feb6d33916b9b48dc708c9ba86f20d52a30e1172e31"
+        },
+        "source-before/src/completion_body.rs": {
+          "bytes": 1277,
+          "sha256": "b4f42f95b3a825cf81dd18a1141e1b6205f338e0db104eebe1d8634477cd3493"
+        },
+        "source-before/src/completion_body_audit.rs": {
+          "bytes": 22443,
+          "sha256": "3ca7eaa8fee428fbd3e88f6258bb1c5f35a398ff4ec4f8146f33b7a7c980b41c"
+        },
+        "source-before/src/completion_queries.rs": {
+          "bytes": 5806,
+          "sha256": "775fed0b26dd76f495dff8ace1e96ac3a84203f8be73f27451f2d7a220be442c"
+        },
+        "source-before/src/completion_query_audit.rs": {
+          "bytes": 25829,
+          "sha256": "e2f72ee76a502034cf38bc96382e9949ee48dca6c897df9d88ded60b3f0663e8"
+        },
+        "source-before/src/completion_query_native.rs": {
+          "bytes": 11615,
+          "sha256": "11c65553e964a57dd7e20ce3528db1a7721f73345600395af83f433a83afc258"
+        },
+        "source-before/src/completion_query_object.rs": {
+          "bytes": 17012,
+          "sha256": "52b7ce4264959af4c20e462db4c84b88c82e3735ccd87372df5b25b6dc9aa209"
+        },
+        "source-before/src/host.rs": {
+          "bytes": 9820,
+          "sha256": "13f56de7f567126e479665c78f6d1471776713f6bece90f5969357d1908ffb0d"
+        },
+        "source-before/src/invariants.rs": {
+          "bytes": 8018,
+          "sha256": "eb483a8ff3499b8af597da7f9c0fe04b3750d74ba088376ef4b7b9ce2183f2d1"
+        },
+        "source-before/src/lib.rs": {
+          "bytes": 2527,
+          "sha256": "97b867746ed0b57fee44b193c5226b948fb74deacf2f22a14298105269e7321e"
+        },
+        "source-before/src/llvm.rs": {
+          "bytes": 22748,
+          "sha256": "c18951d98669efdfbdebe063be6a72e0aef4bcd0c56d8bbc5e1ec118b9a9d324"
+        },
+        "source-before/src/main.rs": {
+          "bytes": 10547,
+          "sha256": "ebdb53456f1b1d5e84aeaffc694860b06b0656ee3377561aef7d3ab87fe20344"
+        },
+        "source-before/src/module.rs": {
+          "bytes": 6123,
+          "sha256": "b693167240fabb858ea09ea160763df0d00b205636a5211f7d375c3f1d5b6f0d"
+        },
+        "source-before/src/native.rs": {
+          "bytes": 40820,
+          "sha256": "d2ebedda0c7dec66ecf124bdbc64a568ec67aa9357adf03f55970ea123956b3c"
+        },
+        "source-before/src/native_alloc.rs": {
+          "bytes": 43726,
+          "sha256": "e4f347b2485ae4c03115b4128fe5e69ee73b8dd681cc5338f3095fc533b0bd5a"
+        },
+        "source-before/src/native_public.rs": {
+          "bytes": 39711,
+          "sha256": "9fbca618e395872bc29d8654f8e6012a97329c1e37a932fa6713d5495245ff39"
+        },
+        "source-before/src/native_tables.rs": {
+          "bytes": 7273,
+          "sha256": "be03b5ae0f55735fd75f12a22344043ee9a1c2e42a4eeb8c6bc5ddb51a96fc02"
+        },
+        "source-before/src/output.rs": {
+          "bytes": 10573,
+          "sha256": "539710164da311e935b5d99eaee038059a1e60406058b93f82f3f193f2f06cda"
+        },
+        "source-before/src/plan.rs": {
+          "bytes": 15339,
+          "sha256": "b77734013eb7ede0dc6c03a565590f4629c03572168fa4d9e63bf436a1a157de"
+        },
+        "source-before/src/public.rs": {
+          "bytes": 34235,
+          "sha256": "df4720668f1a147d76415862307ba4e7f60f527219d67b45ef6d675b4980e1a4"
+        },
+        "source-before/src/public_events.rs": {
+          "bytes": 8223,
+          "sha256": "87a35b6ef3bce4ff44e10ad8bc0d4e02ea06e44ba4dad135ff624c62962a0c37"
+        },
+        "source-before/src/public_image.rs": {
+          "bytes": 6852,
+          "sha256": "e7ab26687c5316824623613c8c175cca7d6b25badcad4755c4d382ab18cfc541"
+        },
+        "source-before/src/public_object.rs": {
+          "bytes": 19022,
+          "sha256": "60e3eb3a4ae75d04e518cf29eff0cf478606210901d10e5b4df750383f63b35f"
+        },
+        "source-before/src/reference.rs": {
+          "bytes": 6550,
+          "sha256": "60b5c5b3965ff7e391c1503052c3de816353afb1d04356518910d0b25c427fd3"
+        },
+        "source-before/src/table_audit.rs": {
+          "bytes": 32239,
+          "sha256": "953dfb82495fe858e47e5d4f92fa30eab44fb23fa80df16a5a88a525246e9d98"
+        },
+        "source-before/src/voice.rs": {
+          "bytes": 6689,
+          "sha256": "3b7314cacc7c77a7a3add6bc6870394438be56ca51d5e6c36da83837a19e801f"
+        },
+        "source-before/tests/allocation.rs": {
+          "bytes": 21096,
+          "sha256": "b8bfc01663d9ae0d4f7b8026c85ce9f46692f47e1f5b1dec5d5d1f33ca2ec869"
+        },
+        "source-before/tests/artifact_reuse.rs": {
+          "bytes": 14848,
+          "sha256": "3cd502c5a46a858f6ca2d25295336d65a75382ff208a60bc86d07ef662ae791c"
+        },
+        "source-before/tests/c075_completion_public.rs": {
+          "bytes": 27108,
+          "sha256": "b4a2c216ef26c10a0050d6bb7493cf6eea3d11b0cf8c1109dd2a0a80c71fc694"
+        },
+        "source-before/tests/campaign_entry.py": {
+          "bytes": 12405,
+          "sha256": "3593b0c5b095824148bcdddb9ade619a1ad246e45e9b48767b202ff35753060b"
+        },
+        "source-before/tests/compact_encoding.rs": {
+          "bytes": 13607,
+          "sha256": "b725dd1130a1d60aea6cab70111f8abf49974877d84689f68f02d5d987e35a75"
+        },
+        "source-before/tests/compiler_determinism.py": {
+          "bytes": 9748,
+          "sha256": "682cf74168d39a5165816ff4b990125aab7a1f13c061a84538626882583337e8"
+        },
+        "source-before/tests/compiler_relocation.py": {
+          "bytes": 19790,
+          "sha256": "795c4d886f31de61072bab5c87664949d7451b772f072066a1f8fb3ae8111367"
+        },
+        "source-before/tests/conformance.rs": {
+          "bytes": 23184,
+          "sha256": "6e9f346355b0707f7e6eed86a7121a2ffaf8e57a2ac966058b4ba97dccf84e7c"
+        },
+        "source-before/tests/fixtures/cooperation_held_out_data.rs": {
+          "bytes": 4671,
+          "sha256": "f0d1e7feb6bcc934f465c78e9a0d03c06ed3ec0aabf70ec7a77bafcc44ec8a72"
+        },
+        "source-before/tests/fixtures/frontend_held_out_data.rs": {
+          "bytes": 3900,
+          "sha256": "055db03f56022450e0dce1ffa2a937d54d1343bab32cfe2eb2dfa5182b152c4f"
+        },
+        "source-before/tests/fixtures/held_out_data.rs": {
+          "bytes": 11466,
+          "sha256": "0df3cfe7e23507bf02a196de12809d2d0144add835b43ac94d46c8514a1137b7"
+        },
+        "source-before/tests/fixtures/public_compact_held_out_data.rs": {
+          "bytes": 2058,
+          "sha256": "627c0df5eee80dfdfd33d54516b49f48913787c745fe42b0856fdf13cd4eab6c"
+        },
+        "source-before/tests/fixtures/public_events_held_out_data.rs": {
+          "bytes": 2043,
+          "sha256": "052be167e643624c9a73a22cf7fc9f5ed3e79aab0d54d1dd7a8972c94e5159cd"
+        },
+        "source-before/tests/fixtures/public_held_out_data.rs": {
+          "bytes": 1776,
+          "sha256": "8a26a4f61931f68b3a3dd4e810896c19f239b452b9fa39f59b93f3815530117b"
+        },
+        "source-before/tests/fixtures/typed_held_out_data.rs": {
+          "bytes": 1479,
+          "sha256": "a5bccf03537b253874e647537ea712a063b26f063274360ee1df7c42f6cf8771"
+        },
+        "source-before/tests/fixtures/typed_state_held_out_data.rs": {
+          "bytes": 1922,
+          "sha256": "01606b1b31ba7657846df100099f259c21da4bf2c25b274f1217516a09b51ed3"
+        },
+        "source-before/tests/fixtures/v001_body/literal.rs": {
+          "bytes": 1413,
+          "sha256": "2f89bf3e87dff9cb4c37ef673c75dace8b5c73df38564ac41baa19ca2dfd26c2"
+        },
+        "source-before/tests/fixtures/v001_queries/data.h": {
+          "bytes": 3054,
+          "sha256": "0feab8e52aa9ff4785c51f7841943fd7b9da8c8ff194feae60198b5a710263e6"
+        },
+        "source-before/tests/fixtures/v001_queries/probe.c": {
+          "bytes": 3767,
+          "sha256": "c3965b881efa3f9b711cfaff86d9ae6eb24e21a4be6655a224ca3c3b07613590"
+        },
+        "source-before/tests/frontend_compatibility.rs": {
+          "bytes": 39216,
+          "sha256": "ce06faa1356d308255408eebf19c76403f107987022a8ab8cc6b75ca7d64bb93"
+        },
+        "source-before/tests/frontend_provision.py": {
+          "bytes": 24176,
+          "sha256": "cdaa1bc3669765960ad2976ff24784bc479701ad1966da058952f0169a152baa"
+        },
+        "source-before/tests/host_cooperation.rs": {
+          "bytes": 29987,
+          "sha256": "ff1ac506a2e7f2711d8794e93c1821e276b14da70c556d294430ebd793f4d9ae"
+        },
+        "source-before/tests/invariants.rs": {
+          "bytes": 14862,
+          "sha256": "d0433fab26a1b07360828a4fcb38544e38bcae70be6e42e7cb29b7a189a56478"
+        },
+        "source-before/tests/llvm_interval_divisions.rs": {
+          "bytes": 31966,
+          "sha256": "81918a8a4e9e610f5ec7384dacf9c4288a14c6047c9b07ed0f4f47d804a4c1ba"
+        },
+        "source-before/tests/llvm_literals.rs": {
+          "bytes": 24337,
+          "sha256": "774d7be41430033b751132d4205cfb20c3d79359e5300eee756f44fe4886b02b"
+        },
+        "source-before/tests/llvm_tick_policy.rs": {
+          "bytes": 23069,
+          "sha256": "44233d50d3259f52933e94853829d541ddd1616eacec3d14827c1e349b2e687b"
+        },
+        "source-before/tests/module_boundary.rs": {
+          "bytes": 8201,
+          "sha256": "64a83c9f1249cca4b0a1f692f59a37196862ea432ea87256c12101ed340a5718"
+        },
+        "source-before/tests/native/c058_event_host.c": {
+          "bytes": 14218,
+          "sha256": "7ab1e72128e427470e171950e1ca70ec42a80c29b83a791e0d3cea10d3180417"
+        },
+        "source-before/tests/native/c058_event_host.h": {
+          "bytes": 2742,
+          "sha256": "4804d125a63e7925bdf78067615f990fbbecb3826522c6f9af55477e80c97a81"
+        },
+        "source-before/tests/native/c072_public_host.c": {
+          "bytes": 15296,
+          "sha256": "e1677a50715533b7acb0dee5f9653e1751696c95551bc38674f837c4c5bd029d"
+        },
+        "source-before/tests/native/c072_public_host.h": {
+          "bytes": 3377,
+          "sha256": "13109a9aa78bbb12055eb16bd408dec32585a71577bfc27de1f47ac6e06257eb"
+        },
+        "source-before/tests/native_public_encoding.rs": {
+          "bytes": 10839,
+          "sha256": "5e1096cd930d65de776ae90f979994ee0a01ca3a4a698c3f0a223d0064e8c4d4"
+        },
+        "source-before/tests/native_tables.rs": {
+          "bytes": 32416,
+          "sha256": "50e7075fc447a7d2ae73bbc13feb59640da2673b145119d91c7de8d3e032146f"
+        },
+        "source-before/tests/public_compact.rs": {
+          "bytes": 28536,
+          "sha256": "6dc95219eca2d642d01ebcb4f37d45ad0244438babec0bfb2d3b46831651141a"
+        },
+        "source-before/tests/public_event_encoding.rs": {
+          "bytes": 12417,
+          "sha256": "df44d3f5cc1def0a6296ebf3fb99b24495bb3d5467e841b9e785c63580f87698"
+        },
+        "source-before/tests/public_events.rs": {
+          "bytes": 36288,
+          "sha256": "5a15372703fa6fcbd47ff62b82ab2f75b5d9315a0ffca4cc0168a7567e29e5dc"
+        },
+        "source-before/tests/public_llvm_literals.rs": {
+          "bytes": 30853,
+          "sha256": "e8a64f5924d7cfd1a6141bceb370630994529a3c6ae46dffb33b1f5ff3105e60"
+        },
+        "source-before/tests/public_llvm_ssa.rs": {
+          "bytes": 33299,
+          "sha256": "5ecb6e45185faad776d80a1ff5f162c310dc8181d60a99a2b63f7be4825a7c63"
+        },
+        "source-before/tests/public_modules.rs": {
+          "bytes": 35179,
+          "sha256": "f6b4086150639b4b023f90b0038d5cc3943f20a729e98d7fd44272d1be71832e"
+        },
+        "source-before/tests/public_object_diagnostics.rs": {
+          "bytes": 18212,
+          "sha256": "b8b7e4a675dd9d68ce31a469cdb2561c35da68c306ad5d6efc06f4b84433df3d"
+        },
+        "source-before/tests/public_pointer_lifetimes.rs": {
+          "bytes": 36394,
+          "sha256": "a0595756bf056309a659b175b61719bbf5b59280f5cf16042891ae3f271951df"
+        },
+        "source-before/tests/support/c035_body.rs": {
+          "bytes": 10237,
+          "sha256": "5f1db456ea0a4c02fc528b73f18c40bb1698d17d6cf8a9542526181cf8726cef"
+        },
+        "source-before/tests/support/c036_wrapper.rs": {
+          "bytes": 14295,
+          "sha256": "7ba19ffa48fe319afbd5cecac778374508086ab2dfced0f1ecccbd8ded33d74a"
+        },
+        "source-before/tests/support/c053_numeric.rs": {
+          "bytes": 22210,
+          "sha256": "cbf6a37a36d5756062ea53dba2fba7291a2945e664e71be4246a09232758eb4c"
+        },
+        "source-before/tests/support/c055_native.rs": {
+          "bytes": 19928,
+          "sha256": "8117d8b21cfe5f806cbfd8331cd53cdd5f9533ba70e3939d229ea6fef277d953"
+        },
+        "source-before/tests/support/c057_native_events.rs": {
+          "bytes": 31150,
+          "sha256": "913ef9d41078c814ee32ff852322bc349eba5b021824a42c1fbe5225a07eef01"
+        },
+        "source-before/tests/support/c060_native_arithmetic_events.rs": {
+          "bytes": 32342,
+          "sha256": "849afcdf8a156c40b4b1069c1336e69f175c7be82479a919694edb0958398c58"
+        },
+        "source-before/tests/support/c060_oracle.rs": {
+          "bytes": 15112,
+          "sha256": "5ba57e0fd3fcdec62979ce2b512624f823c79749e1fa4bbfec63cfb81cd828b8"
+        },
+        "source-before/tests/support/c064_incoming_events.rs": {
+          "bytes": 15543,
+          "sha256": "0ac1768535841d9551ca561d975e99711634048c990630697d2c639e7a562d83"
+        },
+        "source-before/tests/support/c064_incoming_oracle.rs": {
+          "bytes": 15025,
+          "sha256": "502174add2339c6f5f74fa9eb08cd234960ade24591a3b48b0aec3482a8d11b3"
+        },
+        "source-before/tests/support/c068_computed_events.rs": {
+          "bytes": 18266,
+          "sha256": "6e85b89495980b9a6a1e22833c2c79b684f63944845cec11d53146e2d6343d4e"
+        },
+        "source-before/tests/support/c068_computed_oracle.rs": {
+          "bytes": 15470,
+          "sha256": "1b9fa87fddc8f5f75186c7ba1a46eb9af9c8430911c460e42922dced2200f927"
+        },
+        "source-before/tests/support/cooperation.rs": {
+          "bytes": 11182,
+          "sha256": "c2dcaf8729725cb986fd8613c2811729c0967d71c91b328d2c5565c24831340d"
+        },
+        "source-before/tests/support/output_guard.rs": {
+          "bytes": 17031,
+          "sha256": "9b756b46b8910a3cfdeaada601d4104fbb3dda8cb951eb7e449ebf44c598c2ee"
+        },
+        "source-before/tests/table_read.rs": {
+          "bytes": 36084,
+          "sha256": "de9cd25d634f7bb44df4b6189b4aca519c6e649d8de511cdea744c0965344c13"
+        },
+        "source-before/tests/typed_scalar.rs": {
+          "bytes": 30450,
+          "sha256": "08c6be399d22ad7d8d4f38f6c2a8efebdee2c79d2cc1c66230086c8c3d8b1155"
+        },
+        "source-before/tests/typed_state.rs": {
+          "bytes": 33083,
+          "sha256": "58df96aeab1397ea2095e5a46bb0bdc5e59310e98b7612e138a9ee106c3e4c8a"
+        },
+        "source-before/tests/v001_foundation.rs": {
+          "bytes": 38711,
+          "sha256": "1b5f4d072ffa88ac6e5efba48bedcc5b7c8430d42362421a09edb190d06e06ef"
+        },
+        "source-before/tests/v001_queries.rs": {
+          "bytes": 11975,
+          "sha256": "0b3294cba575c0a493ed3a6bf5b490dfe818f22bb5db05555a99ae5f8a783cc2"
+        },
+        "source-history/c083_validate-pre-handle-rights-and-example-inventory.py": {
+          "bytes": 36912,
+          "sha256": "b18526b692485b1516ba44811db2f4423df776d0b793c02dd49874cc85bd1676"
+        },
+        "source-history/c083_validate-pre-launch-gate-and-scope-labels.py": {
+          "bytes": 38698,
+          "sha256": "ea8b854311c9a5b0c2eb0685afa7daa4b1f0ccc418518d73a7febdc4b436d748"
+        }
+      }
+    },
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C083-01": {
+      "directories": [],
+      "exists": true,
+      "files": {}
+    },
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C083": {
+      "directories": [],
+      "exists": true,
+      "files": {
+        "INTAKE_01.json": {
+          "bytes": 46391,
+          "sha256": "cfdad949a90a2581c597aba4342dbc45a73be420ecab5a43b70dad8f4b8ecc2e"
+        },
+        "RESULTS_01.md": {
+          "bytes": 3221,
+          "sha256": "d799b3ea813639f97e296c5efedb81157e00f762de1722f340bbed7465233abe"
+        },
+        "SCOPE_01.md": {
+          "bytes": 5115,
+          "sha256": "25b883e1a96cb6bfa983b67ec7a1ddc8dea1a069ab8969cfb0240b3df4ff5ed6"
+        },
+        "SOURCE_FREEZE_01.json": {
+          "bytes": 70109,
+          "sha256": "0c73479336ec4bb15ec51aad685964124b799031d52e0e04b5c257c0d5855789"
+        },
+        "SOURCE_REVIEW_01.md": {
+          "bytes": 3236,
+          "sha256": "256b3a3532adde398bb6180cb4e31cc9aa2571a53a42c1e26cf100ff98fea622"
+        }
+      }
+    }
+  },
+  "compiled_examples": [
+    "allocation_benchmark",
+    "batch_benchmark",
+    "block_benchmark",
+    "inspect_public_object",
+    "interval_benchmark",
+    "tick_compile_inputs"
+  ],
+  "compiler_artifact_count": 40,
+  "emission_tests_executed": 0,
+  "failed": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C083\\VALIDATE_FAILED_01.json",
+    "sha256": "0f7a1e9b2871ce0988de8f4d72fe8b7b41ebe7095c412c6ecb289d6e8259d70c"
+  },
+  "generated_DSP_executions": 0,
+  "independent_actual_data_reviews": [
+    "native reviewer corroborated raw Cargo success, binaries, all289 sources, failed timeout, cleanup and zero selected test executions",
+    "machine reviewer corroborated40 artifacts,6examples,zeroerrors/22olddead-code warnings,all5smoke results and failed outer campaign"
+  ],
+  "original_campaign_status": "FAILED",
+  "postcheck": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C083\\VALIDATE_POSTCHECK_01.json",
+    "sha256": "60b30ae045c811eaae8f074e9699484ab913f5f8a41e7baef2eb91a4b25d5e7e"
+  },
+  "reuse_scope": "Retained successful all-target compilation only; fresh independently reviewed runner and emission-test execution still required",
+  "root_exit": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C083\\ROOT_EXIT_01.json",
+    "sha256": "d24d9383c905bb6a8b2dcd208cd3ef26d9cd986b91bd7428580a14bc3fcf65e2"
+  },
+  "runner": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c083_validate.py",
+    "sha256": "5847c59f9d9755cc4f7771f64e2dc0d3634c07652a6a6d428cf58f1f3e8fbba5"
+  },
+  "schema": "C084-retained-c083-v1",
+  "smoke_result": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C083\\SMOKE_RESULT_01.json",
+    "sha256": "063bccaba1f0f9a5c0b56112623c7a15b41db40340b51fc2b191b46233d7de30"
+  },
+  "source_freeze": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C083\\SOURCE_FREEZE_01.json",
+    "sha256": "0c73479336ec4bb15ec51aad685964124b799031d52e0e04b5c257c0d5855789"
+  },
+  "source_review": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C083\\SOURCE_REVIEW_01.md",
+    "sha256": "256b3a3532adde398bb6180cb4e31cc9aa2571a53a42c1e26cf100ff98fea622"
+  },
+  "status": "C084_RETAINED_C083_CARGO_ACCEPTED",
+  "test_executable": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C083-01\\debug\\deps\\c083_llvm_completion-252d29dce0504f43.exe",
+    "sha256": "8ab2f6d4137663ae7894805fb09a65ee9a544fa45883481abf4661c48110633d"
+  }
+}

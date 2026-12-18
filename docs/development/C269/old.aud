@@ -1,0 +1,15 @@
+processor RingSource {
+    param anchor: f32 = 1.0 id 7;
+    state count: i32 = 0;
+    delay kept: f32[3];
+    delay replaced: f32[2];
+    output wet: sample;
+
+    process {
+        let distance = select(count < 4, 1, 2);
+        wet = (tap(kept, distance) + tap(replaced, 1)) * anchor;
+        kept <- to_f32(count) + 1.0;
+        replaced <- to_f32(count) * 2.0 + 16.0;
+        count <- count + 1;
+    }
+}

@@ -1,0 +1,18 @@
+processor RatioTimeline {
+    input x:f32;
+    param pitch:f32=2000.0;
+    state phase:f32=0.0;
+    state count:i32=0;
+    state flag:bool=true;
+    output y:f32;
+    process {
+        let coefficient=pitch/sample_rate;
+        let step=phase+coefficient;
+        let next=step+x;
+        let next_count=count+1;
+        y=select(flag,next,phase);
+        phase <- next;
+        count <- next_count;
+        flag <- !flag;
+    }
+}

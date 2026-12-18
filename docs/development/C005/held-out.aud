@@ -1,0 +1,19 @@
+processor HeldOutTwoState {
+    input x: f32;
+    param mix: f32 = 0.25;
+    state left: f32 = 0.5;
+    state right: f32 = -0.25;
+    output y: f32;
+    process {
+        let doubled = x + x;
+        let neg_right = -right;
+        let shared = (left + neg_right) * mix;
+        let next_left = right + shared;
+        let next_right = (left - doubled) * 0.5;
+        let balance = (next_left - right) / 0.5;
+        let snapshot = left + right;
+        y = (balance + next_right) - (snapshot + -next_right);
+        left <- next_left;
+        right <- next_right;
+    }
+}

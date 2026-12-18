@@ -1,0 +1,26 @@
+processor HeldOutConditional {
+    input x: f32;
+    param threshold: f32 = 0.25;
+    state left: f32 = 0.5;
+    state right: f32 = -0.25;
+    output y: f32;
+    process {
+        let low = x < threshold;
+        let tie = x == threshold;
+        let high = x > threshold;
+        let inside = (x <= threshold) && (x >= -threshold);
+        let unequal = x != threshold;
+        let gate = select(low, !inside, high || false);
+        let matching = (gate == unequal) != false;
+        let choose_left = matching && true;
+        let choose_right = select(tie, false, !gate);
+        let sum = left + right;
+        let left_candidate = (left - x) * 0.5;
+        let next_left = select(choose_left, sum, left_candidate);
+        let next_right = select(choose_right, left * 0.5, right + x);
+        let observed = select(inside || tie, next_right, -next_left);
+        y = (observed + sum) - (next_left * 0.25);
+        left <- next_left;
+        right <- next_right;
+    }
+}

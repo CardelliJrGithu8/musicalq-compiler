@@ -1,0 +1,1263 @@
+{
+  "closed_C099": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C099\\CLOSED_01.json",
+    "sha256": "ebc28058a05d18b870ff31e4689732f5783007a998381c8995e15b92c052e20a"
+  },
+  "compiler_rlib": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01\\debug\\deps\\libmusicalqcompiler-86d33caa07d1044b.rlib",
+    "sha256": "6ae567ff4e96576608ee4761060d46258a7a45f15269d76f50ed8866ff001e77"
+  },
+  "expected_reset": 1793382055,
+  "frontend_rlib": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01\\debug\\deps\\libmusicalqlang-5e97850df4775a51.rlib",
+    "sha256": "ce560e4885e66b84512739c0b0bb5a588cb931ee37b26c7b0e108b437003353d"
+  },
+  "generated_DSP_execution_authorized": false,
+  "historical_aliases": [
+    {
+      "logical_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c100_validate.py",
+      "physical_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\c100_validate-before-reset-rebind.py",
+      "sha256": "69e596ccab50cf895286e2ec104e13d0b58a3eff3cf838811c4d1898d1e8b386"
+    }
+  ],
+  "parent_commit": "339926f3d82e770de4a31a356b9c96b4eb390703",
+  "parent_runner": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c099_validate.py",
+    "sha256": "c8cd72d3f9a0896abf3a3cc32af035ffbbb2e043105fe4cb4bdf9b83145e8b6a"
+  },
+  "preceding_unexecuted_freeze": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C100\\SOURCE_FREEZE_01.json",
+    "sha256": "d8990e57c074f5031564d39034827e0c22a42d830857ee73ff9dba756f11632f"
+  },
+  "remaining_percentage_floor": null,
+  "resource_policy": {
+    "build_cap_bytes": 134217728,
+    "output_cap_bytes": 33554432,
+    "required_c_bytes": 102951917501,
+    "required_d_bytes": 4294967296,
+    "temporary_cap_bytes": 33554432
+  },
+  "resources_before": {
+    "build": {
+      "bytes": 36799488,
+      "entries": 2,
+      "files": 2,
+      "nested_stream_overflows": [],
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C099-01",
+      "vanished_during_nonatomic_sample": 0
+    },
+    "build_cap_bytes": 268435456,
+    "disk_and_file_caps_are_polled_observations": true,
+    "errors": [],
+    "inherited_C098": {
+      "build": {
+        "bytes": 1020970139,
+        "entries": 363,
+        "files": 310,
+        "nested_stream_overflows": [],
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01",
+        "vanished_during_nonatomic_sample": 0
+      },
+      "build_cap_bytes": 2147483648,
+      "disk_and_file_caps_are_polled_observations": true,
+      "errors": [],
+      "inherited_C097": {
+        "build": {
+          "bytes": 930379848,
+          "entries": 355,
+          "files": 303,
+          "nested_stream_overflows": [],
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C097-01",
+          "vanished_during_nonatomic_sample": 0
+        },
+        "build_cap_bytes": 2147483648,
+        "disk_and_file_caps_are_polled_observations": true,
+        "errors": [],
+        "inherited_C096": {
+          "disk_and_file_caps_are_polled_observations": true,
+          "errors": [],
+          "inherited_C095": {
+            "disk_and_file_caps_are_polled_observations": true,
+            "errors": [],
+            "inherited_C094": {
+              "additional_capacity_reserved_bytes": 0,
+              "additional_operational_source": {
+                "bytes": 11971,
+                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c094_validate_03.py"
+              },
+              "errors": [],
+              "inherited_C094_recovery02": {
+                "additional_capacity_reserved_bytes": 0,
+                "additional_operational_sources": [
+                  {
+                    "bytes": 17819,
+                    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c094_validate_02.py"
+                  },
+                  {
+                    "bytes": 20556,
+                    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c094_native_launcher_02.py"
+                  }
+                ],
+                "errors": [],
+                "inherited_C094": {
+                  "disk_and_nested_file_caps_are_polled_observations": true,
+                  "errors": [],
+                  "inherited_C093": {
+                    "additional_capacity_reserved_bytes": 0,
+                    "additional_operational_source": {
+                      "bytes": 11441,
+                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c093_validate_02.py"
+                    },
+                    "each_shared_pool_cap_bytes": 67108864,
+                    "errors": [],
+                    "inherited_C093": {
+                      "disk_and_nested_file_caps_are_polled_observations_not_OS_quotas": true,
+                      "each_new_pool_cap_bytes": 67108864,
+                      "errors": [],
+                      "inherited_C092": {
+                        "disk_and_nested_file_caps_are_polled_observations_not_OS_quotas": true,
+                        "each_new_pool_cap_bytes": 67108864,
+                        "errors": [],
+                        "inherited_C091": {
+                          "disk_and_nested_file_caps_are_polled_observations_not_OS_quotas": true,
+                          "each_new_pool_cap_bytes": 67108864,
+                          "errors": [],
+                          "inherited_C090": {
+                            "disk_and_nested_file_caps_are_polled_observations_not_OS_quotas": true,
+                            "each_new_pool_cap_bytes": 67108864,
+                            "errors": [],
+                            "inherited_C089": {
+                              "disk_and_nested_file_caps_are_polled_observations_not_OS_quotas": true,
+                              "each_new_pool_cap_bytes": 67108864,
+                              "errors": [],
+                              "inherited_C088": {
+                                "disk_and_nested_file_caps_are_polled_observations_not_OS_quotas": true,
+                                "each_new_pool_cap_bytes": 67108864,
+                                "errors": [],
+                                "inherited_C087": {
+                                  "disk_and_nested_file_caps_are_polled_observations_not_OS_quotas": true,
+                                  "each_new_pool_cap_bytes": 67108864,
+                                  "errors": [],
+                                  "inherited_C086": {
+                                    "disk_and_nested_file_caps_are_polled_observations_not_OS_quotas": true,
+                                    "each_new_pool_cap_bytes": 67108864,
+                                    "errors": [],
+                                    "inherited_C085": {
+                                      "C083_operational_overlay": {
+                                        "closed_records_mutated": false,
+                                        "current_fixture_bytes": 30475,
+                                        "files": [
+                                          {
+                                            "bytes": 39112,
+                                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c083_validate.py"
+                                          },
+                                          {
+                                            "bytes": 30475,
+                                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\tests\\c083_llvm_completion.rs"
+                                          },
+                                          {
+                                            "bytes": 12319,
+                                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\test_c083_runner.py"
+                                          }
+                                        ],
+                                        "fixture_growth_bytes": 29,
+                                        "historical_fixture_bytes": 30446,
+                                        "output_total_bytes": 4534863
+                                      },
+                                      "C084_output": [
+                                        {
+                                          "bytes": 135680,
+                                          "entries": 12,
+                                          "files": 12,
+                                          "nested_stream_overflows": [],
+                                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C084",
+                                          "vanished_during_nonatomic_sample": 0
+                                        },
+                                        {
+                                          "bytes": 169147,
+                                          "entries": 5,
+                                          "files": 5,
+                                          "nested_stream_overflows": [],
+                                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C084",
+                                          "vanished_during_nonatomic_sample": 0
+                                        },
+                                        {
+                                          "bytes": 3898257,
+                                          "entries": 497,
+                                          "files": 477,
+                                          "nested_stream_overflows": [],
+                                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C084-01",
+                                          "vanished_during_nonatomic_sample": 0
+                                        }
+                                      ],
+                                      "C084_output_total_bytes": 4225032,
+                                      "C084_runner_bytes": 21948,
+                                      "C084_temporary": {
+                                        "bytes": 0,
+                                        "entries": 0,
+                                        "files": 0,
+                                        "nested_stream_overflows": [],
+                                        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C084-01",
+                                        "vanished_during_nonatomic_sample": 0
+                                      },
+                                      "build": {
+                                        "bytes": 27857408,
+                                        "entries": 2,
+                                        "files": 2,
+                                        "nested_stream_overflows": [],
+                                        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C085-01",
+                                        "vanished_during_nonatomic_sample": 0
+                                      },
+                                      "disk_and_nested_file_caps_are_polled_observations_not_OS_quotas": true,
+                                      "each_new_pool_cap_bytes": 67108864,
+                                      "errors": [],
+                                      "inherited_C083": {
+                                        "available_ram_minimum_bytes": 8589934592,
+                                        "build": {
+                                          "bytes": 905047473,
+                                          "entries": 347,
+                                          "files": 296,
+                                          "nested_stream_overflows": [],
+                                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C083-01",
+                                          "vanished_during_nonatomic_sample": 0
+                                        },
+                                        "build_cap_bytes": 2147483648,
+                                        "disk_and_nested_file_caps_are_polled_observations_not_OS_quotas": true,
+                                        "errors": [],
+                                        "free_c_bytes": 127981064192,
+                                        "free_d_bytes": 949630537728,
+                                        "git": {
+                                          "baseline_bytes": 146970262,
+                                          "bytes": 179374158,
+                                          "cap_bytes": 33554432,
+                                          "growth_bytes": 32403896
+                                        },
+                                        "memory": {
+                                          "available_commit_bytes": 44387966976,
+                                          "available_physical_bytes": 41546579968,
+                                          "runner": {
+                                            "peak_working_set_bytes": 33705984,
+                                            "private_bytes": 24309760,
+                                            "working_set_bytes": 31838208
+                                          },
+                                          "total_physical_bytes": 68434485248
+                                        },
+                                        "observed_at": 1792791206,
+                                        "output": [
+                                          {
+                                            "bytes": 4232791,
+                                            "entries": 185,
+                                            "files": 157,
+                                            "nested_stream_overflows": [],
+                                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C083",
+                                            "vanished_during_nonatomic_sample": 0
+                                          },
+                                          {
+                                            "bytes": 128072,
+                                            "entries": 5,
+                                            "files": 5,
+                                            "nested_stream_overflows": [],
+                                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C083",
+                                            "vanished_during_nonatomic_sample": 0
+                                          },
+                                          {
+                                            "bytes": 92094,
+                                            "entries": 5,
+                                            "files": 4,
+                                            "nested_stream_overflows": [],
+                                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C083-01",
+                                            "vanished_during_nonatomic_sample": 0
+                                          }
+                                        ],
+                                        "output_cap_bytes": 67108864,
+                                        "required_c_bytes": 96288217021,
+                                        "required_d_bytes": 4294967296,
+                                        "temporary": {
+                                          "bytes": 0,
+                                          "entries": 0,
+                                          "files": 0,
+                                          "nested_stream_overflows": [],
+                                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C083-01",
+                                          "vanished_during_nonatomic_sample": 0
+                                        },
+                                        "temporary_cap_bytes": 67108864
+                                      },
+                                      "observed_at": 1792791207,
+                                      "output": [
+                                        {
+                                          "bytes": 175542,
+                                          "entries": 13,
+                                          "files": 13,
+                                          "nested_stream_overflows": [],
+                                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C085",
+                                          "vanished_during_nonatomic_sample": 0
+                                        },
+                                        {
+                                          "bytes": 178472,
+                                          "entries": 6,
+                                          "files": 6,
+                                          "nested_stream_overflows": [],
+                                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C085",
+                                          "vanished_during_nonatomic_sample": 0
+                                        },
+                                        {
+                                          "bytes": 435582,
+                                          "entries": 105,
+                                          "files": 103,
+                                          "nested_stream_overflows": [],
+                                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C085-01",
+                                          "vanished_during_nonatomic_sample": 0
+                                        }
+                                      ],
+                                      "output_total_bytes": 815115,
+                                      "required_c_bytes": 96623761341,
+                                      "required_d_bytes": 4294967296,
+                                      "runner_bytes": 25519,
+                                      "temporary": {
+                                        "bytes": 0,
+                                        "entries": 0,
+                                        "files": 0,
+                                        "nested_stream_overflows": [],
+                                        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C085-01",
+                                        "vanished_during_nonatomic_sample": 0
+                                      }
+                                    },
+                                    "new_build_capacity_bytes": 0,
+                                    "observed_at": 1792791207,
+                                    "operational_sources": [
+                                      {
+                                        "bytes": 12811,
+                                        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c086_validate.py"
+                                      },
+                                      {
+                                        "bytes": 5316,
+                                        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c086_bounded_command.py"
+                                      },
+                                      {
+                                        "bytes": 49554,
+                                        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c086_event_object_admission.py"
+                                      }
+                                    ],
+                                    "output": [
+                                      {
+                                        "bytes": 434385,
+                                        "entries": 23,
+                                        "files": 22,
+                                        "nested_stream_overflows": [],
+                                        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C086",
+                                        "vanished_during_nonatomic_sample": 0
+                                      },
+                                      {
+                                        "bytes": 129018,
+                                        "entries": 7,
+                                        "files": 7,
+                                        "nested_stream_overflows": [],
+                                        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C086",
+                                        "vanished_during_nonatomic_sample": 0
+                                      },
+                                      {
+                                        "bytes": 28988,
+                                        "entries": 6,
+                                        "files": 5,
+                                        "nested_stream_overflows": [],
+                                        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C086-01",
+                                        "vanished_during_nonatomic_sample": 0
+                                      }
+                                    ],
+                                    "output_total_bytes": 660072,
+                                    "required_c_bytes": 96757979069,
+                                    "required_d_bytes": 4294967296,
+                                    "temporary": {
+                                      "bytes": 0,
+                                      "entries": 0,
+                                      "files": 0,
+                                      "nested_stream_overflows": [],
+                                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C086-01",
+                                      "vanished_during_nonatomic_sample": 0
+                                    }
+                                  },
+                                  "new_build_capacity_bytes": 0,
+                                  "observed_at": 1792791207,
+                                  "operational_sources": [
+                                    {
+                                      "bytes": 12323,
+                                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c087_validate.py"
+                                    },
+                                    {
+                                      "bytes": 29182,
+                                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c087_event_object_admission.py"
+                                    }
+                                  ],
+                                  "output": [
+                                    {
+                                      "bytes": 87394,
+                                      "entries": 13,
+                                      "files": 13,
+                                      "nested_stream_overflows": [],
+                                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C087",
+                                      "vanished_during_nonatomic_sample": 0
+                                    },
+                                    {
+                                      "bytes": 119578,
+                                      "entries": 6,
+                                      "files": 6,
+                                      "nested_stream_overflows": [],
+                                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C087",
+                                      "vanished_during_nonatomic_sample": 0
+                                    },
+                                    {
+                                      "bytes": 34746,
+                                      "entries": 6,
+                                      "files": 5,
+                                      "nested_stream_overflows": [],
+                                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C087-01",
+                                      "vanished_during_nonatomic_sample": 0
+                                    }
+                                  ],
+                                  "output_total_bytes": 283223,
+                                  "required_c_bytes": 96892196797,
+                                  "required_d_bytes": 4294967296,
+                                  "temporary": {
+                                    "bytes": 0,
+                                    "entries": 0,
+                                    "files": 0,
+                                    "nested_stream_overflows": [],
+                                    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C087-01",
+                                    "vanished_during_nonatomic_sample": 0
+                                  }
+                                },
+                                "new_build_capacity_bytes": 0,
+                                "observed_at": 1792791207,
+                                "operational_sources": [
+                                  {
+                                    "bytes": 12382,
+                                    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c088_validate.py"
+                                  },
+                                  {
+                                    "bytes": 29839,
+                                    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c088_event_object_admission.py"
+                                  }
+                                ],
+                                "output": [
+                                  {
+                                    "bytes": 137855,
+                                    "entries": 17,
+                                    "files": 16,
+                                    "nested_stream_overflows": [],
+                                    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C088",
+                                    "vanished_during_nonatomic_sample": 0
+                                  },
+                                  {
+                                    "bytes": 125352,
+                                    "entries": 6,
+                                    "files": 6,
+                                    "nested_stream_overflows": [],
+                                    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C088",
+                                    "vanished_during_nonatomic_sample": 0
+                                  },
+                                  {
+                                    "bytes": 2157460,
+                                    "entries": 191,
+                                    "files": 190,
+                                    "nested_stream_overflows": [],
+                                    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C088-01",
+                                    "vanished_during_nonatomic_sample": 0
+                                  }
+                                ],
+                                "output_total_bytes": 2462888,
+                                "required_c_bytes": 97026414525,
+                                "required_d_bytes": 4294967296,
+                                "temporary": {
+                                  "bytes": 0,
+                                  "entries": 0,
+                                  "files": 0,
+                                  "nested_stream_overflows": [],
+                                  "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C088-01",
+                                  "vanished_during_nonatomic_sample": 0
+                                }
+                              },
+                              "new_build_capacity_bytes": 0,
+                              "observed_at": 1792791207,
+                              "operational_sources": [
+                                {
+                                  "bytes": 16631,
+                                  "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c089_validate.py"
+                                },
+                                {
+                                  "bytes": 33462,
+                                  "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c089_event_object_admission.py"
+                                }
+                              ],
+                              "output": [
+                                {
+                                  "bytes": 326699,
+                                  "entries": 22,
+                                  "files": 21,
+                                  "nested_stream_overflows": [],
+                                  "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C089",
+                                  "vanished_during_nonatomic_sample": 0
+                                },
+                                {
+                                  "bytes": 229021,
+                                  "entries": 7,
+                                  "files": 7,
+                                  "nested_stream_overflows": [],
+                                  "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C089",
+                                  "vanished_during_nonatomic_sample": 0
+                                },
+                                {
+                                  "bytes": 338697,
+                                  "entries": 50,
+                                  "files": 49,
+                                  "nested_stream_overflows": [],
+                                  "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C089-01",
+                                  "vanished_during_nonatomic_sample": 0
+                                }
+                              ],
+                              "output_total_bytes": 944510,
+                              "required_c_bytes": 97160632253,
+                              "required_d_bytes": 4294967296,
+                              "temporary": {
+                                "bytes": 0,
+                                "entries": 0,
+                                "files": 0,
+                                "nested_stream_overflows": [],
+                                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C089-01",
+                                "vanished_during_nonatomic_sample": 0
+                              }
+                            },
+                            "new_build_capacity_bytes": 0,
+                            "observed_at": 1792791207,
+                            "operational_sources": [
+                              {
+                                "bytes": 15530,
+                                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c090_validate.py"
+                              },
+                              {
+                                "bytes": 48063,
+                                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c090_event_semantics.py"
+                              },
+                              {
+                                "bytes": 23771,
+                                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c090_event_witness.py"
+                              }
+                            ],
+                            "output": [
+                              {
+                                "bytes": 592834,
+                                "entries": 38,
+                                "files": 37,
+                                "nested_stream_overflows": [],
+                                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C090",
+                                "vanished_during_nonatomic_sample": 0
+                              },
+                              {
+                                "bytes": 163427,
+                                "entries": 6,
+                                "files": 6,
+                                "nested_stream_overflows": [],
+                                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C090",
+                                "vanished_during_nonatomic_sample": 0
+                              },
+                              {
+                                "bytes": 2747281,
+                                "entries": 61,
+                                "files": 60,
+                                "nested_stream_overflows": [],
+                                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C090-01",
+                                "vanished_during_nonatomic_sample": 0
+                              }
+                            ],
+                            "output_total_bytes": 3590906,
+                            "required_c_bytes": 97294849981,
+                            "required_d_bytes": 4294967296,
+                            "temporary": {
+                              "bytes": 0,
+                              "entries": 0,
+                              "files": 0,
+                              "nested_stream_overflows": [],
+                              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C090-01",
+                              "vanished_during_nonatomic_sample": 0
+                            }
+                          },
+                          "new_build_capacity_bytes": 0,
+                          "observed_at": 1792791207,
+                          "operational_sources": [
+                            {
+                              "bytes": 16517,
+                              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c091_validate.py"
+                            },
+                            {
+                              "bytes": 41359,
+                              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c091_function_transfer.py"
+                            }
+                          ],
+                          "output": [
+                            {
+                              "bytes": 403085,
+                              "entries": 28,
+                              "files": 27,
+                              "nested_stream_overflows": [],
+                              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C091",
+                              "vanished_during_nonatomic_sample": 0
+                            },
+                            {
+                              "bytes": 232700,
+                              "entries": 7,
+                              "files": 7,
+                              "nested_stream_overflows": [],
+                              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C091",
+                              "vanished_during_nonatomic_sample": 0
+                            },
+                            {
+                              "bytes": 556995,
+                              "entries": 39,
+                              "files": 30,
+                              "nested_stream_overflows": [],
+                              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C091-01",
+                              "vanished_during_nonatomic_sample": 0
+                            }
+                          ],
+                          "output_total_bytes": 1250656,
+                          "required_c_bytes": 97429067709,
+                          "required_d_bytes": 4294967296,
+                          "retained_data_read_in_place_no_new_copy_capacity": true,
+                          "temporary": {
+                            "bytes": 0,
+                            "entries": 0,
+                            "files": 0,
+                            "nested_stream_overflows": [],
+                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C091-01",
+                            "vanished_during_nonatomic_sample": 0
+                          }
+                        },
+                        "new_build_capacity_bytes": 0,
+                        "observed_at": 1792791207,
+                        "operational_sources": [
+                          {
+                            "bytes": 18611,
+                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c092_validate.py"
+                          },
+                          {
+                            "bytes": 38116,
+                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c092_event_linked_image.py"
+                          }
+                        ],
+                        "output": [
+                          {
+                            "bytes": 435541,
+                            "entries": 34,
+                            "files": 33,
+                            "nested_stream_overflows": [],
+                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C092",
+                            "vanished_during_nonatomic_sample": 0
+                          },
+                          {
+                            "bytes": 190151,
+                            "entries": 6,
+                            "files": 6,
+                            "nested_stream_overflows": [],
+                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C092",
+                            "vanished_during_nonatomic_sample": 0
+                          },
+                          {
+                            "bytes": 956965,
+                            "entries": 183,
+                            "files": 175,
+                            "nested_stream_overflows": [],
+                            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C092-01",
+                            "vanished_during_nonatomic_sample": 0
+                          }
+                        ],
+                        "output_total_bytes": 1639384,
+                        "required_c_bytes": 97563285437,
+                        "required_d_bytes": 4294967296,
+                        "temporary": {
+                          "bytes": 0,
+                          "entries": 0,
+                          "files": 0,
+                          "nested_stream_overflows": [],
+                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C092-01",
+                          "vanished_during_nonatomic_sample": 0
+                        }
+                      },
+                      "new_build_capacity_bytes": 0,
+                      "observed_at": 1792791207,
+                      "operational_sources": [
+                        {
+                          "bytes": 18469,
+                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c093_validate.py"
+                        },
+                        {
+                          "bytes": 27113,
+                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c093_event_cases.py"
+                        },
+                        {
+                          "bytes": 31600,
+                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c093_native_plan.py"
+                        }
+                      ],
+                      "output": [
+                        {
+                          "bytes": 373614,
+                          "entries": 43,
+                          "files": 41,
+                          "nested_stream_overflows": [],
+                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C093",
+                          "vanished_during_nonatomic_sample": 0
+                        },
+                        {
+                          "bytes": 436877,
+                          "entries": 16,
+                          "files": 15,
+                          "nested_stream_overflows": [],
+                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C093",
+                          "vanished_during_nonatomic_sample": 0
+                        },
+                        {
+                          "bytes": 8091323,
+                          "entries": 34,
+                          "files": 28,
+                          "nested_stream_overflows": [],
+                          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C093-01",
+                          "vanished_during_nonatomic_sample": 0
+                        }
+                      ],
+                      "output_total_bytes": 8978996,
+                      "required_c_bytes": 97697503165,
+                      "required_d_bytes": 4294967296,
+                      "temporary": {
+                        "bytes": 0,
+                        "entries": 0,
+                        "files": 0,
+                        "nested_stream_overflows": [],
+                        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C093-01",
+                        "vanished_during_nonatomic_sample": 0
+                      }
+                    },
+                    "observed_at": 1792791207,
+                    "output_total_bytes": 8990437,
+                    "recovery_journals_already_counted_under_original_H_and_PD": true,
+                    "required_c_bytes": 97697503165,
+                    "required_d_bytes": 4294967296
+                  },
+                  "inner_job_active_process_limit": 1,
+                  "new_build_capacity_bytes": 0,
+                  "observed_at": 1792791207,
+                  "operational_sources": [
+                    {
+                      "bytes": 28249,
+                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c094_validate.py"
+                    },
+                    {
+                      "bytes": 20066,
+                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c094_native_launcher.py"
+                    },
+                    {
+                      "bytes": 9678,
+                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c094_launcher_controls.py"
+                    }
+                  ],
+                  "output": [
+                    {
+                      "bytes": 1977255,
+                      "entries": 93,
+                      "files": 89,
+                      "nested_stream_overflows": [],
+                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C094",
+                      "vanished_during_nonatomic_sample": 0
+                    },
+                    {
+                      "bytes": 677031,
+                      "entries": 22,
+                      "files": 20,
+                      "nested_stream_overflows": [],
+                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C094",
+                      "vanished_during_nonatomic_sample": 0
+                    },
+                    {
+                      "bytes": 8704692,
+                      "entries": 95,
+                      "files": 92,
+                      "nested_stream_overflows": [],
+                      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C094-01",
+                      "vanished_during_nonatomic_sample": 0
+                    }
+                  ],
+                  "output_cap_bytes": 16777216,
+                  "output_total_bytes": 11416971,
+                  "parent_job_configured_process_limit": 16,
+                  "parent_job_memory_bytes": 4294967296,
+                  "required_c_bytes": 97715328957,
+                  "required_d_bytes": 4294967296,
+                  "temporary": {
+                    "bytes": 0,
+                    "entries": 0,
+                    "files": 0,
+                    "nested_stream_overflows": [],
+                    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C094-01",
+                    "vanished_during_nonatomic_sample": 0
+                  },
+                  "temporary_cap_bytes": 1048576
+                },
+                "observed_at": 1792791207,
+                "output_cap_bytes": 16777216,
+                "output_total_bytes": 11455346,
+                "recovery_journals_and_captures_already_counted_in_original_pools": true,
+                "required_c_bytes": 97715328957,
+                "required_d_bytes": 4294967296
+              },
+              "observed_at": 1792791207,
+              "output_cap_bytes": 16777216,
+              "output_total_bytes": 11467317,
+              "required_c_bytes": 97715328957,
+              "required_d_bytes": 4294967296
+            },
+            "new_build_capacity_bytes": 0,
+            "observed_at": 1792791207,
+            "operational_sources": [
+              {
+                "bytes": 29719,
+                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c095_validate.py"
+              },
+              {
+                "bytes": 24072,
+                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c095_event_witness.py"
+              }
+            ],
+            "output": [
+              {
+                "bytes": 591793,
+                "entries": 30,
+                "files": 29,
+                "nested_stream_overflows": [],
+                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C095",
+                "vanished_during_nonatomic_sample": 0
+              },
+              {
+                "bytes": 373522,
+                "entries": 15,
+                "files": 15,
+                "nested_stream_overflows": [],
+                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C095",
+                "vanished_during_nonatomic_sample": 0
+              },
+              {
+                "bytes": 625115,
+                "entries": 7,
+                "files": 6,
+                "nested_stream_overflows": [],
+                "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C095-01",
+                "vanished_during_nonatomic_sample": 0
+              }
+            ],
+            "output_cap_bytes": 33554432,
+            "output_total_bytes": 1644221,
+            "required_c_bytes": 97749931965,
+            "required_d_bytes": 4294967296,
+            "temporary": {
+              "bytes": 0,
+              "entries": 0,
+              "files": 0,
+              "nested_stream_overflows": [],
+              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C095-01",
+              "vanished_during_nonatomic_sample": 0
+            },
+            "temporary_cap_bytes": 1048576
+          },
+          "new_build_capacity_bytes": 0,
+          "observed_at": 1792791207,
+          "operational_sources": [
+            {
+              "bytes": 31208,
+              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c096_validate.py"
+            },
+            {
+              "bytes": 24518,
+              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c096_event_witness.py"
+            }
+          ],
+          "output": [
+            {
+              "bytes": 1269940,
+              "entries": 38,
+              "files": 38,
+              "nested_stream_overflows": [],
+              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C096",
+              "vanished_during_nonatomic_sample": 0
+            },
+            {
+              "bytes": 317466,
+              "entries": 12,
+              "files": 12,
+              "nested_stream_overflows": [],
+              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C096",
+              "vanished_during_nonatomic_sample": 0
+            },
+            {
+              "bytes": 5066961,
+              "entries": 27,
+              "files": 26,
+              "nested_stream_overflows": [],
+              "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C096-01",
+              "vanished_during_nonatomic_sample": 0
+            }
+          ],
+          "output_cap_bytes": 33554432,
+          "output_total_bytes": 6710093,
+          "required_c_bytes": 97784534973,
+          "required_d_bytes": 4294967296,
+          "retained_C095_combined_output_bytes": 1868334,
+          "retained_C095_planning_charge_bytes": 224113,
+          "temporary": {
+            "bytes": 0,
+            "entries": 0,
+            "files": 0,
+            "nested_stream_overflows": [],
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C096-01",
+            "vanished_during_nonatomic_sample": 0
+          },
+          "temporary_cap_bytes": 1048576
+        },
+        "observed_at": 1792791207,
+        "operational_sources": [
+          {
+            "bytes": 31756,
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c097_validate.py"
+          },
+          {
+            "bytes": 5548,
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c097_bounded_command.py"
+          },
+          {
+            "bytes": 4585,
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\diagnostics.rs"
+          },
+          {
+            "bytes": 3798,
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\lib.rs"
+          },
+          {
+            "bytes": 14249,
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\main.rs"
+          },
+          {
+            "bytes": 15725,
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\plan.rs"
+          },
+          {
+            "bytes": 7579,
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\tests\\c097_diagnostics.rs"
+          }
+        ],
+        "output": [
+          {
+            "bytes": 1710712,
+            "entries": 49,
+            "files": 47,
+            "nested_stream_overflows": [],
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C097",
+            "vanished_during_nonatomic_sample": 0
+          },
+          {
+            "bytes": 530377,
+            "entries": 14,
+            "files": 14,
+            "nested_stream_overflows": [],
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C097",
+            "vanished_during_nonatomic_sample": 0
+          },
+          {
+            "bytes": 2169379,
+            "entries": 81,
+            "files": 78,
+            "nested_stream_overflows": [],
+            "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C097-01",
+            "vanished_during_nonatomic_sample": 0
+          }
+        ],
+        "output_cap_bytes": 67108864,
+        "output_total_bytes": 4493708,
+        "required_c_bytes": 100066236349,
+        "required_d_bytes": 4294967296,
+        "temporary": {
+          "bytes": 0,
+          "entries": 0,
+          "files": 0,
+          "nested_stream_overflows": [],
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C097-01",
+          "vanished_during_nonatomic_sample": 0
+        },
+        "temporary_cap_bytes": 67108864
+      },
+      "observed_at": 1792791207,
+      "operational_sources": [
+        {
+          "bytes": 36195,
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c098_validate.py"
+        },
+        {
+          "bytes": 41394,
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\processing.rs"
+        },
+        {
+          "bytes": 10580,
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\processing_tests.rs"
+        },
+        {
+          "bytes": 5314,
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\tests\\c098_processing.rs"
+        },
+        {
+          "bytes": 3798,
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\lib.rs"
+        },
+        {
+          "bytes": 14249,
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\main.rs"
+        },
+        {
+          "bytes": 4585,
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\diagnostics.rs"
+        }
+      ],
+      "output": [
+        {
+          "bytes": 1183227,
+          "entries": 41,
+          "files": 38,
+          "nested_stream_overflows": [],
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C098",
+          "vanished_during_nonatomic_sample": 0
+        },
+        {
+          "bytes": 553814,
+          "entries": 13,
+          "files": 13,
+          "nested_stream_overflows": [],
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C098",
+          "vanished_during_nonatomic_sample": 0
+        },
+        {
+          "bytes": 919449,
+          "entries": 16,
+          "files": 14,
+          "nested_stream_overflows": [],
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C098-01",
+          "vanished_during_nonatomic_sample": 0
+        }
+      ],
+      "output_cap_bytes": 67108864,
+      "output_total_bytes": 2772605,
+      "required_c_bytes": 102347937725,
+      "required_d_bytes": 4294967296,
+      "temporary": {
+        "bytes": 0,
+        "entries": 0,
+        "files": 0,
+        "nested_stream_overflows": [],
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C098-01",
+        "vanished_during_nonatomic_sample": 0
+      },
+      "temporary_cap_bytes": 67108864
+    },
+    "observed_at": 1792791207,
+    "operational_source_bytes": 27993,
+    "output": [
+      {
+        "bytes": 1848354,
+        "entries": 50,
+        "files": 47,
+        "nested_stream_overflows": [],
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C099",
+        "vanished_during_nonatomic_sample": 0
+      },
+      {
+        "bytes": 538427,
+        "entries": 10,
+        "files": 10,
+        "nested_stream_overflows": [],
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C099",
+        "vanished_during_nonatomic_sample": 0
+      },
+      {
+        "bytes": 3460392,
+        "entries": 65,
+        "files": 63,
+        "nested_stream_overflows": [],
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C099-01",
+        "vanished_during_nonatomic_sample": 0
+      }
+    ],
+    "output_cap_bytes": 67108864,
+    "output_total_bytes": 5875166,
+    "required_c_bytes": 102750590909,
+    "required_d_bytes": 4294967296,
+    "temporary": {
+      "bytes": 0,
+      "entries": 0,
+      "files": 0,
+      "nested_stream_overflows": [],
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C099-01",
+      "vanished_during_nonatomic_sample": 0
+    },
+    "temporary_cap_bytes": 67108864
+  },
+  "retained_controls": {
+    "controls": [
+      {
+        "actual_exit_code": 1,
+        "expected_exit_code": 1,
+        "label": "expected-exit1",
+        "reason": null,
+        "refused": false,
+        "result": {
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C097-01\\test\\expected-exit1.result.json",
+          "sha256": "6e3f4ca135726b37f0a3762433ef247e8794e10a845d5fc2c9d574f2eda5be57"
+        }
+      },
+      {
+        "actual_exit_code": 2,
+        "expected_exit_code": 1,
+        "label": "unexpected-exit2",
+        "reason": "C097 bounded command refused: command passed: unexpected-exit2",
+        "refused": true,
+        "result": {
+          "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C097-01\\test\\unexpected-exit2.result.json",
+          "sha256": "80f99f15b06239f78957ab704210e10f6bbdd2f5d13e6a6079d560ae7d9cca14"
+        }
+      }
+    ],
+    "fresh_control_executions": 0,
+    "helper": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c097_bounded_command.py",
+      "sha256": "5f41e1d3cdc4a54392bf00124dfbaf83de5f5e53100017afd833e05ec15aa1b9"
+    },
+    "independent_process_review": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C097\\ACTUAL_PROCESS_REVIEW_01.md",
+      "sha256": "affb762592d2cf75d631d07bd83ea51776cea40df070bf51e041baee05b9010a"
+    },
+    "retained_control_count": 2,
+    "test_receipt": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C097-01\\test\\RECEIPT_01.json",
+      "sha256": "d76c7f853ceb740575b7b28b50774d3d81b9a73bfc0dcb2b0faa93f3055ffee8"
+    }
+  },
+  "retained_pre_execution_history": {
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\RESET_TRANSITION_01.json": "c74b261ab31bfc006e2dc7ecb37c8971176ddb7dcdfb97bf8167330e204063d6",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\ROADMAP_COMMITTED_C099_01.md": "36eddd3d4f664782c759234d81487d180b56907a748536e170fa3d74bdb9c6a5",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\ROADMAP_DISCREPANCY_01.json": "4d31c49a0409e5df010db1b08c83459e140aee3293ab325fc6d4d43380f030d9",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\ROADMAP_RESTORED_01.json": "a74c96d9dec71d582ce97c248963e313ffbdc1d1f5fbfa15b1beff3c2b2d15e7",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\ROADMAP_UNEXPECTED_01.md": "c8646c9d14e999bf0905c58d4b4412833bc47340305c093e1fd056843a29e237",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\RUNNER_SOURCE_FINDING_01.json": "539f4ddaf20a0a79cbf9183ddbbcd0f1c2c54d5ce3e2f8febc83c4ee9497c132",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\prepare_freeze_01.py": "aa774757329242281aa33595da76bc3b44c19a905cda7236fa908af813a3a9e7",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\prepare_freeze_02.py": "7491578377d9b558ba773e611345b12812b369246e73ede947939d553ca61714",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\c100_validate-before-explicit-unwind.py": "6a315972a3e97bd174cceedf6a52fba476ba25968dd277728619617b6ea37b86",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\c100_validate-before-reset-rebind.py": "69e596ccab50cf895286e2ec104e13d0b58a3eff3cf838811c4d1898d1e8b386",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\numerical_characterization-before-initializer-check.rs": "a06062da7fdb022c4db61ec65c7c361ef3460fd7bfa079f8fb14caa3fbbe705e",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\numerical_characterization-before-preflight-fix.rs": "87ebfa2dbc36e3683dd29e57c37066e28f9551d6d986268e5dd556b8f9d5fd1b",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\numerical_characterization-with-descriptor-draft.rs": "2073870ebdc90cefa517309fc747be677362df053be6e15fdbea99b1f8e00715"
+  },
+  "runner": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c100_validate.py",
+    "sha256": "896a237f8ed4fb2ec3e17b74d09ed4a04caeb0af407ce54b563c4c4b1a3b4a17"
+  },
+  "rustc_argv": [
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\rustc.exe",
+    "--crate-name",
+    "c100_numerical_characterization",
+    "--edition=2021",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C100\\numerical_characterization_01.rs",
+    "--emit=link",
+    "-C",
+    "opt-level=0",
+    "-C",
+    "debuginfo=2",
+    "-C",
+    "debug-assertions=yes",
+    "-C",
+    "overflow-checks=yes",
+    "-C",
+    "panic=unwind",
+    "-C",
+    "target-cpu=x86-64",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-C",
+    "metadata=c100_numerical_characterization_01",
+    "-C",
+    "linker=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\link.exe",
+    "-L",
+    "dependency=C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01\\debug\\deps",
+    "--extern",
+    "musicalqlang=C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01\\debug\\deps\\libmusicalqlang-5e97850df4775a51.rlib",
+    "--extern",
+    "musicalqcompiler=C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01\\debug\\deps\\libmusicalqcompiler-86d33caa07d1044b.rlib",
+    "-o",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C100-01\\c100_numerical_characterization.exe"
+  ],
+  "schema": "C100-source-freeze-v1",
+  "source_before": {
+    "closed_parents": {
+      "C097": {
+        "bytes_hashed": 4410468,
+        "files_hashed": 139
+      },
+      "C098": {
+        "bytes_hashed": 2656490,
+        "files_hashed": 65
+      }
+    },
+    "current_namespace_counts": {
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\.tools\\cargo\\git\\checkouts\\completion-v001-03-8ae31609c061a819\\5555187\\src": 14,
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\examples": 16,
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src": 31,
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\tests": 62
+    },
+    "freeze_sha256": "74d827101fc6efd9dfe6ec9d25b9615aede65176bb2f2e9fbaa658cd47c66c17",
+    "full_history": true,
+    "historical_aliases": [
+      {
+        "bytes": 9875,
+        "logical_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\processing_tests.rs",
+        "physical_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C099\\source-before\\src\\processing_tests.rs",
+        "sha256": "e3e20b4e1963f30db918b2e858f9ad90da824c416e9fd2a0c2efd2441376e088"
+      }
+    ],
+    "historical_physical_sources": 1062,
+    "old_campaign_replays": 0,
+    "optional_configurations": 23,
+    "physical_sources_checked": 1095,
+    "tools": 9
+  },
+  "sources": {
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01\\debug\\deps\\libmusicalqcompiler-86d33caa07d1044b.rlib": "6ae567ff4e96576608ee4761060d46258a7a45f15269d76f50ed8866ff001e77",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01\\debug\\deps\\libmusicalqlang-5e97850df4775a51.rlib": "ce560e4885e66b84512739c0b0bb5a588cb931ee37b26c7b0e108b437003353d",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\RESET_TRANSITION_01.json": "c74b261ab31bfc006e2dc7ecb37c8971176ddb7dcdfb97bf8167330e204063d6",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\ROADMAP_COMMITTED_C099_01.md": "36eddd3d4f664782c759234d81487d180b56907a748536e170fa3d74bdb9c6a5",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\ROADMAP_DISCREPANCY_01.json": "4d31c49a0409e5df010db1b08c83459e140aee3293ab325fc6d4d43380f030d9",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\ROADMAP_RESTORED_01.json": "a74c96d9dec71d582ce97c248963e313ffbdc1d1f5fbfa15b1beff3c2b2d15e7",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\ROADMAP_UNEXPECTED_01.md": "c8646c9d14e999bf0905c58d4b4412833bc47340305c093e1fd056843a29e237",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\RUNNER_SOURCE_FINDING_01.json": "539f4ddaf20a0a79cbf9183ddbbcd0f1c2c54d5ce3e2f8febc83c4ee9497c132",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\prepare_freeze_01.py": "aa774757329242281aa33595da76bc3b44c19a905cda7236fa908af813a3a9e7",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\prepare_freeze_02.py": "7491578377d9b558ba773e611345b12812b369246e73ede947939d553ca61714",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\c100_validate-before-explicit-unwind.py": "6a315972a3e97bd174cceedf6a52fba476ba25968dd277728619617b6ea37b86",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\c100_validate-before-reset-rebind.py": "69e596ccab50cf895286e2ec104e13d0b58a3eff3cf838811c4d1898d1e8b386",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\numerical_characterization-before-initializer-check.rs": "a06062da7fdb022c4db61ec65c7c361ef3460fd7bfa079f8fb14caa3fbbe705e",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\numerical_characterization-before-preflight-fix.rs": "87ebfa2dbc36e3683dd29e57c37066e28f9551d6d986268e5dd556b8f9d5fd1b",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C100\\source-review-before\\numerical_characterization-with-descriptor-draft.rs": "2073870ebdc90cefa517309fc747be677362df053be6e15fdbea99b1f8e00715",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C100\\CONTRACT_01.md": "8c9457431db04e3de34ccb13a8dc0ee7f968ca1266e14d21d87e1d1b2c7a69eb",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C100\\HARNESS_SOURCE_REVIEW_01.md": "9f2d0e1a2783c8ce4169303916ca894cc7bea9741dac718df950b8fed30af9aa",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C100\\RUNNER_CONTRACT_01.md": "b8e82a6c94f408db318f78514523569832409166e81f82244756faa15e07434e",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C100\\RUNNER_CONTRACT_02.md": "bd6c087a4b4ca4707ba2c5b005d40c77abdf370bb24b07e1e2e89a602418e662",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C100\\RUNNER_SOURCE_REVIEW_01.md": "3b9ee6c2a10de889337bd75d0e050a9dcdf8cb6bb7210a3e756d3a3f4eee3ba4",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C100\\RUNNER_SOURCE_REVIEW_02.md": "1b7d3b0671c3fa9c7a12594f4bda713d3d6e6ae96225630632cec326ec3f5152",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C100\\SOURCE_FREEZE_01.json": "d8990e57c074f5031564d39034827e0c22a42d830857ee73ff9dba756f11632f",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C100\\numerical_characterization_01.rs": "e38267fb20c939660f03ac8079339cc6236809633f94c5a589f692c5581a4bfe",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c100_validate.py": "896a237f8ed4fb2ec3e17b74d09ed4a04caeb0af407ce54b563c4c4b1a3b4a17"
+  },
+  "status": "C100_FROZEN_NOT_EXECUTED",
+  "unchanged_retry_authorized": false
+}

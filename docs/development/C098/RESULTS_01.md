@@ -1,0 +1,23 @@
+# C098 processing effects: build passed, validation incomplete
+
+Status: C098_BUILD_PASS_TEST_PHASE_FAILED
+
+The Program-only processing-analysis API, three-state source-effect report and opt-in analyze CLI are implemented and source-reviewed. The source freeze is `8920ba5dc16f4f8a49d5a174d1db7e9377738f068b4779761c7c3d73baac7f7c`; integrated acceptance is `7b8ad906b218f725cb60761e812d717a31e4b44f2028131e0d08313b3961d679`. Exact scope and interfaces are in [CONTRACT_01.md](CONTRACT_01.md) and [processing analysis](../../PROCESSING_ANALYSIS.md). This milestone does not have a passing complete validation receipt.
+
+## Actual work and failure
+
+One fresh offline locked all-target no-run build passed: 42 actual target signatures, including all six Rust examples. All 84 reported artifact paths were independently hashed, totaling 990,921,888 bytes. The 22 warning identities/multiplicities match the retained C097 build. Cargo tools and dependency build scripts executed; test harnesses/examples were not executed by that command. Build receipt SHA is `d2819eb68d508e9136984cbbe85e7fb6f2e55a958c41d034b2416bb91d57563c`; build postcheck SHA is `6d92a2255176b62068ad8cb5f952ea822fdb429847e1f938edb6e233c59642a5`.
+
+The separate test phase executed the integration harness (3 passed) and private processing filter (6 passed, 1 failed, 51 filtered). The failed allocation method's global selector expected one `%context = alloca [12 x i32], align 16` occurrence, but the module contains both ordinary and event functions. The actual assertion reported left2/right1 before the CONTEXT_COUNT mutation. BLOCK_ALIGNMENT was also unreached. This is a test selector failure; it does not establish a production allocation-check defect or a successful allocation test method.
+
+Actual private exit was101 with no process error, timeout or stdio overflow and verified cleanup. All phase postchecks passed, including full current/historical sources, the sealed C097 roots, resources and fresh usage. The failure remains in H98/TEST_FAILED_01.json, SHA `cc82e6a955b7e51fa73dd8ac020b307b09abc49d99ef14429735107669c9ede0`; test postcheck is `850c6889481894d7560b0d98146344ac9a8e36361a017a210546848c80ca7632`. No complete test receipt was written. The runner stopped before all 13 CLI commands and before its final JSON inspection.
+
+Root's separate stdlib-only literal inspection accepts four canonical positive reports, three request violations, 23 actual negative controls (3 violation /20 unknown) and the acyclic-helper positive. Exact source-derived state bytes, constrained arithmetic edges, scoped FP-state sites and allocation/bookkeeping distinctions match. DYNAMIC_ALLOCA and EXTRA_FIXED_ALLOCA were emitted and checked before the failed selector; those partial controls remain separate from a method pass. CONTEXT_COUNT and BLOCK_ALIGNMENT are absent. No inspector project function or child ran.
+
+[Independent actual-data review](ACTUAL_BUILD_PROCESS_REVIEW_01.md), SHA `5e5e04ced31b59326627c5145c00d2316c33a0a05eee5b404f338be6d304165c`, accepts the actual build/process/gate records and retention of the partial results, with core/CFG authorship disclosed. Root's separate literal-partial review is H98/LITERAL_PARTIAL_DATA_REVIEW_01.json, SHA `c6ff2da729228d2eb8c7a11d6c66fa07847412cb825d5650eefa705633562c70`. Neither review changes the failed phase into a pass.
+
+The three actual bounded commands were Cargo and the two selected harnesses. Cargo's 92 lifetime Job processes are not simultaneous process count; its remaining primary-exit descendant was terminated and cleanup verified. No new harmless-process control, CLI, model campaign, generated-DSP emission/link/loading, host, audio or performance run occurred. There is no account-percentage floor; fresh permission/reset/time and inherited resource/Job gates remain required.
+
+## Recovery boundary
+
+Preserve this failed attempt and exact binaries. Keep the current Rust sources unchanged until this checkpoint/evidence is closed. A successor should preserve the original private-test source, narrow only the failed method's allocation selector to `aud_process_events`, and independently review that change. Compile a fresh corrected lib-test harness in its own bounded pool using admitted tools/dependencies; run only the changed method and the 13 unrun CLI cases. Independently admitted prior passing results may be reused; do not repeat the unchanged all-target build, integration harness or six successful private methods. Unknown and violation admission, physical stack, machine/image/runtime and optimizer guarantees retain their documented separate scopes.

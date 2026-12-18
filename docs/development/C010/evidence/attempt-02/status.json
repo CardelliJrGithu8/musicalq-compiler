@@ -1,0 +1,90 @@
+{
+  "status": "SELECTED_PUBLIC_HOST_COOPERATION_PASS",
+  "commands": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--release",
+        "--offline",
+        "--locked",
+        "--all-targets",
+        "--",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C010/evidence/attempt-02/cargo-test-release.log",
+      "log_sha256": "990b99db33197f06677849270334019ab125c8ef953bd9a4468d0840436b35ac"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_development.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C010/evidence/attempt-02/historical-C003.log",
+      "log_sha256": "00d1843a7dd12c508a83156e07a192d2fc9b3abd11f771d3134f89afc0c1cd8d"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_batch_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C010/evidence/attempt-02/historical-C004.log",
+      "log_sha256": "4e45f3480ae5df5f3b51dfcb85e3f96d270eb14dafc0a5a015b872e775eab115"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_allocation_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C010/evidence/attempt-02/historical-C005.log",
+      "log_sha256": "83a1bd47dc248c5b15a3958cc2e528d56b4a548f4735c695738ef6a3024d7f6b"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_allocation_benchmark.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C010/evidence/attempt-02/historical-C006.log",
+      "log_sha256": "08d3a2aa53b9c3a3583389572f72febb9310995bcab214797d6072e271f47a88"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_typed_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C010/evidence/attempt-02/historical-C007.log",
+      "log_sha256": "f33e361324c3b48bdacc4126e78753e7aac1d2ca1bc081872095812e2ec6c58f"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_typed_state_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C010/evidence/attempt-02/historical-C008.log",
+      "log_sha256": "1fd35190b3bfe10bd0c287944c877c4e16109616e290fe6cfec7fe093694cf33"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_frontend_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C010/evidence/attempt-02/historical-C009.log",
+      "log_sha256": "ac2d023d5df364307589b4f6ddeb19aa2652c5ae87df0127f3513abeefd9ca97"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "command": [
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C014\\attempt-03\\compiler\\audioc.exe",
+      "build",
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C015\\evidence\\baseline\\source.aud",
+      "--processor",
+      "Poly",
+      "--abi",
+      "public",
+      "--backend",
+      "llvm",
+      "--llvm-opt",
+      "0",
+      "--public-events",
+      "off",
+      "--out",
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C015\\baseline\\llvm-o0-events-off"
+    ],
+    "exit_code": 1,
+    "stdout": {
+      "path": "docs/development/C015/evidence/baseline/llvm-o0-events-off.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "docs/development/C015/evidence/baseline/llvm-o0-events-off.stderr.txt",
+      "sha256": "299ba765077dbecc3bf77605713eb82f7a25c01e5aa6a3769ff53b62b231c216"
+    },
+    "requested_output": {
+      "path": "artifacts/development-C015/baseline/llvm-o0-events-off",
+      "absent": true
+    }
+  },
+  {
+    "command": [
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C014\\attempt-03\\compiler\\audioc.exe",
+      "build",
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C015\\evidence\\baseline\\source.aud",
+      "--processor",
+      "Poly",
+      "--abi",
+      "public",
+      "--backend",
+      "llvm",
+      "--llvm-opt",
+      "0",
+      "--public-events",
+      "on",
+      "--out",
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C015\\baseline\\llvm-o0-events-on"
+    ],
+    "exit_code": 1,
+    "stdout": {
+      "path": "docs/development/C015/evidence/baseline/llvm-o0-events-on.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "docs/development/C015/evidence/baseline/llvm-o0-events-on.stderr.txt",
+      "sha256": "299ba765077dbecc3bf77605713eb82f7a25c01e5aa6a3769ff53b62b231c216"
+    },
+    "requested_output": {
+      "path": "artifacts/development-C015/baseline/llvm-o0-events-on",
+      "absent": true
+    }
+  },
+  {
+    "command": [
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C014\\attempt-03\\compiler\\audioc.exe",
+      "build",
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C015\\evidence\\baseline\\source.aud",
+      "--processor",
+      "Poly",
+      "--abi",
+      "public",
+      "--backend",
+      "llvm",
+      "--llvm-opt",
+      "3",
+      "--public-events",
+      "off",
+      "--out",
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C015\\baseline\\llvm-o3-events-off"
+    ],
+    "exit_code": 1,
+    "stdout": {
+      "path": "docs/development/C015/evidence/baseline/llvm-o3-events-off.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "docs/development/C015/evidence/baseline/llvm-o3-events-off.stderr.txt",
+      "sha256": "299ba765077dbecc3bf77605713eb82f7a25c01e5aa6a3769ff53b62b231c216"
+    },
+    "requested_output": {
+      "path": "artifacts/development-C015/baseline/llvm-o3-events-off",
+      "absent": true
+    }
+  },
+  {
+    "command": [
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C014\\attempt-03\\compiler\\audioc.exe",
+      "build",
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C015\\evidence\\baseline\\source.aud",
+      "--processor",
+      "Poly",
+      "--abi",
+      "public",
+      "--backend",
+      "llvm",
+      "--llvm-opt",
+      "3",
+      "--public-events",
+      "on",
+      "--out",
+      "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C015\\baseline\\llvm-o3-events-on"
+    ],
+    "exit_code": 1,
+    "stdout": {
+      "path": "docs/development/C015/evidence/baseline/llvm-o3-events-on.stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "docs/development/C015/evidence/baseline/llvm-o3-events-on.stderr.txt",
+      "sha256": "299ba765077dbecc3bf77605713eb82f7a25c01e5aa6a3769ff53b62b231c216"
+    },
+    "requested_output": {
+      "path": "artifacts/development-C015/baseline/llvm-o3-events-on",
+      "absent": true
+    }
+  }
+]

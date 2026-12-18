@@ -1,0 +1,10 @@
+processor HostControlRamp {
+    input target: f32;
+    input duration_frames: f32;
+    node ramp: ControlRamp;
+    output value: sample;
+    process {
+        let (current, settled) = ramp(target: target, duration_frames: duration_frames);
+        value = current;
+    }
+}

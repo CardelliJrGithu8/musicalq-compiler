@@ -1,0 +1,8 @@
+processor Gain {
+    input x: sample;
+    param gain: f32 = 0.5;
+    output y: sample;
+    process {
+        y = x * gain;
+    }
+}

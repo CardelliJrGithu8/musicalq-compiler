@@ -1,0 +1,12 @@
+{
+  "hashes": {
+    "C:\\Program Files\\LLVM\\bin\\clang.exe": "986af49c2d1eefeac324f724ff54597753d1053927fa5d58a37a457f578e1cf8",
+    "C:\\Program Files\\LLVM\\bin\\lld-link.exe": "72de1900946337aba56616b14713a2efa293ecdf54b945a9d7d0f6676c3b9ecd",
+    "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe": "bfdc5de7c990d201a1393dea95a9dae6dac2dd42f50f5f367b215ec73ae1f5aa",
+    "C:\\Program Files\\LLVM\\bin\\llvm-readobj.exe": "0d4c7679f1fca788f765623116e77cef96571d8ff12e3b6dbe36693e472af571"
+  },
+  "versions": {
+    "clang": "clang version 22.1.8 (https://github.com/llvm/llvm-project ca7933e47d3a3451d81e72ac174dcb5aa28b59d1)\nTarget: x86_64-pc-windows-msvc\nThread model: posix\nInstalledDir: C:\\Program Files\\LLVM\\bin",
+    "lld-link": "LLD 22.1.8 (https://github.com/llvm/llvm-project ca7933e47d3a3451d81e72ac174dcb5aa28b59d1)"
+  }
+}

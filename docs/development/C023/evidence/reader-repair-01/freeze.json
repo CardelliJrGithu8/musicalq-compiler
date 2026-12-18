@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "decision": "C023",
+  "status": "C023_READ_ONLY_READER_AMENDMENT_SOURCE_ACCEPTED",
+  "original_reader_sha256": "aca97fc9396bd5f88b904ebebc541bb8a6d373e101d329a505ec42f300e98fea",
+  "validation_sha256": "24b803529498252457d1acf494c0f9004be264635d7609d58b77e48e50f8d8aa",
+  "files": {
+    "docs/development/C023/evidence/independent-reader-attempt-01-status.json": "fb4203eb15e2d8ef0c7f7fc1137035a50997987c48215118306ab805d8d7a08d",
+    "docs/development/C023/evidence/independent-reader-attempt-01.log": "eacb1e5ac76fe3a3c21dcaec633f53879a242cbdd7771545658f079e54d471fb",
+    "docs/development/C023/evidence/independent_reader.py": "aca97fc9396bd5f88b904ebebc541bb8a6d373e101d329a505ec42f300e98fea",
+    "docs/development/C023/evidence/reader-repair-01/pre-use-review.md": "16ddd308cea8fc719331b68fa4ed1b389559c3c395a996bb4bb515042356dffa",
+    "docs/development/C023/evidence/reader-repair-01/proposal.json": "f1c3ab4c86eccefca37d3a2003cb6d3d72614dd183cec83d176f0998a063d902",
+    "docs/development/C023/evidence/reader-repair-01/run_reader.py": "abdaf72c3525484347fd21101fdc3eb8be2bced1f16721c67b2f7626e6817aaf",
+    "docs/development/C023/evidence/validation.json": "24b803529498252457d1acf494c0f9004be264635d7609d58b77e48e50f8d8aa"
+  },
+  "scope": "local-drive extended-path view and identity seeding only; original confinement and byte/numerical/timing checks unchanged",
+  "source_execution_performed_before_freeze": false,
+  "native_or_producing_rerun_authorized": false
+}

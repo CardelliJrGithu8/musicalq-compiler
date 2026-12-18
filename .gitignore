@@ -1,0 +1,8 @@
+/target/
+/.tools/
+/artifacts/
+__pycache__/
+*.pyc
+/docs/research/deepseek-compiler-2026-10-01/responses/**/*.response.md
+*.zip
+/docs/development/C003/evidence/benchmark-results.json

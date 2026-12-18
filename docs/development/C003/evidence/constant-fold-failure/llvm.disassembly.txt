@@ -1,0 +1,61 @@
+
+\\?\C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\artifacts\development-C003\conformance\constant-daz-00000001-llvm3\llvm.obj:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <mq_tick_v1>:
+       0: 0f ae 59 0c                  	stmxcsr	dword ptr [rcx + 0xc]
+       4: c7 41 10 c0 9f 00 00         	mov	dword ptr [rcx + 0x10], 0x9fc0
+       b: 0f ae 51 10                  	ldmxcsr	dword ptr [rcx + 0x10]
+       f: f3 0f 10 05 00 00 00 00      	movss	xmm0, dword ptr [rip]   # 0x17 <mq_tick_v1+0x17>
+      17: f3 0f 11 01                  	movss	dword ptr [rcx], xmm0
+      1b: f3 0f 10 05 00 00 00 00      	movss	xmm0, dword ptr [rip]   # 0x23 <mq_tick_v1+0x23>
+      23: f3 0f 11 41 04               	movss	dword ptr [rcx + 0x4], xmm0
+      28: f3 0f 10 01                  	movss	xmm0, dword ptr [rcx]
+      2c: f3 0f 59 41 04               	mulss	xmm0, dword ptr [rcx + 0x4]
+      31: f3 0f 11 41 08               	movss	dword ptr [rcx + 0x8], xmm0
+      36: f3 0f 10 41 08               	movss	xmm0, dword ptr [rcx + 0x8]
+      3b: 0f ae 51 0c                  	ldmxcsr	dword ptr [rcx + 0xc]
+      3f: c3                           	ret
+
+0000000000000040 <mq_process_v1>:
+      40: 45 8b 50 10                  	mov	r10d, dword ptr [r8 + 0x10]
+      44: 45 85 d2                     	test	r10d, r10d
+      47: 0f 84 a7 00 00 00            	je	0xf4 <mq_process_v1+0xb4>
+      4d: 45 89 d1                     	mov	r9d, r10d
+      50: 49 8b 50 08                  	mov	rdx, qword ptr [r8 + 0x8]
+      54: 0f ae 59 0c                  	stmxcsr	dword ptr [rcx + 0xc]
+      58: c7 41 10 c0 9f 00 00         	mov	dword ptr [rcx + 0x10], 0x9fc0
+      5f: 0f ae 51 10                  	ldmxcsr	dword ptr [rcx + 0x10]
+      63: 44 89 c8                     	mov	eax, r9d
+      66: 83 e0 07                     	and	eax, 0x7
+      69: 41 83 fa 08                  	cmp	r10d, 0x8
+      6d: 73 05                        	jae	0x74 <mq_process_v1+0x34>
+      6f: 45 31 c0                     	xor	r8d, r8d
+      72: eb 61                        	jmp	0xd5 <mq_process_v1+0x95>
+      74: 41 83 e1 f8                  	and	r9d, -0x8
+      78: 45 31 c0                     	xor	r8d, r8d
+      7b: 0f 1f 44 00 00               	nop	dword ptr [rax + rax]
+      80: 42 c7 04 82 01 00 00 00      	mov	dword ptr [rdx + 4*r8], 0x1
+      88: 42 c7 44 82 04 01 00 00 00   	mov	dword ptr [rdx + 4*r8 + 0x4], 0x1
+      91: 42 c7 44 82 08 01 00 00 00   	mov	dword ptr [rdx + 4*r8 + 0x8], 0x1
+      9a: 42 c7 44 82 0c 01 00 00 00   	mov	dword ptr [rdx + 4*r8 + 0xc], 0x1
+      a3: 42 c7 44 82 10 01 00 00 00   	mov	dword ptr [rdx + 4*r8 + 0x10], 0x1
+      ac: 42 c7 44 82 14 01 00 00 00   	mov	dword ptr [rdx + 4*r8 + 0x14], 0x1
+      b5: 42 c7 44 82 18 01 00 00 00   	mov	dword ptr [rdx + 4*r8 + 0x18], 0x1
+      be: 42 c7 44 82 1c 01 00 00 00   	mov	dword ptr [rdx + 4*r8 + 0x1c], 0x1
+      c7: 49 83 c0 08                  	add	r8, 0x8
+      cb: 4d 39 c1                     	cmp	r9, r8
+      ce: 75 b0                        	jne	0x80 <mq_process_v1+0x40>
+      d0: 48 85 c0                     	test	rax, rax
+      d3: 74 1b                        	je	0xf0 <mq_process_v1+0xb0>
+      d5: 4a 8d 14 82                  	lea	rdx, [rdx + 4*r8]
+      d9: 45 31 c0                     	xor	r8d, r8d
+      dc: 0f 1f 40 00                  	nop	dword ptr [rax]
+      e0: 42 c7 04 82 01 00 00 00      	mov	dword ptr [rdx + 4*r8], 0x1
+      e8: 49 ff c0                     	inc	r8
+      eb: 4c 39 c0                     	cmp	rax, r8
+      ee: 75 f0                        	jne	0xe0 <mq_process_v1+0xa0>
+      f0: 0f ae 51 0c                  	ldmxcsr	dword ptr [rcx + 0xc]
+      f4: c3                           	ret
+      f5: 66 66 2e 0f 1f 84 00 00 00 00 00     	nop	word ptr cs:[rax + rax]

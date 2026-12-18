@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "status": "COPIED_AND_HASH_CHECKED_BEFORE_C007_BUILD",
+  "date": "2026-10-02",
+  "files": {
+    "target/release/audioc.exe": {
+      "archived_path": "artifacts/development-C007/historical-executables/audioc.exe",
+      "sha256": "e41b6a3b217aa46f90c1b4a15b8e274aa19f873f0d90d16fd01a17c907a957ad"
+    },
+    "target/release/examples/allocation_benchmark.exe": {
+      "archived_path": "artifacts/development-C007/historical-executables/allocation_benchmark.exe",
+      "sha256": "88da0f7b41683458e6fb2de85fcc4ad62e54aa43ddf57cc37d93f2ae3712ed7f"
+    }
+  }
+}

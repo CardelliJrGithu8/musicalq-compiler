@@ -1,0 +1,767 @@
+{
+  "schema": 1,
+  "decision": "C007",
+  "status": "FROZEN_BEFORE_IMPLEMENTATION_TEST_EXECUTION",
+  "execution_performed": false,
+  "created_utc": "2026-10-02 07:02:40 UTC",
+  "source_path": "docs/development/C007/held-out.aud",
+  "source_sha256": "32089e9f155321c2c75f348a2076724e660edcbda1824e8daadd24e40b35fb12",
+  "frontend_pin": "ef52a4ccac4463223e30ddf43c72fa12e3538d58",
+  "oracle_author": "Independent reviewer; no frontend/Plan/backend/evaluator execution",
+  "sample_rate_hz": 48000,
+  "frames": 16,
+  "input_recipe": "Explicit sixteen finite dyadic values, positive-zero words at frames3 and15; no generator",
+  "input_bits": [
+    "0xbe800000",
+    "0xbf000000",
+    "0xbe000000",
+    "0x00000000",
+    "0x3e000000",
+    "0x3e800000",
+    "0x3f000000",
+    "0xbe000000",
+    "0x3e000000",
+    "0x3e800000",
+    "0xbf000000",
+    "0x3f000000",
+    "0xbf400000",
+    "0x3f400000",
+    "0x3e800000",
+    "0x00000000"
+  ],
+  "input_rationals": [
+    "-1/4",
+    "-1/2",
+    "-1/8",
+    "0",
+    "1/8",
+    "1/4",
+    "1/2",
+    "-1/8",
+    "1/8",
+    "1/4",
+    "-1/2",
+    "1/2",
+    "-3/4",
+    "3/4",
+    "1/4",
+    "0"
+  ],
+  "state_names": [
+    "left",
+    "right"
+  ],
+  "initial_state_bits": [
+    "0x3f000000",
+    "0xbe800000"
+  ],
+  "initial_state_rationals": [
+    "1/2",
+    "-1/4"
+  ],
+  "parameter_names": [
+    "threshold"
+  ],
+  "initial_parameter_bits": [
+    "0x3e800000"
+  ],
+  "initial_parameter_rationals": [
+    "1/4"
+  ],
+  "parameter_events": [
+    {
+      "absolute_frame": 0,
+      "parameter_index": 0,
+      "value_bits": "0x3e800000",
+      "value_rational": "1/4"
+    },
+    {
+      "absolute_frame": 7,
+      "parameter_index": 0,
+      "value_bits": "0x3e000000",
+      "value_rational": "1/8"
+    },
+    {
+      "absolute_frame": 10,
+      "parameter_index": 0,
+      "value_bits": "0x3f000000",
+      "value_rational": "1/2"
+    },
+    {
+      "absolute_frame": 14,
+      "parameter_index": 0,
+      "value_bits": "0x3e800000",
+      "value_rational": "1/4"
+    }
+  ],
+  "final_parameter_bits": [
+    "0x3e800000"
+  ],
+  "partitions": [
+    1,
+    2,
+    5,
+    1,
+    3,
+    4
+  ],
+  "partition_end_frames_exclusive": [
+    1,
+    3,
+    8,
+    9,
+    12,
+    16
+  ],
+  "expected_output_bits": [
+    "0x3ed00000",
+    "0xbe200000",
+    "0x3f180000",
+    "0x3f540000",
+    "0x3eec0000",
+    "0x3ee00000",
+    "0xbdf00000",
+    "0x3fbc8000",
+    "0x3f420000",
+    "0xbe640000",
+    "0x3fe2c000",
+    "0x3fe68000",
+    "0xbf058000",
+    "0xbf120000",
+    "0x40676000",
+    "0x40b43800"
+  ],
+  "expected_state_bits_after_each_frame": [
+    [
+      "0x3ec00000",
+      "0x3e800000"
+    ],
+    [
+      "0x3f200000",
+      "0xbe800000"
+    ],
+    [
+      "0x3ec00000",
+      "0x3ea00000"
+    ],
+    [
+      "0x3e400000",
+      "0x3e400000"
+    ],
+    [
+      "0x3d000000",
+      "0x3dc00000"
+    ],
+    [
+      "0x3e000000",
+      "0x3eb00000"
+    ],
+    [
+      "0x3ef00000",
+      "0x3f580000"
+    ],
+    [
+      "0x3e980000",
+      "0x3e700000"
+    ],
+    [
+      "0x3f080000",
+      "0x3eb80000"
+    ],
+    [
+      "0x3f640000",
+      "0x3f1c0000"
+    ],
+    [
+      "0x3f320000",
+      "0x3ee40000"
+    ],
+    [
+      "0x3f920000",
+      "0x3f720000"
+    ],
+    [
+      "0x40058000",
+      "0x3e480000"
+    ],
+    [
+      "0x40120000",
+      "0x3f720000"
+    ],
+    [
+      "0x404e8000",
+      "0x3f990000"
+    ],
+    [
+      "0x3fce8000",
+      "0x3fce8000"
+    ]
+  ],
+  "expected_final_state_bits": [
+    "0x3fce8000",
+    "0x3fce8000"
+  ],
+  "first_frame_analytical_witness": {
+    "input_rational": "-1/4",
+    "sum_rational": "1/4",
+    "choose_left": false,
+    "choose_right": true,
+    "next_left_rational": "3/8",
+    "next_right_rational": "1/4",
+    "output_rational": "13/32",
+    "output_bits": "0x3ed00000",
+    "next_state_bits": [
+      "0x3ec00000",
+      "0x3e800000"
+    ],
+    "premature_left_commit_fault": {
+      "wrong_next_right_rational": "3/16",
+      "wrong_next_right_bits": "0x3e400000",
+      "wrong_output_with_precomputed_sum_rational": "11/32",
+      "wrong_output_bits": "0x3eb00000"
+    }
+  },
+  "independent_derivation": {
+    "method": "For positive threshold: x<-t and x>t choose L=sum/R=right+x, -t<=x<t chooses L=(left-x)/2 and R=left/2, x==t chooses L=sum/R=right+x. Observed chooses nextR inside [-t,t], otherwise -nextL. Output=(observed+old-left+old-right)-nextL/4 with the source grouping; commit both afterward.",
+    "arithmetic": "Exact integer/rational arithmetic; every primitive result (including unchosen arms) is a binary32-exact normal dyadic or zero, so the exact rational result equals sequential RN-even f32 without underflow/DAZ effects.",
+    "zero_sign": "Cancellation observed+sum outside the interval yields +0 under nearest-even before subtracting the nonzero nextL/4. No stored/output result is zero; input zeros are explicitly +0.",
+    "maximum_observed_numerator_significant_bits": 13,
+    "encoding": "Binary32 normal sign/exponent/significand encoded directly from integer numerator and power-of-two denominator; no host float operation defines expected words."
+  },
+  "frames_trace": [
+    {
+      "frame": 0,
+      "input_rational": "-1/4",
+      "threshold_rational": "1/4",
+      "prior_state_rational": [
+        "1/2",
+        "-1/4"
+      ],
+      "region": "inside-below-threshold",
+      "bool_values": {
+        "low": true,
+        "tie": false,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": true,
+        "gate": false,
+        "matching": false,
+        "choose_left": false,
+        "choose_right": true
+      },
+      "output_rational": "13/32",
+      "next_state_rational": [
+        "3/8",
+        "1/4"
+      ],
+      "output_bits": "0x3ed00000",
+      "next_state_bits": [
+        "0x3ec00000",
+        "0x3e800000"
+      ]
+    },
+    {
+      "frame": 1,
+      "input_rational": "-1/2",
+      "threshold_rational": "1/4",
+      "prior_state_rational": [
+        "3/8",
+        "1/4"
+      ],
+      "region": "below-negative-threshold",
+      "bool_values": {
+        "low": true,
+        "tie": false,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": false,
+        "inside": false,
+        "unequal": true,
+        "gate": true,
+        "matching": true,
+        "choose_left": true,
+        "choose_right": false
+      },
+      "output_rational": "-5/32",
+      "next_state_rational": [
+        "5/8",
+        "-1/4"
+      ],
+      "output_bits": "0xbe200000",
+      "next_state_bits": [
+        "0x3f200000",
+        "0xbe800000"
+      ]
+    },
+    {
+      "frame": 2,
+      "input_rational": "-1/8",
+      "threshold_rational": "1/4",
+      "prior_state_rational": [
+        "5/8",
+        "-1/4"
+      ],
+      "region": "inside-below-threshold",
+      "bool_values": {
+        "low": true,
+        "tie": false,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": true,
+        "gate": false,
+        "matching": false,
+        "choose_left": false,
+        "choose_right": true
+      },
+      "output_rational": "19/32",
+      "next_state_rational": [
+        "3/8",
+        "5/16"
+      ],
+      "output_bits": "0x3f180000",
+      "next_state_bits": [
+        "0x3ec00000",
+        "0x3ea00000"
+      ]
+    },
+    {
+      "frame": 3,
+      "input_rational": "0",
+      "threshold_rational": "1/4",
+      "prior_state_rational": [
+        "3/8",
+        "5/16"
+      ],
+      "region": "inside-below-threshold",
+      "bool_values": {
+        "low": true,
+        "tie": false,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": true,
+        "gate": false,
+        "matching": false,
+        "choose_left": false,
+        "choose_right": true
+      },
+      "output_rational": "53/64",
+      "next_state_rational": [
+        "3/16",
+        "3/16"
+      ],
+      "output_bits": "0x3f540000",
+      "next_state_bits": [
+        "0x3e400000",
+        "0x3e400000"
+      ]
+    },
+    {
+      "frame": 4,
+      "input_rational": "1/8",
+      "threshold_rational": "1/4",
+      "prior_state_rational": [
+        "3/16",
+        "3/16"
+      ],
+      "region": "inside-below-threshold",
+      "bool_values": {
+        "low": true,
+        "tie": false,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": true,
+        "gate": false,
+        "matching": false,
+        "choose_left": false,
+        "choose_right": true
+      },
+      "output_rational": "59/128",
+      "next_state_rational": [
+        "1/32",
+        "3/32"
+      ],
+      "output_bits": "0x3eec0000",
+      "next_state_bits": [
+        "0x3d000000",
+        "0x3dc00000"
+      ]
+    },
+    {
+      "frame": 5,
+      "input_rational": "1/4",
+      "threshold_rational": "1/4",
+      "prior_state_rational": [
+        "1/32",
+        "3/32"
+      ],
+      "region": "equal-positive-threshold",
+      "bool_values": {
+        "low": false,
+        "tie": true,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": false,
+        "gate": false,
+        "matching": true,
+        "choose_left": true,
+        "choose_right": false
+      },
+      "output_rational": "7/16",
+      "next_state_rational": [
+        "1/8",
+        "11/32"
+      ],
+      "output_bits": "0x3ee00000",
+      "next_state_bits": [
+        "0x3e000000",
+        "0x3eb00000"
+      ]
+    },
+    {
+      "frame": 6,
+      "input_rational": "1/2",
+      "threshold_rational": "1/4",
+      "prior_state_rational": [
+        "1/8",
+        "11/32"
+      ],
+      "region": "above-positive-threshold",
+      "bool_values": {
+        "low": false,
+        "tie": false,
+        "high": true,
+        "less_equal": false,
+        "greater_equal_negative": true,
+        "inside": false,
+        "unequal": true,
+        "gate": true,
+        "matching": true,
+        "choose_left": true,
+        "choose_right": false
+      },
+      "output_rational": "-15/128",
+      "next_state_rational": [
+        "15/32",
+        "27/32"
+      ],
+      "output_bits": "0xbdf00000",
+      "next_state_bits": [
+        "0x3ef00000",
+        "0x3f580000"
+      ]
+    },
+    {
+      "frame": 7,
+      "input_rational": "-1/8",
+      "threshold_rational": "1/8",
+      "prior_state_rational": [
+        "15/32",
+        "27/32"
+      ],
+      "region": "inside-below-threshold",
+      "bool_values": {
+        "low": true,
+        "tie": false,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": true,
+        "gate": false,
+        "matching": false,
+        "choose_left": false,
+        "choose_right": true
+      },
+      "output_rational": "377/256",
+      "next_state_rational": [
+        "19/64",
+        "15/64"
+      ],
+      "output_bits": "0x3fbc8000",
+      "next_state_bits": [
+        "0x3e980000",
+        "0x3e700000"
+      ]
+    },
+    {
+      "frame": 8,
+      "input_rational": "1/8",
+      "threshold_rational": "1/8",
+      "prior_state_rational": [
+        "19/64",
+        "15/64"
+      ],
+      "region": "equal-positive-threshold",
+      "bool_values": {
+        "low": false,
+        "tie": true,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": false,
+        "gate": false,
+        "matching": true,
+        "choose_left": true,
+        "choose_right": false
+      },
+      "output_rational": "97/128",
+      "next_state_rational": [
+        "17/32",
+        "23/64"
+      ],
+      "output_bits": "0x3f420000",
+      "next_state_bits": [
+        "0x3f080000",
+        "0x3eb80000"
+      ]
+    },
+    {
+      "frame": 9,
+      "input_rational": "1/4",
+      "threshold_rational": "1/8",
+      "prior_state_rational": [
+        "17/32",
+        "23/64"
+      ],
+      "region": "above-positive-threshold",
+      "bool_values": {
+        "low": false,
+        "tie": false,
+        "high": true,
+        "less_equal": false,
+        "greater_equal_negative": true,
+        "inside": false,
+        "unequal": true,
+        "gate": true,
+        "matching": true,
+        "choose_left": true,
+        "choose_right": false
+      },
+      "output_rational": "-57/256",
+      "next_state_rational": [
+        "57/64",
+        "39/64"
+      ],
+      "output_bits": "0xbe640000",
+      "next_state_bits": [
+        "0x3f640000",
+        "0x3f1c0000"
+      ]
+    },
+    {
+      "frame": 10,
+      "input_rational": "-1/2",
+      "threshold_rational": "1/2",
+      "prior_state_rational": [
+        "57/64",
+        "39/64"
+      ],
+      "region": "inside-below-threshold",
+      "bool_values": {
+        "low": true,
+        "tie": false,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": true,
+        "gate": false,
+        "matching": false,
+        "choose_left": false,
+        "choose_right": true
+      },
+      "output_rational": "907/512",
+      "next_state_rational": [
+        "89/128",
+        "57/128"
+      ],
+      "output_bits": "0x3fe2c000",
+      "next_state_bits": [
+        "0x3f320000",
+        "0x3ee40000"
+      ]
+    },
+    {
+      "frame": 11,
+      "input_rational": "1/2",
+      "threshold_rational": "1/2",
+      "prior_state_rational": [
+        "89/128",
+        "57/128"
+      ],
+      "region": "equal-positive-threshold",
+      "bool_values": {
+        "low": false,
+        "tie": true,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": false,
+        "gate": false,
+        "matching": true,
+        "choose_left": true,
+        "choose_right": false
+      },
+      "output_rational": "461/256",
+      "next_state_rational": [
+        "73/64",
+        "121/128"
+      ],
+      "output_bits": "0x3fe68000",
+      "next_state_bits": [
+        "0x3f920000",
+        "0x3f720000"
+      ]
+    },
+    {
+      "frame": 12,
+      "input_rational": "-3/4",
+      "threshold_rational": "1/2",
+      "prior_state_rational": [
+        "73/64",
+        "121/128"
+      ],
+      "region": "below-negative-threshold",
+      "bool_values": {
+        "low": true,
+        "tie": false,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": false,
+        "inside": false,
+        "unequal": true,
+        "gate": true,
+        "matching": true,
+        "choose_left": true,
+        "choose_right": false
+      },
+      "output_rational": "-267/512",
+      "next_state_rational": [
+        "267/128",
+        "25/128"
+      ],
+      "output_bits": "0xbf058000",
+      "next_state_bits": [
+        "0x40058000",
+        "0x3e480000"
+      ]
+    },
+    {
+      "frame": 13,
+      "input_rational": "3/4",
+      "threshold_rational": "1/2",
+      "prior_state_rational": [
+        "267/128",
+        "25/128"
+      ],
+      "region": "above-positive-threshold",
+      "bool_values": {
+        "low": false,
+        "tie": false,
+        "high": true,
+        "less_equal": false,
+        "greater_equal_negative": true,
+        "inside": false,
+        "unequal": true,
+        "gate": true,
+        "matching": true,
+        "choose_left": true,
+        "choose_right": false
+      },
+      "output_rational": "-73/128",
+      "next_state_rational": [
+        "73/32",
+        "121/128"
+      ],
+      "output_bits": "0xbf120000",
+      "next_state_bits": [
+        "0x40120000",
+        "0x3f720000"
+      ]
+    },
+    {
+      "frame": 14,
+      "input_rational": "1/4",
+      "threshold_rational": "1/4",
+      "prior_state_rational": [
+        "73/32",
+        "121/128"
+      ],
+      "region": "equal-positive-threshold",
+      "bool_values": {
+        "low": false,
+        "tie": true,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": false,
+        "gate": false,
+        "matching": true,
+        "choose_left": true,
+        "choose_right": false
+      },
+      "output_rational": "1851/512",
+      "next_state_rational": [
+        "413/128",
+        "153/128"
+      ],
+      "output_bits": "0x40676000",
+      "next_state_bits": [
+        "0x404e8000",
+        "0x3f990000"
+      ]
+    },
+    {
+      "frame": 15,
+      "input_rational": "0",
+      "threshold_rational": "1/4",
+      "prior_state_rational": [
+        "413/128",
+        "153/128"
+      ],
+      "region": "inside-below-threshold",
+      "bool_values": {
+        "low": true,
+        "tie": false,
+        "high": false,
+        "less_equal": true,
+        "greater_equal_negative": true,
+        "inside": true,
+        "unequal": true,
+        "gate": false,
+        "matching": false,
+        "choose_left": false,
+        "choose_right": true
+      },
+      "output_rational": "5767/1024",
+      "next_state_rational": [
+        "413/256",
+        "413/256"
+      ],
+      "output_bits": "0x40b43800",
+      "next_state_bits": [
+        "0x3fce8000",
+        "0x3fce8000"
+      ]
+    }
+  ],
+  "scope": "Selected finite dyadic typed conditional output/state/event/partition semantics. No independent frontend proof, exhaustive IEEE predicates, bit-payload transport, eager physical execution, general register allocation or performance proof.",
+  "requested_validation_forms": [
+    "whole call: all outputs and final persistent state",
+    "declared irregular partitions: all outputs and each callback-boundary persistent state",
+    "single frame: every output and every persistent-state transition"
+  ]
+}

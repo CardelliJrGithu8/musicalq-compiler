@@ -1,0 +1,16 @@
+processor EventDyadicCompletion {
+  state left:f32=0.5;
+  state right:f32=-0.25;
+  param on_id:f32=0.25;
+  param off_id:f32=0.5;
+  output y:sample;
+  process {
+    let next_left=right+on_id;
+    let next_right=left*off_id;
+    let finished=next_left>=0.5;
+    y=left-right;
+    left <- next_left;
+    right <- next_right;
+    completion finished,left,right using on_id,off_id;
+  }
+}

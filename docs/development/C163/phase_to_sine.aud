@@ -1,0 +1,21 @@
+// Numeric witness for the f32 sine arm of EARTHQUAKE basicOneVersion5.
+// Caller supplies the product's already narrowed, finite phase in [0, 1].
+processor EarthquakeToneBSineWitness {
+    input phase: f32;
+    output sample_out: sample;
+
+    process {
+        // floor(float(phase + 0.5)) is either 0 or 1 in this domain.
+        let nearest = select(phase + 0.5 >= 1.0, 1.0, 0.0);
+        let residual = phase - nearest;
+        let folded = select(residual > 0.25, 0.5 - residual,
+                            select(residual < -0.25, -0.5 - residual, residual));
+        let square = folded * folded;
+        let polynomial = 6.2831851601
+                       + square * (-41.341655033
+                       + square * (81.601004173
+                       + square * (-76.549784263
+                       + square * 39.536719310)));
+        sample_out = folded * polynomial;
+    }
+}

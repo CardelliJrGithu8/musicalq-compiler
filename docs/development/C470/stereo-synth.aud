@@ -1,0 +1,14 @@
+table wave: f32[3] = [-0.0, 0.625, -0.25];
+
+processor StereoSynth {
+    param gain: f32 = 0.5;
+    state index: i32 = -1;
+    output left: sample;
+    output right: sample;
+
+    process {
+        left = table_read_wrap(wave, index) * gain;
+        right = table_read_wrap(wave, index + 1) * gain;
+        index <- index + 1;
+    }
+}

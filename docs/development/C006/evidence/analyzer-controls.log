@@ -1,0 +1,1 @@
+PASS: exact ratio/threshold boundaries; clock-floor and zero rejection; reversal, hard-control and margin rejection; complete 15-case protocol positive and mutation controls; input-byte binding; independent three-run acceptance/rejection

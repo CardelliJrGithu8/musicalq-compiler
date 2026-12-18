@@ -1,0 +1,18 @@
+Keel
+Copyright (c) 2026 Cardelli Plugins
+
+All rights reserved.
+
+Keel is proprietary software. No licence to use, copy, modify, merge, publish,
+distribute, sublicense or sell this software or any part of it is granted by the
+presence of this source code, by access to this repository, or by any other
+means except a separate written agreement signed by the copyright holder.
+
+Compiled products built with Keel and distributed by the copyright holder are
+distributed under their own product terms. This file governs the framework's
+source code, not those products.
+
+This notice does not cover the third-party components vendored under
+third_party/. Each of those remains under its own licence, and each licence is
+reproduced or referenced in NOTICES.md. Nothing in this file grants or restricts
+rights in them.

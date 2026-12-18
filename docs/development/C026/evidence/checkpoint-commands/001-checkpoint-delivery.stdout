@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "decision": "C025",
+  "status": "LOCAL_SOURCE_EVIDENCE_GIT_HEAD_PASS",
+  "base_commit": "542d093ae0c5f4edfefe83ab932247a0bea0b541",
+  "code_evidence_checkpoint": "cbf3e346b0f6845414fed3b47c93f5a85e608962",
+  "git_head_validation": {
+    "checkpoint": "cbf3e346b0f6845414fed3b47c93f5a85e608962",
+    "argv": [
+      "C:/Python313/python.exe",
+      "scripts/validate_c025.py",
+      "--require-independent-review",
+      "--check-git-head"
+    ],
+    "exit_code": 0,
+    "path": "artifacts/development-C025/delivery/code-git-head-validation.log",
+    "sha256": "b1b09a9e8143e939b86c4a71c3b7e9324869ced34242543a18d0d2249bf2e955"
+  },
+  "record_hashes": {
+    ".campaign-entry.json": "a21dc3bf5327052a0172b8bc4ba4a8b4e33a7b5a5b3ae95f6ef3d35f52ccc442",
+    ".campaign-outcome.json": "bee2d7fb00477d2eec3a07bf6c0bf453eb10d11203532381c77e91a245b9e221",
+    "independent-reader-run.json": "ca3bcb780494b02365f011a403ab67c18902f8842094249fa5adf3b862b882f5",
+    "independent-reader.log": "1fa28a138aa5aa0b0d8571c674c1a0669adde72745f0d9f9e176f2d93476544f",
+    "independent-review.json": "d0b2b171a2e45d589fd0ff072c81e08cfd6f7a5afe3da4af86d2d496d3f7080e",
+    "independent_reader.py": "519d8c06537b956d1779b75b85ccffe7e598077f45ca50cc1e15053710f775f9",
+    "validation.json": "87d145fe68f68f4ea691b268585f665d161e473512bcb6e46de3f89c7cf0a42b"
+  },
+  "documentation_hashes": {
+    "README.md": "a7aea7f7aa7129b9e8c716f289425820444d3765dd0781072694c5140a1543ef",
+    "ROADMAP.md": "e01afc88821442559ed4d1e4b27648595b6b3bac7e86b1dfeed660616c039dc3",
+    "CODEX HANDOFF.md": "ad45323ad1414e45dd0fe91390005abfe5152c2e17a070dc147dd105024c93ba",
+    "docs/development/C025/README.md": "cd4fc9a921507e8129bcaf18c6f9dec8473cf6060c5e56e5455833fc2c2428c8",
+    "docs/development/C025/RESULTS.md": "6e97772ca6b080d8c2c5bc83820a24da443d6088d64672a840eb075e12037325",
+    "docs/development/C025/INDEPENDENT_REVIEW.md": "442eb12c83b247964404a82d36f9ee088491323fa57a98f523558b6ac6ae9b3c",
+    "docs/development/T001/COMPILER_REVIEW.md": "2c8b3a1ba1767d48ef38be96f3d0e4c62fd12ea9ed26bf3249489d8d5f159ae6"
+  },
+  "documentation_hash_kind": "physical workspace bytes; root text Git blobs normalize LF",
+  "source_files": 20,
+  "source_bytes": 299858,
+  "frozen_sources": 10,
+  "artifact_files": 37,
+  "controls_passed": 28,
+  "controls_skipped": 0,
+  "independent_identities": 287,
+  "inherited_sources_unchanged": 178,
+  "historical_files_unchanged": 48,
+  "handoff_insertion": {
+    "offset": 71956,
+    "inserted_bytes": 2731,
+    "incoming_sha256": "82bd0cae6022b0949c6bf6e6a3f152797dd2756d94f2be143061c503f1fba322",
+    "previous_bytes_preserved": true
+  },
+  "previous_handoff_bytes_preserved": true,
+  "compiler_or_native_execution": false,
+  "performance_measured": false,
+  "pin_changed": false,
+  "original_manifests_changed": false,
+  "two_checkout_compiler_reproduction_verified": false,
+  "C023_retimed": false,
+  "push_performed": false,
+  "remote_configured": false
+}

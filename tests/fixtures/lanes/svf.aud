@@ -1,0 +1,24 @@
+fn sine(x: f32) -> f32 {
+    let x2 = x * x;
+    return x * (1.0 - x2 * (0.16666667 - x2 * (0.008333333 - x2 * 0.0001984127)));
+}
+
+processor StateVariable {
+    input x: sample;
+    param cutoff: f32 = 1000.0;
+    param resonance: f32 = 0.5;
+    param mix: f32 = 1.0;
+    state low: sample = 0.0;
+    state band: sample = 0.0;
+    output y: sample;
+    process {
+        let f = 2.0 * sine(3.14159265 * cutoff / sample_rate);
+        let q = 2.0 - 2.0 * resonance;
+        let lowpass = low + f * band;
+        let highpass = x - lowpass - q * band;
+        let bandpass = f * highpass + band;
+        low <- lowpass;
+        band <- bandpass;
+        y = lowpass * mix + x * (1.0 - mix);
+    }
+}

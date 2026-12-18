@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "decision": "C024",
+  "status": "LOCAL_SOURCE_EVIDENCE_GIT_HEAD_PASS",
+  "base_commit": "ae0ec2ef1d64210e7a84215b38203dfbb07913da",
+  "code_evidence_checkpoint": "9ec7720dd60204c8b3b899f445d503600a1ae12d",
+  "git_head_validation": {
+    "checkpoint": "9ec7720dd60204c8b3b899f445d503600a1ae12d",
+    "argv": [
+      "C:/Python313/python.exe",
+      "scripts/validate_c024.py",
+      "--require-independent-review",
+      "--check-git-head"
+    ],
+    "exit_code": 0,
+    "path": "artifacts/development-C024/delivery/code-git-head-validation.log",
+    "sha256": "59e019d7f465ef5d824d4bc0a16d5440bf353575578ae1fba9da3056cacdfc9a"
+  },
+  "record_hashes": {
+    ".campaign-entry.json": "d244491c8411713fa159533354e4ff458a11ab8da0c5a33b077d18fc6e1c0de5",
+    ".campaign-outcome.json": "5775edec21eb8488be806b76643cd66328c2fdc2ba6d4481266041341e529155",
+    "completed-entry-refusal.json": "84c9517ecbc4f050f7f156d1851ea11980235a9cc67aeaf98117e50bd78d7131",
+    "independent-review.json": "b37cf8a502da8e4715d036dd43e22e5958fee328b213311d6fc1c260a3a8d6e2",
+    "validation.json": "6fd30d862d3e3b8452c8cb0b29a950d72868efc70fef56b9ad434fa15ca0f183",
+    "independent-reader-01/original-reader.log": "e640c9a8dbfba452fe2b56de3fa1eb51cb5801326bdcf8d389331bddeca02405",
+    "independent-reader-01/original_reader.py": "b0751853fc2fcb17c33effd0fa22942c0b97377ae80c1d36c1ef46cd8d80d9a7",
+    "independent-reader-01/repaired_reader.py": "7957fbbbbe986d5ebdfc3b4b78c1646ca54322fbdc0aa248dcab7bc91b37b304",
+    "independent-reader-01/run-receipt.json": "d254f689511d73d55f0d9f8f8a9e669e52dfff85d1989d2b643e69c205a89c83",
+    "independent-reader-01/status.json": "23f1a90b01bf8510a7c9d3826494026b36b5004c75a91ac9c5bebe11884d5d3a"
+  },
+  "documentation_hashes": {
+    "README.md": "87b8199db798c31dc08a93506a01e554d55d6d8d9c4fb89d49bdff2101709485",
+    "ROADMAP.md": "990c3e9a8d0fa6f9dd17c4200806d7ec8d8475d585b8be283a6fa343f454644e",
+    "CODEX HANDOFF.md": "82bd0cae6022b0949c6bf6e6a3f152797dd2756d94f2be143061c503f1fba322",
+    "docs/development/C024/README.md": "7e39cfd5bc40c84c5acd7a4d4de61d6b7a86917efb4d645f345fcaa59ea083e9",
+    "docs/development/C024/RESULTS.md": "3954fdbb2e0f152d5cf2127b5e0b66eddb3f6f0fd915ed4b3c1c0121414cdca7",
+    "docs/development/C024/INDEPENDENT_REVIEW.md": "5669efcf5444a02e66098b1b57271cee782f3aaf018270696ee4f29ebd648e58"
+  },
+  "documentation_hash_kind": "physical workspace bytes; root text Git blobs normalize LF",
+  "source_count": 6,
+  "artifact_count": 76,
+  "controls_passed": 24,
+  "controls_unexecuted": 1,
+  "unexecuted_reason": "Windows broken-symlink privilege WinError1314; security settings unchanged",
+  "independent_identities": 286,
+  "C023_sources_unchanged": 172,
+  "C023_evidence_files_unchanged": 33,
+  "previous_handoff_bytes_preserved": true,
+  "handoff_insertion": {
+    "offset": 71956,
+    "inserted_bytes": 2703,
+    "incoming_sha256": "6c86d73b9ab86dff459b2e6e9a5f39ef25f50244e3b8ab63f822b21543f4565e",
+    "previous_bytes_preserved": true
+  },
+  "compiler_or_native_execution": false,
+  "performance_measured": false,
+  "pin_changed": false,
+  "ABI_changed": false,
+  "defaults_changed": false,
+  "C023_retimed": false,
+  "performance_status": "C023_INCONCLUSIVE_QUIET",
+  "guard_scope": "cooperative single-publication entry; explicit fresh terminal-failure recovery; no automatic unlock",
+  "native_cost_body_implemented": false,
+  "read_only_reader_field_correction_preserved": true,
+  "push_performed": false,
+  "remote_configured": false
+}

@@ -1,0 +1,248 @@
+{
+  "status": "SELECTED_CORRECTNESS_PASS_PERFORMANCE_UNMEASURED",
+  "commands": [
+    {
+      "command": [
+        "python",
+        "scripts/validate_development.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 2.217090399997687,
+      "log": "docs/development/C005/evidence/attempt-01/historical-C003-before.log",
+      "log_sha256": "ad852cc595ae60890d821d5c456d438944fe88c923c816d065ae800f98d87e0b"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_batch_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 2.3477717000023404,
+      "log": "docs/development/C005/evidence/attempt-01/historical-C004-before.log",
+      "log_sha256": "589d503da21fb0dbe29c28e39db79092fdf253f2670bb4e2243e3113a1414293"
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--release",
+        "--offline",
+        "--locked",
+        "--all-targets",
+        "--",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 105.92167079999854,
+      "log": "docs/development/C005/evidence/attempt-01/cargo-test-release.log",
+      "log_sha256": "d8f0e837ab535b3f6350ca84e639abbfa46d5c6b93cbde1aed864aa9edc35169"
+    },
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "--offline",
+        "--locked",
+        "--bin",
+        "audioc"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.06104269999923417,
+      "log": "docs/development/C005/evidence/attempt-01/cargo-build-cli.log",
+      "log_sha256": "6bfa9e18ffdef821c711a542cfebd7db0982665615563e5a191285e489609c6f"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/decay.aud",
+        "--backend",
+        "native",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "tick",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C005\\cli\\native3-tick"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.14645519999976386,
+      "log": "docs/development/C005/evidence/attempt-01/cli-native3-tick.log",
+      "log_sha256": "6d5d85ebadf943e61ac515934985ee9252cff17410fdee4d795c333ee0db9de7"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/decay.aud",
+        "--backend",
+        "native",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "block",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C005\\cli\\native3-block"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.08963909999874886,
+      "log": "docs/development/C005/evidence/attempt-01/cli-native3-block.log",
+      "log_sha256": "bd2f58d573b391885480df10a186aa582d2be18bab5bf63ef117ab6bfccd12e0"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/decay.aud",
+        "--backend",
+        "native-allocated",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "tick",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C005\\cli\\native-allocated3-tick"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.10307749999992666,
+      "log": "docs/development/C005/evidence/attempt-01/cli-native-allocated3-tick.log",
+      "log_sha256": "ae50df87fc06684f98b9861754c265007a6a80eddfadf0328411988995369172"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/decay.aud",
+        "--backend",
+        "native-allocated",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "block",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C005\\cli\\native-allocated3-block"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.09008470000117086,
+      "log": "docs/development/C005/evidence/attempt-01/cli-native-allocated3-block.log",
+      "log_sha256": "973285cb042bae02510db9aedc9af5b0ff11a1ac4e670838e4fb50ed813cc029"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/decay.aud",
+        "--backend",
+        "llvm",
+        "--llvm-opt",
+        "0",
+        "--kernel",
+        "tick",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C005\\cli\\llvm0-tick"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.1475788999996439,
+      "log": "docs/development/C005/evidence/attempt-01/cli-llvm0-tick.log",
+      "log_sha256": "63f81c6ce5f15d8fb41e2bdcff98878eb8d375aea09c2110bc40a91b3e64380a"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/decay.aud",
+        "--backend",
+        "llvm",
+        "--llvm-opt",
+        "0",
+        "--kernel",
+        "block",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C005\\cli\\llvm0-block"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.15220380000027944,
+      "log": "docs/development/C005/evidence/attempt-01/cli-llvm0-block.log",
+      "log_sha256": "ff7e0ebfde21a0f6bcb101b2314f1e1f5d650ff732eec303fba03ae6874358c8"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/decay.aud",
+        "--backend",
+        "llvm",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "tick",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C005\\cli\\llvm3-tick"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.18796029999793973,
+      "log": "docs/development/C005/evidence/attempt-01/cli-llvm3-tick.log",
+      "log_sha256": "728d5be9c463742f895ddb56b4e7b39320ef332340e02d5872586d4d66d294cd"
+    },
+    {
+      "command": [
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\target\\release\\audioc.exe",
+        "render",
+        "examples/decay.aud",
+        "--backend",
+        "llvm",
+        "--llvm-opt",
+        "3",
+        "--kernel",
+        "block",
+        "--seconds",
+        "0.01",
+        "--out",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C005\\cli\\llvm3-block"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.15999880000163103,
+      "log": "docs/development/C005/evidence/attempt-01/cli-llvm3-block.log",
+      "log_sha256": "34e445a2bfe9cfad94481ec3698f765d7696676f507a78a55ad457a7506d1219"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_development.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.18299109999861685,
+      "log": "docs/development/C005/evidence/attempt-01/historical-C003-after.log",
+      "log_sha256": "06ca3652c378c189e22ae86e144f931ca88b572057ddeb5ad7ad9d724c9e3269"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_batch_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.17159410000022035,
+      "log": "docs/development/C005/evidence/attempt-01/historical-C004-after.log",
+      "log_sha256": "589d503da21fb0dbe29c28e39db79092fdf253f2670bb4e2243e3113a1414293"
+    }
+  ]
+}

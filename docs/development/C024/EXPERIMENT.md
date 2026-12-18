@@ -1,0 +1,11 @@
+# C024: early recording admission and preserved failure recovery
+
+Declared 2026-10-08 at C023 delivery ae0ec2ef1d64210e7a84215b38203dfbb07913da. This qualification fixes the recorder prerequisite without measuring processing cost. All C023 sources, receipts, thresholds and native observations remain immutable. Compiler/host/backends/pin/ABI/KEEL are unchanged.
+
+The successor `record_c024.py` acquires a filesystem-only entry before reading review/HEAD/source or invoking a subprocess. Any existing final receipt path refuses admission without parsing or mutation. An exclusive immutable reservation serializes cooperative entrants, survives success/failure/crash, and is rechecked immediately before the body and final exclusive receipt publication. Partial receipt/reservation/outcome writes remain closed. This does not exclude an unrelated writer that ignores the reservation, and no crash-atomic publication is claimed.
+
+Explicit recovery is limited to a retained terminal FAILED outcome with no final receipt and the exact expected reservation digest. It creates a fresh separate output home, records the old identities, and never unlocks or edits the previous home. Active, abandoned, malformed or partially published entries cannot be reclaimed. No PID liveness inference, timeout-based unlock, favorable quiet retry or C023 rerun follows.
+
+Root will freeze complete helper/recorder/tests/review/protocol bytes before tests. Only standard-library Python and local read-only Git identity are used. Tests must spy body execution, retain all old bytes, exercise actual concurrent Python entrants, inject receipt arrival/ownership changes/partial-write failures, reject unsupported recovery and demonstrate valid fresh recovery. The actual frozen C023 receipt must refuse without changing it. Symlink controls that require unavailable Windows privileges must be reported unexecuted, with no security changes.
+
+This successor records entry qualification only. It imports neither the C023 producing recorder nor any native module. A future cost campaign still needs a separately reviewed/frozen producing body and unchanged quiet admission; no automatic campaign continuation is implemented in C024.

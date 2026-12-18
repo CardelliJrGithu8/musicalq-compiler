@@ -1,0 +1,8 @@
+table single: f32[1] = [-0.0];
+table steps: f32[3] = [-0.0, 1.0, -2.0];
+table duplicate: f32[3] = [-0.0, 1.0, -2.0];
+table folded: f32[2] = [8.0, 16.0];
+processor FoldedNativeTables {
+    output y: sample;
+    process { y = table_read(folded, 0); }
+}

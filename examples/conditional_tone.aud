@@ -1,0 +1,10 @@
+processor ConditionalTone {
+    state phase: f32 = 0.0;
+    output y: sample;
+    process {
+        let first_half = phase < 0.5;
+        y = select(first_half, 0.25, -0.25);
+        let advanced = phase + 750.0 / sample_rate;
+        phase <- select(advanced >= 1.0, advanced - 1.0, advanced);
+    }
+}

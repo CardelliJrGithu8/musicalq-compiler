@@ -1,0 +1,256 @@
+{
+  "schema": 1,
+  "decision": "C023",
+  "cpu": 2,
+  "intervals": [
+    {
+      "index": 0,
+      "start_qpc": 6047771494478,
+      "end_qpc": 6047781499504,
+      "collect_status": 0,
+      "counters": [
+        {
+          "path": "\\Processor(_Total)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "3.3728944708289799"
+        },
+        {
+          "path": "\\Processor(2)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "14.109241750639301"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "start_qpc": 6047781499504,
+      "end_qpc": 6047791514107,
+      "collect_status": 0,
+      "counters": [
+        {
+          "path": "\\Processor(_Total)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "6.5539317097805476"
+        },
+        {
+          "path": "\\Processor(2)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "1.6767908982598612"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start_qpc": 6047791514107,
+      "end_qpc": 6047801523812,
+      "collect_status": 0,
+      "counters": [
+        {
+          "path": "\\Processor(_Total)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "8.8898824560741048"
+        },
+        {
+          "path": "\\Processor(2)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "14.157493317894421"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start_qpc": 6047801523812,
+      "end_qpc": 6047811530521,
+      "collect_status": 0,
+      "counters": [
+        {
+          "path": "\\Processor(_Total)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "9.1569310260621091"
+        },
+        {
+          "path": "\\Processor(2)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "3.2047979645580149"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "start_qpc": 6047811530521,
+      "end_qpc": 6047821544883,
+      "collect_status": 0,
+      "counters": [
+        {
+          "path": "\\Processor(_Total)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "6.92866627692168"
+        },
+        {
+          "path": "\\Processor(2)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "12.587098215338234"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "start_qpc": 6047821544883,
+      "end_qpc": 6047831552292,
+      "collect_status": 0,
+      "counters": [
+        {
+          "path": "\\Processor(_Total)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "10.748864577309124"
+        },
+        {
+          "path": "\\Processor(2)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "12.602168065531394"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "start_qpc": 6047831552292,
+      "end_qpc": 6047841560628,
+      "collect_status": 0,
+      "counters": [
+        {
+          "path": "\\Processor(_Total)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "16.136532264172164"
+        },
+        {
+          "path": "\\Processor(2)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "29.747874676503017"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "start_qpc": 6047841560628,
+      "end_qpc": 6047851569562,
+      "collect_status": 0,
+      "counters": [
+        {
+          "path": "\\Processor(_Total)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "8.0022765202925843"
+        },
+        {
+          "path": "\\Processor(2)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "25.075029865093089"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "start_qpc": 6047851569562,
+      "end_qpc": 6047861579385,
+      "collect_status": 0,
+      "counters": [
+        {
+          "path": "\\Processor(_Total)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "12.300351196292025"
+        },
+        {
+          "path": "\\Processor(2)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "17.275527111600542"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "start_qpc": 6047861579385,
+      "end_qpc": 6047871582701,
+      "collect_status": 0,
+      "counters": [
+        {
+          "path": "\\Processor(_Total)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "12.260657512194296"
+        },
+        {
+          "path": "\\Processor(2)\\% Processor Time",
+          "api_status": 0,
+          "counter_status": 0,
+          "counter_type": 558957824,
+          "percent": "12.553438593675404"
+        }
+      ]
+    }
+  ],
+  "known_build_processes_before": [],
+  "known_build_processes_after": [],
+  "status": "INCONCLUSIVE_QUIET",
+  "gate_pass": false,
+  "errors": [],
+  "api_calls": [
+    {
+      "api": "PdhOpenQueryW",
+      "status": 0
+    },
+    {
+      "api": "PdhAddEnglishCounterW",
+      "path": "\\Processor(_Total)\\% Processor Time",
+      "status": 0
+    },
+    {
+      "api": "PdhAddEnglishCounterW",
+      "path": "\\Processor(2)\\% Processor Time",
+      "status": 0
+    },
+    {
+      "api": "PdhCollectQueryData-prime",
+      "status": 0
+    }
+  ],
+  "active_processor_groups": 1,
+  "qpc_frequency_hz": 10000000,
+  "priming_qpc": 6047771494478,
+  "close_query_status": 0
+}

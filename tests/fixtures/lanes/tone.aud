@@ -1,0 +1,17 @@
+fn shape(x: f32) -> f32 {
+    return x - (x * x * x) * 0.33333334;
+}
+
+processor Tone {
+    param frequency: f32 = 220.0;
+    param level: f32 = 0.12;
+    state phase: f32 = 0.0;
+    output y: sample;
+    process {
+        let advanced = phase + frequency / sample_rate;
+        let wrapped = select(advanced >= 1.0, advanced - 1.0, advanced);
+        let saw = phase * 2.0 - 1.0;
+        y = shape(saw) * level;
+        phase <- wrapped;
+    }
+}

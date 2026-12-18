@@ -1,0 +1,12 @@
+processor StreamedControlRamp {
+    input target: f32;
+    input duration_frames: f32;
+    node ramp: ControlRamp;
+    output value: sample;
+    output settled: sample;
+    process {
+        let (current, done) = ramp(target: target, duration_frames: duration_frames);
+        value = current;
+        settled = select(done, 1.0, 0.0);
+    }
+}

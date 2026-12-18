@@ -1,0 +1,30 @@
+   Compiling musicalqcompiler v0.1.0 (C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler)
+error[E0308]: mismatched types
+   --> tests\public_compact.rs:313:44
+    |
+313 |                 assert_eq!((exports.query)(query.as_mut_ptr(), 48), 0);
+    |                            --------------- ^^^^^^^^^^^^^^^^^^ expected `*mut Requirements`, found `*mut u32`
+    |                            |
+    |                            arguments to this function are incorrect
+    |
+    = note: expected raw pointer `*mut Requirements`
+               found raw pointer `*mut u32`
+
+For more information about this error, try `rustc --explain E0308`.
+warning: constant `SOURCE_SHA256` is never used
+ --> tests\fixtures\cooperation_held_out_data.rs:2:11
+  |
+2 | pub const SOURCE_SHA256: &str = "517b84777dad922f83f085a0c6218153a48d3dc64a390ccdf14d4d6a6216a8c3";
+  |           ^^^^^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` on by default
+
+error: could not compile `musicalqcompiler` (test "public_compact") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+warning: constant `MANIFEST_SHA256` is never used
+ --> tests\fixtures\cooperation_held_out_data.rs:3:11
+  |
+3 | pub const MANIFEST_SHA256: &str = "9089d5d3e97833f39f49673fc1ca3db78be7c95a9a064fe1f183189aad349867";
+  |           ^^^^^^^^^^^^^^^
+
+warning: `musicalqcompiler` (test "host_cooperation") generated 2 warnings

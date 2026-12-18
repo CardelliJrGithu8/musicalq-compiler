@@ -1,0 +1,23 @@
+processor Cell {
+    input x: f32;
+    delay memory: f32[2];
+    output y: f32;
+    process {
+        let one = 65536 * 65536 + 1;
+        y = tap(memory, one) + tap(memory, 2);
+        memory <- x;
+    }
+}
+
+processor Parent {
+    input x: f32;
+    state held: f32 = 0.25;
+    delay root: f32[1];
+    node child: Cell;
+    output y: f32;
+    process {
+        y = held + tap(root, 1) + child(x);
+        held <- x;
+        root <- x * 2.0;
+    }
+}

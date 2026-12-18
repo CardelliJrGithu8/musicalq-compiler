@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "runs": 3,
+  "source_files": 36,
+  "generated_and_raw_files": 783,
+  "same_pinned_processor": 2,
+  "historical": true,
+  "current_source_drift": [
+    {
+      "path": "Cargo.lock",
+      "recorded_sha256": "08f3451bf70e0d9459ff3a743a17bb473d4c11a1ee6e38134ce5ae2a7356ff54",
+      "current_sha256": "af233c6a7b20ee77effd96ae5234519272be25b8f60fde73612a5ceb9db0938e"
+    },
+    {
+      "path": "Cargo.toml",
+      "recorded_sha256": "aa28a06a0722b300557bd37c91b865a9badbc9e661c07144ec1302fb13ed6027",
+      "current_sha256": "320be9af8d9eef3e0a56f0c10f8201896c3fb26162d5b5a2d783672c1f673f73"
+    },
+    {
+      "path": "scripts/evidence_integrity.py",
+      "recorded_sha256": "08de532630c997b2805ecadcb6c3b2dfa5a036660eca558b128309ba06c875c4",
+      "current_sha256": "c9153566ce46fe90b0c8ad40797393316afd90b28621f3fcb2ce4d13a0f629da"
+    },
+    {
+      "path": "scripts/validate_allocation_benchmark.py",
+      "recorded_sha256": "77b6c9f11df7f4bf9847bfa21ce4ffa2aa7553beae26cc3574286d9e986e01bc",
+      "current_sha256": "f41002b04714fb64d639cbb01fe775832347e99b404c7e25869ecbff515415b1"
+    },
+    {
+      "path": "scripts/validate_allocation_validation.py",
+      "recorded_sha256": "d19ed8355cfb78e7b972e990cea6bb2d01b808ea5a5f8ab83a7ab762a66fbc81",
+      "current_sha256": "e52389eaa9e4b7c9065ec5cc9c62117a2d1da8df6a4baf9d1cf8e21eb2467465"
+    },
+    {
+      "path": "src/lib.rs",
+      "recorded_sha256": "7df9b0f72b5f64fe3e05d9e95c01ae3418479819e00661e6c610cbe1b2bebb82",
+      "current_sha256": "1696e2aa961537535f0b45f6807b62af6dfc3da75287f708e171b4debd06d8b4"
+    },
+    {
+      "path": "src/llvm.rs",
+      "recorded_sha256": "4dd48b1687ef40da9898b52f7ee71ed80d828074d0dfdd3cbe8aaca68176b3db",
+      "current_sha256": "f038f35583e5711bd3b78f086125ae3f9a0ef0583ae19364f8d9484fe5e67b52"
+    },
+    {
+      "path": "src/main.rs",
+      "recorded_sha256": "3cf6ec62c94e5cb09b97fa99515588f4b422e0286a6abedbce6827fcdf054571",
+      "current_sha256": "da12647157bb02b9e6c6e73f27505d2b9b2e29e2e425b0aba4a48ebfc1caf3f7"
+    },
+    {
+      "path": "src/module.rs",
+      "recorded_sha256": "877cd8b72af390ee5d2300bee363ac4e3c68e1c0590d99b61f6714d2b1c53747",
+      "current_sha256": "79c95657b235e36c7fa56932794efcb57e1ca5ecbff9d55ab88a1b429651b5a9"
+    },
+    {
+      "path": "src/native.rs",
+      "recorded_sha256": "b644e5408d3fcf07a0559e863e509d1038619cbcd511e76194312d7b0b27c0a6",
+      "current_sha256": "1a403bac431127d7a1c81c8f9655d04c596f5de8eec0eafdd8148055ab304d29"
+    },
+    {
+      "path": "src/native_alloc.rs",
+      "recorded_sha256": "febc70b0f1ee446e062ca699bf6271772e01cc70f51702ec588ea5164f69b84b",
+      "current_sha256": "8c670ba6904f0b87c01312c41cead6839feef2f7641237a9ed6eb720012fbefc"
+    },
+    {
+      "path": "src/plan.rs",
+      "recorded_sha256": "5dde64fd64cb2120338ccd3570cc26411f2cf69eb9938a4389acaacea2591a09",
+      "current_sha256": "e7a8794c15e1f7e645e51ca07998f171de71dbfd8487c66ff219583e0cf19cfb"
+    },
+    {
+      "path": "src/reference.rs",
+      "recorded_sha256": "9bde1430397086a5d62bda2ba8f20a3102870e8d234a86c500df1cd372e487df",
+      "current_sha256": "e91c42aabdb3524d2d215c9335afededfbf3fc66e4de410ee3ec821dfb8d1da0"
+    },
+    {
+      "path": "tests/allocation.rs",
+      "recorded_sha256": "0b9cb99fb34b8fa704402e5e4b1519a2bd4f68abf2f923fb71c7a40d5778612a",
+      "current_sha256": "4e8a036f738d28803a3c8f3409dc081cffae749ad90623e9e2a27276ecd14636"
+    },
+    {
+      "path": "tests/conformance.rs",
+      "recorded_sha256": "30d133d765b4e8af63e9fbb69305c8a44ef9c66599f8b488a6e1bc243ba0a70a",
+      "current_sha256": "4f6770ababad284dd3a27a49369a42c3f4e178414c23ee401c7d745042373d81"
+    }
+  ],
+  "current_executable_drift": [],
+  "verified_archived_executables": [],
+  "current_sources_and_evidence_match_git_head": null,
+  "scope": "Retained byte/log integrity and deterministic exact-rational reanalysis; historical mode reports current code drift and does not bind old timing to current code. No new timing or compiler-test execution."
+}

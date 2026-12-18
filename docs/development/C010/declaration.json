@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "decision": "C010",
+  "base_commit": "3e6e0b969076b559a7fce4da4088867d7e7cc1cc",
+  "frontend_revision": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+  "upstream_tree": "588297c4c8a021832e92efc1ecd4d108316b4e1f",
+  "upstream_repository": "C:/Users/profe/OneDrive/Desktop/Claude Projects/MusicalQLang/Repository",
+  "upstream_blob_sha256": {
+    "src/frontend.rs": "042c3998d10e3648bd55288f3d753093cad318e2ef145feda970b3cdfb73d6af",
+    "src/syntax.rs": "0ebe733b33a5da4812a40f4bea31e70da319b06e705f0e853c3f00db626383b4",
+    "src/ir.rs": "6043ca78817af5d6467d6cb57b7196547512dd02b43f0672bbde27542e11ec8e",
+    "src/math.aud": "4111a2d362a3689d20fa8946a91130745ba342c7dee40f5a789d9343358dbb51",
+    "src/lib.rs": "6970ca3cbae4a7b6277b6dc5ccb4626cacc69ec41db87d90e04a882da7e2ddc0",
+    "src/host.rs": "66c7d0106208e032ffbc9c42f25d911288dd16d7a8b61e423da1565e23994da1",
+    "src/backend.rs": "5bf2525cdb4a7d6112235df4c0a08d636aca17de87b881c2f5dfc4712f852711"
+  },
+  "release_test_group_counts": [
+    10,
+    8,
+    13,
+    8,
+    8,
+    4,
+    9,
+    8
+  ],
+  "legacy_generated_byte_comparisons": 664,
+  "held_out_source_sha256": "517b84777dad922f83f085a0c6218153a48d3dc64a390ccdf14d4d6a6216a8c3",
+  "held_out_oracle_sha256": "9089d5d3e97833f39f49673fc1ca3db78be7c95a9a064fe1f183189aad349867",
+  "unchanged_production_sha256": {
+    "src/artifact.rs": "39cbca3d5b03c992f1c5e40189dc695fe9af202512334416e72a1c5534448303",
+    "src/host.rs": "ead833d053504ad741a00ea308905d630ccdba010d1a8c3f3c40efa9dacbf712",
+    "src/lib.rs": "545d846a3001c2bb31b17cb187dd769e69c7f9d25a5add8e9cda515a8bfa49c6",
+    "src/llvm.rs": "f038f35583e5711bd3b78f086125ae3f9a0ef0583ae19364f8d9484fe5e67b52",
+    "src/main.rs": "3cf6ec62c94e5cb09b97fa99515588f4b422e0286a6abedbce6827fcdf054571",
+    "src/module.rs": "79c95657b235e36c7fa56932794efcb57e1ca5ecbff9d55ab88a1b429651b5a9",
+    "src/native.rs": "f889f90e454c20c670438b618227d940bb0e5189f20be226d57e3b3a7146d880",
+    "src/native_alloc.rs": "8c670ba6904f0b87c01312c41cead6839feef2f7641237a9ed6eb720012fbefc",
+    "src/plan.rs": "e7a8794c15e1f7e645e51ca07998f171de71dbfd8487c66ff219583e0cf19cfb",
+    "src/reference.rs": "e91c42aabdb3524d2d215c9335afededfbf3fc66e4de410ee3ec821dfb8d1da0",
+    "src/voice.rs": "3b7314cacc7c77a7a3add6bc6870394438be56ca51d5e6c36da83837a19e801f",
+    "Cargo.toml": "320be9af8d9eef3e0a56f0c10f8201896c3fb26162d5b5a2d783672c1f673f73",
+    "Cargo.lock": "af233c6a7b20ee77effd96ae5234519272be25b8f60fde73612a5ceb9db0938e",
+    "rust-toolchain.toml": "c8ca4d59d91d1a0cdff09a489b9c892be97597af7cf6853bfc937293b08456d8"
+  },
+  "unchanged_cli_sha256": {
+    "target/release/audioc.exe": "62132020d03bd8cec00105ba2643f1a95f19c7c45398b42c0bc6ab63f0d4f9e7"
+  },
+  "external_public_builds": 12,
+  "public_pe_reports": 18,
+  "derived_object_comparisons": 3,
+  "public_requested_lowerings": [
+    "per-frame",
+    "hoisted"
+  ],
+  "public_llvm_opts": [
+    0,
+    3
+  ],
+  "caller_mxcsr_words": [
+    "0x1f80",
+    "0x9fc0",
+    "0x3f80",
+    "0x5f80",
+    "0x7f80",
+    "0x9fe5"
+  ],
+  "performance_measured": false,
+  "production_changed": false,
+  "public_exports_implemented": false
+}

@@ -1,0 +1,31 @@
+processor HeldOutTypedState {
+    input x: f32;
+    param gain: f32 = 0.25;
+    state count: i32 = 2147483646;
+    state flip: bool = true;
+    state trail: i32 = 16777217;
+    state memory: f32 = 0.5;
+    output y: f32;
+    process {
+        let step = select(flip, 3, -2);
+        let moved = count + step;
+        let scaled = moved * 3;
+        let reflected = -scaled;
+        let adjusted = reflected - trail;
+        let lower = moved < count;
+        let bounded = adjusted <= moved;
+        let same = moved == count;
+        let different = moved != count;
+        let positive = adjusted > 0;
+        let nonnegative = adjusted >= 0;
+        let active = ((lower != bounded) && different) && !same && (positive == nonnegative);
+        let number = select(active, adjusted, moved);
+        let unit = to_f32(number) * 0.0000000004656612873077392578125;
+        let driven = (unit * gain) + x;
+        y = select(flip, driven, -driven) + (memory * 0.25);
+        count <- moved;
+        flip <- !flip;
+        trail <- adjusted;
+        memory <- driven;
+    }
+}

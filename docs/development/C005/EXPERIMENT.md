@@ -1,0 +1,33 @@
+# C005: exact native scalar allocation prototype
+
+Declared 2026-10-02 from local base 4359db2. C004 resolves aggregate batch timing but retains significant instance/run effects. This slice implements and validates one compiler mechanism before performance selection. There is no C005 timing campaign or claimed speedup. The existing native scratch backend and default choices remain available.
+
+## Hypothesis and rejection
+
+VERIFIED starting mechanism: the scratch emitter materializes every Plan value. Static per-body scratch reads/writes are 3/3 for Gain, 4/3 for Decay and 14/10 for Recurrence. HYPOTHESIS: retaining finite live values in volatile registers can remove some of these accesses while preserving every ordered binary32 operation, exact bit transport, deferred commit, old-state read, output, event and environment boundary. This is established register-allocation technique adapted to the current Plan, not a claim of novelty or a measured memory-bandwidth diagnosis.
+
+Accept the prototype only when the simple workloads show a strict reduction in emitted scratch accesses; the analytical pressure fixture actually emits spills/reloads; candidate tick/block execute with the scratch native and competent LLVM O0/O3 paths under the same contract; and machine bytes/ABI checks match independent assembler output. A numerical/state mismatch, uninitialized spill load, lost live value, altered expression order, eager state commit, nonvolatile-register clobber, hidden backend fallback or extra processing allocation rejects acceptance. Invalid Plans still receive diagnostics.
+
+## Bounded implementation
+
+Use four value registers XMM0-XMM3. Reserve XMM4 for incoming per-tick input and XMM5 for sample rate, moving the tick's XMM2/XMM3 arguments before allocating values. Keep Windows x64 volatile GPRs, no stack frame/helpers and SSE2. This deliberately small fixed pool exercises pressure; it is not an optimal six-register allocator. [Microsoft's calling convention](https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention?view=msvc-170) defines volatility/leaf obligations.
+
+Compile-time liveness includes both binary operands, repeated operands, negation, ordered deferred commits and final output. Deterministic farthest-next-use eviction spills only live dirty values into the existing per-value prepared context slots; reloaded words must have been materialized in this tick's generated schedule. Retaining a live destructive first operand can require a copy. Allocation work is bounded by the verified Plan limit 16384; report its actual algorithm, bounds and static spill/copy/access counts rather than claiming a general optimal allocator.
+
+Keep the semantic Plan, canonical descriptor, context extent, state offsets, max frames/events, sample-rate admission, FP_MODE 0x9fc0 and full normal-return MXCSR restoration unchanged. Preserve source-order arithmetic and per-tick parameter/state reads. No invariant hoisting, scheduling search, reassociation, approximation, unrolling, new language pin or voice lowering is bundled into this mechanism. The block loop retains zero-frame early return and exact per-tick commits; checked host segmentation/alias/rejection behavior stays unchanged. Original scratch code generation remains a separate opt-in baseline.
+
+Expose the candidate explicitly as `--backend native-allocated`; `native` keeps its scratch behavior and the existing LLVM default stays unchanged. Emit structured allocation remarks beside the candidate artifacts, without adding processing-time decisions. This is an experimental option before a separate performance acceptance gate.
+
+## Decisive validation
+
+Development sources are Gain, Decay and Recurrence. An eight-state source sets defaults k/8, coefficient 0.5, input 0 and computes ordered next[k]=old[k]*coefficient+input, left-fold output of next values, then deferred commits. The exact first output is 1.75 and next states k/16. At least eight pending values survive to commits; inspect Plan/report to establish pressure rather than merely naming the fixture. This analytical witness is separate from shared-Plan/SSE differential checks.
+
+A separate reviewer freezes a held-out two-state source, coefficients, input seed, event timeline, irregular partitions and independent arithmetic witnesses before seeing candidate outcomes. The allocator author does not read that fixture until its initial source is ready. It is held out from implementation design, not a secret after validation. Do not change it or tune the candidate from its timing. Retain its source/oracle hashes and report any failure.
+
+Required tests cover destructive operand preservation and fan-out, repeated operands, early/old output surviving deferred simultaneous commits, forced pressure and spills, literals/negation including subnormals/signed zero/signaling NaN transport, arithmetic exceptional values under six caller MXCSR words, generator/input/rate, events and same-frame array order, partitioning, in-place processing, reset/reprepare, late-invalid-call atomicity and no processing allocation. Add only bounded targeted Plan cases needed to exercise these mechanisms, not an unbounded fuzz campaign. Non-NaN outputs/state compare by bits; NaNs use the existing class equivalence contract, while transport tests compare exact bits where no arithmetic is involved.
+
+Run the complete regression suite once with test artifact roots redirected into C005, then meaningful targeted repairs only if a failure/new change warrants them. Root serializes Cargo/compiler execution; agents own allocator source, decisive tests and independent review. Preserve C003/C004 raw records/artifacts and logs; provenance checking gains an explicit historical mode that reports source/executable drift instead of silently replacing prior acceptance evidence. Rebuild/render the CLI through scratch/candidate/LLVM and compare selected audio bytes. Candidate full-horizon execution and machine inspection are correctness evidence, not DAW listening or performance evidence.
+
+## Next gate and limits
+
+C006 can assess candidate-versus-scratch cost with resolved batch intervals, matched identical-path controls, balanced strata and repeatable runs, plus a competent LLVM comparator. Its own protocol must address C004's unresolved instance/run effects before performance selection. C005 cannot establish its own speedup by static access counts. Keep the candidate experimental unless that later gate earns adoption. Public aud_* compatibility, bool/i32/select/voices, KEEL/DAW, cross-platform reproduction, hard realtime and full frontend/native-code proof remain outside this slice.

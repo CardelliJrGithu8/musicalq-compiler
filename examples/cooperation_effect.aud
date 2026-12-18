@@ -1,0 +1,11 @@
+processor CooperationEffect {
+    input x: f32;
+    param gain: f32 = 0.5;
+    state memory: f32 = -0.0;
+    output y: f32;
+    process {
+        let driven = x * gain;
+        y = driven + memory;
+        memory <- (memory * 0.5) + driven;
+    }
+}

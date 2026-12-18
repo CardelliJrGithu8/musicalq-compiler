@@ -1,0 +1,45 @@
+{
+  "status": "SELECTED_PUBLIC_LLVM_SSA_LITERAL_INTERNING_PASS",
+  "commands": [
+    {
+      "command": [
+        "C:\\Python313\\python.exe",
+        "scripts/validate_c015.py",
+        "--historical",
+        "--require-machine-audit"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C016/evidence/attempt-01/predecessor-retained-validation.log",
+      "log_sha256": "9a7777e640971a97d5e552524931b84806210bd95c6617763fc116dc0a58452f"
+    },
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "--offline",
+        "--locked",
+        "--bin",
+        "audioc"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C016/evidence/attempt-01/cargo-build-release-cli.log",
+      "log_sha256": "013e22219f0f78bbd48210f6ceb8b918af3db88605a3d9b00f0860895c4daf38"
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--release",
+        "--offline",
+        "--locked",
+        "--all-targets",
+        "--",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C016/evidence/attempt-01/cargo-test-release.log",
+      "log_sha256": "2dc4a94f1e3febcc66aed3f6b1ee18617d8298b9d301cc661635be04dd3f0b04"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+export processor FixedScale {
+    output y: sample;
+
+    process {
+        let wrapped = 2147483647 + 1;
+        let enabled = (wrapped < 0) && !false;
+        y = select(enabled, 0.25, 1.0);
+    }
+}

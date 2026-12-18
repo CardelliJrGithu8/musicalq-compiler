@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "decision": "C005",
+  "date": "2026-10-02",
+  "base_commit": "4359db2b01e91b97a00715e0ca7c937c249927d2",
+  "code_commit": "131242928a7172df0603fb0fb22ba1857731431d",
+  "branch": "codex/prepared-block",
+  "delivery": "COMMITTED LOCALLY / UNDELIVERED to another chat",
+  "independent_review": "docs/development/C005/INDEPENDENT_REVIEW.md",
+  "independent_review_sha256": "c15dd32b11b64a6994cc3392e0e094ec5d64cd0744740765500d0566deb3cf71",
+  "execution_record": "docs/development/C005/evidence/validation.json",
+  "execution_status": "SELECTED_CORRECTNESS_PASS_PERFORMANCE_UNMEASURED",
+  "recorded_release_tests": 31,
+  "new_tests": 11,
+  "cli_renders": 8,
+  "cli_render_bytes_equal": true,
+  "held_out_frames": 193,
+  "source_files": 34,
+  "generated_and_preserved_files": 1753,
+  "independently_counted_allocation_reports": 20,
+  "native_allocation_selection": "Explicit --backend native-allocated; experimental; LLVM remains default",
+  "scratch_reads_writes": {
+    "gain": {
+      "baseline": [
+        3,
+        3
+      ],
+      "allocated": [
+        0,
+        0
+      ]
+    },
+    "decay": {
+      "baseline": [
+        4,
+        3
+      ],
+      "allocated": [
+        0,
+        0
+      ]
+    },
+    "recurrence": {
+      "baseline": [
+        14,
+        10
+      ],
+      "allocated": [
+        1,
+        1
+      ]
+    },
+    "pressure": {
+      "baseline": [
+        55,
+        33
+      ],
+      "allocated": [
+        18,
+        14
+      ]
+    },
+    "held_out": {
+      "baseline": [
+        29,
+        20
+      ],
+      "allocated": [
+        5,
+        4
+      ]
+    }
+  },
+  "performance_measured": false,
+  "performance_benefit_established": false,
+  "historical_records_and_artifacts_preserved": true,
+  "frontend_pin_unchanged": true,
+  "integrity_and_git_head_checks": "python scripts/validate_allocation_validation.py --check-git-head PASS after code commit; this verifies retained bytes/logs and is not a new test run",
+  "language_coordination": "Incoming Claude D018 handoff preserved and locally acknowledged; claims reported, not reproduced; no pin adoption",
+  "publication": "Local Git only; no remote configured, push or external chat message",
+  "raw_data_policy": "Generated modules, binary artifacts and old executable archives remain ignored locally and bound by SHA-256; source, oracle, protocol, logs, summaries and documentation are tracked",
+  "next_step": "C006 bounded candidate-versus-scratch measurement with stable identical-path controls, repeated balanced strata and a competent LLVM comparison before adoption",
+  "scope": "Selected Windows x64 scalar allocation correctness and static mechanism evidence. No measured speedup, full frontend equivalence, aud_* compatibility, DAW/KEEL, cross-platform or hard-realtime proof."
+}

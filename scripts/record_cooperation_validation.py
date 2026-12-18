@@ -1,0 +1,209 @@
+"""One frozen C010 comparison campaign, never a production backend fallback."""
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+import platform
+import re
+import shutil
+import subprocess
+
+from record_frontend_validation import ROOT, digest, relative, hashes, check_hashes
+
+OUT = ROOT / "docs/development/C010/evidence"
+ARTIFACTS = ROOT / "artifacts/development-C010"
+DEC = ROOT / "docs/development/C010/declaration.json"
+
+
+def source_paths():
+    paths = [ROOT / name for name in ["Cargo.toml", "Cargo.lock", "rust-toolchain.toml",
+        "MusicalQLang_Codex_Claude_Compiler_Master_Prompt.md", "docs/development/C010/EXPERIMENT.md",
+        "docs/development/C010/declaration.json", "docs/development/C010/CONTRACT_AUDIT.md",
+        "docs/development/C010/held-out.aud", "docs/development/C010/held-out.json",
+        "docs/development/C010/evidence/historical-executables.json"]]
+    for directory, patterns in [("src", ["*.rs"]), ("tests", ["*.rs"]), ("examples", ["*.aud", "*.rs"]), ("scripts", ["*.py", "*.ps1"])]:
+        for pattern in patterns:
+            paths.extend((ROOT / directory).rglob(pattern))
+    return sorted(set(paths))
+
+
+def verify_held_out_data():
+    manifest_path = ROOT / "docs/development/C010/held-out.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    data_path = ROOT / "tests/fixtures/cooperation_held_out_data.rs"
+    text = data_path.read_text(encoding="utf-8")
+    assert digest(ROOT / manifest["source_path"]) == manifest["source_sha256"]
+    assert f'pub const SOURCE_SHA256: &str = "{manifest["source_sha256"]}";' in text
+    assert f'pub const MANIFEST_SHA256: &str = "{digest(manifest_path)}";' in text
+
+    def array(name):
+        match = re.search(rf"pub const {name}:.*?=\s*\[(.*?)\];", text, flags=re.S)
+        assert match, name
+        return [int(word, 0) for word in re.findall(r"0x[0-9a-fA-F]+|\b\d+\b", match[1])]
+
+    for name, key in [("INPUT", "input_bits"), ("OUTPUT", "expected_output_bits"), ("INITIAL_STATE", "initial_state_bits"),
+                      ("INITIAL_PARAMETERS", "initial_parameter_bits"), ("FINAL_PARAMETERS", "final_parameter_bits")]:
+        assert array(name) == [int(word, 16) for word in manifest[key]], name
+    for name, key in [("STATES", "expected_state_bits_after_each_frame"), ("PARAMETERS", "expected_parameter_bits_after_each_frame")]:
+        assert array(name) == [int(word, 16) for row in manifest[key] for word in row], name
+    match = re.search(r"pub const PARTITIONS:.*?=\s*\[(.*?)\];", text, flags=re.S)
+    assert match
+    partitions = [[int(word) for word in re.findall(r"\b\d+\b", row)] for row in re.findall(r"&\[(.*?)\]", match[1], flags=re.S)]
+    assert partitions == manifest["partitions"]
+    assert all(sum(row) == manifest["frames"] for row in partitions)
+    assert array("EVENTS") == [word for event in manifest["parameter_events"]
+        for word in [event["absolute_frame"], event["parameter_index"], int(event["value_bits"], 16)]]
+    return {"status": "FROZEN_SOURCE_MANIFEST_AND_ALL_RUST_DATA_ARRAYS_MATCH", "manifest_sha256": digest(manifest_path),
+        "rust_data_sha256": digest(data_path), "frames": manifest["frames"], "events": len(manifest["parameter_events"]),
+        "scope": "Independent transcription/binding check, not oracle derivation or execution"}
+
+
+def verify_frontend_binding(require_current=True):
+    declaration = json.loads(DEC.read_text(encoding="utf-8"))
+    revision = declaration["frontend_revision"]
+    if require_current:
+        for name in ["Cargo.toml", "Cargo.lock", "src/lib.rs"]:
+            assert revision in (ROOT / name).read_text(encoding="utf-8"), name
+    upstream = declaration["upstream_repository"]
+    command = ["git", "-c", f"safe.directory={upstream}", "-C", upstream]
+    assert subprocess.check_output(command + ["rev-parse", f"{revision}^{{tree}}"], text=True).strip() == declaration["upstream_tree"]
+    for name, expected in declaration["upstream_blob_sha256"].items():
+        assert sha256(subprocess.check_output(command + ["show", f"{revision}:{name}"])).hexdigest() == expected, name
+    if require_current:
+        check_hashes(declaration["unchanged_production_sha256"])
+    return {"revision": revision, "tree": declaration["upstream_tree"], "source_blob_hashes": declaration["upstream_blob_sha256"],
+        "status": "EXACT_READ_ONLY_GIT_OBJECTS_WITH_DECLARED_PRE_EXECUTION_PIN_AND_PRODUCTION_BINDINGS"}
+
+
+def legacy_module_bindings(regression):
+    old = json.loads((ROOT / "docs/development/C009/evidence/validation.json").read_text(encoding="utf-8"))["artifact_hashes"]
+    prefix = "artifacts/development-C009/attempt-01/regression/"
+    expected = {name: value for name, value in old.items() if name.startswith(prefix) and Path(name).suffix in [".bin", ".dll"]}
+    bindings = []
+    for name, value in sorted(expected.items()):
+        path = regression / name.removeprefix(prefix)
+        assert digest(path) == value, f"Legacy generated bytes changed: {relative(path)}"
+        bindings.append({"current_path": relative(path), "previous_path": name, "sha256": value})
+    return bindings
+
+
+def comparison_bindings(regression):
+    from cooperation_artifacts import check_coff, check_pe
+    root = regression / "host-cooperation"
+    metadata, pe, derivations = [], [], []
+    for case in ["effect", "held-out", "rate"]:
+        directory = root / case
+        for label in ["per-frame-O0", "per-frame-O3", "hoisted-O0", "hoisted-O3"]:
+            folder = directory / "aud" / label
+            path = folder / "comparison.json"
+            item = json.loads(path.read_text(encoding="utf-8"))
+            assert item["role"] == "external-comparator-only" and item["event_extension"] and not item["fallback"]
+            assert item["actual_lowering"] == label.split("-O")[0]
+            assert item["language_revision"] == json.loads(DEC.read_text(encoding="utf-8"))["frontend_revision"]
+            audit = json.loads((folder / "public.audit.json").read_text(encoding="utf-8"))
+            assert audit["event_extension"] and not audit["fallback"] and audit["machine_call_instructions"] == 0
+            assert audit["lowering"] == item["actual_lowering"] and audit["state_bytes"] == item["public_state_bytes"]
+            assert "/Brepro" in (folder / "public.commands.txt").read_text(encoding="utf-8")
+            metadata.append({"path": relative(path), "sha256": digest(path), "actual": item, "audit_sha256": digest(folder / "public.audit.json")})
+        paths = list(directory.glob("aud/*/*.pe.json")) + list(directory.glob("derived/*.pe.json"))
+        assert len(paths) == 6
+        for path in sorted(paths):
+            report = json.loads(path.read_text(encoding="utf-8"))
+            assert report["status"] == "PASSED" and report["kind"] == "pe"
+            assert check_pe(Path(report["dll"]["path"]), report["expected_export_count"]) == report
+            pe.append({"path": relative(path), "sha256": digest(path), "report": report})
+        path = directory / "derived/derivation.json"
+        report = json.loads(path.read_text(encoding="utf-8"))
+        assert report["status"] == "PASSED" and report["kind"] == "coff"
+        assert check_coff(Path(report["original"]["path"]), Path(report["derived"]["path"])) == report
+        derivations.append({"path": relative(path), "sha256": digest(path), "report": report})
+    assert len(metadata) == 12 and len(pe) == 18 and len(derivations) == 3
+    return {"external_builds": metadata, "pe_reports": pe, "object_derivations": derivations,
+        "scope": "Actual public comparison images, independently parsed PE/COFF and unchanged derived sections/relocations; no production public-export emitter"}
+
+
+def main():
+    assert not (OUT / "validation.json").exists(), "Refusing to overwrite completed C010 evidence"
+    review = ROOT / "docs/development/C010/INDEPENDENT_REVIEW.md"
+    assert "SOURCE_PROTOCOL_ACCEPTED_BEFORE_EXECUTION" in review.read_text(encoding="utf-8")
+    number = 1 + len(list(OUT.glob("attempt-*")))
+    attempt = OUT / f"attempt-{number:02}"
+    attempt.mkdir(parents=True)
+    artifact_root = ARTIFACTS / f"attempt-{number:02}"
+    artifact_root.mkdir(parents=True)
+    environment = os.environ.copy()
+    environment["MUSICALQ_TEST_ARTIFACT_ROOT"] = str(artifact_root / "regression")
+    snapshot = attempt / "pre-execution-review.md"
+    shutil.copyfile(review, snapshot)
+    frozen = hashes(source_paths() + [snapshot])
+    historical = hashes(path for decision in ["C003", "C004", "C005", "C006", "C007", "C008", "C009"]
+        for path in (ROOT / f"docs/development/{decision}/evidence").rglob("*") if path.is_file())
+    prior = hashes(path for directory in OUT.glob("attempt-*") if directory != attempt for path in directory.rglob("*") if path.is_file())
+    (attempt / "pre-execution-hashes.json").write_text(json.dumps(frozen, indent=2) + "\n", encoding="utf-8")
+    declaration = json.loads(DEC.read_text(encoding="utf-8"))
+    assert digest(ROOT / "docs/development/C010/held-out.aud") == declaration["held_out_source_sha256"]
+    assert digest(ROOT / "docs/development/C010/held-out.json") == declaration["held_out_oracle_sha256"]
+    commands = []
+
+    def run(command, name):
+        result = subprocess.run([str(item) for item in command], cwd=ROOT, env=environment, capture_output=True, text=True)
+        log = attempt / f"{name}.log"
+        output = result.stdout + result.stderr
+        log.write_text(output, encoding="utf-8", newline="\n")
+        record = {"command": [str(item) for item in command], "exit_code": result.returncode, "log": relative(log), "log_sha256": digest(log)}
+        commands.append(record)
+        assert result.returncode == 0, f"Rejected command; retained {relative(log)}\n{output}"
+        print(f"PASS {name}", flush=True)
+        return record, output
+
+    try:
+        frontend = verify_frontend_binding()
+        held = verify_held_out_data()
+        tests, output = run(["cargo", "test", "--release", "--offline", "--locked", "--all-targets", "--", "--test-threads=1"], "cargo-test-release")
+        counts = [int(n) for n in re.findall(r"test result: ok\. (\d+) passed; 0 failed", output) if int(n)]
+        assert sorted(counts) == sorted(declaration["release_test_group_counts"]), counts
+        legacy = legacy_module_bindings(artifact_root / "regression")
+        assert len(legacy) == declaration["legacy_generated_byte_comparisons"]
+        comparison = comparison_bindings(artifact_root / "regression")
+        for decision, script in [("C003", "validate_development.py"), ("C004", "validate_batch_validation.py"),
+            ("C005", "validate_allocation_validation.py"), ("C006", "validate_allocation_benchmark.py"),
+            ("C007", "validate_typed_validation.py"), ("C008", "validate_typed_state_validation.py"), ("C009", "validate_frontend_validation.py")]:
+            run(["python", f"scripts/{script}", "--historical"], f"historical-{decision}")
+        check_hashes(frozen); check_hashes(historical); check_hashes(prior)
+        # CLI source is unchanged. Bind the prior executable instead of another
+        # render campaign, which would not test the newly added comparison helper.
+        check_hashes(declaration["unchanged_cli_sha256"])
+        versions = {tool: subprocess.check_output([tool, "--version"], cwd=ROOT, env=environment, text=True).strip()
+            for tool in ["rustc", "cargo", "clang", "lld-link", "llvm-objcopy"]}
+        assert all("22.1.8" in versions[tool] for tool in ["clang", "lld-link", "llvm-objcopy"])
+        record = {"schema": 1, "decision": "C010", "date": "2026-10-02", "status": "SELECTED_PUBLIC_HOST_COOPERATION_PASS",
+            "base_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
+            "platform": platform.platform(), "architecture": platform.machine(), "tool_versions": versions,
+            "attempt": relative(attempt), "pre_execution_freeze": relative(attempt / "pre-execution-hashes.json"),
+            "pre_execution_review": relative(snapshot), "test_artifact_root": relative(artifact_root / "regression"),
+            "release_test_group_counts": counts, "release_tests_total": sum(counts), "tests": tests, "commands": commands,
+            "legacy_generated_byte_bindings": legacy, "comparison_artifact_bindings": comparison,
+            "held_out_data_binding": held, "frontend_binding": frontend,
+            "source_hashes": frozen, "historical_evidence_hashes": historical, "prior_attempt_hashes": prior,
+            "artifact_hashes": hashes(path for path in ARTIFACTS.rglob("*") if path.is_file()),
+            "release_executable_hashes": declaration["unchanged_cli_sha256"], "performance_measured": False,
+            "production_changed": False, "public_exports_implemented": False,
+            "scope": "Selected actual Windows x64 mq/aud comparison, independently specified effect/typed voice state/event timelines and raw statuses/lifecycle/optional-extension loader witnesses. Public backend is external test comparator only. No DAW/KEEL, listening, performance, exhaustive compatibility or cross-platform proof."}
+        (OUT / "validation.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
+        (attempt / "status.json").write_text(json.dumps({"status": record["status"], "commands": commands}, indent=2) + "\n", encoding="utf-8")
+        print(json.dumps({"status": record["status"], "tests": sum(counts), "legacy_equal": len(legacy), "performance_measured": False}, indent=2))
+    except Exception as error:
+        retained = ARTIFACTS / f"failure-source-{number:02}"
+        retained.mkdir(parents=True)
+        for path in source_paths():
+            target = retained / relative(path)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(path, target)
+        (attempt / "status.json").write_text(json.dumps({"status": "REJECTED_RETAINED", "error": str(error), "commands": commands,
+            "retained_sources": hashes(path for path in retained.rglob("*") if path.is_file()),
+            "retained_artifacts": hashes(path for path in artifact_root.rglob("*") if path.is_file())}, indent=2) + "\n", encoding="utf-8")
+        raise
+
+
+if __name__ == "__main__":
+    main()

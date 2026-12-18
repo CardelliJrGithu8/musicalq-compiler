@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "C:\\Program Files\\Git\\cmd\\git.exe",
+    "merge-base",
+    "--is-ancestor",
+    "cbf3e346b0f6845414fed3b47c93f5a85e608962",
+    "17020d64b18c527f313f79d141667cecc1f1aaae"
+  ],
+  "cwd": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler",
+  "elapsed_seconds": 0.033454100019298494,
+  "environment": "checkpoint",
+  "exit_code": 0,
+  "failure": null,
+  "index": 2,
+  "name": "checkpoint-ancestor",
+  "stderr": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C026\\evidence\\checkpoint-commands\\002-checkpoint-ancestor.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C026\\evidence\\checkpoint-commands\\002-checkpoint-ancestor.stdout",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timeout_seconds": 30
+}

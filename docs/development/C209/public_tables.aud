@@ -1,0 +1,14 @@
+table first: f32[3] = [-0.0, 0.5, -2.0];
+table second: f32[2] = [0.25, 1.0];
+
+processor PublicTableObject {
+    input phase: sample;
+    param gain: f32 = 1.0;
+    state index: i32 = -1;
+    output y: sample;
+    process {
+        y = (table_read(first, index) + table_read_wrap(second, index)
+            + table_lerp_wrap(first, index, phase) + table_cycle(second, phase)) * gain;
+        index <- index + 1;
+    }
+}

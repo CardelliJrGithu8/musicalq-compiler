@@ -1,0 +1,134 @@
+{
+  "status": "SELECTED_NATIVE_PUBLIC_COMPACT_STORAGE_PASS",
+  "commands": [
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "--offline",
+        "--locked",
+        "--bin",
+        "audioc"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/cargo-build-release-cli.log",
+      "log_sha256": "6bfa9e18ffdef821c711a542cfebd7db0982665615563e5a191285e489609c6f"
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--release",
+        "--offline",
+        "--locked",
+        "--all-targets",
+        "--",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/cargo-test-release.log",
+      "log_sha256": "5da513aa9d9a5839d9447c894088cfa06af770f32453ad854c31fb88e0d391ac"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_development.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/historical-C003.log",
+      "log_sha256": "de3407971da65569c84b3d83d07c5ef21d252949054594c528a6212161e923be"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_batch_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/historical-C004.log",
+      "log_sha256": "6398d9e54b8252541fa8ede147f1e3316ee0e56bacb92f7850ddadc7235f9fb9"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_allocation_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/historical-C005.log",
+      "log_sha256": "ea36761e57c5f132d9e1fa57262ba7530805fd5fc0f1a3f0deb471955817382e"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_allocation_benchmark.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/historical-C006.log",
+      "log_sha256": "49cbb316908d4fecc3d172e4850d591f87d01b8b1baa6715089e165b9bad9dcb"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_typed_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/historical-C007.log",
+      "log_sha256": "0e2d26a5318726b1e5ff1f6efe3334d732f97f04b9946685ea49e2443ac58bc9"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_typed_state_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/historical-C008.log",
+      "log_sha256": "dfe15f0a04d684008d4dd7c752ee7c725980c42757eaf990e20c59de8171fde8"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_frontend_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/historical-C009.log",
+      "log_sha256": "4f48d6ec35fb17c5a1eb0000ccb4c05de2b414d31e681f45036cc4fc15f0d013"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_cooperation_validation.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/historical-C010.log",
+      "log_sha256": "a66f5249d3b42153f1efe754126b36c35aec8acfe0c058d14bdf43f2d97ff0d3"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_c011.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/historical-C011.log",
+      "log_sha256": "a229d390e400ffbfbe8617287b164d4e66fbd4e2d9369b37cfc43ac4e687202c"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/validate_c012.py",
+        "--historical"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C013/evidence/attempt-02/historical-C012.log",
+      "log_sha256": "db45b543273ab0646706860ad76861c0d5546f212f925fe4b13e11f6c7e4b1c1"
+    }
+  ]
+}

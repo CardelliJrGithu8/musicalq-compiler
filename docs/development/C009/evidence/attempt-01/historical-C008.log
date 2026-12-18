@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "tests": 52,
+  "source_files": 61,
+  "generated_and_preserved_files": 2509,
+  "prior_evidence_files": 96,
+  "performance_measured": false,
+  "current_sources_and_evidence_match_git_head": null,
+  "historical": true,
+  "current_source_drift": [
+    {
+      "path": "Cargo.lock",
+      "recorded_sha256": "08f3451bf70e0d9459ff3a743a17bb473d4c11a1ee6e38134ce5ae2a7356ff54",
+      "current_sha256": "af233c6a7b20ee77effd96ae5234519272be25b8f60fde73612a5ceb9db0938e"
+    },
+    {
+      "path": "Cargo.toml",
+      "recorded_sha256": "aa28a06a0722b300557bd37c91b865a9badbc9e661c07144ec1302fb13ed6027",
+      "current_sha256": "320be9af8d9eef3e0a56f0c10f8201896c3fb26162d5b5a2d783672c1f673f73"
+    },
+    {
+      "path": "scripts/evidence_integrity.py",
+      "recorded_sha256": "dde08d915c98c4e9f12b81911d57667c48f8643017d516c78981747bc7dca810",
+      "current_sha256": "eb2ccacbe9ce275c9ee9950ba04020d3cbb69d4146f8c9d61020a010ac7a01a7"
+    },
+    {
+      "path": "src/lib.rs",
+      "recorded_sha256": "7df9b0f72b5f64fe3e05d9e95c01ae3418479819e00661e6c610cbe1b2bebb82",
+      "current_sha256": "545d846a3001c2bb31b17cb187dd769e69c7f9d25a5add8e9cda515a8bfa49c6"
+    },
+    {
+      "path": "src/plan.rs",
+      "recorded_sha256": "79f2999407cd433dc42142ebaa401b6dd77d6a9a4481abb002fa78cda53d2043",
+      "current_sha256": "e7a8794c15e1f7e645e51ca07998f171de71dbfd8487c66ff219583e0cf19cfb"
+    }
+  ],
+  "current_executable_drift": [
+    {
+      "path": "target/release/audioc.exe",
+      "recorded_sha256": "d7618fb0cc500c775b7ad2fa091cdc0e052b1b302774245bff916c77b4e25dec",
+      "current_sha256": "62132020d03bd8cec00105ba2643f1a95f19c7c45398b42c0bc6ab63f0d4f9e7"
+    }
+  ],
+  "verified_archived_executables": [
+    "artifacts/development-C009/historical-executables/audioc.exe"
+  ],
+  "scope": "Retained bytes/log and optional current Git bindings only. Historical mode reports current drift and verifies archived executables; no new compiler execution or timing."
+}

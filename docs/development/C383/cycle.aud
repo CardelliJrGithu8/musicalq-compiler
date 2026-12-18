@@ -1,0 +1,16 @@
+table wave: f32[3] = [-0.0, 0.5, -2.0];
+table single: f32[1] = [-0.0];
+
+processor AllocatedCycle {
+    input phase: sample;
+    param gain: f32 = 0.5;
+    state held: f32 = 0.0;
+    state probe: f32 = 0.0;
+    output y: sample;
+
+    process {
+        y = table_cycle(wave, phase);
+        held <- table_cycle(single, phase);
+        probe <- (gain * 0.25) + sample_rate / 65536.0;
+    }
+}

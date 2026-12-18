@@ -1,0 +1,18 @@
+table steps: f32[4] = [0.0, 0.25, 1.0, -0.5];
+table tails: f32[3] = [0.5, 0.25, -0.25];
+
+processor TableEffect {
+    input x: sample;
+    output y: sample;
+    state n: i32 = -3;
+    state held: sample = 0.0;
+    param on_id: f32 = 1.0;
+    param off_id: f32 = 2.0;
+    process {
+        let cell = table_read_wrap(steps, n);
+        y = x + cell + held;
+        held <- table_read(tails, n);
+        n <- n + 1;
+        completion cell > 0.5, on_id, off_id using on_id, off_id;
+    }
+}

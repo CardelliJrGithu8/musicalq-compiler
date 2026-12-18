@@ -1,0 +1,12 @@
+processor MigrationSource {
+    param anchor: f32 = 1.0 id 7;
+    state level: f32 = 0.5;
+    state ticks: i32 = 2;
+    output wet: sample;
+
+    process {
+        wet = (level + to_f32(ticks) * 0.125) * anchor;
+        level <- level + 0.25;
+        ticks <- ticks + 1;
+    }
+}

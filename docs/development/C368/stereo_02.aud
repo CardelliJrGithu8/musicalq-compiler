@@ -1,0 +1,90 @@
+fn level(stage: i32, t: f32, a: f32, d: f32, s: f32, r: f32, from_release: f32, from_attack: f32) -> f32 {
+    let attack = select(a > 0.0, from_attack + (1.0 - from_attack) * (t / a), 1.0);
+    let decay = select(d > 0.0, 1.0 - (1.0 - s) * (t / d), s);
+    let release = select(r > 0.0, from_release * (1.0 - t / r), 0.0);
+    return select(stage == 1, attack, select(stage == 2, decay, select(stage == 3, s, select(stage == 4, release, 0.0))));
+}
+
+fn blep(t: f32, dt: f32) -> f32 {
+    let a = t / dt;
+    let b = (t - 1.0) / dt;
+    return select(t < dt, a + a - a * a - 1.0, select(t > 1.0 - dt, b * b + b + b + 1.0, 0.0));
+}
+
+processor Voice {
+    note on: f32 = 0.0;
+    note off: f32 = 0.0;
+    note pitch: f32 = 220.0;
+    note velocity: f32 = 0.0;
+    param attack: f32 = 0.01;
+    param decay: f32 = 0.3;
+    param sustain: f32 = 0.6;
+    param release: f32 = 0.5;
+    param brightness: f32 = 0.15;
+    state stage: i32 = 0;
+    state t: f32 = 0.0;
+    state from_release: f32 = 0.0;
+    state from_attack: f32 = 0.0;
+    state seen_on: f32 = 0.0;
+    state seen_off: f32 = 0.0;
+    state phase: f32 = 0.0;
+    state low: f32 = 0.0;
+    output y: sample;
+    rest when stage == 0 && on == seen_on && off == seen_off;
+    process {
+        let a = attack * sample_rate;
+        let d = decay * sample_rate;
+        let r = release * sample_rate;
+        let started = on != seen_on;
+        let released = off != seen_off && off == on;
+        let now = level(stage, t, a, d, sustain, r, from_release, from_attack);
+        let s_on = select(started, 1, stage);
+        let t_on = select(started, 0.0, t);
+        let a_on = select(started, now, from_attack);
+        let before = level(s_on, t_on, a, d, sustain, r, from_release, a_on);
+        let s_off = select(released, 4, s_on);
+        let t_off = select(released, 0.0, t_on);
+        let r_off = select(released, before, from_release);
+        let s1 = select(s_off == 4 && r_off == 0.0, 0, s_off);
+        let envelope = level(s1, t_off, a, d, sustain, r, r_off, a_on);
+        let dt = pitch / sample_rate;
+        let saw = phase * 2.0 - 1.0 - blep(phase, dt);
+        let filtered = low + brightness * (saw - low);
+        y = filtered * envelope * velocity * 0.2;
+        let next = t_off + 1.0;
+        let to_decay = s1 == 1 && next >= a;
+        let to_sustain = s1 == 2 && next >= d;
+        let to_idle = s1 == 4 && next >= r;
+        stage <- select(to_decay, 2, select(to_sustain, 3, select(to_idle, 0, s1)));
+        t <- select(to_decay || to_sustain || to_idle || s1 == 3 || s1 == 0, 0.0, next);
+        from_release <- r_off;
+        from_attack <- a_on;
+        seen_on <- on;
+        seen_off <- off;
+        let advanced = phase + dt;
+        phase <- select(advanced >= 1.0, advanced - 1.0, advanced);
+        low <- filtered;
+    }
+}
+
+processor Stereo {
+    input left_in: sample;
+    input right_in: sample;
+    param wet: f32 = 0.25;
+    voices v: Voice[8];
+    delay left_history: sample[7];
+    delay right_history: sample[13];
+    output left: sample;
+    output right: sample;
+    process {
+        let voice = v();
+        let a = tap(left_history, 2);
+        let b = tap(right_history, select(wet > 0.5, 3, 5));
+        let next_left = left_in + 0.25 * voice + wet * a;
+        let next_right = right_in - 0.125 * voice + wet * b;
+        left = next_left;
+        right = next_right;
+        left_history <- next_right;
+        right_history <- next_left;
+    }
+}

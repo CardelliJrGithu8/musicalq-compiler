@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "tests": 60,
+  "source_files": 72,
+  "generated_and_preserved_files": 3199,
+  "prior_evidence_files": 117,
+  "performance_measured": false,
+  "current_sources_and_evidence_match_git_head": null,
+  "historical": true,
+  "current_source_drift": [
+    {
+      "path": "scripts/evidence_integrity.py",
+      "recorded_sha256": "eb2ccacbe9ce275c9ee9950ba04020d3cbb69d4146f8c9d61020a010ac7a01a7",
+      "current_sha256": "b0a54cd30038041d4e96715d2fa00cff99ad26ea8ef57505f7c2408ce062a3f1"
+    }
+  ],
+  "current_executable_drift": [],
+  "verified_archived_executables": [],
+  "scope": "Retained bytes/log and optional current Git bindings only. Historical mode reports current drift and verifies archived executables; no new compiler execution or timing."
+}

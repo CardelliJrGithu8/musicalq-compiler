@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "date": "2026-10-02",
+  "status": "COPIED_AND_HASH_CHECKED_BEFORE_C009_BUILD",
+  "files": {
+    "target/release/audioc.exe": {
+      "path": "target/release/audioc.exe",
+      "archived_path": "artifacts/development-C009/historical-executables/audioc.exe",
+      "sha256": "d7618fb0cc500c775b7ad2fa091cdc0e052b1b302774245bff916c77b4e25dec"
+    }
+  }
+}

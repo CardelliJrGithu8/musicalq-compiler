@@ -1,0 +1,21 @@
+# C026 recoverable source work
+
+2026-10-08. **UNQUALIFIED SOURCE WORK. No C026 tests, Cargo builds, audio modules or native renders have run.** No C026 producing reservation, attempt or validation receipt has been created. The protocol is a draft and grants no execution acceptance.
+
+C025 is complete: code/evidence `cbf3e346b0f6845414fed3b47c93f5a85e608962`, doc delivery `aef4d8d65a29adf9641d3edd7bc3c24feb128d17`; final retained validation passes. Twenty source files/299,858 bytes and 28 controls are verified. C025 does not establish relocated compiler builds. The current compiler pin remains `63963bbcaf10b6cf01e1df1909239981d4a192a1`.
+
+T001 compiler technical acceptance/ownership is saved at `bf749f885a0ec5c57626807a58ccec1324876e94`: exact T001-CR-1.0 canonical SHA-256 `120e090c0fb1862e4ab0b5ec64902e993cfc8105fb3f56211fa54e82575a36b3`, acceptance document SHA-256 `13aea6bbd6155ac0954807df4aa1c0ed5cd470df2c0b4674710bf42f42bab531`. The coordinator's separate ownership record was read: isolated language/candidate work preserves Claude's original checkout, with its exact language file list and matching acceptance still required. No table implementation or pin integration occurs here.
+
+[The C026 draft](EXPERIMENT.md) declares independent source copies into two fresh trees, empty separate Cargo homes/targets, controlled relative manifests and installed tool/configuration admission. Seventeen original-reference and seventeen cells per relocated tree would produce 51 actual Native/LLVM modules/renders, with independent pulse/stepped WAV words. Those are planned populations, not completed results. No performance measurement belongs to this work.
+
+The saved drafts are `scripts/record_c026.py` (SHA-256 `1c86989c7e060ac3e94b820778e36cb0e5fa71be1679413d1671008bb51ade7a`) and `tests/compiler_relocation.py` (SHA-256 `fff63a75341bc7094f57c13a596a301fb62e39fd7589c91f84ba0d6b71d4c9b9`). Both pass only an AST syntax parse; the 24 declared control methods are unexecuted. Known pre-execution defects must be repaired under review: admit/hash historical comparison bindings before any reference call; compare each relocated cell with its reference before advancing to later cells or tree B; and rehash every copied compiler/frontend file after all builds/CLI requests. Actual Cargo metadata target fields and source fixtures still require review. No success or failure is inferred for these drafts. Before any producing call, finish and independently review the concrete recorder, controls, literal fixture, exact declaration and separately authored retained validator/reader. Resolve actual MSVC/SDK/sysroot/library configuration and tools, bind the exact final predecessor HEAD, then freeze source/protocol/oracle bytes. Do not infer test success from a source parse or reuse a failed namespace. A compute-budget notice prompted this recoverable checkpoint; no build or numerical failure has been observed because none was attempted.
+
+Reproducible continuation order:
+
+1. Inspect `git status --short`, this status, the source drafts and the newest handoff. Preserve unrelated work and the recorded C023/C024/C025 files.
+2. Run the existing read-only check: `C:/Python313/python.exe scripts/validate_c025.py --require-independent-review --check-git-head`.
+3. Complete `scripts/validate_c026.py`, the C026 declaration/literal fixture and independent source acceptance. Confirm exact API/control population and configuration/tool gates before freezing; no C026 producing acceptance exists yet.
+4. Only after that acceptance/freeze, run `C:/Python313/python.exe scripts/record_c026.py` once. The recorder must freeze sources before its controls and build/native commands. Do not run it merely to discover missing prerequisites: its early reservation closes the namespace on failure.
+5. Preserve all command streams and partial outputs on failure. Verify retained data independently, then qualify Git/delivery identities. Success requires actual declared comparisons and oracle words; never normalize a failed artifact or report full M0/roadmap completion.
+
+Fresh-machine tools/SDK provisioning, broad regression relocation, T001 native acceptance, public/lifecycle/event coverage beyond the declared matrix, DAW/KEEL and stable performance remain open gates. C023 remains INCONCLUSIVE_QUIET and is not retimed.

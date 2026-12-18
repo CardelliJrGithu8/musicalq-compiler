@@ -1,0 +1,114 @@
+
+running 10 tests
+test native::allocated::tests::allocated_encoder_matches_clang_and_volatile_register_contract ... ok
+test native::allocated::tests::allocation_preserves_old_output_repeated_operands_and_pressure_terminal_uses ... ok
+test native::allocated::tests::allocator_accepts_maximum_plan_with_linear_request_bounds_and_rejects_invalid_plans ... ok
+test native::allocated::tests::integer_state_allocated_encoder_matches_clang_with_typed_spills_and_pinned_operands ... ok
+test native::allocated::tests::typed_allocated_encoder_matches_clang_and_pins_three_select_dependencies ... ok
+test native::tests::block_encoder_matches_clang_for_new_forms_and_fixups ... ok
+test native::tests::branch_fixups_are_checked_and_signed ... ok
+test native::tests::coff_preserves_baseline_and_multiple_function_symbols ... ok
+test native::tests::integer_state_scratch_encoder_matches_clang_and_signed_conversion_forms ... ok
+test native::tests::typed_scratch_encoder_matches_clang_for_comparison_boolean_and_select_forms ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.87s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 8 tests
+test allocated_events_obey_an_integer_timeline_and_same_frame_order ... ok
+test allocated_lifecycle_invalid_events_and_processing_are_allocation_free ... ok
+test arithmetic_pressure_matches_nan_class_and_exact_non_nan_bits ... ok
+test declared_workloads_match_shared_plan_differential_and_reduce_static_accesses ... ok
+test deterministic_plan_pressure_preserves_fanout_old_outputs_and_rate ... ok
+test eight_state_dyadic_witness_executes_real_spills ... ok
+test independently_frozen_held_out_stream_matches_every_word_and_state ... ok
+test literal_negation_and_input_bits_survive_spills_and_caller_modes ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.89s
+
+
+running 13 tests
+test analytical_simultaneous_state_and_fault_control ... ok
+test block_and_tick_recurrence_and_simultaneous_state_match ... ok
+test exact_event_timeline_matches_integer_oracle_under_partitioning ... ok
+test exceptional_values_and_caller_mode_are_preserved ... ok
+test identity_negation_and_sample_rate_abi ... ok
+test in_place_preparation_reset_and_lifetime_obey_contract ... ok
+test invalid_plans_and_unsupported_source_fail_honestly ... ok
+test late_event_errors_are_atomic_and_callback_does_not_allocate ... ok
+test native_llvm_reference_match_and_state_survives_partitions ... ok
+test original_encoder_matches_trusted_assembler_bytes ... ok
+test parameters_at_exact_split_reset_and_instance_isolation ... ok
+test processing_and_invalid_input_do_not_allocate_or_mutate_on_error ... ok
+test ssa_arithmetic_obeys_daz_and_rounding_with_constant_operands ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.51s
+
+
+running 4 tests
+test block_v1_layout_matches_both_machine_backends ... ok
+test genuine_modules_expose_exact_descriptors_and_reject_same_shape_wrong_plans ... ok
+test native_query_instruction_bytes_match_clang_assembler ... ok
+test raw_zero_frame_blocks_do_not_touch_null_storage_or_caller_mode ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.04s
+
+
+running 9 tests
+test boolean_truth_nested_aliases_and_parameter_select_transport_are_exact ... ok
+test conditional_pressure_uses_old_state_and_commits_selected_words_simultaneously ... ok
+test exact_typed_descriptor_rejects_same_shape_semantic_mutations ... ok
+test frontend_conditional_gate_matches_integer_events_and_partition_oracle ... ok
+test independently_frozen_typed_stream_matches_all_words_states_events_and_partitions ... ok
+test integer_word_oracle_has_daz_zero_nan_and_negative_order_witnesses ... ok
+test selected_literal_words_and_repeated_float_arms_survive_real_spills ... ok
+test six_comparisons_match_integer_oracle_for_the_complete_word_matrix ... ok
+test verification_rejects_mixed_types_non_f32_outputs_and_invalid_sources ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.70s
+
+
+running 8 tests
+test bounded_integer_matrix_matches_raw_wrapping_bool_and_conversion_words ... ok
+test frontend_integer_pulse_matches_dyadic_events_and_partitioned_waveform ... ok
+test frozen_mixed_state_stream_matches_every_raw_word_event_and_partition ... ok
+test mixed_persistent_pressure_preserves_old_output_and_simultaneous_raw_commits ... ok
+test schema_three_exact_identity_rejects_valid_state_kind_and_integer_semantic_changes ... ok
+test typed_state_reset_reprepare_in_place_and_late_invalid_calls_are_atomic ... ok
+test typed_storage_and_integer_operations_reject_invalid_kinds_and_noncanonical_bools ... ok
+test widened_integer_oracles_cover_overflow_signed_order_and_nearest_even_ties ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.22s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling musicalqcompiler v0.1.0 (C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler)
+    Finished `release` profile [optimized] target(s) in 3.87s
+     Running unittests src\lib.rs (target\release\deps\musicalqcompiler-a4e75677cc167324.exe)
+     Running unittests src\main.rs (target\release\deps\audioc-aa0d715dbed6a32c.exe)
+     Running tests\allocation.rs (target\release\deps\allocation-4f2d61b37b88d12b.exe)
+     Running tests\conformance.rs (target\release\deps\conformance-e307c916c4d0ca79.exe)
+     Running tests\module_boundary.rs (target\release\deps\module_boundary-31f61a5cdbde36e9.exe)
+     Running tests\typed_scalar.rs (target\release\deps\typed_scalar-4befe6346c7cfe8f.exe)
+     Running tests\typed_state.rs (target\release\deps\typed_state-801d8616d5cf3ee9.exe)
+     Running unittests examples\allocation_benchmark.rs (target\release\examples\allocation_benchmark-9c8169d0db13d728.exe)
+     Running unittests examples\batch_benchmark.rs (target\release\examples\batch_benchmark-6b3aec620ad25968.exe)
+     Running unittests examples\block_benchmark.rs (target\release\examples\block_benchmark-04fb80f11aee6ac3.exe)

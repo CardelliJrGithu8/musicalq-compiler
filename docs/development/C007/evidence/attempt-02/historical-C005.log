@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "accepted_source_files": 34,
+  "generated_and_preserved_files": 1753,
+  "recorded_release_tests": 31,
+  "allocation_reports_independently_counted": 20,
+  "held_out_frames": 193,
+  "performance_measured": false,
+  "historical": true,
+  "current_source_drift": [
+    {
+      "path": "scripts/evidence_integrity.py",
+      "recorded_sha256": "08de532630c997b2805ecadcb6c3b2dfa5a036660eca558b128309ba06c875c4",
+      "current_sha256": "87db3a9522673d8fdfbcb9b9c4e3ef7f92bf7d55c27cb166338c0b79e567eadb"
+    },
+    {
+      "path": "scripts/validate_allocation_validation.py",
+      "recorded_sha256": "d19ed8355cfb78e7b972e990cea6bb2d01b808ea5a5f8ab83a7ab762a66fbc81",
+      "current_sha256": "e52389eaa9e4b7c9065ec5cc9c62117a2d1da8df6a4baf9d1cf8e21eb2467465"
+    },
+    {
+      "path": "src/llvm.rs",
+      "recorded_sha256": "4dd48b1687ef40da9898b52f7ee71ed80d828074d0dfdd3cbe8aaca68176b3db",
+      "current_sha256": "8db7cf065f54872c06a727102d4c60a96e405fca677dba3a4e2277ee740a827e"
+    },
+    {
+      "path": "src/module.rs",
+      "recorded_sha256": "877cd8b72af390ee5d2300bee363ac4e3c68e1c0590d99b61f6714d2b1c53747",
+      "current_sha256": "02a9a767a7a010dbd088cb42d380b5d0431ea9ae4454d5f1add1474945473718"
+    },
+    {
+      "path": "src/native.rs",
+      "recorded_sha256": "b644e5408d3fcf07a0559e863e509d1038619cbcd511e76194312d7b0b27c0a6",
+      "current_sha256": "e73dc722e34acdf698c4f35e3c20cc7d6b5f352f496d1bd5e93f348af70140e7"
+    },
+    {
+      "path": "src/native_alloc.rs",
+      "recorded_sha256": "febc70b0f1ee446e062ca699bf6271772e01cc70f51702ec588ea5164f69b84b",
+      "current_sha256": "11731404c95ee92b0cc9fe3d8a5c02a10f404dd1a5afd17a51ede2eee43cdbf6"
+    },
+    {
+      "path": "src/plan.rs",
+      "recorded_sha256": "5dde64fd64cb2120338ccd3570cc26411f2cf69eb9938a4389acaacea2591a09",
+      "current_sha256": "a4957d854700ef71e231dd6dd9bbf545bca77375cd4e0e000b10aec26865ad5a"
+    },
+    {
+      "path": "src/reference.rs",
+      "recorded_sha256": "9bde1430397086a5d62bda2ba8f20a3102870e8d234a86c500df1cd372e487df",
+      "current_sha256": "018e1312b9795fcd7b16a913da6bef713cbd879f82df7cf09afa299407ebd746"
+    },
+    {
+      "path": "tests/allocation.rs",
+      "recorded_sha256": "0b9cb99fb34b8fa704402e5e4b1519a2bd4f68abf2f923fb71c7a40d5778612a",
+      "current_sha256": "51c6beace3d71535c93590ffb491b689349a3d31f6f74824a3291a018fd14feb"
+    },
+    {
+      "path": "tests/conformance.rs",
+      "recorded_sha256": "30d133d765b4e8af63e9fbb69305c8a44ef9c66599f8b488a6e1bc243ba0a70a",
+      "current_sha256": "8d3dd7bb00843af5b86dd28d69b37c63bf1612d165c44a194dbd3bacbe2463bb"
+    }
+  ],
+  "current_executable_drift": [
+    {
+      "path": "target/release/audioc.exe",
+      "recorded_sha256": "e41b6a3b217aa46f90c1b4a15b8e274aa19f873f0d90d16fd01a17c907a957ad",
+      "current_sha256": "d14ee3e6504cf87261bf8899fdba134ddd0da3d127bb07862be9f3e5821a32d5"
+    }
+  ],
+  "verified_archived_executables": [
+    "artifacts/development-C007/historical-executables/audioc.exe"
+  ],
+  "current_sources_and_evidence_match_git_head": null,
+  "scope": "Retained byte/log integrity and repeated static assembly counting; historical mode reports current code drift and does not bind current compiler correctness or performance. No new compiler execution, test or timing run."
+}

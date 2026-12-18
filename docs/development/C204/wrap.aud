@@ -1,0 +1,12 @@
+table steps: f32[3] = [-0.0, 0.5, -2.0];
+
+processor NativeWrappedTable {
+    state index: i32 = -1;
+    param scale: f32 = 1.0;
+    output y: sample;
+
+    process {
+        y = table_read_wrap(steps, index) * scale;
+        index <- index + 1;
+    }
+}

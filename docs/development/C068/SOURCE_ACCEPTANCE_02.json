@@ -1,0 +1,100 @@
+{
+  "status": "C068_COMPILE_ONLY_SOURCE_ACCEPTED",
+  "freeze_sha256": "41ad10c17c89be75d36956868b285f8673dd5d2d80fb2e49659f3a90ffd774a6",
+  "source_count": 1034,
+  "parent_source_count": 958,
+  "prior_c067_source_count": 861,
+  "all_physical_pins_match": true,
+  "all958_inherited_bindings_unchanged": true,
+  "consumed_count": 97,
+  "tool_count": 8,
+  "tools_identical_to_first_freeze": true,
+  "current_helpers": {
+    "c068_context_02.py": {
+      "sha256": "93c98cbf6c852c9ad9a9b6a8fdc8e697b3f58c603029f8f69d80c1fc8e34ae6a",
+      "snapshot": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C068\\source-snapshot-03\\c068_context_02.py",
+      "snapshot_matches": true
+    },
+    "c068_qualify_02.py": {
+      "sha256": "531dd7c19d4ce81c63568b0de20690a16670dec4ba7493925332d74d4cac5b8b",
+      "snapshot": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C068\\source-snapshot-03\\c068_qualify_02.py",
+      "snapshot_matches": true
+    },
+    "c068_finish_02.py": {
+      "sha256": "78b9f2d2e01ebbe419f5defa9cf51703a67b288bdc28bb226e8391cb6eb58b12",
+      "snapshot": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C068\\source-snapshot-03\\c068_finish_02.py",
+      "snapshot_matches": true
+    }
+  },
+  "current_reviews": {
+    "PRODUCER_SOURCE_REVIEW_05.md": "5053197e9db72c7c0ef9b0018ed9c6dac5f4dc79aee06395ea1e50477999a752",
+    "TEST_SOURCE_REVIEW_02.md": "fafec705a89dc6aca7613068e44bb3c6e15fbeed1a90226de710318d0bded4f1",
+    "VERIFIER_SOURCE_REVIEW_02.md": "555d59d8d5b08f9cdd68513ec83a053b3ceb6a3e00e793979102da9ee24f01a5",
+    "FAILED_ATTEMPT_REVIEW_01.md": "13b5c7565e396bb67818eabd6b70c389af24facacf00489eece561c36e1995df"
+  },
+  "producer04_is_historical_not_current": true,
+  "old_freeze_sha256": "3c473e6c6833e870bb37dfe5a3622b620aee6aa7993775937c30f9125ae2dac1",
+  "old_source_acceptance_sha256": "c98b4686644118d458775b63d8f9307cfaaa3118ca9cc6d7f010e82d8fa326c7",
+  "failed_baseline_sha256": "df9cefee74683affea3314e27fe88982b8f322f0a6d32c3da5433f4f918b2d80",
+  "stage02_sha256": "61cb2fc9fe6d3794e6f251c5ded31a504abfe354a337f10ddd8503d6baf2e402",
+  "failed_roots_verified": 5,
+  "failed_root_files_verified": 178,
+  "fixed_record_hashes_verified": 13,
+  "history_files_pinned": 9,
+  "source03_files": 52,
+  "source03_bytes": 684579,
+  "all_three_source_areas_bytes": 2019650,
+  "shared_source_cap_bytes": 8388608,
+  "changed_source_paths": [
+    "tests/support/c068_computed_events.rs"
+  ],
+  "old_test_sha256": "3af2df74e057d7e960b99e61268ef9569d9cd861056522f91f72a2498ac70815",
+  "new_test_sha256": "6e85b89495980b9a6a1e22833c2c79b684f63944845cec11d53146e2d6343d4e",
+  "emitter_hook_sha256": "9fbca618e395872bc29d8654f8e6012a97329c1e37a932fa6713d5495245ff39",
+  "oracle_sha256": "1b9fa87fddc8f5f75186c7ba1a46eb9af9c8430911c460e42922dced2200f927",
+  "environment_changes_only": [
+    "CARGO_TARGET_DIR",
+    "MUSICALQ_TEST_ARTIFACT_ROOT",
+    "TEMP",
+    "TMP"
+  ],
+  "working_directory": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\source-C068-03",
+  "argv": [
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\cargo.exe",
+    "test",
+    "--offline",
+    "--locked",
+    "--lib",
+    "c068_original_event_object_matches_trusted_assembler",
+    "--",
+    "--test-threads=1",
+    "--nocapture"
+  ],
+  "expected_new_test_methods": 1,
+  "preserved_passed_methods": 2,
+  "first_campaign_overall_pass": false,
+  "first_campaign": {
+    "command_sha256": "444bd6f7b50582992c5ec840b66278ba20be824466a2b6f52fdb34400a248db2",
+    "failed": 1,
+    "failed_method": "c068_original_event_object_matches_trusted_assembler",
+    "failure_sha256": "c3e2089a95708b0df1a690cd5191f5e0d774157bfdf1bbdb0bf00bf9c45ae708",
+    "final_gates_sha256": "8173ea0d45a6f1336507f4c87a8bbd92b03aa5a186bf3ea855ffb1dbb283fbb2",
+    "overall_pass": false,
+    "passed": 2,
+    "passed_methods": [
+      "c068_independent_computed_literals_raw_bool_and_partitions",
+      "c068_source_layout_capture_and_historical_preservation"
+    ],
+    "stdout_sha256": "ca8630804b2829a5e0a450f2d5e7631de65b93bf96f4db69151980985ace8ff5"
+  },
+  "all_attempts_share_original_caps": true,
+  "additional_git_cap_bytes": 0,
+  "remaining_percentage_floor": null,
+  "new_artifact_build_temp_and_native_roots_absent_at_review": true,
+  "review_method": "Independent file/JSON/SHA256/current source/tree inventory checks only; no project imports/helpers/model/tests/compiler/assembler/auditor/host/native replay",
+  "fresh_usage_resources_still_required": true,
+  "runtime_evidence": false,
+  "generated_dsp_execution_authorized": false,
+  "native_execution_authorized": false,
+  "scope": "Only the repaired assembler method in fresh roots. Two retained passes remain distinct; first campaign remains failed. No machine/link/native/full-Legacy18 authority."
+}

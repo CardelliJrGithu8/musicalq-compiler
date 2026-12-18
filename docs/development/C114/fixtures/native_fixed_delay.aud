@@ -1,0 +1,15 @@
+processor FixedDelay {
+    input x: f32;
+    param gain: f32 = 0.5;
+    state held: f32 = 0.25;
+    delay short: f32[1];
+    delay history: f32[8];
+    output y: f32;
+    process {
+        let far = tap(history, 8);
+        y = tap(short, 1) + tap(history, 1) + far;
+        held <- x;
+        short <- x;
+        history <- held + far * gain;
+    }
+}

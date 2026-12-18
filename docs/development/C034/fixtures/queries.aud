@@ -1,0 +1,10 @@
+processor QueryLeaf {
+    param off_id: f32 = 2.0;
+    param on_id: f32 = 1.0;
+    state held: f32 = 0.5;
+    output y: sample;
+    process {
+        y = held;
+        completion true, on_id, off_id using on_id, off_id;
+    }
+}

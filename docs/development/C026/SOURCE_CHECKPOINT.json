@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "status": "C026_UNQUALIFIED_SOURCE_CHECKPOINT",
+  "pre_checkpoint_head": "0678ef5f3cef8fb445c4bb611f74c1693cf8cd4f",
+  "source_hashes": {
+    "docs/development/C026/EXPERIMENT.md": "741922e5be11b3f8f08914369dc0de1ee8f08e291206e969262374653f77d840",
+    "docs/development/C026/STATUS.md": "29899f694f53d4b37283d807ba232dfa315a8339828cdc93008f153045f8c35c",
+    "scripts/record_c026.py": "1c86989c7e060ac3e94b820778e36cb0e5fa71be1679413d1671008bb51ade7a",
+    "tests/compiler_relocation.py": "fff63a75341bc7094f57c13a596a301fb62e39fd7589c91f84ba0d6b71d4c9b9"
+  },
+  "syntax_check": "AST_PARSE_ONLY",
+  "declared_controls": 24,
+  "controls_executed": 0,
+  "cargo_builds": 0,
+  "native_modules_or_renders": 0,
+  "entry_or_attempt_created": false,
+  "frontend_pin_changed": false,
+  "compiler_source_changed": false,
+  "independent_source_acceptance": false,
+  "missing_required_files": [
+    "scripts/validate_c026.py",
+    "docs/development/C026/DECLARATION.json",
+    "docs/development/C026/literal-steps.aud",
+    "docs/development/C026/INDEPENDENT_REVIEW.md"
+  ],
+  "remaining_checks": [
+    "concrete source/controls/oracle/validator/declaration review and freeze",
+    "actual tool/config/linker/SDK/sysroot/library admission",
+    "two offline compiler builds and51 actual declared module/renders",
+    "independent retained-data/oracle/machine/provenance review"
+  ],
+  "T001_canonical_version": "T001-CR-1.0",
+  "T001_canonical_sha256": "120e090c0fb1862e4ab0b5ec64902e993cfc8105fb3f56211fa54e82575a36b3",
+  "known_pre_execution_defects": [
+    "historical bindings currently admitted after reference calls; move admission before them",
+    "cross-tree/reference comparisons currently deferred to end; compare each cell before later work",
+    "complete copied compiler/frontend closure must be rehashed after all build/CLI work"
+  ]
+}

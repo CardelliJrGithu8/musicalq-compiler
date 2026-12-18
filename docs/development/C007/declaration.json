@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "decision": "C007",
+  "base_commit": "00de82a3bd67315fa28172f96b58813c0bea1fb9",
+  "frontend_revision": "ef52a4ccac4463223e30ddf43c72fa12e3538d58",
+  "release_test_group_counts": [
+    8,
+    8,
+    13,
+    4,
+    9
+  ],
+  "cli_source": "examples/conditional_tone.aud",
+  "cli_frames_each": 480,
+  "cli_variants": 8,
+  "performance_measured": false,
+  "held_out_source_sha256": "32089e9f155321c2c75f348a2076724e660edcbda1824e8daadd24e40b35fb12",
+  "held_out_oracle_sha256": "bc570127f06cdd35274bed2093c9193d3434cab1913327ce6c860eb300b6e619",
+  "cli_oracle": "480 exact samples; +0.25 for frame modulo64 <32, else -0.25; phase increments750/48000=1/64 and wraps at1"
+}

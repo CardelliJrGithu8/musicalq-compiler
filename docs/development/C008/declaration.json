@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "decision": "C008",
+  "base_commit": "1fc5f1a3a2ebdd0fdd54fdf5e29f623a2f0041c6",
+  "frontend_revision": "ef52a4ccac4463223e30ddf43c72fa12e3538d58",
+  "release_test_group_counts": [
+    10,
+    8,
+    13,
+    4,
+    9,
+    8
+  ],
+  "cli_source": "examples/integer_pulse.aud",
+  "cli_frames_each": 480,
+  "cli_variants": 8,
+  "performance_measured": false,
+  "held_out_source_sha256": "0032fa4aa20e8517503ab21c62e80dda7ee07641a5b7e93aea80c5496912fda5",
+  "held_out_oracle_sha256": "036f3c5efbaa210d523b9fac1b48e1dbba9e7ebae16c0895476a62c73bae0b61",
+  "cli_oracle": "480 exact samples; +0.25 for frame modulo64 <32, else -0.25; integer phase starts0, increments1 and resets at32 while Bool polarity toggles; select polarity between integer1/-1, explicitly convert and scale by F32 gain0.25",
+  "legacy_generated_byte_comparisons": 446
+}

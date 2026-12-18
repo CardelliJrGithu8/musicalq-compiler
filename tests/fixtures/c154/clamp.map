@@ -1,0 +1,28 @@
+ public-llvm
+
+ Timestamp is 00000000 (Wed Dec 31 18:00:00 1969)
+
+ Preferred load address is 0000000180000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 000006dfH .text                   CODE
+ 0002:00000000 00000004H .rdata                  DATA
+ 0002:00000004 0000000cH .rdata$MQ0000           DATA
+ 0002:000000cc 00000030H .xdata                  DATA
+ 0003:00000000 00000048H .pdata                  DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0001:00000000       aud_query                  0000000180001000     public-llvm.obj
+ 0001:000000c0       aud_prepare                00000001800010c0     public-llvm.obj
+ 0001:000001a0       aud_reset                  00000001800011a0     public-llvm.obj
+ 0001:00000260       aud_release                0000000180001260     public-llvm.obj
+ 0001:00000320       aud_set_param              0000000180001320     public-llvm.obj
+ 0001:00000410       aud_process                0000000180001410     public-llvm.obj
+ 0002:00000000       _fltused                   0000000180002000     public-llvm.obj
+
+ entry point at         0000:00000000
+
+ Static symbols
+
+ 0002:00000004       aud_table_0                0000000180002004     public-llvm.obj

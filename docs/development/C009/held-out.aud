@@ -1,0 +1,29 @@
+processor FrozenVoice {
+    input x: f32;
+    note on: f32 = 0.0;
+    note value: f32 = 0.0;
+    param gain: f32 = 0.25;
+    state count: i32 = 0;
+    state flip: bool = true;
+    state memory: f32 = -0.0;
+    output y: f32;
+    rest when (on == 0.0) && (count >= 2) && flip;
+    process {
+        let direction = select(flip, 1, -1);
+        let ramp = to_f32(count) * 0.125;
+        let driven = ((value * gain) + x) + memory;
+        y = select(value == 0.0, -value, driven + (to_f32(direction) * ramp));
+        count <- count + 1;
+        flip <- !flip;
+        memory <- (memory * 0.5) + (value * 0.25);
+    }
+}
+
+processor HeldOutVoices {
+    input x: f32;
+    voices bank: FrozenVoice[3];
+    output y: f32;
+    process {
+        y = bank(x);
+    }
+}

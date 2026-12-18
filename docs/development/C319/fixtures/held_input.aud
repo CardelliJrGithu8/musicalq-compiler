@@ -1,0 +1,23 @@
+import "parts/typed_choice.aud" as Parts;
+
+processor HeldInput {
+    input x: f32;
+    param threshold: f32 = 2.0;
+    state count: i32 = 0;
+    state flip: bool = false;
+    state held: f32 = -0.0;
+    node typed: Parts.TypedChoice;
+    output y: f32;
+
+    process {
+        let wrapped = 2147483647 + 1;
+        let next = select(flip, count + 1, wrapped);
+        let candidate = typed(x);
+        let pass = x > threshold;
+        let emitted = select(pass, candidate, held);
+        y = emitted;
+        count <- next;
+        flip <- !flip;
+        held <- emitted;
+    }
+}

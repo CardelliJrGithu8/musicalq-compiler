@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "status": "REJECTED_RETAINED_PATH_SPELLING_BINDING",
+  "date": "2026-10-05",
+  "command": [
+    "python",
+    "scripts/validate_c013.py"
+  ],
+  "exit_code": 1,
+  "validation_record_sha256": "c1f2ff5b4870cae4ba0593da07eabf2e3a9e47b2b4c63d0e9080e41b40796176",
+  "root_pe_report_sha256": "a82eabf765b708f5af0bfe6849018822df72d69bcd73681e69fdb8f512ab7b5c",
+  "original_validator_sha256": "89fb1a2014835cd59825c06757bf0bafa054b41071900d6740e25d3705fd2130",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "633228b25481733d2c93052c5f63f1980915ae20dd9f8569ba0302a1da5a5688",
+  "cause": "Root raw audit uses repository-relative DLL paths; PE bindings use absolute DLL paths. The original final checker compares their strings without normalization. No compiler or generated module is executed by this reader."
+}

@@ -1,0 +1,11 @@
+# C106 reader control source revision
+
+Status: C106_SOURCE_ONLY_READER_CONTROLS_PROPOSED
+
+The first operational candidate contains a new detailed reader for the raw correctness observations. Its positive read is useful but cannot demonstrate that finite output corruption, typed I32 transport corruption or parameter transport corruption reaches the intended comparison. Root requested three narrowly causal pure data controls before the operational source freeze. This revision adds no DSP, host, reference, compilation or child invocation.
+
+The exact 41,472-byte candidate SHA256 `cd04dab194be528ea3d697ed5e4ac140a247721e624c90ef856000eccbf9b32a` and 10,075-byte notes SHA256 `57229be627553e356d1a4b3f7f22339a4535839a6de32fa4b3e89dcda1e7f444` are preserved byte-for-byte in `source-review-before/c106_validate_before_reader_controls_01.py` and `source-review-before/OPERATIONAL_NOTES_before_reader_controls_01.md`. No execution or failed producing attempt preceded this change.
+
+The existing reader's compound state/parameter comparison supplied one shared refusal reason. The revision separates its output/count, state and parameter diagnoses. After a real baseline passes, three independent deep copies of that same immutable payload each change only one raw-word leaf: the first scenario's output frame1, first callback I32 state slot1, or first callback actual parameter slot0. XOR of the low mantissa bit keeps both F32 mutations finite; the I32 mutation preserves its raw transport type. Shapes, ordered events, expected vectors and other data remain intact.
+
+Each control retains the original raw payload binding, its original semantic JSON identity, exact leaf path and before/after words, independently checked sole changed leaf, and the deterministic copied semantic JSON hash/byte count. It retains the actual exception class, message and traceback before a strict builtins.ValueError/exact-reason verdict receives credit. Three full payload copies are not written: the shared immutable original plus the one-leaf patches reconstruct each copy. The operational freeze must bind all three labels, paths and expected causes, with one positive reader call and three separate negative calls. Actual evidence remains pending; source preparation performs none of those calls.

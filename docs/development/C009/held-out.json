@@ -1,0 +1,1344 @@
+{
+  "schema": 1,
+  "decision": "C009",
+  "status": "FROZEN_BEFORE_IMPLEMENTATION_TEST_EXECUTION",
+  "execution_performed": false,
+  "created_utc": "2026-10-02 11:59:26 UTC",
+  "source_path": "docs/development/C009/held-out.aud",
+  "source_sha256": "9a5ef5c6db9edc533284eafaca21acb2f666b90535950715a595d2ca90fba0cf",
+  "frontend_pin": "63963bbcaf10b6cf01e1df1909239981d4a192a1",
+  "oracle_author": "Independent reviewer: exact integer/rational binary32 operation rounding, literal source recurrence and ordered event/rest/fold identities; no frontend/Plan/compiler/evaluator/backend execution",
+  "sample_rate_hz": 48000,
+  "frames": 16,
+  "input_recipe": "Explicit sixteen dyadic values, not a random generator",
+  "input_bits": [
+    "0x00000000",
+    "0x00000000",
+    "0x3e000000",
+    "0xbe800000",
+    "0x3f000000",
+    "0xbf000000",
+    "0x3d800000",
+    "0xbd800000",
+    "0x3e800000",
+    "0xbe000000",
+    "0x3e000000",
+    "0x00000000",
+    "0xbe800000",
+    "0x3f000000",
+    "0x00000000",
+    "0xbf000000"
+  ],
+  "input_rationals": [
+    "0",
+    "0",
+    "1/8",
+    "-1/4",
+    "1/2",
+    "-1/2",
+    "1/16",
+    "-1/16",
+    "1/4",
+    "-1/8",
+    "1/8",
+    "0",
+    "-1/4",
+    "1/2",
+    "0",
+    "-1/2"
+  ],
+  "state_names": [
+    "HeldOutVoices.bank[0].count",
+    "HeldOutVoices.bank[0].flip",
+    "HeldOutVoices.bank[0].memory",
+    "HeldOutVoices.bank[1].count",
+    "HeldOutVoices.bank[1].flip",
+    "HeldOutVoices.bank[1].memory",
+    "HeldOutVoices.bank[2].count",
+    "HeldOutVoices.bank[2].flip",
+    "HeldOutVoices.bank[2].memory"
+  ],
+  "state_types": [
+    "I32",
+    "Bool",
+    "F32",
+    "I32",
+    "Bool",
+    "F32",
+    "I32",
+    "Bool",
+    "F32"
+  ],
+  "parameter_names": [
+    "HeldOutVoices.bank[0].on",
+    "HeldOutVoices.bank[0].value",
+    "HeldOutVoices.bank[1].on",
+    "HeldOutVoices.bank[1].value",
+    "HeldOutVoices.bank[2].on",
+    "HeldOutVoices.bank[2].value",
+    "HeldOutVoices.bank.gain"
+  ],
+  "initial_state_bits": [
+    "0x00000000",
+    "0x00000001",
+    "0x80000000",
+    "0x00000000",
+    "0x00000001",
+    "0x80000000",
+    "0x00000000",
+    "0x00000001",
+    "0x80000000"
+  ],
+  "initial_parameter_bits": [
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x3e800000"
+  ],
+  "final_parameter_bits": [
+    "0x3f800000",
+    "0x80000000",
+    "0x00000000",
+    "0xbe000000",
+    "0x00000000",
+    "0x3e800000",
+    "0x3f000000"
+  ],
+  "parameter_events": [
+    {
+      "absolute_frame": 1,
+      "parameter_index": 1,
+      "parameter_name": "HeldOutVoices.bank[0].value",
+      "value_bits": "0x4cbebc20",
+      "value_rational": "100000000",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 1,
+      "parameter_index": 3,
+      "parameter_name": "HeldOutVoices.bank[1].value",
+      "value_bits": "0xccbebc20",
+      "value_rational": "-100000000",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 1,
+      "parameter_index": 5,
+      "parameter_name": "HeldOutVoices.bank[2].value",
+      "value_bits": "0x3f800000",
+      "value_rational": "1",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 1,
+      "parameter_index": 6,
+      "parameter_name": "HeldOutVoices.bank.gain",
+      "value_bits": "0x3f800000",
+      "value_rational": "1",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 2,
+      "parameter_index": 0,
+      "parameter_name": "HeldOutVoices.bank[0].on",
+      "value_bits": "0x3f800000",
+      "value_rational": "1",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 2,
+      "parameter_index": 1,
+      "parameter_name": "HeldOutVoices.bank[0].value",
+      "value_bits": "0x3f000000",
+      "value_rational": "1/2",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 2,
+      "parameter_index": 6,
+      "parameter_name": "HeldOutVoices.bank.gain",
+      "value_bits": "0x3f000000",
+      "value_rational": "1/2",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 3,
+      "parameter_index": 4,
+      "parameter_name": "HeldOutVoices.bank[2].on",
+      "value_bits": "0x3f800000",
+      "value_rational": "1",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 3,
+      "parameter_index": 5,
+      "parameter_name": "HeldOutVoices.bank[2].value",
+      "value_bits": "0xbe800000",
+      "value_rational": "-1/4",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 4,
+      "parameter_index": 0,
+      "parameter_name": "HeldOutVoices.bank[0].on",
+      "value_bits": "0x00000000",
+      "value_rational": "0",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 5,
+      "parameter_index": 2,
+      "parameter_name": "HeldOutVoices.bank[1].on",
+      "value_bits": "0x3f800000",
+      "value_rational": "1",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 5,
+      "parameter_index": 3,
+      "parameter_name": "HeldOutVoices.bank[1].value",
+      "value_bits": "0x3e000000",
+      "value_rational": "1/8",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 6,
+      "parameter_index": 4,
+      "parameter_name": "HeldOutVoices.bank[2].on",
+      "value_bits": "0x00000000",
+      "value_rational": "0",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 7,
+      "parameter_index": 6,
+      "parameter_name": "HeldOutVoices.bank.gain",
+      "value_bits": "0xbe800000",
+      "value_rational": "-1/4",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 8,
+      "parameter_index": 0,
+      "parameter_name": "HeldOutVoices.bank[0].on",
+      "value_bits": "0x3f800000",
+      "value_rational": "1",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 8,
+      "parameter_index": 1,
+      "parameter_name": "HeldOutVoices.bank[0].value",
+      "value_bits": "0xbf000000",
+      "value_rational": "-1/2",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 8,
+      "parameter_index": 2,
+      "parameter_name": "HeldOutVoices.bank[1].on",
+      "value_bits": "0x00000000",
+      "value_rational": "0",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 8,
+      "parameter_index": 4,
+      "parameter_name": "HeldOutVoices.bank[2].on",
+      "value_bits": "0x3f800000",
+      "value_rational": "1",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 8,
+      "parameter_index": 5,
+      "parameter_name": "HeldOutVoices.bank[2].value",
+      "value_bits": "0x3e800000",
+      "value_rational": "1/4",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 9,
+      "parameter_index": 0,
+      "parameter_name": "HeldOutVoices.bank[0].on",
+      "value_bits": "0x00000000",
+      "value_rational": "0",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 9,
+      "parameter_index": 0,
+      "parameter_name": "HeldOutVoices.bank[0].on",
+      "value_bits": "0x3f800000",
+      "value_rational": "1",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 10,
+      "parameter_index": 0,
+      "parameter_name": "HeldOutVoices.bank[0].on",
+      "value_bits": "0x00000000",
+      "value_rational": "0",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 11,
+      "parameter_index": 2,
+      "parameter_name": "HeldOutVoices.bank[1].on",
+      "value_bits": "0x3f800000",
+      "value_rational": "1",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 11,
+      "parameter_index": 3,
+      "parameter_name": "HeldOutVoices.bank[1].value",
+      "value_bits": "0xbe000000",
+      "value_rational": "-1/8",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 12,
+      "parameter_index": 4,
+      "parameter_name": "HeldOutVoices.bank[2].on",
+      "value_bits": "0x00000000",
+      "value_rational": "0",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 13,
+      "parameter_index": 0,
+      "parameter_name": "HeldOutVoices.bank[0].on",
+      "value_bits": "0x3f800000",
+      "value_rational": "1",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 13,
+      "parameter_index": 1,
+      "parameter_name": "HeldOutVoices.bank[0].value",
+      "value_bits": "0x00000000",
+      "value_rational": "0",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 14,
+      "parameter_index": 6,
+      "parameter_name": "HeldOutVoices.bank.gain",
+      "value_bits": "0x3e800000",
+      "value_rational": "1/4",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 14,
+      "parameter_index": 6,
+      "parameter_name": "HeldOutVoices.bank.gain",
+      "value_bits": "0x3f000000",
+      "value_rational": "1/2",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 14,
+      "parameter_index": 2,
+      "parameter_name": "HeldOutVoices.bank[1].on",
+      "value_bits": "0x00000000",
+      "value_rational": "0",
+      "negative_zero": false
+    },
+    {
+      "absolute_frame": 15,
+      "parameter_index": 1,
+      "parameter_name": "HeldOutVoices.bank[0].value",
+      "value_bits": "0x80000000",
+      "value_rational": "0",
+      "negative_zero": true
+    }
+  ],
+  "partitions": [
+    [
+      16
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      4,
+      6
+    ],
+    [
+      1,
+      4,
+      2,
+      3,
+      6
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      3,
+      0,
+      5,
+      0,
+      8
+    ]
+  ],
+  "expected_output_bits": [
+    "0x00000000",
+    "0x3f600000",
+    "0x4bbebc20",
+    "0x4b3ebc20",
+    "0x3d800000",
+    "0xcbbebc20",
+    "0xcb3ebc21",
+    "0xcabebc1f",
+    "0x4a3ebc25",
+    "0x4a3ebc1a",
+    "0x3f90c000",
+    "0xc9bebc23",
+    "0xc93ebc32",
+    "0xc8bebbf0",
+    "0xc83ebc6f",
+    "0x00000000"
+  ],
+  "expected_state_bits_after_each_frame": [
+    [
+      "0x00000001",
+      "0x00000000",
+      "0x00000000",
+      "0x00000001",
+      "0x00000000",
+      "0x00000000",
+      "0x00000001",
+      "0x00000000",
+      "0x00000000"
+    ],
+    [
+      "0x00000002",
+      "0x00000001",
+      "0x4bbebc20",
+      "0x00000002",
+      "0x00000001",
+      "0xcbbebc20",
+      "0x00000002",
+      "0x00000001",
+      "0x3e800000"
+    ],
+    [
+      "0x00000003",
+      "0x00000000",
+      "0x4b3ebc20",
+      "0x00000002",
+      "0x00000001",
+      "0xcbbebc20",
+      "0x00000002",
+      "0x00000001",
+      "0x3e800000"
+    ],
+    [
+      "0x00000004",
+      "0x00000001",
+      "0x4abebc20",
+      "0x00000002",
+      "0x00000001",
+      "0xcbbebc20",
+      "0x00000003",
+      "0x00000000",
+      "0x3d800000"
+    ],
+    [
+      "0x00000004",
+      "0x00000001",
+      "0x4abebc20",
+      "0x00000002",
+      "0x00000001",
+      "0xcbbebc20",
+      "0x00000004",
+      "0x00000001",
+      "0xbd000000"
+    ],
+    [
+      "0x00000004",
+      "0x00000001",
+      "0x4abebc20",
+      "0x00000003",
+      "0x00000000",
+      "0xcb3ebc20",
+      "0x00000005",
+      "0x00000000",
+      "0xbda00000"
+    ],
+    [
+      "0x00000004",
+      "0x00000001",
+      "0x4abebc20",
+      "0x00000004",
+      "0x00000001",
+      "0xcabebc20",
+      "0x00000006",
+      "0x00000001",
+      "0xbdd00000"
+    ],
+    [
+      "0x00000004",
+      "0x00000001",
+      "0x4abebc20",
+      "0x00000005",
+      "0x00000000",
+      "0xca3ebc20",
+      "0x00000006",
+      "0x00000001",
+      "0xbdd00000"
+    ],
+    [
+      "0x00000005",
+      "0x00000000",
+      "0x4a3ebc20",
+      "0x00000006",
+      "0x00000001",
+      "0xc9bebc20",
+      "0x00000007",
+      "0x00000000",
+      "0x3c400000"
+    ],
+    [
+      "0x00000006",
+      "0x00000001",
+      "0x49bebc1f",
+      "0x00000006",
+      "0x00000001",
+      "0xc9bebc20",
+      "0x00000008",
+      "0x00000001",
+      "0x3d8c0000"
+    ],
+    [
+      "0x00000006",
+      "0x00000001",
+      "0x49bebc1f",
+      "0x00000006",
+      "0x00000001",
+      "0xc9bebc20",
+      "0x00000009",
+      "0x00000000",
+      "0x3dc60000"
+    ],
+    [
+      "0x00000006",
+      "0x00000001",
+      "0x49bebc1f",
+      "0x00000007",
+      "0x00000000",
+      "0xc93ebc20",
+      "0x0000000a",
+      "0x00000001",
+      "0x3de30000"
+    ],
+    [
+      "0x00000006",
+      "0x00000001",
+      "0x49bebc1f",
+      "0x00000008",
+      "0x00000001",
+      "0xc8bebc21",
+      "0x0000000a",
+      "0x00000001",
+      "0x3de30000"
+    ],
+    [
+      "0x00000007",
+      "0x00000000",
+      "0x493ebc1f",
+      "0x00000009",
+      "0x00000000",
+      "0xc83ebc23",
+      "0x0000000a",
+      "0x00000001",
+      "0x3de30000"
+    ],
+    [
+      "0x00000008",
+      "0x00000001",
+      "0x48bebc1f",
+      "0x0000000a",
+      "0x00000001",
+      "0xc7bebc27",
+      "0x0000000a",
+      "0x00000001",
+      "0x3de30000"
+    ],
+    [
+      "0x00000009",
+      "0x00000000",
+      "0x483ebc1f",
+      "0x0000000a",
+      "0x00000001",
+      "0xc7bebc27",
+      "0x0000000a",
+      "0x00000001",
+      "0x3de30000"
+    ]
+  ],
+  "expected_final_state_bits": [
+    "0x00000009",
+    "0x00000000",
+    "0x483ebc1f",
+    "0x0000000a",
+    "0x00000001",
+    "0xc7bebc27",
+    "0x0000000a",
+    "0x00000001",
+    "0x3de30000"
+  ],
+  "expected_rest_by_frame": [
+    [
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      true,
+      true
+    ],
+    [
+      false,
+      true,
+      false
+    ],
+    [
+      true,
+      true,
+      false
+    ],
+    [
+      true,
+      false,
+      false
+    ],
+    [
+      true,
+      false,
+      false
+    ],
+    [
+      true,
+      false,
+      true
+    ],
+    [
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      true,
+      false
+    ],
+    [
+      true,
+      true,
+      false
+    ],
+    [
+      true,
+      false,
+      false
+    ],
+    [
+      true,
+      false,
+      true
+    ],
+    [
+      false,
+      false,
+      true
+    ],
+    [
+      false,
+      false,
+      true
+    ],
+    [
+      false,
+      true,
+      true
+    ]
+  ],
+  "expected_voice_output_bits_before_rest": [
+    [
+      "0x80000000",
+      "0x80000000",
+      "0x80000000"
+    ],
+    [
+      "0x4cbebc20",
+      "0xccbebc20",
+      "0x3f600000"
+    ],
+    [
+      "0x4bbebc20",
+      "0xcc8f0d18",
+      "0x3f900000"
+    ],
+    [
+      "0x4b3ebc20",
+      "0xcc8f0d18",
+      "0x3e000000"
+    ],
+    [
+      "0x4abebc23",
+      "0xcc8f0d18",
+      "0x3d800000"
+    ],
+    [
+      "0x4abebc21",
+      "0xcbbebc20",
+      "0xbe200000"
+    ],
+    [
+      "0x4abebc22",
+      "0xcb3ebc20",
+      "0xbf440000"
+    ],
+    [
+      "0x4abebc21",
+      "0xcabebc1f",
+      "0x3f260000"
+    ],
+    [
+      "0x4abebc22",
+      "0xca3ebc22",
+      "0x3f560000"
+    ],
+    [
+      "0x4a3ebc1e",
+      "0xc9bebc1b",
+      "0xbf868000"
+    ],
+    [
+      "0x49bebc27",
+      "0xc9bebc19",
+      "0x3f90c000"
+    ],
+    [
+      "0x49bebc26",
+      "0xc9bebc1a",
+      "0xbf8ba000"
+    ],
+    [
+      "0x49bebc24",
+      "0xc93ebc32",
+      "0x3f863000"
+    ],
+    [
+      "0x80000000",
+      "0xc8bebbf0",
+      "0x3fe63000"
+    ],
+    [
+      "0x80000000",
+      "0xc83ebc6f",
+      "0x3fbe3000"
+    ],
+    [
+      "0x00000000",
+      "0xc7bebbcf",
+      "0x3f7c6000"
+    ]
+  ],
+  "expected_ordered_fold_bits_after_each_voice": [
+    [
+      "0x00000000",
+      "0x00000000",
+      "0x00000000"
+    ],
+    [
+      "0x4cbebc20",
+      "0x00000000",
+      "0x3f600000"
+    ],
+    [
+      "0x4bbebc20",
+      "0x4bbebc20",
+      "0x4bbebc20"
+    ],
+    [
+      "0x4b3ebc20",
+      "0x4b3ebc20",
+      "0x4b3ebc20"
+    ],
+    [
+      "0x00000000",
+      "0x00000000",
+      "0x3d800000"
+    ],
+    [
+      "0x00000000",
+      "0xcbbebc20",
+      "0xcbbebc20"
+    ],
+    [
+      "0x00000000",
+      "0xcb3ebc20",
+      "0xcb3ebc21"
+    ],
+    [
+      "0x00000000",
+      "0xcabebc1f",
+      "0xcabebc1f"
+    ],
+    [
+      "0x4abebc22",
+      "0x4a3ebc22",
+      "0x4a3ebc25"
+    ],
+    [
+      "0x4a3ebc1e",
+      "0x4a3ebc1e",
+      "0x4a3ebc1a"
+    ],
+    [
+      "0x00000000",
+      "0x00000000",
+      "0x3f90c000"
+    ],
+    [
+      "0x00000000",
+      "0xc9bebc1a",
+      "0xc9bebc23"
+    ],
+    [
+      "0x00000000",
+      "0xc93ebc32",
+      "0xc93ebc32"
+    ],
+    [
+      "0x00000000",
+      "0xc8bebbf0",
+      "0xc8bebbf0"
+    ],
+    [
+      "0x00000000",
+      "0xc83ebc6f",
+      "0xc83ebc6f"
+    ],
+    [
+      "0x00000000",
+      "0x00000000",
+      "0x00000000"
+    ]
+  ],
+  "independent_primitive_trace": [
+    [
+      {
+        "scaled": "0x00000000",
+        "input_added": "0x00000000",
+        "driven": "0x00000000",
+        "ramp": "0x00000000",
+        "signed_ramp": "0x00000000",
+        "candidate_output": "0x00000000",
+        "memory_next_candidate": "0x00000000"
+      },
+      {
+        "scaled": "0x00000000",
+        "input_added": "0x00000000",
+        "driven": "0x00000000",
+        "ramp": "0x00000000",
+        "signed_ramp": "0x00000000",
+        "candidate_output": "0x00000000",
+        "memory_next_candidate": "0x00000000"
+      },
+      {
+        "scaled": "0x00000000",
+        "input_added": "0x00000000",
+        "driven": "0x00000000",
+        "ramp": "0x00000000",
+        "signed_ramp": "0x00000000",
+        "candidate_output": "0x00000000",
+        "memory_next_candidate": "0x00000000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x4cbebc20",
+        "input_added": "0x4cbebc20",
+        "driven": "0x4cbebc20",
+        "ramp": "0x3e000000",
+        "signed_ramp": "0xbe000000",
+        "candidate_output": "0x4cbebc20",
+        "memory_next_candidate": "0x4bbebc20"
+      },
+      {
+        "scaled": "0xccbebc20",
+        "input_added": "0xccbebc20",
+        "driven": "0xccbebc20",
+        "ramp": "0x3e000000",
+        "signed_ramp": "0xbe000000",
+        "candidate_output": "0xccbebc20",
+        "memory_next_candidate": "0xcbbebc20"
+      },
+      {
+        "scaled": "0x3f800000",
+        "input_added": "0x3f800000",
+        "driven": "0x3f800000",
+        "ramp": "0x3e000000",
+        "signed_ramp": "0xbe000000",
+        "candidate_output": "0x3f600000",
+        "memory_next_candidate": "0x3e800000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x3e800000",
+        "input_added": "0x3ec00000",
+        "driven": "0x4bbebc20",
+        "ramp": "0x3e800000",
+        "signed_ramp": "0x3e800000",
+        "candidate_output": "0x4bbebc20",
+        "memory_next_candidate": "0x4b3ebc20"
+      },
+      {
+        "scaled": "0xcc3ebc20",
+        "input_added": "0xcc3ebc20",
+        "driven": "0xcc8f0d18",
+        "ramp": "0x3e800000",
+        "signed_ramp": "0x3e800000",
+        "candidate_output": "0xcc8f0d18",
+        "memory_next_candidate": "0xcc0f0d18"
+      },
+      {
+        "scaled": "0x3f000000",
+        "input_added": "0x3f200000",
+        "driven": "0x3f600000",
+        "ramp": "0x3e800000",
+        "signed_ramp": "0x3e800000",
+        "candidate_output": "0x3f900000",
+        "memory_next_candidate": "0x3ec00000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x3e800000",
+        "input_added": "0x00000000",
+        "driven": "0x4b3ebc20",
+        "ramp": "0x3ec00000",
+        "signed_ramp": "0xbec00000",
+        "candidate_output": "0x4b3ebc20",
+        "memory_next_candidate": "0x4abebc20"
+      },
+      {
+        "scaled": "0xcc3ebc20",
+        "input_added": "0xcc3ebc20",
+        "driven": "0xcc8f0d18",
+        "ramp": "0x3e800000",
+        "signed_ramp": "0x3e800000",
+        "candidate_output": "0xcc8f0d18",
+        "memory_next_candidate": "0xcc0f0d18"
+      },
+      {
+        "scaled": "0xbe000000",
+        "input_added": "0xbec00000",
+        "driven": "0xbe000000",
+        "ramp": "0x3e800000",
+        "signed_ramp": "0x3e800000",
+        "candidate_output": "0x3e000000",
+        "memory_next_candidate": "0x3d800000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x3e800000",
+        "input_added": "0x3f400000",
+        "driven": "0x4abebc22",
+        "ramp": "0x3f000000",
+        "signed_ramp": "0x3f000000",
+        "candidate_output": "0x4abebc23",
+        "memory_next_candidate": "0x4a3ebc20"
+      },
+      {
+        "scaled": "0xcc3ebc20",
+        "input_added": "0xcc3ebc20",
+        "driven": "0xcc8f0d18",
+        "ramp": "0x3e800000",
+        "signed_ramp": "0x3e800000",
+        "candidate_output": "0xcc8f0d18",
+        "memory_next_candidate": "0xcc0f0d18"
+      },
+      {
+        "scaled": "0xbe000000",
+        "input_added": "0x3ec00000",
+        "driven": "0x3ee00000",
+        "ramp": "0x3ec00000",
+        "signed_ramp": "0xbec00000",
+        "candidate_output": "0x3d800000",
+        "memory_next_candidate": "0xbd000000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x3e800000",
+        "input_added": "0xbe800000",
+        "driven": "0x4abebc20",
+        "ramp": "0x3f000000",
+        "signed_ramp": "0x3f000000",
+        "candidate_output": "0x4abebc21",
+        "memory_next_candidate": "0x4a3ebc20"
+      },
+      {
+        "scaled": "0x3d800000",
+        "input_added": "0xbee00000",
+        "driven": "0xcbbebc20",
+        "ramp": "0x3e800000",
+        "signed_ramp": "0x3e800000",
+        "candidate_output": "0xcbbebc20",
+        "memory_next_candidate": "0xcb3ebc20"
+      },
+      {
+        "scaled": "0xbe000000",
+        "input_added": "0xbf200000",
+        "driven": "0xbf280000",
+        "ramp": "0x3f000000",
+        "signed_ramp": "0x3f000000",
+        "candidate_output": "0xbe200000",
+        "memory_next_candidate": "0xbda00000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x3e800000",
+        "input_added": "0x3ea00000",
+        "driven": "0x4abebc21",
+        "ramp": "0x3f000000",
+        "signed_ramp": "0x3f000000",
+        "candidate_output": "0x4abebc22",
+        "memory_next_candidate": "0x4a3ebc20"
+      },
+      {
+        "scaled": "0x3d800000",
+        "input_added": "0x3e000000",
+        "driven": "0xcb3ebc20",
+        "ramp": "0x3ec00000",
+        "signed_ramp": "0xbec00000",
+        "candidate_output": "0xcb3ebc20",
+        "memory_next_candidate": "0xcabebc20"
+      },
+      {
+        "scaled": "0xbe000000",
+        "input_added": "0xbd800000",
+        "driven": "0xbe100000",
+        "ramp": "0x3f200000",
+        "signed_ramp": "0xbf200000",
+        "candidate_output": "0xbf440000",
+        "memory_next_candidate": "0xbdd00000"
+      }
+    ],
+    [
+      {
+        "scaled": "0xbe000000",
+        "input_added": "0xbe400000",
+        "driven": "0x4abebc20",
+        "ramp": "0x3f000000",
+        "signed_ramp": "0x3f000000",
+        "candidate_output": "0x4abebc21",
+        "memory_next_candidate": "0x4a3ebc20"
+      },
+      {
+        "scaled": "0xbd000000",
+        "input_added": "0xbdc00000",
+        "driven": "0xcabebc20",
+        "ramp": "0x3f000000",
+        "signed_ramp": "0x3f000000",
+        "candidate_output": "0xcabebc1f",
+        "memory_next_candidate": "0xca3ebc20"
+      },
+      {
+        "scaled": "0x3d800000",
+        "input_added": "0x00000000",
+        "driven": "0xbdd00000",
+        "ramp": "0x3f400000",
+        "signed_ramp": "0x3f400000",
+        "candidate_output": "0x3f260000",
+        "memory_next_candidate": "0xbde80000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x3e000000",
+        "input_added": "0x3ec00000",
+        "driven": "0x4abebc21",
+        "ramp": "0x3f000000",
+        "signed_ramp": "0x3f000000",
+        "candidate_output": "0x4abebc22",
+        "memory_next_candidate": "0x4a3ebc20"
+      },
+      {
+        "scaled": "0xbd000000",
+        "input_added": "0x3e600000",
+        "driven": "0xca3ebc1f",
+        "ramp": "0x3f200000",
+        "signed_ramp": "0xbf200000",
+        "candidate_output": "0xca3ebc22",
+        "memory_next_candidate": "0xc9bebc20"
+      },
+      {
+        "scaled": "0xbd800000",
+        "input_added": "0x3e400000",
+        "driven": "0x3db00000",
+        "ramp": "0x3f400000",
+        "signed_ramp": "0x3f400000",
+        "candidate_output": "0x3f560000",
+        "memory_next_candidate": "0x3c400000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x3e000000",
+        "input_added": "0x00000000",
+        "driven": "0x4a3ebc20",
+        "ramp": "0x3f200000",
+        "signed_ramp": "0xbf200000",
+        "candidate_output": "0x4a3ebc1e",
+        "memory_next_candidate": "0x49bebc1f"
+      },
+      {
+        "scaled": "0xbd000000",
+        "input_added": "0xbe200000",
+        "driven": "0xc9bebc21",
+        "ramp": "0x3f400000",
+        "signed_ramp": "0x3f400000",
+        "candidate_output": "0xc9bebc1b",
+        "memory_next_candidate": "0xc93ebc20"
+      },
+      {
+        "scaled": "0xbd800000",
+        "input_added": "0xbe400000",
+        "driven": "0xbe340000",
+        "ramp": "0x3f600000",
+        "signed_ramp": "0xbf600000",
+        "candidate_output": "0xbf868000",
+        "memory_next_candidate": "0x3d8c0000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x3e000000",
+        "input_added": "0x3e800000",
+        "driven": "0x49bebc21",
+        "ramp": "0x3f400000",
+        "signed_ramp": "0x3f400000",
+        "candidate_output": "0x49bebc27",
+        "memory_next_candidate": "0x493ebc1d"
+      },
+      {
+        "scaled": "0xbd000000",
+        "input_added": "0x3dc00000",
+        "driven": "0xc9bebc1f",
+        "ramp": "0x3f400000",
+        "signed_ramp": "0x3f400000",
+        "candidate_output": "0xc9bebc19",
+        "memory_next_candidate": "0xc93ebc20"
+      },
+      {
+        "scaled": "0xbd800000",
+        "input_added": "0x3d800000",
+        "driven": "0x3e060000",
+        "ramp": "0x3f800000",
+        "signed_ramp": "0x3f800000",
+        "candidate_output": "0x3f90c000",
+        "memory_next_candidate": "0x3dc60000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x3e000000",
+        "input_added": "0x3e000000",
+        "driven": "0x49bebc20",
+        "ramp": "0x3f400000",
+        "signed_ramp": "0x3f400000",
+        "candidate_output": "0x49bebc26",
+        "memory_next_candidate": "0x493ebc1d"
+      },
+      {
+        "scaled": "0x3d000000",
+        "input_added": "0x3d000000",
+        "driven": "0xc9bebc20",
+        "ramp": "0x3f400000",
+        "signed_ramp": "0x3f400000",
+        "candidate_output": "0xc9bebc1a",
+        "memory_next_candidate": "0xc93ebc20"
+      },
+      {
+        "scaled": "0xbd800000",
+        "input_added": "0xbd800000",
+        "driven": "0x3d0c0000",
+        "ramp": "0x3f900000",
+        "signed_ramp": "0xbf900000",
+        "candidate_output": "0xbf8ba000",
+        "memory_next_candidate": "0x3de30000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x3e000000",
+        "input_added": "0xbe000000",
+        "driven": "0x49bebc1e",
+        "ramp": "0x3f400000",
+        "signed_ramp": "0x3f400000",
+        "candidate_output": "0x49bebc24",
+        "memory_next_candidate": "0x493ebc1d"
+      },
+      {
+        "scaled": "0x3d000000",
+        "input_added": "0xbe600000",
+        "driven": "0xc93ebc24",
+        "ramp": "0x3f600000",
+        "signed_ramp": "0xbf600000",
+        "candidate_output": "0xc93ebc32",
+        "memory_next_candidate": "0xc8bebc21"
+      },
+      {
+        "scaled": "0xbd800000",
+        "input_added": "0xbea00000",
+        "driven": "0xbe4e8000",
+        "ramp": "0x3fa00000",
+        "signed_ramp": "0x3fa00000",
+        "candidate_output": "0x3f863000",
+        "memory_next_candidate": "0x3df18000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x80000000",
+        "input_added": "0x3f000000",
+        "driven": "0x49bebc23",
+        "ramp": "0x3f400000",
+        "signed_ramp": "0x3f400000",
+        "candidate_output": "0x49bebc29",
+        "memory_next_candidate": "0x493ebc1f"
+      },
+      {
+        "scaled": "0x3d000000",
+        "input_added": "0x3f080000",
+        "driven": "0xc8bebc10",
+        "ramp": "0x3f800000",
+        "signed_ramp": "0x3f800000",
+        "candidate_output": "0xc8bebbf0",
+        "memory_next_candidate": "0xc83ebc23"
+      },
+      {
+        "scaled": "0xbd800000",
+        "input_added": "0x3ee00000",
+        "driven": "0x3f0c6000",
+        "ramp": "0x3fa00000",
+        "signed_ramp": "0x3fa00000",
+        "candidate_output": "0x3fe63000",
+        "memory_next_candidate": "0x3df18000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x00000000",
+        "input_added": "0x00000000",
+        "driven": "0x493ebc1f",
+        "ramp": "0x3f600000",
+        "signed_ramp": "0xbf600000",
+        "candidate_output": "0x493ebc11",
+        "memory_next_candidate": "0x48bebc1f"
+      },
+      {
+        "scaled": "0xbd800000",
+        "input_added": "0xbd800000",
+        "driven": "0xc83ebc27",
+        "ramp": "0x3f900000",
+        "signed_ramp": "0xbf900000",
+        "candidate_output": "0xc83ebc6f",
+        "memory_next_candidate": "0xc7bebc27"
+      },
+      {
+        "scaled": "0x3e000000",
+        "input_added": "0x3e000000",
+        "driven": "0x3e718000",
+        "ramp": "0x3fa00000",
+        "signed_ramp": "0x3fa00000",
+        "candidate_output": "0x3fbe3000",
+        "memory_next_candidate": "0x3df18000"
+      }
+    ],
+    [
+      {
+        "scaled": "0x80000000",
+        "input_added": "0xbf000000",
+        "driven": "0x48bebc0f",
+        "ramp": "0x3f800000",
+        "signed_ramp": "0x3f800000",
+        "candidate_output": "0x48bebc2f",
+        "memory_next_candidate": "0x483ebc1f"
+      },
+      {
+        "scaled": "0xbd800000",
+        "input_added": "0xbf100000",
+        "driven": "0xc7bebc6f",
+        "ramp": "0x3fa00000",
+        "signed_ramp": "0x3fa00000",
+        "candidate_output": "0xc7bebbcf",
+        "memory_next_candidate": "0xc73ebc2f"
+      },
+      {
+        "scaled": "0x3e000000",
+        "input_added": "0xbec00000",
+        "driven": "0xbe874000",
+        "ramp": "0x3fa00000",
+        "signed_ramp": "0x3fa00000",
+        "candidate_output": "0x3f7c6000",
+        "memory_next_candidate": "0x3df18000"
+      }
+    ]
+  ],
+  "oracle_method": [
+    "Represent every nonzero binary32 operand as exact signed integer significand times a power of two, held as a rational numerator/denominator.",
+    "Round each primitive + or * result separately to24 significand bits using quotient/remainder and ties-to-even; carry a rounded2^24 significand into the next exponent.",
+    "Unary negation and select copy exact raw words. For exact-zero addition return-0 only for-0 plus-0; otherwise return+0 in nearest-even mode. Multiplication zero sign is XOR.",
+    "All primitive results are finite normal or signed zero; no NaN, infinity, subnormal, DAZ or FTZ rule is needed by this oracle.",
+    "to_f32 receives signed counts0..16 and direction+1/-1, exactly representable; i32 increment is computed widened then reduced modulo2^32.",
+    "At each absolute frame apply events in listed order; evaluate every voice rest from OLD count/flip and current notes; select holds for all three state kinds and skip true-rest output contribution.",
+    "Start output at word0x00000000. Add each active voice in index order0,1,2 using separately rounded addition; do not reorder or replace with an arbitrary sum."
+  ],
+  "fault_witnesses": {
+    "negative_zero_seed": "Frame0 has three voice output words0x80000000; correct fold seed+0 yields group word0x00000000. Reusing first voice output as seed yields-0.",
+    "source_order": "Frame1 has voice words[0x4cbebc20,0xccbebc20,0x3f600000]; exact specified fold yields7/8(0x3f600000), while(voice0+voice2)+voice1 yields+0.",
+    "skip_contribution": "At frame2 voices1,2 are at rest with nonzero candidate outputs but must add nothing; their six state words remain exactly frame1 words. Voice0 wakes on that frame note event.",
+    "event_order": "At frame9 two on-events for voice0 are0 then1; the voice is active that same tick. At frame10 on0 makes it rest before computation commits and holds all three state words.",
+    "signed_zero_note": "Frame15 value note0x80000000 is preserved raw; its unary negation yields+0 before the group fold."
+  },
+  "scope": "Finite16-frame three-voice scalar expansion compatibility only; not exhaustive frontend/voice verification, SIMD folding, mathematical accuracy, timing, native host/listening, public aud_* or cross-platform proof"
+}

@@ -1,0 +1,112 @@
+fn note_hz(pitch: f32, tuning: f32) -> f32 {
+    return tuning * exp2((pitch - 69.0) / 12.0);
+}
+
+fn envelope_frames(x: f32) -> f32 {
+    return select(x < 0.0, 0.0, select(x > 16777216.0, 16777216.0, x));
+}
+
+fn envelope_sustain(x: f32) -> f32 {
+    return select(x < 0.0, 0.0, select(x > 1.0, 1.0, x));
+}
+
+processor Envelope {
+    input on_id: f32;
+    input off_id: f32;
+    input attack_frames: f32;
+    input decay_frames: f32;
+    input sustain: f32;
+    input release_frames: f32;
+    state stage: i32 = 0;
+    state level: f32 = 0.0;
+    state start: f32 = 0.0;
+    state goal: f32 = 0.0;
+    state duration: f32 = 0.0;
+    state elapsed: i32 = 0;
+    state seen_on: f32 = 0.0;
+    state seen_off: f32 = 0.0;
+    output amp: f32;
+    output idle: bool;
+    process {
+        let triggered = on_id != seen_on;
+        let released = off_id != seen_off && off_id == on_id;
+        let event = triggered || released;
+        let event_stage = select(released, 4, select(triggered, 1, stage));
+        let event_start = select(event, level, start);
+        let event_goal = select(released, 0.0, select(triggered, 1.0, goal));
+        let event_duration = select(released, envelope_frames(release_frames), select(triggered, envelope_frames(attack_frames), duration));
+        let event_elapsed = select(event, 0, elapsed);
+        let zero_attack = event_stage == 1 && event_duration <= 0.0;
+        let decay_entry = zero_attack || (event_stage == 2 && event_elapsed == -1);
+        let normalized_stage = select(zero_attack, 2, event_stage);
+        let normalized_start = select(decay_entry, 1.0, event_start);
+        let normalized_goal = select(decay_entry, envelope_sustain(sustain), event_goal);
+        let normalized_duration = select(decay_entry, envelope_frames(decay_frames), event_duration);
+        let normalized_elapsed = select(decay_entry, 0, event_elapsed);
+        let zero_decay = normalized_stage == 2 && normalized_duration <= 0.0;
+        let zero_release = normalized_stage == 4 && (normalized_duration <= 0.0 || normalized_start == 0.0);
+        let current_stage = select(zero_release, 0, select(zero_decay, 3, normalized_stage));
+        let current_start = select(zero_release, 0.0, normalized_start);
+        let current_goal = select(zero_release, 0.0, normalized_goal);
+        let current_duration = select(zero_decay || zero_release, 0.0, normalized_duration);
+        let current_elapsed = select(zero_decay || zero_release, 0, normalized_elapsed);
+        let active = current_stage == 1 || current_stage == 2 || current_stage == 4;
+        let next = select(active && to_f32(current_elapsed) < current_duration, current_elapsed + 1, current_elapsed);
+        let divisor = select(current_duration > 0.0, current_duration, 1.0);
+        let interpolated = current_start + (current_goal - current_start) * (to_f32(next) / divisor);
+        let value = select(current_stage == 0, 0.0, select(current_stage == 3 || to_f32(next) >= current_duration, current_goal, interpolated));
+        let attack_done = current_stage == 1 && to_f32(next) >= current_duration;
+        let decay_done = current_stage == 2 && to_f32(next) >= current_duration;
+        let release_done = current_stage == 4 && to_f32(next) >= current_duration;
+        let next_stage = select(attack_done, 2, select(decay_done, 3, select(release_done, 0, current_stage)));
+        amp = value;
+        idle = next_stage == 0;
+        stage <- next_stage;
+        level <- value;
+        start <- select(attack_done, 1.0, select(decay_done, current_goal, select(release_done, 0.0, current_start)));
+        goal <- current_goal;
+        duration <- select(decay_done || release_done, 0.0, current_duration);
+        elapsed <- select(attack_done, -1, select(decay_done || release_done, 0, next));
+        seen_on <- on_id;
+        seen_off <- off_id;
+    }
+}
+
+processor MusicalVoice {
+    note on_id: f32 = 0.0;
+    note off_id: f32 = 0.0;
+    note pitch: f32 = 69.0;
+    note velocity: f32 = 0.0;
+    param tuning: f32 = 440.0;
+    param attack_frames: f32 = 240.0;
+    param decay_frames: f32 = 480.0;
+    param sustain: f32 = 0.6;
+    param release_frames: f32 = 960.0;
+    state phase: f32 = 0.0;
+    state quiet: bool = true;
+    state seen_on: f32 = 0.0;
+    state seen_off: f32 = 0.0;
+    node envelope: Envelope;
+    output y: sample;
+    rest when quiet && on_id == seen_on && off_id == seen_off;
+    process {
+        let (amp, idle) = envelope(on_id: on_id, off_id: off_id, attack_frames: attack_frames, decay_frames: decay_frames, sustain: sustain, release_frames: release_frames);
+        let hz = note_hz(pitch, tuning);
+        let frequency = select(hz < 0.0, 0.0, select(hz > sample_rate * 0.5, sample_rate * 0.5, hz));
+        let advance = phase + frequency / sample_rate;
+        phase <- select(advance >= 1.0, advance - 1.0, advance);
+        y = velocity * amp * sin2pi(phase);
+        quiet <- idle;
+        seen_on <- on_id;
+        seen_off <- off_id;
+    }
+}
+
+processor Polyphonic {
+    voices notes: MusicalVoice[4];
+    param gain: f32 = 0.15;
+    output y: sample;
+    process {
+        y = gain * notes();
+    }
+}

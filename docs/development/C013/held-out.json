@@ -1,0 +1,544 @@
+{
+  "schema": 1,
+  "status": "FROZEN_BEFORE_COMPILER_OR_GENERATED_EXECUTION",
+  "author": "/root/c013_independent_review",
+  "source_file": "held-out.aud",
+  "processor": "PublicCompactFoldWitness",
+  "source_sha256": "cd5c23f336d96ed1757474c00fbea23dffc7ea443ac803f342e6328d69ab8dd1",
+  "purpose": "Independent storage-pressure and interval-lifetime witness. The repeated gain/recovery source is a deliberate adversarial admission fixture, not a realistic-performance or audio-quality claim.",
+  "derivation": "Derived manually from small signed dyadics. For each prescribed x, every one of 300 ordered half/double pairs produces x/2 then x exactly, including negative zero. All other operations are binary32-exact small dyadics. Output and next_left/right/count/flip are defined before all 600 cascade definitions, and consumed only after them by the native output read/deferred commits. Persistent state is simultaneously committed after every source definition.",
+  "arithmetic_policy": "Ordered scalar binary32, nearest-even, FTZ/DAZ, no reassociation or contraction; caller MXCSR fully restored. Exact finite/zero words only; no arbitrary NaN arithmetic claim.",
+  "frames": 8,
+  "rates": [
+    8000,
+    48000,
+    192000
+  ],
+  "cascade_pairs": 300,
+  "state_names": [
+    "left",
+    "right",
+    "held",
+    "count",
+    "flip"
+  ],
+  "state_types": [
+    "F32",
+    "F32",
+    "F32",
+    "I32",
+    "Bool"
+  ],
+  "parameter_names": [
+    "gain",
+    "bias"
+  ],
+  "initial_state_words": [
+    "3f000000",
+    "be800000",
+    "3e000000",
+    "ffffffff",
+    "00000001"
+  ],
+  "initial_parameter_words": [
+    "3f000000",
+    "80000000"
+  ],
+  "input_words": [
+    "3f800000",
+    "bf000000",
+    "3e800000",
+    "bf800000",
+    "3f000000",
+    "80000000",
+    "be800000",
+    "3fc00000"
+  ],
+  "events": [
+    {
+      "offset": 0,
+      "index": 0,
+      "value_word": "3e800000"
+    },
+    {
+      "offset": 0,
+      "index": 0,
+      "value_word": "bf000000"
+    },
+    {
+      "offset": 2,
+      "index": 1,
+      "value_word": "3e800000"
+    },
+    {
+      "offset": 3,
+      "index": 0,
+      "value_word": "3f800000"
+    },
+    {
+      "offset": 3,
+      "index": 0,
+      "value_word": "3f000000"
+    },
+    {
+      "offset": 4,
+      "index": 1,
+      "value_word": "be800000"
+    },
+    {
+      "offset": 6,
+      "index": 0,
+      "value_word": "80000000"
+    },
+    {
+      "offset": 7,
+      "index": 1,
+      "value_word": "80000000"
+    },
+    {
+      "offset": 7,
+      "index": 0,
+      "value_word": "3e800000"
+    }
+  ],
+  "partitions": [
+    [
+      8
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      2,
+      0,
+      3,
+      1,
+      0,
+      2,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      4
+    ]
+  ],
+  "output_words": [
+    "00000000",
+    "3fe00000",
+    "00000000",
+    "3e800000",
+    "3e000000",
+    "3fe00000",
+    "3f900000",
+    "3fd00000"
+  ],
+  "state_words": [
+    [
+      "be800000",
+      "3f000000",
+      "3f800000",
+      "00000000",
+      "00000000"
+    ],
+    [
+      "3f000000",
+      "be800000",
+      "bf000000",
+      "00000001",
+      "00000001"
+    ],
+    [
+      "00000000",
+      "3e800000",
+      "3e800000",
+      "00000002",
+      "00000000"
+    ],
+    [
+      "3f000000",
+      "be800000",
+      "bf800000",
+      "00000003",
+      "00000001"
+    ],
+    [
+      "bf000000",
+      "3f400000",
+      "3f000000",
+      "00000004",
+      "00000000"
+    ],
+    [
+      "3f000000",
+      "be800000",
+      "80000000",
+      "00000005",
+      "00000001"
+    ],
+    [
+      "bf000000",
+      "3f400000",
+      "be800000",
+      "00000006",
+      "00000000"
+    ],
+    [
+      "3f400000",
+      "bf000000",
+      "3fc00000",
+      "00000007",
+      "00000001"
+    ]
+  ],
+  "parameter_words": [
+    [
+      "bf000000",
+      "80000000"
+    ],
+    [
+      "bf000000",
+      "80000000"
+    ],
+    [
+      "bf000000",
+      "3e800000"
+    ],
+    [
+      "3f000000",
+      "3e800000"
+    ],
+    [
+      "3f000000",
+      "be800000"
+    ],
+    [
+      "3f000000",
+      "be800000"
+    ],
+    [
+      "80000000",
+      "be800000"
+    ],
+    [
+      "3e800000",
+      "80000000"
+    ]
+  ],
+  "primitive_words": [
+    {
+      "frame": 0,
+      "chosen": "3f000000",
+      "driven": "bf000000",
+      "stepped": "be000000",
+      "history": "3f200000",
+      "driven_plus_stepped": "bf200000",
+      "half": "3f000000",
+      "restored": "3f800000",
+      "output": "00000000",
+      "post_state": [
+        "be800000",
+        "3f000000",
+        "3f800000",
+        "00000000",
+        "00000000"
+      ],
+      "post_parameters": [
+        "bf000000",
+        "80000000"
+      ]
+    },
+    {
+      "frame": 1,
+      "chosen": "3f000000",
+      "driven": "3e800000",
+      "stepped": "00000000",
+      "history": "3fc00000",
+      "driven_plus_stepped": "3e800000",
+      "half": "be800000",
+      "restored": "bf000000",
+      "output": "3fe00000",
+      "post_state": [
+        "3f000000",
+        "be800000",
+        "bf000000",
+        "00000001",
+        "00000001"
+      ],
+      "post_parameters": [
+        "bf000000",
+        "80000000"
+      ]
+    },
+    {
+      "frame": 2,
+      "chosen": "3f000000",
+      "driven": "be000000",
+      "stepped": "3e000000",
+      "history": "00000000",
+      "driven_plus_stepped": "00000000",
+      "half": "3e000000",
+      "restored": "3e800000",
+      "output": "00000000",
+      "post_state": [
+        "00000000",
+        "3e800000",
+        "3e800000",
+        "00000002",
+        "00000000"
+      ],
+      "post_parameters": [
+        "bf000000",
+        "3e800000"
+      ]
+    },
+    {
+      "frame": 3,
+      "chosen": "3e800000",
+      "driven": "bf000000",
+      "stepped": "3e800000",
+      "history": "3f000000",
+      "driven_plus_stepped": "be800000",
+      "half": "bf000000",
+      "restored": "bf800000",
+      "output": "3e800000",
+      "post_state": [
+        "3f000000",
+        "be800000",
+        "bf800000",
+        "00000003",
+        "00000001"
+      ],
+      "post_parameters": [
+        "3f000000",
+        "3e800000"
+      ]
+    },
+    {
+      "frame": 4,
+      "chosen": "3f000000",
+      "driven": "3e800000",
+      "stepped": "3ec00000",
+      "history": "bf000000",
+      "driven_plus_stepped": "3f200000",
+      "half": "3e800000",
+      "restored": "3f000000",
+      "output": "3e000000",
+      "post_state": [
+        "bf000000",
+        "3f400000",
+        "3f000000",
+        "00000004",
+        "00000000"
+      ],
+      "post_parameters": [
+        "3f000000",
+        "be800000"
+      ]
+    },
+    {
+      "frame": 5,
+      "chosen": "3f400000",
+      "driven": "80000000",
+      "stepped": "3f000000",
+      "history": "3fa00000",
+      "driven_plus_stepped": "3f000000",
+      "half": "80000000",
+      "restored": "80000000",
+      "output": "3fe00000",
+      "post_state": [
+        "3f000000",
+        "be800000",
+        "80000000",
+        "00000005",
+        "00000001"
+      ],
+      "post_parameters": [
+        "3f000000",
+        "be800000"
+      ]
+    },
+    {
+      "frame": 6,
+      "chosen": "3f000000",
+      "driven": "00000000",
+      "stepped": "3f200000",
+      "history": "3f000000",
+      "driven_plus_stepped": "3f200000",
+      "half": "be000000",
+      "restored": "be800000",
+      "output": "3f900000",
+      "post_state": [
+        "bf000000",
+        "3f400000",
+        "be800000",
+        "00000006",
+        "00000000"
+      ],
+      "post_parameters": [
+        "80000000",
+        "be800000"
+      ]
+    },
+    {
+      "frame": 7,
+      "chosen": "3f400000",
+      "driven": "3ec00000",
+      "stepped": "3f400000",
+      "history": "3f000000",
+      "driven_plus_stepped": "3f900000",
+      "half": "3f400000",
+      "restored": "3fc00000",
+      "output": "3fd00000",
+      "post_state": [
+        "3f400000",
+        "bf000000",
+        "3fc00000",
+        "00000007",
+        "00000001"
+      ],
+      "post_parameters": [
+        "3e800000",
+        "80000000"
+      ]
+    }
+  ],
+  "rational_rows": [
+    {
+      "frame": 0,
+      "input": "1",
+      "gain": "-1/2",
+      "bias": "-0",
+      "chosen": "1/2",
+      "history": "5/8",
+      "driven_plus_stepped": "-5/8",
+      "output": "+0",
+      "post_left": "-1/4",
+      "post_right": "1/2",
+      "post_held": "1",
+      "post_count": 0,
+      "post_flip": false
+    },
+    {
+      "frame": 1,
+      "input": "-1/2",
+      "gain": "-1/2",
+      "bias": "-0",
+      "chosen": "1/2",
+      "history": "3/2",
+      "driven_plus_stepped": "1/4",
+      "output": "7/4",
+      "post_left": "1/2",
+      "post_right": "-1/4",
+      "post_held": "-1/2",
+      "post_count": 1,
+      "post_flip": true
+    },
+    {
+      "frame": 2,
+      "input": "1/4",
+      "gain": "-1/2",
+      "bias": "1/4",
+      "chosen": "1/2",
+      "history": "+0",
+      "driven_plus_stepped": "+0",
+      "output": "+0",
+      "post_left": "+0",
+      "post_right": "1/4",
+      "post_held": "1/4",
+      "post_count": 2,
+      "post_flip": false
+    },
+    {
+      "frame": 3,
+      "input": "-1",
+      "gain": "1/2",
+      "bias": "1/4",
+      "chosen": "1/4",
+      "history": "1/2",
+      "driven_plus_stepped": "-1/4",
+      "output": "1/4",
+      "post_left": "1/2",
+      "post_right": "-1/4",
+      "post_held": "-1",
+      "post_count": 3,
+      "post_flip": true
+    },
+    {
+      "frame": 4,
+      "input": "1/2",
+      "gain": "1/2",
+      "bias": "-1/4",
+      "chosen": "1/2",
+      "history": "-1/2",
+      "driven_plus_stepped": "5/8",
+      "output": "1/8",
+      "post_left": "-1/2",
+      "post_right": "3/4",
+      "post_held": "1/2",
+      "post_count": 4,
+      "post_flip": false
+    },
+    {
+      "frame": 5,
+      "input": "-0",
+      "gain": "1/2",
+      "bias": "-1/4",
+      "chosen": "3/4",
+      "history": "5/4",
+      "driven_plus_stepped": "1/2",
+      "output": "7/4",
+      "post_left": "1/2",
+      "post_right": "-1/4",
+      "post_held": "-0",
+      "post_count": 5,
+      "post_flip": true
+    },
+    {
+      "frame": 6,
+      "input": "-1/4",
+      "gain": "-0",
+      "bias": "-1/4",
+      "chosen": "1/2",
+      "history": "1/2",
+      "driven_plus_stepped": "5/8",
+      "output": "9/8",
+      "post_left": "-1/2",
+      "post_right": "3/4",
+      "post_held": "-1/4",
+      "post_count": 6,
+      "post_flip": false
+    },
+    {
+      "frame": 7,
+      "input": "3/2",
+      "gain": "1/4",
+      "bias": "-0",
+      "chosen": "3/4",
+      "history": "1/2",
+      "driven_plus_stepped": "9/8",
+      "output": "13/8",
+      "post_left": "3/4",
+      "post_right": "-1/2",
+      "post_held": "3/2",
+      "post_count": 7,
+      "post_flip": true
+    }
+  ],
+  "limits": [
+    "Only these eight exact input/event frames are an independently frozen numerical oracle.",
+    "The 300-pair cascade is deliberate scratch-lifetime pressure; the separately selected poly workload must establish useful admission.",
+    "No compiler or reference evaluator was run to derive or correct expected words.",
+    "No timing, broad numerical parity, concurrency, native DAW, listening, delay or cross-platform acceptance."
+  ],
+  "scope": "Native-only opt-in public compact storage. Default public and internal artifacts, LLVM emission, frontend pin, exact descriptor, state layout/fingerprint and FP/event contracts remain unchanged. LLVM compact is rejected offline."
+}

@@ -1,0 +1,15 @@
+processor RingDestination {
+    param anchor: f32 = 1.0 id 7;
+    state count: i32 = 0;
+    delay cleared: f32[4];
+    delay retained: f32[3];
+    output wet: sample;
+
+    process {
+        let distance = select(count < 9, 2, 1);
+        wet = (tap(retained, distance) + tap(cleared, 1) * 4.0) * anchor;
+        cleared <- to_f32(count) + 16.0;
+        retained <- to_f32(count) + 1.0;
+        count <- count + 1;
+    }
+}

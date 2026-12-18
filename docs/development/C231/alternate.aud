@@ -1,0 +1,21 @@
+table knees: f32[4] = [-2.0, 0.25, 0.125, 0.5];
+table contour: f32[5] = [1.0, -0.0, -0.5, 2.0, -1.0];
+
+processor StereoAlternate {
+    input first: sample;
+    input second: sample;
+    param level: f32 = 0.5;
+    state index: i32 = -3;
+    state previous: sample = 0.125;
+    state carried: sample = -0.5;
+    output sum: sample;
+    output edge: sample;
+
+    process {
+        sum = (second + previous) * table_read_wrap(knees, index) + carried;
+        edge = first - table_read_wrap(contour, 1 - index) * level;
+        index <- index - 2;
+        previous <- first - carried;
+        carried <- second + previous;
+    }
+}

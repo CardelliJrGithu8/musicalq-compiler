@@ -1,0 +1,15 @@
+processor Crossed {
+    input x: sample;
+    input y: sample;
+    output a: sample;
+    output b: sample;
+    output shared: sample;
+    state step: i32 = -4;
+    process {
+        let first = x + sample_rate * 0.0000152587890625;
+        a = first;
+        b = y + to_f32((step >> 1) ^ 3);
+        shared = first;
+        step <- step + 1;
+    }
+}

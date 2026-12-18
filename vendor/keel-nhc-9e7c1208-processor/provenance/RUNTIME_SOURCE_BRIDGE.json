@@ -1,0 +1,32 @@
+{
+  "schema": "musicalqlang.vp002-ui-test-only-source-bridge/1",
+  "status": "BOUND_ONE_UI_TEST_FILE_ONLY",
+  "source_head": "12ae35a1a4c1a76ed535eb7252603624241e5837",
+  "qualified_runtime_source_files_manifest_sha256": "9e7c12086147dadaf219546c16b3d4f904322842e180b997318889484dc73360",
+  "full_source_files_manifest_sha256": "e438adebc29a4d1460457a76842f8072871b376d08c1b5f2ffb460c9f2daa28c",
+  "source_file_count": 3427,
+  "changed_paths": [
+    "keel/ui/platform/tests/window_test.cpp"
+  ],
+  "old_ui_test": {
+    "bytes": 66298,
+    "sha256": "56a132216ddc2507c767723c67d9aab9d9b07b49ff9a0574c7c0a050fe2fcca2"
+  },
+  "new_ui_test": {
+    "bytes": 66964,
+    "sha256": "8471faa7e4e583713e357fdbfaf369d2e3d555aad011ffbea8b4bb5b5e62da22"
+  },
+  "unchanged_other_source_file_count": 3426,
+  "all_other_source_files_byte_identical": true,
+  "unchanged_qualified_api_runtime_and_regression_paths": [
+    "formats/vst3/src/plugin.cpp",
+    "formats/vst3/tests/vst3_adapter_test.cpp",
+    "keel/processor/include/keel/processor/spec.hpp",
+    "keel/processor/src/instance.cpp",
+    "keel/processor/tests/instance_test.cpp"
+  ],
+  "qualified_sdk_prefix_contains_no_ui_test_source": true,
+  "fresh_asan_or_sdk_execution_for_ui_test_repair": false,
+  "test_execution_reused_for_new_full_gate": false,
+  "scope": "One test-only DPI geometry repair; exact prior runtime/source/SDK evidence applies to unchanged files only; new full default gate executes independently"
+}

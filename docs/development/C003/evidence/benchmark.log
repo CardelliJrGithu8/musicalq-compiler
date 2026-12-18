@@ -1,0 +1,26 @@
+gain native 7 frames: 112 outputs verified before timing
+gain native 63 frames: 1008 outputs verified before timing
+gain native 127 frames: 2032 outputs verified before timing
+gain native 4096 frames: 65536 outputs verified before timing
+gain llvm 7 frames: 112 outputs verified before timing
+gain llvm 63 frames: 1008 outputs verified before timing
+gain llvm 127 frames: 2032 outputs verified before timing
+gain llvm 4096 frames: 65536 outputs verified before timing
+decay native 7 frames: 112 outputs verified before timing
+decay native 63 frames: 1008 outputs verified before timing
+decay native 127 frames: 2032 outputs verified before timing
+decay native 4096 frames: 65536 outputs verified before timing
+decay llvm 7 frames: 112 outputs verified before timing
+decay llvm 63 frames: 1008 outputs verified before timing
+decay llvm 127 frames: 2032 outputs verified before timing
+decay llvm 4096 frames: 65536 outputs verified before timing
+recurrence native 7 frames: 112 outputs verified before timing
+recurrence native 63 frames: 1008 outputs verified before timing
+recurrence native 127 frames: 2032 outputs verified before timing
+recurrence native 4096 frames: 65536 outputs verified before timing
+recurrence llvm 7 frames: 112 outputs verified before timing
+recurrence llvm 63 frames: 1008 outputs verified before timing
+recurrence llvm 127 frames: 2032 outputs verified before timing
+recurrence llvm 4096 frames: 65536 outputs verified before timing
+Saved raw callback timings: C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler\artifacts/development-C003/benchmark\results.json
+Run elapsed 2.572 s; interpretation requires A/A controls and C003 experiment limits

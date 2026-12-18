@@ -1,0 +1,20 @@
+table steps: f32[3] = [-0.0, 0.5, -2.0];
+
+processor Cursor {
+    input step: i32;
+    input weight: f32;
+    state n: i32 = -1;
+    output y: sample;
+    process {
+        y = table_read_wrap(steps, n) * weight;
+        n <- n + step;
+    }
+}
+
+processor D6LaneWrap {
+    voices cursors: Cursor[4];
+    output y: sample;
+    process {
+        y = cursors(step: [1, 2, 3, 4], weight: [1.0, 8.0, 64.0, 512.0]);
+    }
+}

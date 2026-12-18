@@ -1,0 +1,373 @@
+{
+  "additional_sources": {
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01\\debug\\deps\\libmusicalqlang-5e97850df4775a51.rlib": "ce560e4885e66b84512739c0b0bb5a588cb931ee37b26c7b0e108b437003353d",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C101-01\\libmusicalqcompiler.rlib": "a3596a945cbbb6b4e793b896ad1eab9dc665fc6a84a27993a34184164baf3c98",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C103\\CLOSED_01.json": "b642cfdfb81da578007d04d16805b6a3fcc629e6d9abcb8dfacae88b81ef1e0c",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\ARTIFACT_PROVENANCE_SOURCE_FINDING_01.json": "2872ab7313f1bd7b99f30ce4920ea2811789e1dc98f1e41e0930b5836e825a82",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\INPUTS_01.json": "c2d365732cc73e69e55ce5757de0233827573f186a091beab65c6abe9ad2d6e9",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\PARENT_CLOSURE_REVIEW_01.json": "b64576430f08dfbac6d97393485215ead41adbfa8bceb65fea159cde0139cfe4",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\RESOURCE_ACCOUNTING_REVIEW_01.md": "a894b9377452667210af5262d313f5197bd48732d0b9212e03a983477dd7aab2",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\before-freeze.resources.json": "91c0186b5b9fca7cbbbb70b70ca4d312c455fe7895dea3035270728e4e3146fc",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\prepare_freeze_01.py": "ff3a21b32b706a807738091fd3382d8dc49356811b8c1aa88619914f33961afb",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\review_parent_closure_01.py": "0e9ffbb0b2d24a2bf3190875adb744db868fb8d49ce7b9e99ae81a29a44749ec",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\source-review-before\\RUNNER_CONTRACT-before-predecessor-readonly-01.md": "fcdda833f24b7bbb9ac406c428a734209c1d43352c398e69eeba428289b76076",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\source-review-before\\c104_validate-before-final-review-01.py": "6db3ec9fb487d8ac15294cb134fa512a5e312f8058476c42ddb9e08da6099eb4",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\source-review-before\\c104_validate-before-predecessor-readonly-01.py": "51ae3c502aad8bdc7e9b7fcc46451f277224940fd48ffc445a6b7ecb5b7ab139",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\source-review-before\\prepare_freeze-before-metadata-only-01.py": "296545590f1ed9301fc47557e80ae74883904e584c4188ec96009138d20ae59f",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C102\\WORKLOAD_01.json": "d769e7adfefa9591527a1efb9af4b0e4242a01d75c8ef138177bc1d5d2c3fd05",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C103\\SOURCE_FREEZE_01.json": "0fef99ea790894090aa2cee648da21ee6673abfdcaa3d5cd29dc33b645810b98",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C103\\SOURCE_REVIEW_01.md": "d67b4c8e0f15223c4d6cc0c5466046ebea9a37947f851763316083d30c0a940f",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\HARNESS_SOURCE_REVIEW_01.md": "cdb03a70b6a7eee41692fc751af8333437d13d624e9ad169a9941df1ecec4c83",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\PROPOSAL_01.md": "8dc18e18f36f671b2dcb716fed6345ef4cb2af954a6061baccb81a89e84962c9",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\RUNNER_CONTRACT_01.md": "fcdda833f24b7bbb9ac406c428a734209c1d43352c398e69eeba428289b76076",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\RUNNER_PROCESS_SOURCE_REVIEW_01.md": "9def4d4f8d53bc1bf320932e19b11f3769239544ed8264c45ae838a006a08e42",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\RUNNER_SOURCE_REVIEW_01.md": "e0de1f102fb1e51f3ddcd0229513061ccafde1465eeb08758b31efa8b896428d",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\internal_llvm_emission_01.rs": "c5c5097e75a980a11721debacdd6d920a8c6e00579fb17bed5f34e0b2705e2bb",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\examples\\math_voice.aud": "a1a77b9665672885d09b80c7988eeab53909bb58e4e8845809c7443b9d74d448",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c103_validate.py": "4afa507d67bd9d15778f333bc934d198505ea1a3c6603eda2d48a69c9d2cc55a",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c104_validate.py": "375814214402519e151e058d33564c08237f4f22b39632ba5bf4a848c1dd5ef4"
+  },
+  "artifact_commands": [
+    [
+      "clang-version",
+      [
+        "C:\\Program Files\\LLVM\\bin\\clang.exe",
+        "--version"
+      ]
+    ],
+    [
+      "lld-version",
+      [
+        "C:\\Program Files\\LLVM\\bin\\lld-link.exe",
+        "--version"
+      ]
+    ],
+    [
+      "object",
+      [
+        "C:\\Program Files\\LLVM\\bin\\clang.exe",
+        "--target=x86_64-pc-windows-msvc",
+        "-march=x86-64",
+        "-ffp-contract=off",
+        "-O3",
+        "-x",
+        "ir",
+        "-mno-incremental-linker-compatible",
+        "-c",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C104-01\\emission\\llvm.ll",
+        "-o",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C104-01\\link\\llvm.obj"
+      ]
+    ],
+    [
+      "optimized-ir",
+      [
+        "C:\\Program Files\\LLVM\\bin\\clang.exe",
+        "--target=x86_64-pc-windows-msvc",
+        "-march=x86-64",
+        "-ffp-contract=off",
+        "-O3",
+        "-x",
+        "ir",
+        "-S",
+        "-emit-llvm",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C104-01\\emission\\llvm.ll",
+        "-o",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C104-01\\link\\llvm.optimized.ll"
+      ]
+    ],
+    [
+      "objdump",
+      [
+        "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+        "-d",
+        "--disassemble-symbols=mq_tick_v1,mq_process_v1",
+        "--x86-asm-syntax=intel",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C104-01\\link\\llvm.obj"
+      ]
+    ],
+    [
+      "link",
+      [
+        "C:\\Program Files\\LLVM\\bin\\lld-link.exe",
+        "/dll",
+        "/noentry",
+        "/nodefaultlib",
+        "/machine:x64",
+        "/export:mq_tick_v1",
+        "/export:mq_process_v1",
+        "/export:mq_query_v1",
+        "/timestamp:0",
+        "/nxcompat",
+        "/dynamicbase",
+        "/out:C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C104-01\\link\\llvm.dll",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C104-01\\link\\llvm.obj"
+      ]
+    ],
+    [
+      "readobj",
+      [
+        "C:\\Program Files\\LLVM\\bin\\llvm-readobj.exe",
+        "--file-headers",
+        "--coff-exports",
+        "--coff-imports",
+        "--unwind",
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C104-01\\link\\llvm.dll"
+      ]
+    ]
+  ],
+  "closed_parent_check": {
+    "bytes_hashed": 1852783,
+    "files_hashed": 74
+  },
+  "command_helper_sha256": "5f41e1d3cdc4a54392bf00124dfbaf83de5f5e53100017afd833e05ec15aa1b9",
+  "compile_command": [
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\rustc.exe",
+    "--crate-name",
+    "c104_internal_llvm_emission",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\internal_llvm_emission_01.rs",
+    "--edition=2021",
+    "--emit=link",
+    "-C",
+    "opt-level=0",
+    "-C",
+    "debuginfo=2",
+    "-C",
+    "debug-assertions=yes",
+    "-C",
+    "overflow-checks=yes",
+    "-C",
+    "panic=unwind",
+    "-C",
+    "target-cpu=x86-64",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-C",
+    "linker=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\link.exe",
+    "-L",
+    "dependency=C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01\\debug\\deps",
+    "-L",
+    "dependency=C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C101-01",
+    "--extern",
+    "musicalqlang=C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C098-01\\debug\\deps\\libmusicalqlang-5e97850df4775a51.rlib",
+    "--extern",
+    "musicalqcompiler=C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C101-01\\libmusicalqcompiler.rlib",
+    "-C",
+    "metadata=c104_internal_llvm_emission_01",
+    "-o",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C104-01\\c104_internal_llvm_emission.exe"
+  ],
+  "control_expectations": {
+    "descriptor-header": {
+      "boundary": "descriptor-header",
+      "byte_offset": 0,
+      "reason": "exact descriptor header",
+      "xor": 1
+    },
+    "embedded-query": {
+      "boundary": "embedded-query",
+      "literal_byte_index": 0,
+      "reason": "exact embedded query bytes",
+      "xor": 1
+    }
+  },
+  "environment": {
+    "APPDATA": "C:\\Users\\profe\\AppData\\Roaming",
+    "C060_C055_ORDINARY_ROOT": "C:\\Users\\profe\\.codex\\worktrees\\c35\\MusicalQCompiler\\artifacts\\checkpoint-C055-01\\tests\\c055-object",
+    "C060_C057_EVENTS_ROOT": "C:\\Users\\profe\\.codex\\worktrees\\c057-native-completion-events\\MusicalQCompiler\\artifacts\\checkpoint-C057-01\\tests\\c057-object",
+    "C060_NONE_EVENTS_ROOT": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C012\\attempt-01\\regression\\native-public-event-encoding\\effect",
+    "C060_NONE_ORDINARY_ROOT": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C011\\attempt-03\\regression\\native-public-encoding\\effect",
+    "C064_C060_EVENTS_ROOT": "C:\\Users\\profe\\.codex\\worktrees\\c060-native-event-arithmetic-r2\\MusicalQCompiler\\artifacts\\checkpoint-C060-02\\tests\\c060-object",
+    "C068_C064_INCOMING_ROOT": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C064-02\\tests\\c064-object",
+    "C075_COMPUTED_EVENTS_ROOT": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C068-02\\tests\\c068-object",
+    "C075_DYADIC_ORDINARY_ROOT": "C:\\Users\\profe\\.codex\\worktrees\\c35\\MusicalQCompiler\\artifacts\\checkpoint-C055-01\\tests\\c055-object",
+    "C075_EVENT_DYADIC_ROOT": "C:\\Users\\profe\\.codex\\worktrees\\c060-native-event-arithmetic-r2\\MusicalQCompiler\\artifacts\\checkpoint-C060-02\\tests\\c060-object",
+    "C075_INCOMING_EVENTS_ROOT": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C064-02\\tests\\c064-object",
+    "C075_LATCHED_EVENTS_ROOT": "C:\\Users\\profe\\.codex\\worktrees\\c057-native-completion-events\\MusicalQCompiler\\artifacts\\checkpoint-C057-01\\tests\\c057-object",
+    "C075_NONE_EVENTS_ROOT": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C012\\attempt-01\\regression\\native-public-event-encoding\\effect",
+    "C075_NONE_ORDINARY_ROOT": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C011\\attempt-03\\regression\\native-public-encoding\\effect",
+    "CARGO_BUILD_JOBS": "1",
+    "CARGO_HOME": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\.tools\\cargo",
+    "CARGO_INCREMENTAL": "0",
+    "CARGO_MANIFEST_DIR": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler",
+    "CARGO_TARGET_DIR": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\build-C104-01",
+    "CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_LINKER": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\link.exe",
+    "COMSPEC": "C:\\Windows\\system32\\cmd.exe",
+    "HOMEDRIVE": "C:",
+    "HOMEPATH": "\\Users\\profe",
+    "LIB": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\lib\\x64;C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\ucrt\\x64;C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.26100.0\\um\\x64",
+    "LOCALAPPDATA": "C:\\Users\\profe\\AppData\\Local",
+    "MUSICALQ_LLVM_BIN": "C:\\Program Files\\LLVM\\bin",
+    "MUSICALQ_TEST_ARTIFACT_ROOT": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\checkpoint-C104-01",
+    "NUMBER_OF_PROCESSORS": "32",
+    "PATH": "C:\\Python313;C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin;C:\\Program Files\\LLVM\\bin;C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64;C:\\Program Files\\Git\\cmd;C:\\Windows\\System32;C:\\Windows",
+    "PATHEXT": ".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW;.CPL",
+    "PROCESSOR_ARCHITECTURE": "AMD64",
+    "PROGRAMFILES": "C:\\Program Files",
+    "PROGRAMFILES(X86)": "C:\\Program Files (x86)",
+    "PROGRAMW6432": "C:\\Program Files",
+    "RUSTC": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\rustc.exe",
+    "RUSTFLAGS": "-C target-cpu=x86-64 -C no-vectorize-loops -C no-vectorize-slp",
+    "SYSTEMROOT": "C:\\Windows",
+    "TEMP": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C104-01",
+    "TMP": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\temp-C104-01",
+    "USERPROFILE": "C:\\Users\\profe",
+    "WINDIR": "C:\\Windows"
+  },
+  "execution_authorized": false,
+  "expected_commands": {
+    "artifacts": 7,
+    "build": 1,
+    "emit": 1
+  },
+  "expected_controls": 2,
+  "expected_reset": 1793382055,
+  "harness_source_review": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\HARNESS_SOURCE_REVIEW_01.md",
+    "sha256": "cdb03a70b6a7eee41692fc751af8333437d13d624e9ad169a9941df1ecec4c83"
+  },
+  "inputs": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\INPUTS_01.json",
+    "sha256": "c2d365732cc73e69e55ce5757de0233827573f186a091beab65c6abe9ad2d6e9"
+  },
+  "metadata_preparation_source_check": {
+    "closed_parents": {
+      "C101": {
+        "bytes_hashed": 3993948,
+        "files_hashed": 107
+      },
+      "C102": {
+        "bytes_hashed": 418114,
+        "files_hashed": 29
+      }
+    },
+    "full_history": true,
+    "inherited_C101": {
+      "closed_parents": {
+        "C097": {
+          "bytes_hashed": 4410468,
+          "files_hashed": 139
+        },
+        "C098": {
+          "bytes_hashed": 2656490,
+          "files_hashed": 65
+        },
+        "C099": {
+          "bytes_hashed": 5847173,
+          "files_hashed": 120
+        },
+        "C100": {
+          "bytes_hashed": 1401974,
+          "files_hashed": 58
+        }
+      },
+      "deduplicated_historical_sources": 1118,
+      "full_history": true,
+      "generated_DSP_executions": 0,
+      "historical_aliases": [
+        {
+          "bytes": 3798,
+          "logical_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\lib.rs",
+          "physical_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C101\\source-before\\src\\lib.rs",
+          "sha256": "cc01b7314b9b00954430d87f56257bed3cf4ac8aebf00592c996ed2a9d1a3915"
+        },
+        {
+          "bytes": 14249,
+          "logical_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src\\main.rs",
+          "physical_path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C101\\source-before\\src\\main.rs",
+          "sha256": "0a92c7d00416af0ef75ff88c7a4f2b5fc6a6459e2f36b23eec36655ea94d44ec"
+        }
+      ],
+      "namespace_counts": {
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\.tools\\cargo\\git\\checkouts\\completion-v001-03-8ae31609c061a819\\5555187\\src": 14,
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\examples": 16,
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\src": 32,
+        "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\tests": 62
+      },
+      "old_C099_sources": 1095,
+      "old_C100_sources": 24,
+      "old_source_guards_called": false,
+      "optional_configurations": 23,
+      "physical_sources_checked": 1154,
+      "source_freeze": {
+        "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C101\\SOURCE_FREEZE_01.json",
+        "sha256": "5c684aeb4e8b9c46126b62159c183d92cea728ef4ee8014a515d4c0fc72472e1"
+      },
+      "tools": 9
+    },
+    "physical_sources_checked": 1188,
+    "project_semantic_calls": 0,
+    "source_freeze": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C103\\SOURCE_FREEZE_01.json",
+      "sha256": "0fef99ea790894090aa2cee648da21ee6673abfdcaa3d5cd29dc33b645810b98"
+    }
+  },
+  "old_campaign_replay_authorized": false,
+  "parent": {
+    "parent_runner": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c103_validate.py",
+      "sha256": "4afa507d67bd9d15778f333bc934d198505ea1a3c6603eda2d48a69c9d2cc55a"
+    },
+    "parent_source_freeze": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C103\\SOURCE_FREEZE_01.json",
+      "sha256": "0fef99ea790894090aa2cee648da21ee6673abfdcaa3d5cd29dc33b645810b98"
+    },
+    "parent_source_review": {
+      "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C103\\SOURCE_REVIEW_01.md",
+      "sha256": "d67b4c8e0f15223c4d6cc0c5466046ebea9a37947f851763316083d30c0a940f"
+    }
+  },
+  "preparation_execution_resource_errors": [
+    "C094 free disk below inherited holds plus new capture/temp capacity",
+    "C095 free disk below inherited holds plus32MiB output/1MiB temp",
+    "C096 free disk below inherited holds plus32MiB output/1MiB temp",
+    "C097 free disk below all old holds plus2GiB build/64MiB output/64MiB temp",
+    "C098 free disk below all old holds plus2GiB build/64MiB output/64MiB temp",
+    "C099 free disk below all old holds plus256MiB build/64MiB output/64MiB temp",
+    "C100 free disk below inherited holds plus128MiB build/32MiB output/32MiB temp",
+    "C101 free disk below retained holds plus128MiB build/32MiB output/32MiB temp",
+    "retained holds plus C102 metadata and C10364/16/16MiB",
+    "retained holds plus C104 additional96MiB"
+  ],
+  "preparation_resource_snapshot": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\before-freeze.resources.json",
+    "sha256": "91c0186b5b9fca7cbbbb70b70ca4d312c455fe7895dea3035270728e4e3146fc"
+  },
+  "producer": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\artifacts\\development-C104\\prepare_freeze_01.py",
+    "sha256": "ff3a21b32b706a807738091fd3382d8dc49356811b8c1aa88619914f33961afb"
+  },
+  "reference_host_DSP_benchmark_authorized": false,
+  "remaining_percentage_floor": null,
+  "resource_policy": {
+    "build_cap_bytes": 67108864,
+    "output_cap_bytes": 16777216,
+    "required_c_bytes": 103355619261,
+    "required_d_bytes": 4294967296,
+    "temporary_cap_bytes": 16777216
+  },
+  "runner": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\scripts\\c104_validate.py",
+    "sha256": "375814214402519e151e058d33564c08237f4f22b39632ba5bf4a848c1dd5ef4"
+  },
+  "runner_source_review": {
+    "path": "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQCompiler\\docs\\development\\C104\\RUNNER_SOURCE_REVIEW_01.md",
+    "sha256": "e0de1f102fb1e51f3ddcd0229513061ccafde1465eeb08758b31efa8b896428d"
+  },
+  "schema": "C104-source-freeze-v1",
+  "status": "SOURCE_FROZEN_NOT_EXECUTED",
+  "tools": {
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\link.exe": "ca11e6c45debd34bf652dfe984c5360a531a005ed78bf72852330c9c2590cf0d",
+    "C:\\Program Files\\Git\\cmd\\git.exe": "fec691d80fccc35fcc309fbc9f720536c1d795b8a562ec169f28c9923da9600f",
+    "C:\\Program Files\\LLVM\\bin\\clang.exe": "986af49c2d1eefeac324f724ff54597753d1053927fa5d58a37a457f578e1cf8",
+    "C:\\Program Files\\LLVM\\bin\\lld-link.exe": "72de1900946337aba56616b14713a2efa293ecdf54b945a9d7d0f6676c3b9ecd",
+    "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe": "bfdc5de7c990d201a1393dea95a9dae6dac2dd42f50f5f367b215ec73ae1f5aa",
+    "C:\\Program Files\\LLVM\\bin\\llvm-readobj.exe": "0d4c7679f1fca788f765623116e77cef96571d8ff12e3b6dbe36693e472af571",
+    "C:\\Python313\\python.exe": "7d96a4ed35d6e596cd9dd8933feafc66349cc21f75be3b15c89fd336e50140c1",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\cargo.exe": "5615085f39570e13b4abd6f23e3302521a0ec570b2dd5182e39a98a87e5e9584",
+    "C:\\Users\\profe\\OneDrive\\Desktop\\Codex Projects\\MusicalQ\\.tools\\rustup\\toolchains\\1.90.0-x86_64-pc-windows-msvc\\bin\\rustc.exe": "1a9f8c489a90009ce5db828d0a7436a1354789c42590d73ff5cc8b4e53695612"
+  },
+  "unchanged_retry_authorized": false
+}

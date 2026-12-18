@@ -1,0 +1,25 @@
+{
+  "commands": [
+    {
+      "command": [
+        "cargo",
+        "update",
+        "--offline",
+        "-p",
+        "musicalqlang"
+      ],
+      "exit_code": 101,
+      "log": "docs/development/C009/evidence/dependency-resolution-offline.log"
+    },
+    {
+      "command": [
+        "cargo",
+        "update",
+        "-p",
+        "musicalqlang"
+      ],
+      "exit_code": 0,
+      "log": "docs/development/C009/evidence/dependency-resolution-local-fetch.log"
+    }
+  ]
+}

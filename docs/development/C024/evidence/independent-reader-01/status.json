@@ -1,0 +1,7 @@
+{
+  "status": "READ_ONLY_REVIEW_SCHEMA_KEY_ERROR",
+  "executed_before_receipt_publication": true,
+  "qualifier_test_or_native_rerun": false,
+  "repair": "Read frozen C023 completed_pairs rather than nonexistent completed_timing_pairs; preserve zero-pair criterion."
+}
+

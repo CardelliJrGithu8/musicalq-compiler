@@ -1,0 +1,13 @@
+error: failed to get `musicalqlang` as a dependency of package `musicalqcompiler v0.1.0 (C:\Users\profe\OneDrive\Desktop\Codex Projects\MusicalQCompiler)`
+
+Caused by:
+  failed to load source for dependency `musicalqlang`
+
+Caused by:
+  Unable to update file:///C:/Users/profe/OneDrive/Desktop/Claude%20Projects/MusicalQLang/Repository?rev=63963bbcaf10b6cf01e1df1909239981d4a192a1
+
+Caused by:
+  failed to lookup reference in preexisting repository, and can't check for updates in offline mode (--offline)
+
+Caused by:
+  revspec '63963bbcaf10b6cf01e1df1909239981d4a192a1' not found; class=Reference (4); code=NotFound (-3)

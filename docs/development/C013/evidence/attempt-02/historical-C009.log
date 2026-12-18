@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "tests": 60,
+  "source_files": 72,
+  "generated_and_preserved_files": 3199,
+  "prior_evidence_files": 117,
+  "performance_measured": false,
+  "current_sources_and_evidence_match_git_head": null,
+  "historical": true,
+  "current_source_drift": [
+    {
+      "path": "scripts/evidence_integrity.py",
+      "recorded_sha256": "eb2ccacbe9ce275c9ee9950ba04020d3cbb69d4146f8c9d61020a010ac7a01a7",
+      "current_sha256": "c4a1857c1074ec2cefd3528bd2d2b241f90d44475a66b5c4b2187a73f616b269"
+    },
+    {
+      "path": "src/lib.rs",
+      "recorded_sha256": "545d846a3001c2bb31b17cb187dd769e69c7f9d25a5add8e9cda515a8bfa49c6",
+      "current_sha256": "0c5683003d7aa3ba0677b573ac6c597c7d7ab53bd393d9c79d9a5069ea9118b5"
+    },
+    {
+      "path": "src/main.rs",
+      "recorded_sha256": "3cf6ec62c94e5cb09b97fa99515588f4b422e0286a6abedbce6827fcdf054571",
+      "current_sha256": "d60fc1f037e99bad7b78317b24bb457ec6bcb0ce207ea141da42c26b421031ed"
+    },
+    {
+      "path": "src/native.rs",
+      "recorded_sha256": "f889f90e454c20c670438b618227d940bb0e5189f20be226d57e3b3a7146d880",
+      "current_sha256": "417f8a95d0f9b03979d601f214b48cfcb0f3558f4b3f69b055d969f4cff68dfd"
+    }
+  ],
+  "current_executable_drift": [
+    {
+      "path": "target/release/audioc.exe",
+      "recorded_sha256": "62132020d03bd8cec00105ba2643f1a95f19c7c45398b42c0bc6ab63f0d4f9e7",
+      "current_sha256": "1f1a97d1e7ef36c85b85f0120e1d0bac12a3d1f48b00880925d56b0dd9cd17d2"
+    }
+  ],
+  "verified_archived_executables": [
+    "artifacts/development-C010/historical-executables/audioc.exe"
+  ],
+  "scope": "Retained bytes/log and optional current Git bindings only. Historical mode reports current drift and verifies archived executables; no new compiler execution or timing."
+}

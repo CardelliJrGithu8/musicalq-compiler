@@ -1,0 +1,9 @@
+table steps: f32[3] = [-0.0, 0.5, -2.0];
+processor D6Wrap {
+    state n: i32 = -1;
+    output y: sample;
+    process {
+        y = table_read_wrap(steps, n);
+        n <- n + 1;
+    }
+}

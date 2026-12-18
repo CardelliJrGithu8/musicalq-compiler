@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "frames_per_render": 480,
+  "format": "mono IEEE binary32 words; 48000 Hz; exact words",
+  "steps_period_words": [
+    "bf000000",
+    "bec00000",
+    "be800000",
+    "be000000",
+    "3e000000",
+    "3e800000",
+    "3ec00000",
+    "3f000000"
+  ],
+  "steps_repetitions": 60,
+  "pulse": "frame//32 even =>3e800000 else be800000; precommit positive state",
+  "source_sha256": "7cc44cd6597b3d9b079cba73d2bbd1d31534f3a7605c2a33a63cc8fa4ef1df61",
+  "expected_is_independent_of_compiler_evaluator": true
+}

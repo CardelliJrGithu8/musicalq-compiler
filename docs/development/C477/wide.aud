@@ -1,0 +1,34 @@
+table response: f32[3] = [-0.0, 0.625, -0.25];
+
+processor TableEightChannel {
+    input x0: sample;
+    input x1: sample;
+    input x2: sample;
+    input x3: sample;
+    input x4: sample;
+    input x5: sample;
+    input x6: sample;
+    input x7: sample;
+    param amount: f32 = 0.5;
+    state index: i32 = -1;
+    output y0: sample;
+    output y1: sample;
+    output y2: sample;
+    output y3: sample;
+    output y4: sample;
+    output y5: sample;
+    output y6: sample;
+    output y7: sample;
+
+    process {
+        y0 = x0 + amount * table_read_wrap(response, index);
+        y1 = x1 + amount * table_read_wrap(response, index + 1);
+        y2 = x2 + amount * table_read_wrap(response, index + 2);
+        y3 = x3 + amount * table_read_wrap(response, index + 3);
+        y4 = x4 + amount * table_read_wrap(response, index + 4);
+        y5 = x5 + amount * table_read_wrap(response, index + 5);
+        y6 = x6 + amount * table_read_wrap(response, index + 6);
+        y7 = x7 + amount * table_read_wrap(response, index + 7);
+        index <- index + 1;
+    }
+}

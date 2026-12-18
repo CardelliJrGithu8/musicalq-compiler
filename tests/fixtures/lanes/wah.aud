@@ -1,0 +1,39 @@
+fn wrap(x: f32) -> f32 {
+    return select(x >= 1.0, x - 1.0, x);
+}
+
+// An auto-wah written as the language's control blocks lower (D024): `when every(32) { ... }` becomes a clock state
+// and `state <- select(due, new, state)` for every state the block updates. The LFO and the filter coefficients
+// (sin2pi, exp2, tan and a division) run every 32 frames; the state-variable filter runs every frame.
+processor Wah {
+    input x: f32;
+    param rate: f32 = 2.0;
+    param depth: f32 = 1.2;
+    param center: f32 = 900.0;
+    param resonance: f32 = 0.7;
+    state clock: i32 = 0;
+    state lfo: f32 = 0.0;
+    state g: f32 = 0.1;
+    state a1: f32 = 0.5;
+    state ic1: f32 = 0.0;
+    state ic2: f32 = 0.0;
+    output y: f32;
+    process {
+        let due = clock == 0;
+        clock <- select(due, 31, clock - 1);
+        let m = sin2pi(lfo);
+        let w = tan(3.1415927 * center * exp2(depth * m) / sample_rate);
+        let k = 2.0 - 2.0 * resonance;
+        lfo <- select(due, wrap(lfo + rate * 32.0 / sample_rate), lfo);
+        g <- select(due, w, g);
+        a1 <- select(due, 1.0 / (1.0 + w * (w + k)), a1);
+        let a2 = g * a1;
+        let a3 = g * a2;
+        let v3 = x - ic2;
+        let v1 = a1 * ic1 + a2 * v3;
+        let v2 = ic2 + a2 * ic1 + a3 * v3;
+        y = v1 * k;
+        ic1 <- v1 + v1 - ic1;
+        ic2 <- v2 + v2 - ic2;
+    }
+}

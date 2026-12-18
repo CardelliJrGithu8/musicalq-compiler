@@ -1,0 +1,19 @@
+processor NumericRings {
+    input distance: sample;
+    param feedback: f32 = 0.5;
+    state position: i32 = 0;
+    delay first: sample[1025];
+    delay second: sample[3];
+    output y: sample;
+
+    process {
+        let distance_a = max(1.0, min(sqrt(abs(distance)), 4096.0));
+        let distance_b = (position ^ 255) >> (position & 7);
+        let a = tap(first, distance_a);
+        let b = tap(second, distance_b);
+        y = a + b * 0.125;
+        first <- to_f32(position) * 0.125 + b * feedback;
+        second <- a * 0.25;
+        position <- position + 1;
+    }
+}

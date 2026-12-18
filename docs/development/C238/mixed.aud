@@ -1,0 +1,19 @@
+table steps: f32[3] = [-0.0, 0.5, -2.0];
+table orbit: f32[5] = [1.0, -1.5, 0.25, 2.0, -0.5];
+
+processor StereoMixedTables {
+    input fraction: sample;
+    input phase: sample;
+    param gain: f32 = 0.5;
+    state index: i32 = -3;
+    state previous: sample = 0.125;
+    output stepped: sample;
+    output periodic: sample;
+
+    process {
+        stepped = table_read(steps, index) + table_lerp_wrap(orbit, index, fraction);
+        periodic = table_read_wrap(steps, 1 - index) + table_cycle(orbit, phase) * gain + previous;
+        index <- index + 1;
+        previous <- fraction - phase;
+    }
+}

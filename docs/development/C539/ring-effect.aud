@@ -1,0 +1,19 @@
+processor RingCompletion {
+    input x: sample;
+    output y: sample;
+    state gate: bool = true;
+    delay recent: f32[3];
+    delay history: f32[7];
+    param distance: f32 = 3.5;
+    param on_id: f32 = 1.0;
+    param off_id: f32 = 2.0;
+    process {
+        let prior = tap(recent, 1);
+        let delayed = tap(history, distance);
+        y = (x + delayed) + prior;
+        recent <- x;
+        history <- prior;
+        gate <- !gate;
+        completion delayed > 0.5 && gate, on_id, off_id using on_id, off_id;
+    }
+}

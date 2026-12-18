@@ -1,0 +1,11 @@
+{
+  "commit": "ca7933e47d3a3451d81e72ac174dcb5aa28b59d1",
+  "retrieved_date": "2026-10-07",
+  "source_base": "https://raw.githubusercontent.com/llvm/llvm-project/ca7933e47d3a3451d81e72ac174dcb5aa28b59d1/",
+  "files": [
+    {"source": "llvm/lib/Transforms/Vectorize/SLPVectorizer.cpp", "path": "artifacts/development-C017/research/SLPVectorizer.cpp", "sha256": "1d9b78ffbe7fc31e6888010c84c31b9ea02c704e607c5608236693f8bd8561d9"},
+    {"source": "llvm/lib/Transforms/Vectorize/LoopVectorize.cpp", "path": "artifacts/development-C017/research/LoopVectorize.cpp", "sha256": "aa3db1d3ac882bc5e4bc1d4c8e7571fbbafa6a84c5ef11a4716b82f65fabae3c"},
+    {"source": "llvm/docs/LangRef.rst", "path": "artifacts/development-C017/research/LangRef.rst", "sha256": "0f62c10776c9017e8805e561fdfdb780cfb814d3ff509a66ca14f3900c7101c4"},
+    {"source": "llvm/include/llvm/IR/Attributes.td", "path": "artifacts/development-C017/research/Attributes.td", "sha256": "98b4899c1bd5ce85acef9192a8228a8baff42e29d833a6450ba11c8ab07d9d09"}
+  ]
+}
