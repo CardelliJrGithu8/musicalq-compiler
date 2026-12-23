@@ -1,5 +1,7 @@
 # MusicalQCompiler
 
+**Free for noncommercial use only.** Commercial use requires a [paid licence](COMMERCIAL.md).
+
 MusicalQCompiler is a compiler back end for [MusicalQLang](https://github.com/CardelliJrGithu8/musicalq-lang),
 a small language for audio DSP. It reuses the language's front end for parsing, diagnostics and program meaning,
 then does its own planning and code generation:
@@ -93,11 +95,11 @@ The back-end comparisons against the reference evaluator and the rest of the sui
 
 ## Licence
 
-MusicalQCompiler is dual-licensed:
-
-- **GPL-3.0-only** ([LICENSE](LICENSE)).
-- **Commercial.** To ship closed-source products that include MusicalQCompiler, you need a commercial
-  licence from Cardelli Plugins. See [COMMERCIAL.md](COMMERCIAL.md).
+This revision is source-available under the [Cardelli Noncommercial License 1.0](LICENSE).
+You may use, modify and share it for noncommercial purposes under those terms.
+For commercial use, including internal business use and building commercial products,
+[request a paid licence](COMMERCIAL.md) from Cardelli Plugins before starting.
+Earlier versions remain available under the terms granted for those versions.
 
 The vendored MusicalQLang front end and Keel parts under `vendor/` are covered by the same licence as this
 repository. Their export notes describe how they were copied; the wording there about private use predates
@@ -105,5 +107,5 @@ this public release.
 
 ## Contributing
 
-Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the contributor terms that
-dual licensing requires.
+Issues and pull requests are welcome. Read the [contributor terms](CONTRIBUTING.md)
+before submitting a contribution.
